@@ -32,6 +32,8 @@
     "COK:administrative assistant to the spiu coordinator": "administrative-assistant-to-the-spiu-coordinator",
     "REMA:national technical advisor": "national-technical-advisor",
     "ILPD:legal researcher": "legal-researcher",
-    "MINEMA:senior civil engineer": "senior-civil-engineer"
+    "MINEMA:senior civil engineer": "senior-civil-engineer",
+    "RTB:ict teacher a0": "ict-teacher-a0",
+    "RTB:software development teacher a0": "software-development-teacher-a0"
   }
 }

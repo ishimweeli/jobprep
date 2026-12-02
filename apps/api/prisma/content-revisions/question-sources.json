@@ -41796,5 +41796,409 @@
    "stem": "After a Notice of Dissatisfaction has been given on an Engineer's determination, within how many days must the dispute be referred to the DAAB?",
    "source": "FIDIC Red Book 2017, cl. 21; Clyde & Co FIDIC Book Guide 2017"
   }
+ ],
+ "ict-teacher-a0-rtb-mock-exam-1": [
+  {
+   "stem": "In the von Neumann architecture, what is held together in the same main memory?",
+   "source": "Von Neumann architecture (Wikipedia), First Draft of a Report on the EDVAC, 1945"
+  },
+  {
+   "stem": "During the fetch-decode-execute cycle, which register holds the address of the next instruction to be fetched?",
+   "source": "Instruction cycle (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following is NOT volatile memory?",
+   "source": "Memory hierarchy (Wikipedia)"
+  },
+  {
+   "stem": "Which statement about the memory hierarchy of a computer is correct?",
+   "source": "Memory hierarchy (Wikipedia)"
+  },
+  {
+   "stem": "What is the signalling rate of SATA revision 3.0?",
+   "source": "Serial ATA (Wikipedia)"
+  },
+  {
+   "stem": "A RAID 5 array, which uses block-level striping with distributed parity, needs at least how many disks?",
+   "source": "Standard RAID levels (Wikipedia)"
+  },
+  {
+   "stem": "What is the maximum signalling rate of USB 2.0 (High-Speed)?",
+   "source": "USB (Wikipedia)"
+  },
+  {
+   "stem": "What is the hexadecimal equivalent of the binary number 1010 1111?",
+   "source": "Hexadecimal and positional number systems (standard computing theory)"
+  },
+  {
+   "stem": "How many bytes does one uncompressed 24-bit colour pixel occupy?",
+   "source": "Raster graphics (Wikipedia)"
+  },
+  {
+   "stem": "How many devices can be connected to one USB host controller?",
+   "source": "USB (Wikipedia)"
+  },
+  {
+   "stem": "On a Linux system the command chmod 744 notes.txt is run. What access do users who are neither the owner nor in the owner's group have to the file?",
+   "source": "chmod (Wikipedia)"
+  },
+  {
+   "stem": "Which ipconfig switch makes Windows send a DHCPRELEASE message for the current IPv4 lease?",
+   "source": "Microsoft Learn: ipconfig"
+  },
+  {
+   "stem": "Which operating-system function decides which programs are loaded into RAM and how much memory each one may use?",
+   "source": "Operating system (standard textbook: Silberschatz, Operating System Concepts)"
+  },
+  {
+   "stem": "Which sequence correctly describes a typical PC start-up?",
+   "source": "Booting (Wikipedia)"
+  },
+  {
+   "stem": "Which type of backup copies only the data that has changed since the most recent backup of any type?",
+   "source": "Backup (standard IT textbook definition)"
+  },
+  {
+   "stem": "Which Excel function adds only the cells that meet a given criterion?",
+   "source": "Microsoft Support: Excel functions by category"
+  },
+  {
+   "stem": "In Excel, B2 holds 60 and C2 holds 45. What does =IF(AND(B2>=50,C2>=50),\"Pass\",\"Fail\") return?",
+   "source": "Microsoft Support: Excel functions by category (IF, AND)"
+  },
+  {
+   "stem": "In an Excel reference such as $A$1, which symbol fixes the column letter and the row number so that they do not change when the formula is copied?",
+   "source": "Spreadsheet (Wikipedia), absolute and mixed references"
+  },
+  {
+   "stem": "The VLOOKUP function looks for the search value in which part of the table array?",
+   "source": "Microsoft Support: Excel functions by category (VLOOKUP)"
+  },
+  {
+   "stem": "What is the main purpose of the mail merge feature of a word processor?",
+   "source": "Mail merge (Wikipedia)"
+  },
+  {
+   "stem": "Under Ministerial Order No 001/MINEDUC/2021 determining standards in education, which classroom-level assessment is set and conducted by the teacher at the end of a lesson to make sure the lesson objectives are achieved?",
+   "source": "Ministerial Order 001/MINEDUC/2021 of 20/10/2021, Article 21 (Official Gazette Special of 20/10/2021)"
+  },
+  {
+   "stem": "According to Ministerial Order No 001/MINEDUC/2021, comprehensive assessment in TVET schools is conducted on which lessons?",
+   "source": "Ministerial Order 001/MINEDUC/2021, Article 26"
+  },
+  {
+   "stem": "Under Ministerial Order No 001/MINEDUC/2021, a TVET learner who fails to meet the required benchmarks repeats the year only upon approval by which body?",
+   "source": "Ministerial Order 001/MINEDUC/2021, Article 28"
+  },
+  {
+   "stem": "In competence-based assessment, how is a trainee recorded who has not yet met the required performance standard for a unit of competency?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), acronyms and assessment principles"
+  },
+  {
+   "stem": "In RTB's RPL Operational Manual, assessors must make sure that a candidate's evidence is relevant, valid, current, sufficient and which other quality?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), assessors' responsibilities"
+  },
+  {
+   "stem": "According to RTB's RPL Operational Manual, a candidate must be at least 18 years old and have at least how many years of experience in the field to be assessed?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), eligibility criteria"
+  },
+  {
+   "stem": "For candidates who gained skills mainly through non-formal and informal learning, which combination of assessment methods does RTB's RPL manual adopt?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), section 2.2.5"
+  },
+  {
+   "stem": "In RTB's TVET Chronogram Guidelines 2026-2027, what general split of learning hours is set between theoretical learning (TL) and practical learning (PL)?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 2"
+  },
+  {
+   "stem": "In RTB's chronogram guidelines, one learning period is equivalent to how many minutes?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 2"
+  },
+  {
+   "stem": "Which statement correctly distinguishes formative from summative assessment?",
+   "source": "Black and Wiliam, Assessment and classroom learning (1998); RTB CBA pedagogy course (assessment types and purposes)"
+  },
+  {
+   "stem": "Which of the following is NOT among the tools for managing teaching and learning listed in RTB's Basic TVET School Leadership and Management Procedure Manual?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, Part C Tools"
+  },
+  {
+   "stem": "What is a chronogram in RTB's TVET system?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 2"
+  },
+  {
+   "stem": "Which of the following is one of the three categories of formal education under Law No 010/2021 of 16/02/2021 determining the organisation of education?",
+   "source": "Law 010/2021 of 16/02/2021, Article 12 (Official Gazette Special of 18/02/2021)"
+  },
+  {
+   "stem": "How many levels of certificates and degrees does the Rwanda Qualifications Framework (RQF) have?",
+   "source": "Ministerial Order 003/MINEDUC/2021 of 20/10/2021, Articles 3 and 4"
+  },
+  {
+   "stem": "At which level of the Rwanda Qualifications Framework does the Bachelor's Degree offered at the end of the first cycle of higher education sit?",
+   "source": "Ministerial Order 003/MINEDUC/2021, Article 4"
+  },
+  {
+   "stem": "Ministerial Order No 001/MINEDUC/2021 requires TVET trainers to hold at least which qualification?",
+   "source": "Ministerial Order 001/MINEDUC/2021, Article 19"
+  },
+  {
+   "stem": "Which institution sets, administers and marks the national examination taken by learners in level 5 of TVET?",
+   "source": "Ministerial Order 001/MINEDUC/2021, Article 24; Presidential Order 121/01 of 15/10/2020"
+  },
+  {
+   "stem": "In RTB's career guidance guide for basic TVET, an industrial attachment is defined as:",
+   "source": "RTB Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (Dec 2023), glossary"
+  },
+  {
+   "stem": "RTB's career guidance guide asks technical secondary schools and vocational schools to organise an Open Day. How often, and for how long?",
+   "source": "RTB Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (Dec 2023), section 2.2"
+  },
+  {
+   "stem": "The 2026-2027 RTB chronogram sets aside periods for comprehensive assessments at which three levels?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 2 (v)"
+  },
+  {
+   "stem": "Under the Prime Minister's Order, how long is the probationary period of a newly appointed teacher?",
+   "source": "Prime Minister's Order 033/03 of 12/11/2024, Article 22 (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "A teacher candidate sits only a written recruitment examination. What minimum score does the Order require to pass, unless the Ministry fixes another pass mark?",
+   "source": "Prime Minister's Order 033/03 of 12/11/2024, Article 9"
+  },
+  {
+   "stem": "Which of the following faults is sanctioned by a warning, the lightest first-category sanction?",
+   "source": "Prime Minister's Order 033/03 of 12/11/2024, Articles 63, 64 and 66"
+  },
+  {
+   "stem": "A disciplinary fault subject to a second-category sanction is time-barred after how long, counted from the day the competent authority became aware of it?",
+   "source": "Prime Minister's Order 033/03 of 12/11/2024, Article 61"
+  },
+  {
+   "stem": "What is the responsibility of the internal disciplinary committee that a basic education institution sets up for its employees?",
+   "source": "Prime Minister's Order 033/03 of 12/11/2024, Articles 47-48"
+  },
+  {
+   "stem": "What does Law No 058/2021 call a natural person, public or private body that, alone or jointly with others, processes personal data and determines the means of their processing?",
+   "source": "Law 058/2021 of 13/10/2021, Article 3 (Official Gazette Special of 15/10/2021)"
+  },
+  {
+   "stem": "Which of the following is classed as sensitive personal data under Law No 058/2021?",
+   "source": "Law 058/2021 of 13/10/2021, Article 3"
+  },
+  {
+   "stem": "Below which age must the consent of a holder of parental responsibility be obtained to process a child's personal data?",
+   "source": "Law 058/2021 of 13/10/2021, Article 9"
+  },
+  {
+   "stem": "In case of a personal data breach, within how many hours after becoming aware of it must the data controller communicate it to the supervisory authority?",
+   "source": "Law 058/2021 of 13/10/2021, Article 43"
+  },
+  {
+   "stem": "Which of the following is NOT a principle that Article 37 requires controllers and processors to respect when processing personal data?",
+   "source": "Law 058/2021 of 13/10/2021, Article 37"
+  }
+ ],
+ "software-development-teacher-a0-rtb-mock-exam-1": [
+  {
+   "stem": "In Python, what does my_list.pop() do when it is called with no argument on a list that is not empty?",
+   "source": "Python tutorial: More on Lists (docs.python.org/3/tutorial/datastructures.html)"
+  },
+  {
+   "stem": "What does Python's list.remove(x) do when x is not in the list?",
+   "source": "Python tutorial: More on Lists (docs.python.org/3/tutorial/datastructures.html)"
+  },
+  {
+   "stem": "Which Python expression creates a tuple that contains a single element?",
+   "source": "Python tutorial: Tuples and Sequences (docs.python.org/3/tutorial/datastructures.html)"
+  },
+  {
+   "stem": "For a Python dictionary d that has no key 'z', what does d.get('z') return?",
+   "source": "Python Standard Library: dict.get (docs.python.org/3/library/stdtypes.html)"
+  },
+  {
+   "stem": "A binary search can be applied correctly only to a collection that is:",
+   "source": "Binary search algorithm (Wikipedia); Knuth, The Art of Computer Programming vol. 3"
+  },
+  {
+   "stem": "Which of the following sorting algorithms has a worst-case time complexity of O(n log n)?",
+   "source": "Time complexity (Wikipedia)"
+  },
+  {
+   "stem": "What must a recursive function contain so that it eventually stops calling itself?",
+   "source": "Recursion (computer science), standard textbook theory; Python docs: RecursionError"
+  },
+  {
+   "stem": "In JavaScript, what happens if a variable declared with let is read before the line that declares it has run?",
+   "source": "MDN: JavaScript Guide, Grammar and types"
+  },
+  {
+   "stem": "Which of the following is NOT a primitive data type in JavaScript?",
+   "source": "MDN: JavaScript Guide, Grammar and types"
+  },
+  {
+   "stem": "Which of the following is NOT a data type in PHP?",
+   "source": "PHP Manual: Types (php.net/manual/en/language.types.intro.php)"
+  },
+  {
+   "stem": "Which object-oriented concept lets the same method call give different behaviour depending on the class of the object that receives it?",
+   "source": "Object-oriented programming (Wikipedia)"
+  },
+  {
+   "stem": "Which SOLID principle states that a class should have only one reason to change?",
+   "source": "SOLID (Wikipedia)"
+  },
+  {
+   "stem": "Which statement about an abstract class is correct?",
+   "source": "Object-oriented programming (Wikipedia)"
+  },
+  {
+   "stem": "Which language, developed in Norway in the 1960s, introduced the concepts of objects and classes?",
+   "source": "Object-oriented programming (Wikipedia), history"
+  },
+  {
+   "stem": "What is the main job of a constructor in a class?",
+   "source": "Object-oriented programming (Wikipedia)"
+  },
+  {
+   "stem": "Who introduced the first normal form in 1970, as part of the relational model of data?",
+   "source": "Database normalization (Wikipedia)"
+  },
+  {
+   "stem": "Which ACID property guarantees that once a transaction has been committed, its changes survive a system crash?",
+   "source": "ACID (Wikipedia)"
+  },
+  {
+   "stem": "Which SQL clause filters groups after GROUP BY has computed the aggregates?",
+   "source": "PostgreSQL documentation: Aggregate Functions (tutorial-agg)"
+  },
+  {
+   "stem": "In SQL, what appears in the order columns for a customer who has no orders when the query is customers LEFT JOIN orders?",
+   "source": "SQL standard behaviour; PostgreSQL documentation, Joined Tables"
+  },
+  {
+   "stem": "A table has 10 rows and the column price is NULL in 3 of them. What does SELECT COUNT(price) FROM items return?",
+   "source": "PostgreSQL documentation: Aggregate Functions, count"
+  },
+  {
+   "stem": "According to Ministerial Order No 001/MINEDUC/2021, what is the purpose of the end-of-module assessment that a teacher conducts?",
+   "source": "Ministerial Order 001/MINEDUC/2021 of 20/10/2021, Article 23 (Official Gazette Special of 20/10/2021)"
+  },
+  {
+   "stem": "Under RTB's 2026-2027 timetable guidelines, how many periods a week are set aside for Teachers' Continuous Professional Development, held on Friday?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 4.2"
+  },
+  {
+   "stem": "In RTB's 2026-2027 guidelines, how are co-curricular activities (CCA) counted in the weekly timetable?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 5"
+  },
+  {
+   "stem": "For all levels, the school-based and industrial attachment programme counts 300 periods in RTB's chronogram guidelines. How many of them are theoretical learning?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 2 (vi)"
+  },
+  {
+   "stem": "How is the panel of RPL assessors composed under RTB's RPL Operational Manual?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), section 2.2.6"
+  },
+  {
+   "stem": "An RPL candidate who is not satisfied with the results must submit an appeal to the trade union that applied for the candidate within how long after the assessment?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), appeal procedures"
+  },
+  {
+   "stem": "Among the principles of assessment in RTB's RPL Operational Manual, what does validity mean?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), assessment principles"
+  },
+  {
+   "stem": "Which responsibility belongs to the Deputy School Manager in charge of Studies according to RTB's Basic TVET School Leadership and Management Procedure Manual?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, Deputy School Manager in charge of Studies"
+  },
+  {
+   "stem": "How does the RPL Operational Manual, quoting CEDEFOP, describe the portfolio method of assessment?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), section 2.2.5 (CEDEFOP, 2009)"
+  },
+  {
+   "stem": "Which assessment method collects evidence of competence by watching a person perform everyday tasks at work?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), eight assessment methods (CEDEFOP, 2009)"
+  },
+  {
+   "stem": "According to RTB's Basic TVET School Leadership and Management Procedure Manual, which organ is the supreme organ of an education institution for the learning, teaching and welfare of learners and teachers?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section A General Assembly"
+  },
+  {
+   "stem": "At the level of a TVET school, strategic planning is conducted for a period of:",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.1"
+  },
+  {
+   "stem": "The Education Sector Strategic Plan (ESSP) 2024-2029 aims to raise the share of upper-secondary students enrolled in TVET from 43% in 2023/24 to what target?",
+   "source": "Education Sector Strategic Plan 2024-2029 (abridged), Basic TVET outcome; NST2 2024-2029, PA-28"
+  },
+  {
+   "stem": "NST2 (2024-2029) is organised under three pillars. Economic Transformation and Transformational Governance are two; which is the third?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, foreword and contents"
+  },
+  {
+   "stem": "Under the Prime Minister's Order No 033/03 of 12/11/2024, what happens to a teacher candidate who fails the English examination that every teacher candidate also sits as the medium of instruction?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Article 10(2)"
+  },
+  {
+   "stem": "Under the Prime Minister's Order No 033/03 of 12/11/2024, for how long does a vacancy announcement for a job position in a basic education institution last from the date of its publication?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Article 7(3)"
+  },
+  {
+   "stem": "RTB's Client Service Charter says its core business runs through two key departments and one division. Which is the division?",
+   "source": "RTB Client Service Charter, RTB core responsibilities and structure"
+  },
+  {
+   "stem": "Under Ministerial Order No 001/MINEDUC/2021, what must a TVET school have for each trade, in addition to at least one classroom per level of that trade?",
+   "source": "Ministerial Order 001/MINEDUC/2021, Article 13"
+  },
+  {
+   "stem": "Which of the following is NOT one of the five domains on which the Rwanda Qualifications Framework is anchored?",
+   "source": "Ministerial Order 003/MINEDUC/2021 of 20/10/2021, Article 3"
+  },
+  {
+   "stem": "RTB's 2026-2027 guidelines provide how many periods per day in the school timetable, including the periods for curriculum modules and other scheduled activities?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 4.2"
+  },
+  {
+   "stem": "How long is the term of office of the members of the RTB Board of Directors?",
+   "source": "Presidential Order 123/01 of 15/10/2020, Article 9 (Official Gazette No 32 bis of 19/10/2020)"
+  },
+  {
+   "stem": "What is the quorum for a meeting of the RTB Board of Directors, other than when a meeting is convened for the second time?",
+   "source": "Presidential Order 123/01 of 15/10/2020, Article 15"
+  },
+  {
+   "stem": "Which of the following is one of the main responsibilities of RTB under Article 6 of the Order?",
+   "source": "Presidential Order 123/01 of 15/10/2020, Article 6"
+  },
+  {
+   "stem": "At meetings of the RTB Board of Directors, the Director General of RTB serves as:",
+   "source": "Presidential Order 123/01 of 15/10/2020, Article 18"
+  },
+  {
+   "stem": "Within how long after the closure of the financial year does the Director General submit the annual financial statements, once approved by the Board, to the supervising authority?",
+   "source": "Presidential Order 123/01 of 15/10/2020, Article 26"
+  },
+  {
+   "stem": "Which of the following HTTP methods is NOT defined as safe in RFC 9110?",
+   "source": "RFC 9110 HTTP Semantics (June 2022), section 9.2.1"
+  },
+  {
+   "stem": "Which of the following HTTP methods is idempotent but not safe?",
+   "source": "RFC 9110 HTTP Semantics, sections 9.2.1-9.2.2; MDN: Idempotent"
+  },
+  {
+   "stem": "Which HTTP status code indicates that the server understood the request but refuses to fulfil it?",
+   "source": "RFC 9110 HTTP Semantics, section 15.5.4"
+  },
+  {
+   "stem": "Which HTTP status code indicates that a request has been fulfilled and has resulted in one or more new resources being created?",
+   "source": "RFC 9110 HTTP Semantics, section 15.3.2"
+  },
+  {
+   "stem": "A client sends DELETE to a URL that supports only GET and HEAD. Which status code should the server return?",
+   "source": "RFC 9110 HTTP Semantics, sections 15.5.6 and 15.6.2"
+  }
  ]
 }
