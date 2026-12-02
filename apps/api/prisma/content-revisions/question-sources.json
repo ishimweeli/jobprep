@@ -42200,5 +42200,409 @@
    "stem": "A client sends DELETE to a URL that supports only GET and HEAD. Which status code should the server return?",
    "source": "RFC 9110 HTTP Semantics, sections 15.5.6 and 15.6.2"
   }
+ ],
+ "it-technician-rtb-mock-exam-1": [
+  {
+   "stem": "Why does a technician wear an antistatic wrist strap before replacing the memory modules of a school computer?",
+   "source": "Electrostatic discharge (Wikipedia), ESD precautions during computer repair"
+  },
+  {
+   "stem": "Which of the following is NOT an example of preventive maintenance on the computers of a school laboratory?",
+   "source": "Preventive and corrective maintenance (standard IT support practice); Maintenance (technical), Wikipedia"
+  },
+  {
+   "stem": "A DDR4 memory module will not fit into a DDR3 slot. What is the main physical reason?",
+   "source": "DIMM and DDR4 SDRAM (Wikipedia), key notch positions"
+  },
+  {
+   "stem": "How many conductors does a SATA data cable have?",
+   "source": "Serial ATA (Wikipedia), data connector and power connector"
+  },
+  {
+   "stem": "Which type of printer forms an image with a photosensitive drum, toner and a heated fuser?",
+   "source": "Laser printing (Wikipedia)"
+  },
+  {
+   "stem": "A classroom projector shows an image that is wider at the top than at the bottom. Which adjustment corrects this distortion?",
+   "source": "Keystone effect (Wikipedia), projector keystone correction"
+  },
+  {
+   "stem": "A desktop computer shows the wrong date and time each time it has been unplugged for some days. Which part most likely needs replacing?",
+   "source": "Nonvolatile BIOS memory (Wikipedia), CMOS battery"
+  },
+  {
+   "stem": "What is thermal paste applied between a CPU and its heat sink for?",
+   "source": "Thermal grease (Wikipedia)"
+  },
+  {
+   "stem": "Which technology built into hard drives and SSDs reports health indicators such as reallocated sectors and temperature?",
+   "source": "S.M.A.R.T. (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following IPv4 addresses is NOT in a private range defined by RFC 1918?",
+   "source": "RFC 1918, Address Allocation for Private Internets (IETF, February 1996), section 3"
+  },
+  {
+   "stem": "A school laboratory has 25 computers and one router interface that must share a single subnet. Which is the smallest subnet that can hold all of them?",
+   "source": "Subnet (Wikipedia), usable host count 2^h - 2; RFC 4632 (CIDR)"
+  },
+  {
+   "stem": "Which sequence correctly lists the four messages that a DHCP client and server exchange to grant a lease?",
+   "source": "RFC 2131, Dynamic Host Configuration Protocol (IETF, 1997), section 3"
+  },
+  {
+   "stem": "A laboratory computer shows the address 169.254.17.42 and cannot reach the internet. What does this address indicate?",
+   "source": "Link-local address (Wikipedia), 169.254.0.0/16; RFC 3927"
+  },
+  {
+   "stem": "A technician can ping 8.8.8.8 from a laboratory computer but cannot ping a website by its name. Which service is most likely failing?",
+   "source": "RFC 1035, Domain Names - Implementation and Specification; Microsoft Learn: ipconfig /flushdns"
+  },
+  {
+   "stem": "How is a Cat 5e crossover cable wired?",
+   "source": "TIA/EIA-568 (Wikipedia), T568A and T568B pin-outs"
+  },
+  {
+   "stem": "Which Wi-Fi standard can operate in both the 2.4 GHz and the 5 GHz bands?",
+   "source": "IEEE 802.11 (Wikipedia), amendments and frequency bands"
+  },
+  {
+   "stem": "How does a network switch decide which port to forward an Ethernet frame to?",
+   "source": "Network switch (Wikipedia), MAC address learning; IEEE 802.1D"
+  },
+  {
+   "stem": "Which protocol does the ping command use to test whether a host is reachable?",
+   "source": "Ping (networking utility) (Wikipedia); RFC 792, Internet Control Message Protocol"
+  },
+  {
+   "stem": "Which of the following pairings of a service and its default port number is NOT correct?",
+   "source": "List of TCP and UDP port numbers (Wikipedia)"
+  },
+  {
+   "stem": "Which Wi-Fi security protocol is considered broken and must not be used on a school network?",
+   "source": "Wired Equivalent Privacy and Wi-Fi Protected Access (Wikipedia)"
+  },
+  {
+   "stem": "What does the 3-2-1 backup rule recommend?",
+   "source": "3-2-1 backup rule (US-CERT/CISA backup guidance; Wikipedia: Backup)"
+  },
+  {
+   "stem": "Which type of backup copies all the data that has changed since the last full backup?",
+   "source": "Backup (Wikipedia), differential and incremental backups"
+  },
+  {
+   "stem": "Which practice goes against the principle of least privilege on a school network?",
+   "source": "Principle of least privilege (Wikipedia); NIST SP 800-53, AC-6"
+  },
+  {
+   "stem": "Which type of malware replicates itself over a network on its own, without attaching itself to a host program?",
+   "source": "Computer worm (Wikipedia)"
+  },
+  {
+   "stem": "Which login method is an example of multi-factor authentication?",
+   "source": "Multi-factor authentication (Wikipedia)"
+  },
+  {
+   "stem": "Which partition table style is needed to use a whole 4 TB disk as one boot volume on a UEFI computer?",
+   "source": "GUID Partition Table and Master boot record (Wikipedia)"
+  },
+  {
+   "stem": "What does starting Windows in Safe Mode do?",
+   "source": "Safe mode (Wikipedia); Microsoft Support: Start your PC in safe mode"
+  },
+  {
+   "stem": "In a school network with Windows Server, which service stores user accounts centrally and authenticates sign-ins on any domain computer?",
+   "source": "Microsoft Learn: Active Directory Domain Services overview"
+  },
+  {
+   "stem": "Under Law No 058/2021, what is \"personal data logging\"?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Article 3(12)"
+  },
+  {
+   "stem": "At the end of the retention period, how must a data controller destroy personal data under Law No 058/2021?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Article 52"
+  },
+  {
+   "stem": "According to RTB's Basic TVET School Leadership and Management Procedure Manual, what must be kept up to date in every location where school resources are held?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 B, Supervision and Administration"
+  },
+  {
+   "stem": "Which of the following is NOT listed in RTB's manual as a constraint on the management of physical resources in TVET schools?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 B, Physical resource management constraints"
+  },
+  {
+   "stem": "Under Article 13 of Ministerial Order No 001/MINEDUC/2021, which facility must a TVET school have in addition to a library?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021 determining standards in education (Official Gazette Special of 20/10/2021), Article 13"
+  },
+  {
+   "stem": "Which of the following posts is NOT listed among the employees of TVET schools from level one to level five in Article 3 of Prime Minister's Order No 033/03?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 3(2) and (3)"
+  },
+  {
+   "stem": "A headteacher finds that an IT technician is incompetent at the end of the probationary period and recommends removal. For how long may the City of Kigali or the District extend the probation, for justified reasons?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 25(3)"
+  },
+  {
+   "stem": "Which responsibility of RTB under Article 6 of Presidential Order No 123/01 deals directly with information technology?",
+   "source": "Presidential Order No 123/01 of 15/10/2020 establishing the Rwanda TVET Board (Official Gazette No 32 bis of 19/10/2020), Article 6(2)"
+  },
+  {
+   "stem": "Which of the following is NOT one of RTB's core values listed in its Client Service Charter?",
+   "source": "RTB Client Service Charter, RTB core values"
+  },
+  {
+   "stem": "Under Article 13 of Law No 010/2021 of 16/02/2021, technical and vocational schools in the second TVET cycle, after the schools at level one and level two, offer which levels?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 13"
+  },
+  {
+   "stem": "Under Presidential Order No 123/01, who serves as the legal representative and the spokesperson of RTB?",
+   "source": "Presidential Order No 123/01 of 15/10/2020 establishing the Rwanda TVET Board (Official Gazette No 32 bis of 19/10/2020), Article 22"
+  },
+  {
+   "stem": "Under Prime Minister's Order No 033/03, which law governs the matters that the Order does not provide for?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 77"
+  },
+  {
+   "stem": "A candidate is not satisfied with the results of the recruitment process. Within how many working days from notification of the decision may the candidate appeal at the first level to the Ministry in charge of education?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 15(1)"
+  },
+  {
+   "stem": "To which body may the candidate appeal at the second level, if the first-level decision is not satisfactory?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 16"
+  },
+  {
+   "stem": "Two candidates for the same job position have equal marks. Which criterion is applied first to select the candidate who is offered the job?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 18(2)"
+  },
+  {
+   "stem": "A successful candidate receives a job offer through the electronic recruitment system. Within how many working days must the candidate accept it?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 19"
+  },
+  {
+   "stem": "From which date is the salary of a newly placed employee calculated?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 21(2)"
+  },
+  {
+   "stem": "Which of the following is NOT an item that the controller's record of processing activities must indicate under Article 17?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Article 17"
+  },
+  {
+   "stem": "Within what time must a data controller submit a report on a personal data breach to the supervisory authority, with all the facts available?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Article 44"
+  },
+  {
+   "stem": "Which measure must a data controller or processor take under Article 47 to ensure the security of personal data?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Article 47"
+  },
+  {
+   "stem": "Under Article 50, where are personal data stored by default, and what is needed to store them elsewhere?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Article 50"
+  },
+  {
+   "stem": "For which kind of processing must the controller carry out a personal data protection impact assessment, according to Article 38?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Article 38"
+  }
+ ],
+ "computer-systems-and-architecture-teacher-a0-rtb-mock-exam-1": [
+  {
+   "stem": "Which single type of logic gate can be used on its own to build every other logic gate?",
+   "source": "Logic gate (Wikipedia), universal gates NAND and NOR"
+  },
+  {
+   "stem": "According to De Morgan's theorem, NOT (X AND Y) is equivalent to which expression?",
+   "source": "De Morgan's laws (Wikipedia); Logic gate (Wikipedia)"
+  },
+  {
+   "stem": "Which two-input gate gives output 1 for the input combinations 00 and 11, and output 0 for 01 and 10?",
+   "source": "Logic gate (Wikipedia), truth tables of XOR and XNOR"
+  },
+  {
+   "stem": "What is the 8-bit two's complement representation of the decimal number -5?",
+   "source": "Two's complement (Wikipedia); standard computer organisation textbook (Tanenbaum, Structured Computer Organization)"
+  },
+  {
+   "stem": "What is the decimal value of the octal number 157?",
+   "source": "Octal (Wikipedia); positional number systems (standard computing textbook)"
+  },
+  {
+   "stem": "In a positive-edge-triggered D flip-flop, when does the output Q take the value present on input D?",
+   "source": "Flip-flop (electronics) (Wikipedia), D flip-flop and latch"
+  },
+  {
+   "stem": "In a half adder that adds two single bits X and Y, which logic function produces the carry output?",
+   "source": "Adder (electronics) (Wikipedia), half adder"
+  },
+  {
+   "stem": "Which computer architecture keeps instructions and data in separate memories with separate buses, so that both can be accessed at the same time?",
+   "source": "Harvard architecture (Wikipedia); Von Neumann architecture (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following is NOT a characteristic of a RISC processor such as an ARM core?",
+   "source": "Reduced instruction set computer (Wikipedia)"
+  },
+  {
+   "stem": "A processor has a 20-bit address bus. How many different memory locations can it address?",
+   "source": "Address bus (Wikipedia); computer organisation textbook (Tanenbaum)"
+  },
+  {
+   "stem": "SATA revision 1.0 signals at 1.5 Gbit/s. Because SATA uses 8b/10b encoding, what is its maximum data throughput?",
+   "source": "Serial ATA (Wikipedia), SATA revision 1.0"
+  },
+  {
+   "stem": "Over which interface do NVMe solid-state drives communicate with the processor?",
+   "source": "NVM Express (Wikipedia)"
+  },
+  {
+   "stem": "What is the signalling rate of full-speed USB 1.1?",
+   "source": "USB (Wikipedia), USB 1.x speeds"
+  },
+  {
+   "stem": "A resistor has the colour bands brown, black, red, gold. What are its value and tolerance?",
+   "source": "Electronic color code (Wikipedia); IEC 60062"
+  },
+  {
+   "stem": "A 240 Ω resistor is connected across a 12 V supply. What current flows through it?",
+   "source": "Ohm's law (Wikipedia)"
+  },
+  {
+   "stem": "Two resistors of 220 Ω and 330 Ω are connected in parallel. What is the equivalent resistance?",
+   "source": "Series and parallel circuits (Wikipedia)"
+  },
+  {
+   "stem": "A full-wave bridge rectifier is supplied from 50 Hz mains. What is the frequency of the ripple on its output?",
+   "source": "Rectifier (Wikipedia), full-wave rectification"
+  },
+  {
+   "stem": "On an Arduino Uno, which range of integer values does the analogRead() function return?",
+   "source": "Arduino Language Reference: analogRead() (docs.arduino.cc)"
+  },
+  {
+   "stem": "Which of the following signal lines is NOT part of an SPI bus?",
+   "source": "Serial Peripheral Interface (Wikipedia)"
+  },
+  {
+   "stem": "In an Arduino sketch, how are the setup() and loop() functions executed?",
+   "source": "Arduino Language Reference: structure, setup() and loop() (docs.arduino.cc)"
+  },
+  {
+   "stem": "Which of the following is NOT a classroom-level assessment named in Ministerial Order No 001/MINEDUC/2021?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021 determining standards in education (Official Gazette Special of 20/10/2021), Articles 20-24"
+  },
+  {
+   "stem": "Under Ministerial Order No 001/MINEDUC/2021, what is the aim of the end-of-term-three assessment?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021 determining standards in education (Official Gazette Special of 20/10/2021), Article 24"
+  },
+  {
+   "stem": "In a TVET school, who serves as the secretary of the committee in charge of promotion, repetition and dismissal of learners?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021 determining standards in education (Official Gazette Special of 20/10/2021), Article 31"
+  },
+  {
+   "stem": "According to RTB's RPL Operational Manual, what is the purpose of RPL assessment?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, section 2.2.5"
+  },
+  {
+   "stem": "Under RTB's RPL Operational Manual, within how many days after the assessment period must the results of appeals be communicated to the candidates?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, section 2.2.8 (iii) Appeal procedures"
+  },
+  {
+   "stem": "What is the minimum working experience in the field that the RPL manual requires of an industrial practitioner on the assessors' panel?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, section 2.2.6"
+  },
+  {
+   "stem": "According to the RPL manual, when must assessment equipment, tools and consumables be made available before an RPL assessment starts?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, section 2.2.8 (i) Pre-assessment activities"
+  },
+  {
+   "stem": "How are the industrial practitioners on an RPL assessors' panel put forward and approved, according to RTB's manual?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, section 2.2.6 (Selection of RPL assessors)"
+  },
+  {
+   "stem": "In Bloom's taxonomy of learning domains, which domain covers practical skills such as assembling and testing a desktop computer?",
+   "source": "Bloom's taxonomy (Wikipedia), domains of learning: cognitive, affective, psychomotor"
+  },
+  {
+   "stem": "A trainer wants direct evidence that a trainee can assemble and test a desktop computer correctly. Which assessment method gives the most direct evidence?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual (trainee performance criteria checklist); RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024 (observation method)"
+  },
+  {
+   "stem": "In RTB's 2026-2027 guidelines, into which two groups are co-curricular activities in TVET categorised?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, Appendix 1"
+  },
+  {
+   "stem": "In RTB's 2026-2027 chronogram guidelines, what split of theoretical learning and practical learning is allocated to languages, mathematics and sciences modules?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 2"
+  },
+  {
+   "stem": "According to RTB's Basic TVET School Leadership and Management Procedure Manual, how is the new concept of physical resource management described?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 B (Physical Resources Management)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the weekly allocations outside the 50 curriculum periods in RTB's 2026-2027 timetable guidelines?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 4.2"
+  },
+  {
+   "stem": "Which of the following is NOT among the subjects of the Continuing Professional Development courses listed for teachers in Prime Minister's Order No 033/03?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 36(2)"
+  },
+  {
+   "stem": "Under Presidential Order No 123/01 of 15/10/2020, the mission of RTB is to promote quality technical and vocational education and training from which levels?",
+   "source": "Presidential Order No 123/01 of 15/10/2020 establishing the Rwanda TVET Board (Official Gazette No 32 bis of 19/10/2020), Article 5"
+  },
+  {
+   "stem": "Which of the following is NOT listed as a source of the property of RTB in Presidential Order No 123/01?",
+   "source": "Presidential Order No 123/01 of 15/10/2020 establishing the Rwanda TVET Board (Official Gazette No 32 bis of 19/10/2020), Article 23"
+  },
+  {
+   "stem": "Under the Rwanda Qualifications Framework, what is the minimum entry requirement for TVET Level 4?",
+   "source": "Ministerial Order No 003/MINEDUC/2021 of 20/10/2021 determining the Rwanda Qualifications Framework, annex on Basic TVET levels and their entry requirements"
+  },
+  {
+   "stem": "The Education Sector Strategic Plan 2024-2029 aims to raise the number of graduates of vocational training through workplace learning from 23,296 to how many?",
+   "source": "Education Sector Strategic Plan 2024-2029 (abridged), TVET outcome targets"
+  },
+  {
+   "stem": "Under Ministerial Order No 001/MINEDUC/2021, what must a TVET school do about the income from its income-generating activities?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021 determining standards in education (Official Gazette Special of 20/10/2021), Article 16"
+  },
+  {
+   "stem": "A newly recruited teacher completes the probationary period successfully. At which grade does the teacher start in the first category, Junior Teacher?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 28"
+  },
+  {
+   "stem": "Under Article 30, which of the following is a requirement for a teacher to be promoted to a higher category?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 30(1)"
+  },
+  {
+   "stem": "Which of the following is NOT a requirement for a teacher to be promoted to a higher grade within a category under Article 29?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 29"
+  },
+  {
+   "stem": "What condition on discipline must a retired Master Teacher meet to be placed in the special category of Honorary Teacher?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 32"
+  },
+  {
+   "stem": "A teacher with a Bachelor's Degree and a teaching licence applies for a scholarship to study up to Master's level. How many years must the teacher have completed as a teacher?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 35(1)(b)"
+  },
+  {
+   "stem": "Which RAID level stripes data across the disks with no redundancy at all, so that the failure of one disk destroys the whole array?",
+   "source": "Standard RAID levels (Wikipedia), RAID 0"
+  },
+  {
+   "stem": "Two 2 TB disks are mirrored in a RAID 1 array. What usable capacity does the array offer?",
+   "source": "Standard RAID levels (Wikipedia), RAID 1"
+  },
+  {
+   "stem": "Four 2 TB disks are combined in a RAID 5 array. What usable capacity does the array provide?",
+   "source": "Standard RAID levels (Wikipedia), RAID 5"
+  },
+  {
+   "stem": "How many simultaneous disk failures can a RAID 6 array survive without losing data?",
+   "source": "Standard RAID levels (Wikipedia), RAID 6"
+  },
+  {
+   "stem": "Which statement about RAID 10 is NOT correct?",
+   "source": "Standard RAID levels (Wikipedia), RAID 10 (nested RAID 1+0)"
+  }
  ]
 }
