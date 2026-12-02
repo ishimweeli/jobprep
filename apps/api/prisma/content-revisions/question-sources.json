@@ -41392,5 +41392,409 @@
    "stem": "According to the Author Instructions, what may the Chief Editor do when a submission is received?",
    "source": "Rwanda Law Journal, Author Instructions, https://rwandalawjournal.ac.rw/frontend/instructions (read 02/12/2026)"
   }
+ ],
+ "senior-civil-engineer-minema-mock-exam-1": [
+  {
+   "stem": "Which of the following is NOT one of the fundamental principles governing the awarding of public procurement under Law n° 031/2022 of 21/11/2022?",
+   "source": "Law n° 031/2022 of 21/11/2022 governing public procurement (OG Special 22/11/2022), art. 6"
+  },
+  {
+   "stem": "Under Law n° 031/2022, the bid validity period set in the tender document does not exceed how many days from the day of bids opening, unless the bidder accepts a longer period?",
+   "source": "Law n° 031/2022, art. 35"
+  },
+  {
+   "stem": "Under Law n° 031/2022, what is the minimum time given to bidders to prepare their bids in a national open tender, counted from the publication of the tender notice?",
+   "source": "Law n° 031/2022, art. 31"
+  },
+  {
+   "stem": "Within how many days must the procuring entity return the bid security after the procurement contract is signed, according to Law n° 031/2022?",
+   "source": "Law n° 031/2022, art. 32"
+  },
+  {
+   "stem": "Within how many days of receiving an appeal must the independent review panel provide its decision, under Law n° 031/2022?",
+   "source": "Law n° 031/2022, art. 49"
+  },
+  {
+   "stem": "Law n° 031/2022 provides that the independent review panel is composed of at least how many members chosen from the public sector, the private sector and civil society?",
+   "source": "Law n° 031/2022, art. 21"
+  },
+  {
+   "stem": "Which of the following is NOT a responsibility of the public tender committee under Law n° 031/2022?",
+   "source": "Law n° 031/2022, arts. 10, 14, 15"
+  },
+  {
+   "stem": "After the competent organ adopts the State finance law, the procuring entity submits its annual procurement plan to the Ministry in charge of public procurement and the State organ in charge of public procurement. Not later than which date each year?",
+   "source": "Law n° 031/2022, art. 16"
+  },
+  {
+   "stem": "Under Law n° 031/2022, who signs the procurement contract on behalf of the procuring entity?",
+   "source": "Law n° 031/2022, art. 14"
+  },
+  {
+   "stem": "Which of the following is NOT listed among the methods of public procurement in article 23 of Law n° 031/2022?",
+   "source": "Law n° 031/2022, art. 23"
+  },
+  {
+   "stem": "Under Ministerial Order n° 001/23/10/TC of 10/10/2023, what bid security, as a percentage of the tender estimated budget, applies to a works tender whose estimated budget is FRW 700,000,000?",
+   "source": "Ministerial Order n° 001/23/10/TC of 10/10/2023, art. 45(1)(c)"
+  },
+  {
+   "stem": "A bid security is required in all of the following tenders EXCEPT:",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 43"
+  },
+  {
+   "stem": "A works contract is valued at FRW 300,000,000. Under Ministerial Order n° 001/23/10/TC, the performance security is set at what percentage of the contract value?",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 109(3)"
+  },
+  {
+   "stem": "For a works tender whose value does not exceed FRW 20,000,000, what does the successful bidder submit under Ministerial Order n° 001/23/10/TC in place of a performance security?",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 109(4)"
+  },
+  {
+   "stem": "Which of the following is NOT a responsibility of the user department of a procuring entity under Law n° 031/2022?",
+   "source": "Law n° 031/2022, arts. 11 and 12"
+  },
+  {
+   "stem": "Under Ministerial Order n° 001/23/10/TC, a procuring entity must hire a supervising firm for a works tender whose value exceeds:",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 108"
+  },
+  {
+   "stem": "Under Ministerial Order n° 001/23/10/TC, a tender for works of simple complexity may be conducted without a study if its value does not exceed:",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 103(2)"
+  },
+  {
+   "stem": "The detailed study required for a works tender under Ministerial Order n° 001/23/10/TC comprises at least all of the following EXCEPT:",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 104(1)"
+  },
+  {
+   "stem": "Under Law n° 031/2022, if works that were subject to a study are not executed within how long from the validation of the study must the procuring entity assess whether the study needs updating?",
+   "source": "Law n° 031/2022, art. 70"
+  },
+  {
+   "stem": "Under Ministerial Order n° 001/23/10/TC, new, small and middle companies without experience are exempted from technical experience requirements for works tenders not exceeding:",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 46(1)"
+  },
+  {
+   "stem": "The standard Abrams cone used for the concrete slump test has which dimensions?",
+   "source": "ASTM C143 / EN 12350-2 slump test; https://en.wikipedia.org/wiki/Concrete_slump_test"
+  },
+  {
+   "stem": "According to Abrams' law, an increase in the water-cement ratio of a concrete mix leads mainly to:",
+   "source": "Abrams' law, standard concrete technology; https://en.wikipedia.org/wiki/Concrete"
+  },
+  {
+   "stem": "In soil mechanics, the plasticity index of a soil is defined as:",
+   "source": "Atterberg limits; https://en.wikipedia.org/wiki/Atterberg_limits"
+  },
+  {
+   "stem": "In differential levelling, the height of the instrument is obtained by:",
+   "source": "Levelling; https://en.wikipedia.org/wiki/Levelling"
+  },
+  {
+   "stem": "In a bill of quantities, a contingency sum is provided mainly for:",
+   "source": "Bill of quantities; https://en.wikipedia.org/wiki/Bill_of_quantities"
+  },
+  {
+   "stem": "For a circular culvert pipe of diameter D flowing full, the hydraulic radius used in Manning's formula equals:",
+   "source": "Manning formula; https://en.wikipedia.org/wiki/Manning_formula"
+  },
+  {
+   "stem": "In earned value management, a project whose earned value (EV) is lower than its actual cost (AC) has a cost performance index that is:",
+   "source": "Earned value management; PMBOK Guide"
+  },
+  {
+   "stem": "In the critical path method, activities on the critical path have:",
+   "source": "Critical path method; https://en.wikipedia.org/wiki/Critical_path_method"
+  },
+  {
+   "stem": "Which of the following is NOT one of the five process groups of the PMBOK Guide (Sixth Edition)?",
+   "source": "PMBOK Guide, Sixth Edition (2017); https://en.wikipedia.org/wiki/Project_Management_Body_of_Knowledge"
+  },
+  {
+   "stem": "In the hierarchy of controls used in occupational safety, which control is the most effective?",
+   "source": "NIOSH hierarchy of controls; https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html"
+  },
+  {
+   "stem": "Under the World Bank Environmental and Social Framework, which standard covers Land Acquisition, Restrictions on Land Use and Involuntary Resettlement?",
+   "source": "World Bank Environmental and Social Standards (ESS1-ESS10)"
+  },
+  {
+   "stem": "Under Law n° 55/2011 governing roads in Rwanda, management and maintenance of national roads is entrusted to which institution?",
+   "source": "Law n° 55/2011 of 14/12/2011 governing roads in Rwanda, art. 6"
+  },
+  {
+   "stem": "Law n° 41/2015 relating to disaster management requires public buildings and other public places to be:",
+   "source": "Law n° 41/2015 of 29/08/2015 relating to disaster management, art. 14"
+  },
+  {
+   "stem": "Under Law n° 66/2018 regulating labour in Rwanda, to which bodies must an employer declare an occupational accident, occupational disease or death?",
+   "source": "Law n° 66/2018 of 30/08/2018 regulating labour in Rwanda, art. 82"
+  },
+  {
+   "stem": "MINEMA implements externally financed projects such as the Socio-Economic Inclusion of Refugees and Host Communities project through which structure, created under a 2011 Cabinet decision?",
+   "source": "MINEMA business development page (SPIU); https://www.minema.gov.rw"
+  },
+  {
+   "stem": "If Law n° 031/2022 conflicts with an agreement entered into between the Government of Rwanda and a development partner on public procurement, which provision applies?",
+   "source": "Law n° 031/2022, art. 3"
+  },
+  {
+   "stem": "Which agency, overseen by MININFRA, has a mandate that includes public building construction and regulation of the construction industry in Rwanda?",
+   "source": "RHA overview; https://www.rha.gov.rw/about-rha/overview"
+  },
+  {
+   "stem": "According to Law n° 031/2022, which standards must a tender document for works indicate as applicable?",
+   "source": "Law n° 031/2022, art. 25(2)"
+  },
+  {
+   "stem": "Under Law n° 031/2022, specifications may refer to a particular brand or trade name only when:",
+   "source": "Law n° 031/2022, art. 26"
+  },
+  {
+   "stem": "Under article 80 of Law n° 031/2022, a former employee of a procuring entity may not bid for that entity's tenders until at least how many years after leaving the entity (except for consultancy expertise sought by the entity)?",
+   "source": "Law n° 031/2022, art. 80(4)"
+  },
+  {
+   "stem": "Under the Order, an international competitive bidding method is used for a tender for works whose estimated value exceeds:",
+   "source": "Ministerial Order n° 001/23/10/TC of 10/10/2023, art. 69(4)"
+  },
+  {
+   "stem": "In prequalification, only prequalified bidders receive the tender document. What is the minimum period for preparation of bids at national level?",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 70(5)"
+  },
+  {
+   "stem": "A request for quotations may be used for goods or non-consultancy services readily available on the market when the tender value does not exceed:",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 72(1)"
+  },
+  {
+   "stem": "Under the Order, the force account method may be used in all of the following situations EXCEPT:",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 76(2)"
+  },
+  {
+   "stem": "Under the Order, the value of a community participation contract generally cannot exceed:",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 77"
+  },
+  {
+   "stem": "How long is the Standstill Period that begins when the Borrower transmits the Notification of Intention to Award?",
+   "source": "World Bank Procurement Regulations for IPF Borrowers, para. 5.79 (7th ed., Sept 2025)"
+  },
+  {
+   "stem": "After receiving the Notification of Intention to Award, an unsuccessful bidder has how long to make a written request for a debriefing?",
+   "source": "World Bank Procurement Regulations for IPF Borrowers, para. 5.81"
+  },
+  {
+   "stem": "When a debriefing is requested within the deadline, the Borrower is required to provide it within:",
+   "source": "World Bank Procurement Regulations for IPF Borrowers, para. 5.82"
+  },
+  {
+   "stem": "Which of the following is NOT one of the Core Procurement Principles of the Regulations?",
+   "source": "World Bank Procurement Regulations for IPF Borrowers, para. 1.3"
+  },
+  {
+   "stem": "Under the Regulations, no Standstill Period is required in which of the following situations?",
+   "source": "World Bank Procurement Regulations for IPF Borrowers, para. 5.80"
+  }
+ ],
+ "senior-civil-engineer-minema-mock-exam-2": [
+  {
+   "stem": "Under article 121 of Ministerial Order n° 001/23/10/TC of 10/10/2023, a price adjustment can be formally requested only if the contract execution period is longer than:",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 121(1)(a); Law n° 031/2022, art. 58"
+  },
+  {
+   "stem": "In the price adjustment formula of Ministerial Order n° 001/23/10/TC, the fixed element \"a\", representing profits and overheads, is generally in the range of:",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 122(1)"
+  },
+  {
+   "stem": "In the price adjustment formula of Ministerial Order n° 001/23/10/TC, the base date is:",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 122(3)"
+  },
+  {
+   "stem": "Which of the following statements on price adjustment is correct under article 121 of Ministerial Order n° 001/23/10/TC?",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 121(1), (5), (6), (7)"
+  },
+  {
+   "stem": "After the price adjustment amount has been calculated, what must the two parties to the contract sign?",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 121(8)"
+  },
+  {
+   "stem": "Under Ministerial Order n° 001/23/10/TC, what happens if the successful bidder uses the advance payment, in whole or in part, for activities unrelated to the tender?",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 125; Law n° 031/2022, art. 71(4)"
+  },
+  {
+   "stem": "The advance paid to a contractor is refunded by deductions from submitted and approved invoices. What determines the percentage deducted?",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 126"
+  },
+  {
+   "stem": "Under Ministerial Order n° 001/23/10/TC, an up-front payment before execution or delivery may be made in all of the following circumstances EXCEPT:",
+   "source": "Ministerial Order n° 001/23/10/TC, arts. 127-128"
+  },
+  {
+   "stem": "Which of the following is NOT among the supporting documents that must accompany an invoice under article 129 of Ministerial Order n° 001/23/10/TC?",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 129(1)"
+  },
+  {
+   "stem": "Under Law n° 031/2022, when the successful bidder fails to pay workers, after how many days without payment may the procuring entity pay the workers from the amounts it has withheld?",
+   "source": "Law n° 031/2022, art. 90"
+  },
+  {
+   "stem": "Under Law n° 031/2022, an amendment to the initial procurement contract may be approved by the procuring entity itself only if it does not exceed:",
+   "source": "Law n° 031/2022 (OG Special 22/11/2022), art. 54"
+  },
+  {
+   "stem": "When a contract amendment exceeds the maximum value set by the procurement law, who presents the request to the inter-institutional panel for approval?",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 123(2)-(4)"
+  },
+  {
+   "stem": "Which of the following is NOT a permanent member of the inter-institutional panel that approves contract amendments above the legal ceiling?",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 123(5)"
+  },
+  {
+   "stem": "For an amendment of a works contract, which report on the proposed variations must be included in the request file?",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 123(6)"
+  },
+  {
+   "stem": "Once delay penalties exceed what share of the total value of the procurement contract, and the contract is not terminated, must the procuring entity fix a reasonable period for completing the remaining obligations?",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 130"
+  },
+  {
+   "stem": "Under Law n° 031/2022, how long does the contractor have from receipt of the supervising official's report of failure to execute the contract to correct the failure or defend itself in writing?",
+   "source": "Law n° 031/2022, art. 115"
+  },
+  {
+   "stem": "Under Law n° 031/2022, a suspension of works that exceeds how many days, unless the contract provides otherwise, automatically terminates the procurement contract?",
+   "source": "Law n° 031/2022, art. 109"
+  },
+  {
+   "stem": "If no written instruction to commence works has been issued within how many days from the signing of the contract may the successful bidder refuse to execute the contract and claim compensation for loss?",
+   "source": "Law n° 031/2022, art. 94"
+  },
+  {
+   "stem": "Under Law n° 031/2022, within how many days from the occurrence of a disagreement must the successful bidder give the procuring entity written evidence in order not to lose its right to claim?",
+   "source": "Law n° 031/2022, art. 87"
+  },
+  {
+   "stem": "When the successful bidder notifies technical or geological obstacles that could not reasonably have been anticipated, the procuring entity has the right to do all of the following EXCEPT:",
+   "source": "Law n° 031/2022, arts. 112-113"
+  },
+  {
+   "stem": "Under Law n° 031/2022, how is the performance security for a works contract returned when the contractor requests its return?",
+   "source": "Law n° 031/2022, art. 61"
+  },
+  {
+   "stem": "Under Law n° 031/2022, the guarantee period for works runs from the date of provisional acceptance and lasts:",
+   "source": "Law n° 031/2022, art. 88"
+  },
+  {
+   "stem": "Under Ministerial Order n° 001/23/10/TC, what defect liability period applies to works whose value is FRW 300,000,000?",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 141(2)"
+  },
+  {
+   "stem": "Under article 142 of Ministerial Order n° 001/23/10/TC, who is accountable for damages related to their respective obligations for a period of ten years?",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 142(1)"
+  },
+  {
+   "stem": "The ten-year accountability under Ministerial Order n° 001/23/10/TC covers damage to all of the following EXCEPT:",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 142(2)"
+  },
+  {
+   "stem": "Within how many days from the date of final acceptance of works does the successful bidder present the statement of each party's obligations for completing execution of the contract?",
+   "source": "Law n° 031/2022, art. 119"
+  },
+  {
+   "stem": "Within how many days of receiving the contractor's written request must the procuring entity issue a certificate of good completion, or notify the reasons for refusing it?",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 131"
+  },
+  {
+   "stem": "After partial provisional acceptance of a part of the works, the contractor remains responsible only for:",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 133(1)-(2)"
+  },
+  {
+   "stem": "Under article 118 of Law n° 031/2022, at the final acceptance of works the successful bidder must further:",
+   "source": "Law n° 031/2022, art. 118"
+  },
+  {
+   "stem": "Before the procuring entity uses withheld money to pay a contractor's unpaid workers under article 140 of Ministerial Order n° 001/23/10/TC, it needs all of the following EXCEPT:",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 140"
+  },
+  {
+   "stem": "Which FIDIC book is intended for building and engineering works designed by the Employer and constructed by the Contractor?",
+   "source": "FIDIC suite of contracts; https://en.wikipedia.org/wiki/FIDIC; Clyde & Co FIDIC Book Guide 2017"
+  },
+  {
+   "stem": "Under Sub-Clause 8.4 (Advance Warning) of the FIDIC 2017 Red Book, each party must:",
+   "source": "FIDIC Red Book 2017, cl. 8.4; Clyde & Co FIDIC Book Guide 2017"
+  },
+  {
+   "stem": "In the FIDIC 2017 Red Book, which notice replaces the approvals and consents previously given by the Engineer?",
+   "source": "FIDIC Red Book 2017, cl. 1.3 and 4.4; Clyde & Co FIDIC Book Guide 2017"
+  },
+  {
+   "stem": "In the FIDIC 2017 Red Book, the default amount of profit recoverable by the Contractor for most relief events is:",
+   "source": "FIDIC Red Book 2017, cl. 1.1.20, 13.3, 15.6; Clyde & Co FIDIC Book Guide 2017"
+  },
+  {
+   "stem": "Under Sub-Clause 14.6 of the FIDIC Red Book (1999 and 2017 editions), within how many days after receiving a Statement and supporting documents must the Engineer issue the Interim Payment Certificate?",
+   "source": "FIDIC Conditions of Contract for Construction (Red Book), 1999 and 2017 editions, Sub-Clause 14.6"
+  },
+  {
+   "stem": "Under Sub-Clause 8.3 of the FIDIC 2017 Red Book, if the Engineer does not notify the non-compliance of a revised programme within how many days of receiving it, the revised programme becomes the Programme?",
+   "source": "FIDIC Red Book 2017, cl. 8.3; Clyde & Co FIDIC Book Guide 2017"
+  },
+  {
+   "stem": "Under Sub-Clause 11.10 of the FIDIC 2017 Red Book, the Contractor's liability for latent defects in Plant ceases:",
+   "source": "FIDIC Red Book 2017, cl. 11.10; Clyde & Co FIDIC Book Guide 2017"
+  },
+  {
+   "stem": "In the FIDIC 2017 Red Book, the Dispute Avoidance/Adjudication Board (DAAB) is:",
+   "source": "FIDIC Red Book 2017, cl. 21; Clyde & Co FIDIC Book Guide 2017"
+  },
+  {
+   "stem": "Under Sub-Clause 14.9 of the FIDIC 1999 Red Book, the first half of the Retention Money is certified for payment when:",
+   "source": "FIDIC Red Book 1999, cl. 14.9; MINECOFIN Standard Bidding Document for Large Works (Feb 2014), sub-clause 14.9"
+  },
+  {
+   "stem": "The World Bank Procurement Regulations require international competitive procurement contracts to include an independent dispute resolution mechanism. Which one?",
+   "source": "World Bank Procurement Regulations for IPF Borrowers, Annex IX para. 2.24-2.26 (7th ed.)"
+  },
+  {
+   "stem": "If the procuring entity does not state its acceptance or refusal of provisional acceptance within the period given to it, it pays the contractor a penalty of:",
+   "source": "Ministerial Order n° 001/23/10/TC of 10/10/2023, art. 136(3)-(4)"
+  },
+  {
+   "stem": "Under the Order, refusal of acceptance applies to executed works that:",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 137"
+  },
+  {
+   "stem": "For final acceptance of works, the contractor submits a report proving that defects were corrected. By whom must this report be endorsed?",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 138(2)"
+  },
+  {
+   "stem": "Under article 139 of the Order (works deemed finally accepted), within how many days from the date it receives the contractor's request must the procuring entity make a final acceptance of works?",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 139(1)"
+  },
+  {
+   "stem": "If the supervisor of the Chief Budget Manager neither accepts the works nor responds, within the prescribed period, to the contractor's request for final acceptance, the works are:",
+   "source": "Ministerial Order n° 001/23/10/TC, art. 139(2)-(3)"
+  },
+  {
+   "stem": "Under the FIDIC 2017 Red Book, within how many days of becoming aware of an event or circumstance must a party give a Notice of Claim?",
+   "source": "FIDIC Red Book 2017, cl. 20.2; Clyde & Co FIDIC Book Guide 2017"
+  },
+  {
+   "stem": "Within how many days of becoming aware of the event must the claiming party submit the Fully Detailed Claim?",
+   "source": "FIDIC Red Book 2017, cl. 20.2; Clyde & Co FIDIC Book Guide 2017"
+  },
+  {
+   "stem": "Under Sub-Clause 3.7, how many days do the parties have to try to reach agreement on a matter or claim before the Engineer must proceed to make a fair determination?",
+   "source": "FIDIC Red Book 2017, cl. 3.7; Clyde & Co FIDIC Book Guide 2017"
+  },
+  {
+   "stem": "If a party objects to the Engineer's determination, within how many days must it give a Notice of Dissatisfaction, failing which the determination becomes final and binding?",
+   "source": "FIDIC Red Book 2017, cl. 3.7; Clyde & Co FIDIC Book Guide 2017"
+  },
+  {
+   "stem": "After a Notice of Dissatisfaction has been given on an Engineer's determination, within how many days must the dispute be referred to the DAAB?",
+   "source": "FIDIC Red Book 2017, cl. 21; Clyde & Co FIDIC Book Guide 2017"
+  }
  ]
 }
