@@ -47654,5 +47654,409 @@
    "stem": "Under Article 9, what must every employer pay employees for work of equal value?",
    "source": "Law No 66/2018 of 30/08/2018, Article 9"
   }
+ ],
+ "it-technician-rtb-mock-exam-2": [
+  {
+   "stem": "Which category of twisted-pair cabling is specified for frequencies up to 250 MHz?",
+   "source": "TIA/EIA-568 (Wikipedia), cable categories"
+  },
+  {
+   "stem": "In structured cabling to the outlets of a school laboratory, which topology does the horizontal cabling follow?",
+   "source": "TIA/EIA-568 (Wikipedia), horizontal cabling"
+  },
+  {
+   "stem": "How many pairs of a Category 5 cable does 100BASE-TX Fast Ethernet use to carry data?",
+   "source": "Ethernet physical layer (Wikipedia), 100BASE-TX and 1000BASE-T"
+  },
+  {
+   "stem": "What is the role of the default gateway configured on a laboratory computer?",
+   "source": "Default gateway (Wikipedia); RFC 1122, Requirements for Internet Hosts"
+  },
+  {
+   "stem": "A laboratory computer has the address 192.168.1.70 with prefix /26. What is the broadcast address of its subnet?",
+   "source": "Subnet (Wikipedia), CIDR blocks; RFC 4632"
+  },
+  {
+   "stem": "Which address does a technician ping to test the TCP/IP software of the computer itself, without sending anything on the network?",
+   "source": "RFC 1122, section 3.2.1.3 (loopback); Localhost (Wikipedia)"
+  },
+  {
+   "stem": "How many bits long is an IPv6 address?",
+   "source": "RFC 8200, Internet Protocol, Version 6 (IPv6) Specification"
+  },
+  {
+   "stem": "Which DNS record type tells senders which server accepts e-mail for a domain?",
+   "source": "RFC 1035, Domain Names - Implementation and Specification, record types"
+  },
+  {
+   "stem": "Which TCP port does the Remote Desktop Protocol use by default?",
+   "source": "List of TCP and UDP port numbers (Wikipedia)"
+  },
+  {
+   "stem": "Which mechanism does WPA3-Personal use instead of the pre-shared-key handshake of WPA2-Personal?",
+   "source": "Wi-Fi Protected Access (Wikipedia), WPA3"
+  },
+  {
+   "stem": "Which IEEE standard defines the 4-byte tag that identifies the VLAN of an Ethernet frame?",
+   "source": "IEEE 802.1Q (Wikipedia)"
+  },
+  {
+   "stem": "Which technique lets many computers with private addresses share one public IPv4 address by using different port numbers?",
+   "source": "Network address translation (Wikipedia), PAT"
+  },
+  {
+   "stem": "Which protocol lets a computer find the MAC address that belongs to an IPv4 address on the same local network?",
+   "source": "Address Resolution Protocol (Wikipedia); RFC 826"
+  },
+  {
+   "stem": "Which Windows command displays each router hop between a laboratory computer and a remote server?",
+   "source": "Microsoft Learn: tracert; Traceroute (Wikipedia)"
+  },
+  {
+   "stem": "In Active Directory, which container is used to group users and computers so that an administrator can delegate control and apply Group Policy to them?",
+   "source": "Microsoft Learn: Active Directory Domain Services overview; Organizational unit (Wikipedia)"
+  },
+  {
+   "stem": "Which account policy setting directly slows down a password-guessing attack against school user accounts?",
+   "source": "Microsoft Learn: Account lockout threshold policy setting; Password cracking and brute-force attack (Wikipedia)"
+  },
+  {
+   "stem": "A folder is shared over the network with the share permission Read, and the NTFS permission Modify is given to the same user. What access does that user have when connecting over the network?",
+   "source": "Microsoft Learn: Shared folder and NTFS permissions"
+  },
+  {
+   "stem": "A newly installed network adapter shows a yellow warning icon because no driver is installed. Which Windows tool lists the adapter and lets the technician update its driver?",
+   "source": "Microsoft Support: Device Manager"
+  },
+  {
+   "stem": "Which Windows tool removes computer-specific information from an installed system so that its image can be cloned to the other laboratory computers?",
+   "source": "Microsoft Learn: Sysprep (Generalize) a Windows installation"
+  },
+  {
+   "stem": "Why is a RAID 1 mirror on the school server not a substitute for a backup?",
+   "source": "Standard RAID levels (Wikipedia), RAID 1; backup guidance (RAID is not a backup)"
+  },
+  {
+   "stem": "Wi-Fi 6E extends Wi-Fi 6 (IEEE 802.11ax) into which additional frequency band?",
+   "source": "IEEE 802.11 (Wikipedia), Wi-Fi 6 and 6E"
+  },
+  {
+   "stem": "Which type of printer forms characters by striking an inked ribbon with a head of pins and can print on multipart carbon forms?",
+   "source": "Dot matrix printing (Wikipedia)"
+  },
+  {
+   "stem": "Which details are essential on the asset register entry of each computer in the school laboratory, so that the computer can always be traced?",
+   "source": "Asset register practice (fixed asset management); RTB Basic TVET School Leadership and Management Procedure Manual, physical resources management (inventory)"
+  },
+  {
+   "stem": "Before a retired school computer is handed over for recycling, what must the technician do with its hard disk?",
+   "source": "Data erasure (Wikipedia); NIST SP 800-88 media sanitization (principle)"
+  },
+  {
+   "stem": "Which type of fire extinguisher is suitable for a fire in live electrical equipment in a computer laboratory?",
+   "source": "Fire extinguisher (Wikipedia), classes of fire and electrical fires"
+  },
+  {
+   "stem": "Which information makes a fault report from a trainer most useful to the technician?",
+   "source": "Incident and ticket logging in IT support (ITIL-style incident record: identification, symptoms, actions taken)"
+  },
+  {
+   "stem": "Before a trainer's practical session in the laboratory, which preparation is the technician's responsibility?",
+   "source": "RTB advert for IT Technician (Support for Teaching and Learning; Device Maintenance)"
+  },
+  {
+   "stem": "Under Article 40 of Law No 058/2021, in which of the following cases must a data controller designate a personal data protection officer?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Art 40"
+  },
+  {
+   "stem": "Under Article 40 of Law No 058/2021, who may serve as the personal data protection officer?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Art 40"
+  },
+  {
+   "stem": "Which of the following is NOT a duty of the personal data protection officer under Article 41 of Law No 058/2021?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Art 41"
+  },
+  {
+   "stem": "Which of the following must a data controller tell the data subject when collecting personal data, according to Article 42 of Law No 058/2021?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Art 42"
+  },
+  {
+   "stem": "Under Article 45 of Law No 058/2021, when must a data controller communicate a personal data breach to the data subject?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Art 45"
+  },
+  {
+   "stem": "According to RTB's Basic TVET School Leadership and Management Procedure Manual, which responsibility belongs to the Districts in relation to TVET schools?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 2.1 D (Districts)"
+  },
+  {
+   "stem": "Which of the following is listed among the core functions of the Ministry of Education in RTB's Basic TVET School Leadership and Management Procedure Manual?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 2.1 A (Ministry of Education)"
+  },
+  {
+   "stem": "Under Article 2 of Prime Minister's Order No 033/03 of 12/11/2024, who is an \"employee\"?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Art 2(f) (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "Under Article 2 of Prime Minister's Order No 033/03, what is a \"deputy headteacher\"?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Art 2(h)"
+  },
+  {
+   "stem": "For an application for equivalence of a secondary-education certificate issued abroad, notarised copies of school reports are required for at least how many of the last years of secondary education, under Ministerial Order No 003/MINEDUC/2021?",
+   "source": "Ministerial Order No 003/MINEDUC/2021 of 20/10/2021 (RQF), Art 8 (Official Gazette Special of 20/10/2021)"
+  },
+  {
+   "stem": "In its SWOT analysis, the TVET Policy of April 2008 lists which existing institutions among the strengths of the sector?",
+   "source": "TVET Policy in Rwanda, Ministry of Education, April 2008, section 4.1 (historical document)"
+  },
+  {
+   "stem": "Which of the following is one of the specific objectives of the TVET Policy of April 2008?",
+   "source": "TVET Policy in Rwanda, Ministry of Education, April 2008, section 6.2 (historical document)"
+  },
+  {
+   "stem": "Which of the following is NOT among the service values and commitments listed in RTB's Client Service Charter?",
+   "source": "RTB Client Service Charter, service guidelines and commitment"
+  },
+  {
+   "stem": "Which of the following is NOT among the areas that financial management covers, according to RTB's Basic TVET School Leadership and Management Procedure Manual?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 C (Financial Resources Management)"
+  },
+  {
+   "stem": "According to the manual, who approves the opening of a school account?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 C (Financial Resources Management), school account management"
+  },
+  {
+   "stem": "Under the manual, school account management must be placed under which three persons?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 C (Financial Resources Management), school account management"
+  },
+  {
+   "stem": "What does the manual recommend when documents to transfer or withdraw money from the school account are signed?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 C (Financial Resources Management), school account management"
+  },
+  {
+   "stem": "Which system's financial module does the manual describe as more relevant for the financial management of TVET schools?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 C (Financial Resources Management), school fees management"
+  },
+  {
+   "stem": "A client checks the address offered by a server and finds that it is already in use on the network. Which message does the client send to the server?",
+   "source": "RFC 2131, Dynamic Host Configuration Protocol (IETF, March 1997), section 4.4.1 and Table 2"
+  },
+  {
+   "stem": "Which DHCP message is used by a client that already has an externally configured address and needs only other local configuration parameters?",
+   "source": "RFC 2131, Dynamic Host Configuration Protocol (IETF, March 1997), Table 2 and section 3.4"
+  },
+  {
+   "stem": "A lease of 12 hours is granted to a client that uses the default timer values. After how long does the client first try to renew the lease?",
+   "source": "RFC 2131, Dynamic Host Configuration Protocol (IETF, March 1997), section 4.4.5"
+  },
+  {
+   "stem": "If no DHCPACK arrives before timer T2, how does the client send its DHCPREQUEST in the REBINDING state?",
+   "source": "RFC 2131, Dynamic Host Configuration Protocol (IETF, March 1997), sections 4.3.2 and 4.4.5"
+  },
+  {
+   "stem": "Which UDP ports do a DHCP client and a DHCP server use for their messages?",
+   "source": "RFC 2131, Dynamic Host Configuration Protocol (IETF, March 1997), section 4.1"
+  }
+ ],
+ "computer-systems-and-architecture-teacher-a0-rtb-mock-exam-2": [
+  {
+   "stem": "In the fetch-decode-execute cycle, which register holds the instruction that is currently being decoded and executed?",
+   "source": "Instruction cycle (Wikipedia)"
+  },
+  {
+   "stem": "Which register holds the address of the memory location that is currently being accessed for a read or a write?",
+   "source": "Instruction cycle (Wikipedia)"
+  },
+  {
+   "stem": "During the fetch stage, once the address of the next instruction has been sent to memory, what happens to the program counter?",
+   "source": "Instruction cycle (Wikipedia)"
+  },
+  {
+   "stem": "Which part of the CPU interprets the opcode of an instruction and generates the signals that direct the other components?",
+   "source": "Instruction cycle (Wikipedia); Central processing unit (Wikipedia), control unit"
+  },
+  {
+   "stem": "After an arithmetic operation, which CPU register records conditions such as zero, carry, negative and overflow for later conditional branches?",
+   "source": "Status register (Wikipedia)"
+  },
+  {
+   "stem": "When an interrupt request is accepted, what does the processor do after the interrupt service routine has finished?",
+   "source": "Instruction cycle (Wikipedia)"
+  },
+  {
+   "stem": "In immediate addressing, where is the operand of the instruction found?",
+   "source": "Addressing mode (Wikipedia), immediate addressing"
+  },
+  {
+   "stem": "In register indirect addressing, what does the named register contain?",
+   "source": "Addressing mode (Wikipedia), register indirect addressing"
+  },
+  {
+   "stem": "Which technique lets an I/O controller transfer a block of data to main memory without the CPU copying every byte?",
+   "source": "Direct memory access (Wikipedia)"
+  },
+  {
+   "stem": "A program executes 6 x 10^9 instructions on a 3 GHz processor with an average of 2 clock cycles per instruction. How long does the program take to run?",
+   "source": "Instructions per cycle and CPU time (Wikipedia); Hennessy and Patterson, Computer Architecture"
+  },
+  {
+   "stem": "What is a cache hit?",
+   "source": "CPU cache (Wikipedia), cache hit and cache miss"
+  },
+  {
+   "stem": "In a direct-mapped cache, how many cache lines can hold a given block of main memory?",
+   "source": "CPU cache (Wikipedia), cache placement policies"
+  },
+  {
+   "stem": "In a write-back cache, when is a modified (dirty) line written to main memory?",
+   "source": "CPU cache (Wikipedia), write policies"
+  },
+  {
+   "stem": "Which statement about SRAM and DRAM is correct?",
+   "source": "Static random-access memory and Dynamic random-access memory (Wikipedia)"
+  },
+  {
+   "stem": "What does the page table of a virtual-memory system map?",
+   "source": "Page table and Virtual memory (Wikipedia)"
+  },
+  {
+   "stem": "A 32-bit value 0x0A0B0C0D is stored starting at address 1000 on a little-endian computer. Which byte is stored at address 1000?",
+   "source": "Endianness (Wikipedia)"
+  },
+  {
+   "stem": "How are the 32 bits of an IEEE 754 single-precision floating-point number divided?",
+   "source": "IEEE 754 (Wikipedia), single-precision floating-point format"
+  },
+  {
+   "stem": "What is the defining property of a Gray code?",
+   "source": "Gray code (Wikipedia)"
+  },
+  {
+   "stem": "In Intel-syntax x86 assembly language, what does the instruction MOV AX, BX do?",
+   "source": "x86 assembly language (Wikipedia), Intel syntax"
+  },
+  {
+   "stem": "On an x86 processor, what does a PUSH instruction do to the stack pointer?",
+   "source": "Call stack and x86 assembly language (Wikipedia); Intel Software Developer Manual, PUSH"
+  },
+  {
+   "stem": "In Kolb's experiential learning cycle, which stage immediately follows \"concrete experience\"?",
+   "source": "Experiential learning (Wikipedia), Kolb's cycle"
+  },
+  {
+   "stem": "In Gagne's nine events of instruction, which event comes immediately after \"informing learners of the objectives\"?",
+   "source": "Robert M. Gagne (Wikipedia), nine events of instruction"
+  },
+  {
+   "stem": "What does Vygotsky's zone of proximal development describe?",
+   "source": "Zone of proximal development (Wikipedia)"
+  },
+  {
+   "stem": "For a practical on building a small network, a trainer first gives step-by-step cards, then fewer hints, then none. Which approach is this?",
+   "source": "Zone of proximal development (Wikipedia), scaffolding"
+  },
+  {
+   "stem": "According to Mager, which three components make up a well-formed learning objective?",
+   "source": "R. F. Mager, Preparing Instructional Objectives (1962)"
+  },
+  {
+   "stem": "Six months after an industrial attachment, a trainer checks whether former trainees really use their skills at their workplaces. Which Kirkpatrick level does this evaluation address?",
+   "source": "Donald Kirkpatrick (Wikipedia), four levels of evaluation"
+  },
+  {
+   "stem": "In the ADDIE model of instructional design, which phase comes immediately after Design?",
+   "source": "ADDIE model (Wikipedia)"
+  },
+  {
+   "stem": "How does an analytic rubric differ from a holistic rubric?",
+   "source": "Rubric (academic) (Wikipedia), analytic and holistic rubrics"
+  },
+  {
+   "stem": "In Gibbs' reflective cycle, which stage immediately follows \"feelings\"?",
+   "source": "Reflective practice (Wikipedia), Gibbs' reflective cycle"
+  },
+  {
+   "stem": "Which of the following is NOT normally treated as an early-warning sign that a trainee is at risk of dropping out?",
+   "source": "Early warning systems in education (attendance, behaviour, course performance indicators); RTB advert duty on at-risk students"
+  },
+  {
+   "stem": "Why must a trainee not open the casing of a power supply unit during a practical, even when it has been unplugged?",
+   "source": "Power supply unit (computer) and safety guidance (Wikipedia; manufacturer safety manuals)"
+  },
+  {
+   "stem": "A trainee is held by a live wire and cannot let go. What should the trainer do first?",
+   "source": "Electrical injury first aid (Wikipedia); standard workshop safety procedure"
+  },
+  {
+   "stem": "Under Article 17 of Presidential Order No 123/01 of 15/10/2020 establishing RTB, within how many days after the meeting is a copy of the resolutions of the Board of Directors sent to the supervising authority?",
+   "source": "Presidential Order No 123/01 of 15/10/2020, Art 17 (Official Gazette No 32 bis of 19/10/2020)"
+  },
+  {
+   "stem": "Under Article 17 of Presidential Order No 123/01, what is the effect if the head of the supervising authority gives no views on the Board's resolutions within fifteen days of receiving them?",
+   "source": "Presidential Order No 123/01 of 15/10/2020, Art 17"
+  },
+  {
+   "stem": "Which of the following is listed among the technical-skills co-curricular activities for Computer System and Architecture in RTB's 2026-2027 guidelines?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, appendix (technical skills)"
+  },
+  {
+   "stem": "Which of the following is NOT among the subjects that every learner in each category must at least study under Article 3 of Ministerial Order No 002/MINEDUC/2021?",
+   "source": "Ministerial Order No 002/MINEDUC/2021 of 20/10/2021 (Official Gazette Special of 20/10/2021), Art 3"
+  },
+  {
+   "stem": "Under Article 27 of Law No 010/2021 of 16/02/2021, which body carries out regular inspection of the functioning of education institutions in each cycle?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education, Art 27 (Official Gazette Special of 18/02/2021)"
+  },
+  {
+   "stem": "Under Ministerial Order No 003/MINEDUC/2021 determining the Rwanda Qualifications Framework, within how many working days is an application for equivalence of a certificate or degree issued abroad considered, counted from the date the file is complete?",
+   "source": "Ministerial Order No 003/MINEDUC/2021 of 20/10/2021 (RQF), Art 10 (Official Gazette Special of 20/10/2021)"
+  },
+  {
+   "stem": "Among the work values and attitudes that the TVET Policy of April 2008 wants to develop in individuals, which is NOT listed?",
+   "source": "TVET Policy in Rwanda, Ministry of Education, April 2008, section 6.2 specific objectives (historical document)"
+  },
+  {
+   "stem": "Which of the following is listed among the roles of TVET schools in RTB's Basic TVET School Leadership and Management Procedure Manual?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 2.1 E (TVET schools)"
+  },
+  {
+   "stem": "According to Article 3 of Law No 010/2021, what is the mission of education in Rwanda?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Art 3"
+  },
+  {
+   "stem": "Which of the following is NOT among the specific objectives of education listed in Article 4 of the Law?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Art 4"
+  },
+  {
+   "stem": "Which of the following is a responsibility of a parent or a person with parental authority under Article 6 of the Law?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Art 6"
+  },
+  {
+   "stem": "Which of the following is a public education institution under Article 9 of the Law?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Art 9 (see also Arts 10 and 11)"
+  },
+  {
+   "stem": "For a Government-subsidised education institution, what do the Government and its partners conclude, according to Article 10 of the Law?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Art 10"
+  },
+  {
+   "stem": "In the classic five-stage RISC pipeline, which stage accesses data memory for load and store instructions?",
+   "source": "Classic RISC pipeline (Wikipedia), stages"
+  },
+  {
+   "stem": "What happens in the write-back (WB) stage of the classic RISC pipeline?",
+   "source": "Classic RISC pipeline (Wikipedia), stages"
+  },
+  {
+   "stem": "Which kind of hazard occurs when two instructions try to use the same hardware resource in the same clock cycle?",
+   "source": "Classic RISC pipeline (Wikipedia), hazards"
+  },
+  {
+   "stem": "What does operand forwarding (bypassing) do in a pipeline?",
+   "source": "Classic RISC pipeline (Wikipedia), data hazards and forwarding"
+  },
+  {
+   "stem": "A pipeline has five stages of one clock cycle each and executes 8 independent instructions without any stall. How many clock cycles are needed from the first fetch to the last write-back?",
+   "source": "Classic RISC pipeline (Wikipedia), one instruction completes per cycle once the pipeline is full"
+  }
  ]
 }
