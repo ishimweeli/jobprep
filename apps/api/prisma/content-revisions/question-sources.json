@@ -51492,5 +51492,409 @@
    "stem": "What limitation does the policy note about the projects that supported the Child-Friendly and inclusive school concepts?",
    "source": "Revised Special Needs and Inclusive Education Policy (MINEDUC, Oct 2018), section 2.7.1"
   }
+ ],
+ "logistician-rtb-mock-exam-2": [
+  {
+   "stem": "Which of the following is NOT true of a bin card in a school store?",
+   "source": "Standard stores-keeping practice (bin card / stock card); RTB Logistician advert: record movements of stock by filling stock cards"
+  },
+  {
+   "stem": "How does the stores ledger normally differ from a bin card?",
+   "source": "Standard stores accounting practice (stores ledger vs bin card)"
+  },
+  {
+   "stem": "A trade teacher brings back five unused rolls of welding wire to the store after a practical session. Which document should support the entry that adds them back to the stock card?",
+   "source": "Standard stores practice: returns voucher"
+  },
+  {
+   "stem": "An issue of 25 units was wrongly entered on a bin card as a receipt, and the balance shown after that entry is 140 units. What is the correct balance after the issue is entered properly?",
+   "source": "Stock card arithmetic: balance = previous balance + received - issued"
+  },
+  {
+   "stem": "Which of the following is NOT a benefit of codifying the items held in a school store?",
+   "source": "RTB Logistician advert: ensure the codification and record of school materials; standard stores practice"
+  },
+  {
+   "stem": "Which statement correctly describes the difference between a delivery note and a goods received note?",
+   "source": "Standard stores practice; Law No 031/2022 Art 124 (delivery note prepared by the successful bidder)"
+  },
+  {
+   "stem": "A school store holds 480 litres of cleaning liquid and the school uses on average 16 litres a day. How many days of cover does the store hold?",
+   "source": "Inventory control: days of cover = stock / average daily usage"
+  },
+  {
+   "stem": "Issues of stores in a year are worth FRW 6,000,000 at cost, and the average stock held during the year is worth FRW 1,500,000. What is the stock turnover?",
+   "source": "Inventory control: stock turnover = cost of issues / average inventory"
+  },
+  {
+   "stem": "In a two-bin system, what signals that a new order for an item must be placed?",
+   "source": "Standard inventory control: two-bin system"
+  },
+  {
+   "stem": "What does a perpetual inventory system do?",
+   "source": "Standard inventory accounting: perpetual vs periodic inventory"
+  },
+  {
+   "stem": "In FSN analysis of stock items, the items are classified according to:",
+   "source": "Standard inventory classification: FSN analysis"
+  },
+  {
+   "stem": "In VED analysis, which items are classed as \"vital\"?",
+   "source": "Standard inventory classification: VED analysis"
+  },
+  {
+   "stem": "A store has 100 units at FRW 40 each, then receives 150 units at FRW 44 each. A teacher is issued 180 units. Using FIFO, what is the cost of the units issued?",
+   "source": "FIFO costing method (standard)"
+  },
+  {
+   "stem": "A store holds 200 units valued at FRW 50 each and receives 300 units at FRW 60 each. Using the weighted average cost method, what is the unit cost after the receipt?",
+   "source": "Weighted average cost method (standard)"
+  },
+  {
+   "stem": "A store has 50 units at FRW 20, then buys 100 units at FRW 24 and 100 units at FRW 28. After both purchases, 180 units are issued. Under LIFO, what is the value of the closing stock?",
+   "source": "LIFO costing method (standard)"
+  },
+  {
+   "stem": "When purchase prices are rising, how do FIFO and LIFO compare?",
+   "source": "FIFO and LIFO accounting (standard; rising prices)"
+  },
+  {
+   "stem": "During stock-taking, 380 exercise books are found while the stock card shows 400, and each book costs FRW 250. What is the value of the shortage?",
+   "source": "Stock-taking variance valuation (standard)"
+  },
+  {
+   "stem": "Which of the following is NOT good practice when the school store is counted at the end of the year?",
+   "source": "Standard stock-taking procedure"
+  },
+  {
+   "stem": "What does a cycle count (continuous stock-taking) involve?",
+   "source": "Standard stock-taking methods"
+  },
+  {
+   "stem": "Which of the following best describes obsolete stock?",
+   "source": "Standard inventory terminology; RTB Basic TVET Manual lists delays in disposal of unserviceable stock as a constraint"
+  },
+  {
+   "stem": "When goods are moved from the main store to a workshop sub-store that keeps its own stock card, which document should support the movement?",
+   "source": "Standard stores practice: inter-store transfer"
+  },
+  {
+   "stem": "Under IAS 2 (Inventories), which applies the prudence principle, inventories held for sale are normally measured at:",
+   "source": "IAS 2 Inventories, para 9 (lower of cost and net realisable value); IPSAS 12 Inventories"
+  },
+  {
+   "stem": "Which of the following is NOT a good control over the hand tools that trainers and trainees borrow from the workshop store?",
+   "source": "Standard stores control: tool control"
+  },
+  {
+   "stem": "Which of the following is NOT normally recorded in a school asset register?",
+   "source": "Standard asset register content; RTB Logistician advert: keep the school asset register"
+  },
+  {
+   "stem": "What is the main purpose of fixing a numbered tag on each item of school equipment?",
+   "source": "Standard asset management practice (tagging)"
+  },
+  {
+   "stem": "Which of the following would NOT normally be recorded as consumable stock?",
+   "source": "Standard definition of property, plant and equipment (IPSAS 17 / IAS 16)"
+  },
+  {
+   "stem": "Which of the following is correct practice for storing flammable items such as petrol, paint thinners and solvents in a school store?",
+   "source": "Standard storekeeping and workplace fire-safety practice (storage of flammable liquids)"
+  },
+  {
+   "stem": "A school vehicle may leave the school for a trip only with:",
+   "source": "Standard fleet control; RTB Logistician advert: verify the vehicle logbook"
+  },
+  {
+   "stem": "Before the school hires a vehicle for a study visit, which two documents of the vehicle should the logistician check?",
+   "source": "RTB Logistician advert: coordinate the management of hired vehicles; standard fleet management practice"
+  },
+  {
+   "stem": "Which of the following is NOT a sound basis for the quantities that the logistician requests for re-ordering consumables?",
+   "source": "RTB Logistician advert: ensure that consumables are readily available for practical activities"
+  },
+  {
+   "stem": "Which of the following does NOT belong in the monthly stock report that the logistician prepares?",
+   "source": "RTB Logistician advert: monthly, quarterly and annual report of stocks and assets"
+  },
+  {
+   "stem": "How is preventive maintenance of a school vehicle normally scheduled?",
+   "source": "Standard fleet maintenance practice"
+  },
+  {
+   "stem": "Under Article 144 of Ministerial Order No 001/23/10/TC of 10/10/2023, what must the procuring entity do while a contract for supplies is suspended and delivered goods are stored in its premises?",
+   "source": "Ministerial Order No 001/23/10/TC of 10/10/2023 (OG Special 10/10/2023), Art 144"
+  },
+  {
+   "stem": "Under Article 145 of Ministerial Order No 001/23/10/TC, the successful bidder submits a document explaining the additional costs of a suspension of delivery within how many days from the date of suspension?",
+   "source": "Ministerial Order No 001/23/10/TC of 10/10/2023, Art 145(2)"
+  },
+  {
+   "stem": "Under Article 146 of Ministerial Order No 001/23/10/TC, what is the effect of a preliminary technical acceptance of materials or samples on the right of the procuring entity?",
+   "source": "Ministerial Order No 001/23/10/TC of 10/10/2023, Art 146(2)"
+  },
+  {
+   "stem": "Under Article 152 of Ministerial Order No 001/23/10/TC, if a final reception of supplies is provided for, it takes place within what period before the guarantee period for the provisional reception expires?",
+   "source": "Ministerial Order No 001/23/10/TC of 10/10/2023, Art 152(3)"
+  },
+  {
+   "stem": "If there have been several partial receptions of supplies, what does Article 150 of Ministerial Order No 001/23/10/TC require at the end?",
+   "source": "Ministerial Order No 001/23/10/TC of 10/10/2023, Art 150(3)"
+  },
+  {
+   "stem": "According to RTB's Basic TVET School Leadership and Management Procedure Manual, the school must conduct three-way matching before payment. Which three documents are compared?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, procurement (payment stage)"
+  },
+  {
+   "stem": "In the procurement process described in RTB's Basic TVET School Leadership and Management Procedure Manual, which stage includes creating purchase orders and receiving and inspecting goods and services?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, procurement cycle"
+  },
+  {
+   "stem": "Under Article 56 of Prime Minister's Order No 033/03 of 12/11/2024, what happens to the salary and other benefits of an employee suspended for up to three months during the investigation of a second-category fault?",
+   "source": "Prime Minister Order No 033/03 of 12/11/2024 (OG Special 14/11/2024), Art 56(1)"
+  },
+  {
+   "stem": "Under Article 131 of Law No 010/2021 of 16/02/2021, a person who misuses the resources of an education institution is liable to an administrative fine of:",
+   "source": "Law No 010/2021 of 16/02/2021 (OG Special 18/02/2021), Art 131"
+  },
+  {
+   "stem": "Article 131 of Law No 010/2021 punishes the misuse, abandonment, neglect or illegal use of the property of an education institution by:",
+   "source": "Law No 010/2021, Art 131"
+  },
+  {
+   "stem": "Under Article 132 of Law No 010/2021, who has the power to impose the administrative sanction for the illegal activities in basic education provided for in Article 128, on the basis of the inspection report made to the institution?",
+   "source": "Law No 010/2021, Art 132(2)"
+  },
+  {
+   "stem": "According to Article 133 of Law No 010/2021, where are the fines that arise from the sanctions provided for in the Law deposited?",
+   "source": "Law No 010/2021, Art 133"
+  },
+  {
+   "stem": "Under Article 134 of Law No 010/2021, a person who is dissatisfied with an administrative sanction must appeal within a period not exceeding:",
+   "source": "Law No 010/2021, Art 134"
+  },
+  {
+   "stem": "Under Article 132 of Law No 031/2022 of 21/11/2022, a party to a procurement contract may refer to force majeure only if it occurs:",
+   "source": "Law No 031/2022 (OG Special 22/11/2022), Art 132"
+  },
+  {
+   "stem": "Fire destroys goods covered by a procurement contract and the event is force majeure. Under Article 133 of Law No 031/2022, the procuring entity pays the invoices for the destroyed goods if the event occurred:",
+   "source": "Law No 031/2022, Art 133"
+  },
+  {
+   "stem": "Within how many days from the occurrence of force majeure must a party that believes it will hurt the execution of the contract inform the other party, according to Article 134 of Law No 031/2022?",
+   "source": "Law No 031/2022, Art 134"
+  },
+  {
+   "stem": "If continuing to respect the contract obligations during a force majeure requires additional funds, who pays them under Article 135 of Law No 031/2022?",
+   "source": "Law No 031/2022, Art 135"
+  },
+  {
+   "stem": "According to Article 136 of Law No 031/2022, what happens if the force majeure persists for six months?",
+   "source": "Law No 031/2022, Art 136"
+  }
+ ],
+ "secretary-a2-rtb-mock-exam-2": [
+  {
+   "stem": "A school arranges its files under headings such as \"Examinations\", \"Staff\" and \"Stores\", whatever the name of the person or firm in each letter. This is:",
+   "source": "Standard registry practice: subject (topical) filing"
+  },
+  {
+   "stem": "In alphabetical filing, what is a \"miscellaneous\" folder for a letter of the alphabet used for?",
+   "source": "Standard registry and filing practice (alphabetical filing: individual and miscellaneous folders)"
+  },
+  {
+   "stem": "Which record lists every file the registry holds, with its reference number and title, so that any file can be located?",
+   "source": "Standard registry practice: file register"
+  },
+  {
+   "stem": "A letter arrives on a matter for which no file exists. What should the registry clerk do?",
+   "source": "Standard registry practice: opening a new file"
+  },
+  {
+   "stem": "Which of the following should appear on the cover of a file?",
+   "source": "Standard registry practice: file cover details"
+  },
+  {
+   "stem": "Before a letter is placed on a file, what should the registry clerk confirm?",
+   "source": "Standard registry practice: filing of papers after action is completed (release for filing)"
+  },
+  {
+   "stem": "Which of the following is NOT a correct way to deal with a file that has become too thick to handle?",
+   "source": "Standard registry practice: file volumes"
+  },
+  {
+   "stem": "Why are the papers in a file numbered (foliated) in sequence as they are added?",
+   "source": "Standard registry practice: folio numbering"
+  },
+  {
+   "stem": "What is the main use of colour-coded file covers or labels in a registry?",
+   "source": "Standard registry practice: colour coding"
+  },
+  {
+   "stem": "Which of the following would normally be treated as a vital record of a school?",
+   "source": "Standard records management: vital records"
+  },
+  {
+   "stem": "Under the standard rules of alphabetical indexing, under which letter is \"The Bank of Kigali\" indexed?",
+   "source": "Standard alphabetical indexing rules"
+  },
+  {
+   "stem": "What is a main advantage of a central registry over each office keeping its own files?",
+   "source": "Standard records management: centralised registry"
+  },
+  {
+   "stem": "Which of the following is NOT an acceptable way to destroy confidential paper records that have reached the end of their retention period?",
+   "source": "Standard records management: secure destruction"
+  },
+  {
+   "stem": "What happens to records that have been appraised as having permanent value?",
+   "source": "Standard records management: appraisal and archiving"
+  },
+  {
+   "stem": "Which of the following is NOT a recommended practice for storing paper records?",
+   "source": "Standard records management: storage conditions"
+  },
+  {
+   "stem": "Which file name follows good naming practice for a scanned letter, so that files sort in date order?",
+   "source": "Standard digital records practice: file naming convention (ISO 8601 date)"
+  },
+  {
+   "stem": "The \"3-2-1\" backup rule for electronic records means keeping:",
+   "source": "Standard digital backup practice (3-2-1 rule)"
+  },
+  {
+   "stem": "Which statement best defines a record?",
+   "source": "Standard records management definition (ISO 15489)"
+  },
+  {
+   "stem": "What is metadata about a digital record?",
+   "source": "Standard records management: metadata"
+  },
+  {
+   "stem": "An important official letter reached the school by email. Which of the following is NOT correct handling of it as a record?",
+   "source": "Standard records management: email as a record"
+  },
+  {
+   "stem": "When files are sent from the registry to a records store, what is prepared so that they can be found later?",
+   "source": "Standard records management: transfer list"
+  },
+  {
+   "stem": "What does a \"clear desk\" practice require of office staff?",
+   "source": "Standard information security practice: clear desk"
+  },
+  {
+   "stem": "How should the folder structure of an electronic filing system for school records normally be arranged?",
+   "source": "Standard digital records practice: electronic file plan"
+  },
+  {
+   "stem": "Which entry in the visitors' book is most important to complete when a visitor leaves the school?",
+   "source": "Standard reception practice: visitors' register"
+  },
+  {
+   "stem": "A parent comes to the office upset because a learner's report is late. Which of the following is NOT an appropriate response by the secretary?",
+   "source": "Standard reception and client care practice; RTB Secretary advert: receive school clients and visitors and provide orientation"
+  },
+  {
+   "stem": "Which postal service gives the sender written proof that an important letter has been delivered to the addressee?",
+   "source": "Standard office practice: dispatch of correspondence; RTB Secretary advert: proper reception and dispatching of correspondences"
+  },
+  {
+   "stem": "When do the minutes of a meeting become the official record of that meeting?",
+   "source": "Standard meeting procedure"
+  },
+  {
+   "stem": "What is normally sent together with the notice of a meeting so that members can prepare?",
+   "source": "Standard meeting procedure: notice and agenda"
+  },
+  {
+   "stem": "Which document gives a traveller the full plan of a trip, with times, places, accommodation and contact details?",
+   "source": "Standard secretarial practice: travel arrangements"
+  },
+  {
+   "stem": "A secretary makes a mistake in the attendance register. Which of the following is NOT a correct way to deal with it?",
+   "source": "Standard record-keeping practice: correction of register entries"
+  },
+  {
+   "stem": "How is a photocopy of a school document certified as a true copy?",
+   "source": "Standard office practice: certification of copies; RTB Secretary advert: security of school correspondence and stamp"
+  },
+  {
+   "stem": "A letter sent in identical form to all the parents of the school is called:",
+   "source": "Standard business correspondence: circulars"
+  },
+  {
+   "stem": "Under Article 4 of Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy, the processing of personal data by a data processor is governed by:",
+   "source": "Law No 058/2021 of 13/10/2021 (OG Special 15/10/2021), Art 4"
+  },
+  {
+   "stem": "Under Article 7 of Law No 058/2021, what is the status of a part of a declaration of consent that infringes the provisions of the Law?",
+   "source": "Law No 058/2021, Art 7"
+  },
+  {
+   "stem": "Under Article 8 of Law No 058/2021, what is the effect of a data subject withdrawing his or her consent on processing that took place before the withdrawal?",
+   "source": "Law No 058/2021, Art 8"
+  },
+  {
+   "stem": "Which measure does Article 11 of Law No 058/2021 list, where appropriate, for processing sensitive personal data?",
+   "source": "Law No 058/2021, Art 11(5)"
+  },
+  {
+   "stem": "Under Article 13 of Law No 058/2021, when the purposes of processing do not or no longer require the identification of the data subject, the controller:",
+   "source": "Law No 058/2021, Art 13"
+  },
+  {
+   "stem": "Article 15 of Law No 058/2021 requires the controller or processor to ensure that personal data is:",
+   "source": "Law No 058/2021, Art 15"
+  },
+  {
+   "stem": "Which of the following is NOT among the practices that RTB's Basic TVET School Leadership and Management Procedure Manual says a School Manager should follow when communicating?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, School Manager communication"
+  },
+  {
+   "stem": "In RTB's Basic TVET School Leadership and Management Procedure Manual, the School Manager's administrative responsibility to ensure open communication with staff is to be met through:",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, administrative responsibilities of the School Manager"
+  },
+  {
+   "stem": "Under Article 125 of Law No 010/2021 of 16/02/2021, a parent who commits a fault described in that Article is liable to an administrative fine of:",
+   "source": "Law No 010/2021 of 16/02/2021 (OG Special 18/02/2021), Art 125"
+  },
+  {
+   "stem": "Which of the following is NOT a fault of a parent or person with parental authority under Article 125 of Law No 010/2021?",
+   "source": "Law No 010/2021, Art 125"
+  },
+  {
+   "stem": "Under Article 126 of Law No 010/2021, a person who employs a child and so prevents the child from studying in a basic education institution is liable to an administrative fine of:",
+   "source": "Law No 010/2021, Art 126"
+  },
+  {
+   "stem": "A learner is found cheating in an assessment of knowledge and skills prepared at school level. Under Article 127 of Law No 010/2021, how is the learner punished?",
+   "source": "Law No 010/2021, Art 127"
+  },
+  {
+   "stem": "Under Article 127 of Law No 010/2021, a teacher or support staff member who is proven to have helped a learner to cheat in an assessment is liable to:",
+   "source": "Law No 010/2021, Art 127"
+  },
+  {
+   "stem": "Under Article 53 of Law No 058/2021, a data controller who commits one of the listed administrative misconducts is liable to an administrative fine of:",
+   "source": "Law No 058/2021 of 13/10/2021 (OG Special 15/10/2021), Art 53"
+  },
+  {
+   "stem": "Which of the following is NOT listed as an administrative misconduct in Article 53 of Law No 058/2021?",
+   "source": "Law No 058/2021, Arts 53 and 59"
+  },
+  {
+   "stem": "Under Article 56 of Law No 058/2021, a person who accesses, collects, uses, shares or discloses personal data contrary to the Law is liable, upon conviction, to imprisonment of:",
+   "source": "Law No 058/2021, Art 56"
+  },
+  {
+   "stem": "Under Article 58 of Law No 058/2021, a person who destroys, erases, conceals or alters personal data contrary to the Law is liable, upon conviction, to imprisonment of:",
+   "source": "Law No 058/2021, Art 58"
+  },
+  {
+   "stem": "Under Article 62 of Law No 058/2021, a corporate body or legal entity that commits one of the offences referred to in Articles 56 to 61 is liable, upon conviction, to a fine of:",
+   "source": "Law No 058/2021, Art 62"
+  }
  ]
 }
