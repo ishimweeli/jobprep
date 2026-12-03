@@ -36,6 +36,8 @@
     "RTB:ict teacher a0": "ict-teacher-a0",
     "RTB:software development teacher a0": "software-development-teacher-a0",
     "RTB:it technician": "it-technician",
-    "RTB:computer systems and architecture teacher a0": "computer-systems-and-architecture-teacher-a0"
+    "RTB:computer systems and architecture teacher a0": "computer-systems-and-architecture-teacher-a0",
+    "RTB:public work teacher a0": "public-work-teacher-a0",
+    "RTB:public works teacher a1": "public-works-teacher-a1"
   }
 }

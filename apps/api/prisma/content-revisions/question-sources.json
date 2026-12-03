@@ -42604,5 +42604,409 @@
    "stem": "Which statement about RAID 10 is NOT correct?",
    "source": "Standard RAID levels (Wikipedia), RAID 10 (nested RAID 1+0)"
   }
+ ],
+ "public-work-teacher-a0-rtb-mock-exam-1": [
+  {
+   "stem": "In a conventional flexible road pavement, which sequence lists the structural layers from the top surface down to the natural ground?",
+   "source": "Road surface (Wikipedia), Pavement structure; AASHTO Guide for Design of Pavement Structures"
+  },
+  {
+   "stem": "What is the main purpose of transverse contraction joints in a jointed plain concrete pavement?",
+   "source": "Concrete pavement design texts (jointed plain concrete pavement, contraction joints); Road surface (Wikipedia), Concrete"
+  },
+  {
+   "stem": "In the California Bearing Ratio (CBR) test, the CBR value is normally calculated from the loads measured at which two penetrations of the plunger, in round figures?",
+   "source": "California bearing ratio (Wikipedia); BS 1377-4 and ASTM D1883 (CBR test)"
+  },
+  {
+   "stem": "On a road designed for safe stopping, the stopping sight distance is the sum of which two distances?",
+   "source": "AASHTO Green Book, Stopping sight distance; Road geometric design textbooks"
+  },
+  {
+   "stem": "In the SI form of the horizontal-curve equation e + f = V²/(127R), where e is superelevation and f is side friction, in which units are V and R expressed?",
+   "source": "AASHTO Green Book, Horizontal alignment (point-mass model); Road geometric design textbooks"
+  },
+  {
+   "stem": "Pavement design methods such as AASHTO and TRL convert mixed traffic into equivalent standard axles. What is the standard axle load used, in SI units?",
+   "source": "TRL Overseas Road Note 31 (standard axle 80 kN); AASHTO 1993 Guide (18-kip ESAL)"
+  },
+  {
+   "stem": "A level is set up between a bench mark of reduced level (RL) 100.000 m and a point P. The backsight on the bench mark is 1.250 m and the foresight on P is 2.150 m. What is the RL of P?",
+   "source": "Levelling (Wikipedia): backsight, foresight and height of instrument"
+  },
+  {
+   "stem": "Which of the following is NOT a temporary adjustment of a theodolite made at each station?",
+   "source": "Theodolite (Wikipedia), Operation and temporary adjustments; Surveying textbooks"
+  },
+  {
+   "stem": "Why are horizontal angles measured on both face left and face right of a theodolite and the two results averaged?",
+   "source": "Theodolite (Wikipedia), Measuring with plate left and plate right"
+  },
+  {
+   "stem": "What is the theoretical sum of the interior angles of a closed polygon traverse with six stations?",
+   "source": "Surveying textbooks, closed traverse angular check; Polygon (Wikipedia), Angles"
+  },
+  {
+   "stem": "Under the Bowditch (compass) rule, how is the linear misclosure of a closed traverse distributed among the traverse legs?",
+   "source": "Bowditch rule / Compass rule (Wikipedia, Traverse (surveying)); Surveying textbooks"
+  },
+  {
+   "stem": "Two road cross-sections 20 m apart have cut areas of 40 m² and 60 m². Using the average end-area method, what is the volume of cut between them?",
+   "source": "Earthworks (engineering) (Wikipedia), Volume calculation; Road engineering textbooks, average end-area method"
+  },
+  {
+   "stem": "Which of the following is NOT one of the main compounds formed in Portland cement clinker?",
+   "source": "Portland cement (Wikipedia), Composition; Neville, Properties of Concrete"
+  },
+  {
+   "stem": "According to Abrams' law, what happens to the strength of fully compacted concrete when the water/cement ratio is increased?",
+   "source": "Concrete (Wikipedia), Water-cement ratio; Abrams' law (1918)"
+  },
+  {
+   "stem": "The standard slump cone (Abrams cone) is 300 mm high. What are its internal diameters at the base and at the top?",
+   "source": "Concrete slump test (Wikipedia); ASTM C143; EN 12350-2"
+  },
+  {
+   "stem": "ASTM C150 Type III Portland cement is designed for which of the following purposes?",
+   "source": "Portland cement (Wikipedia), ASTM C150 types; ASTM C150"
+  },
+  {
+   "stem": "In the European standard EN 197-1 for common cements, CEM III is the designation of which cement type?",
+   "source": "Portland cement (Wikipedia), European standard EN 197-1; EN 197-1"
+  },
+  {
+   "stem": "Why is an under-reinforced concrete beam preferred to an over-reinforced beam in design?",
+   "source": "Reinforced concrete (Wikipedia), Behavior in service; Eurocode 2 / ACI 318 ductility requirements"
+  },
+  {
+   "stem": "Fresh concrete has a pH of about 12.5 to 13.5, which keeps the reinforcement passive. Which process lowers this pH and can be revealed by spraying phenolphthalein indicator on a fresh break?",
+   "source": "Reinforced concrete (Wikipedia), Corrosion and carbonation; Neville, Properties of Concrete"
+  },
+  {
+   "stem": "In the European concrete standard EN 206, what do the two numbers in a strength class such as C25/30 mean?",
+   "source": "EN 206 Concrete: specification, performance, production and conformity (strength classes); Concrete (Wikipedia), Strength classes"
+  },
+  {
+   "stem": "Under RTB's Recognition of Prior Learning (RPL) Operational Manual, how is a panel of RPL assessors composed?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), section 2.2.6"
+  },
+  {
+   "stem": "Which of the following is NOT one of the eight RPL assessment methods that RTB's RPL manual takes from the CEDEFOP classification?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), section 2.2.5 (CEDEFOP, 2009)"
+  },
+  {
+   "stem": "In RTB's RPL manual, an assessed candidate who is not satisfied with the result must submit an appeal to the applying trade union within how many working days after the RPL assessment?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), section 2.2.8 (iii) Appeal procedures"
+  },
+  {
+   "stem": "According to RTB's RPL manual, by when should assessment equipment, tools and consumables be availed for an RPL assessment?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), section 2.2.8 (i) Pre-assessment activities"
+  },
+  {
+   "stem": "In Bloom's taxonomy of educational objectives, which domain covers the learning of manual and physical skills such as laying blocks or operating a level?",
+   "source": "Bloom's taxonomy (Wikipedia), Domains; Bloom et al., Taxonomy of Educational Objectives"
+  },
+  {
+   "stem": "In the revised Bloom's taxonomy (2001) of the cognitive domain, which is the highest level?",
+   "source": "Bloom's taxonomy (Wikipedia), Revised taxonomy (Anderson and Krathwohl, 2001)"
+  },
+  {
+   "stem": "Which term describes the consistency of assessment results when the same performance is judged by different assessors or on different occasions?",
+   "source": "Reliability (statistics) and Validity (Wikipedia, Educational assessment); RTB RPL Manual, assessment principles (validity, reliability)"
+  },
+  {
+   "stem": "In Kolb's experiential learning cycle, at which stage do learners test their new ideas in a fresh situation?",
+   "source": "Kolb's experiential learning (Wikipedia); Kolb, Experiential Learning (1984)"
+  },
+  {
+   "stem": "Which of the following is NOT a characteristic of competence-based assessment?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), Glossary: Competency Based Assessment; CBT/CBA pedagogy (RTB e-learning)"
+  },
+  {
+   "stem": "Which of the following is NOT listed among the forms of formal workplace learning in RTB's career guidance guide for basic TVET?",
+   "source": "RTB Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (Dec 2023), section 1.1 Policy framework"
+  },
+  {
+   "stem": "Which RTB office gives technical guidance to production units in TVET institutions and supports students and staff with innovation projects?",
+   "source": "RTB Client Service Charter, Training Management Department services (Production and Incubation)"
+  },
+  {
+   "stem": "What is the main purpose of a trainee's portfolio in competence-based training?",
+   "source": "RTB TVET Teacher's Pedagogical Training Material (e-learning), Ch. 7 Portfolio management; RPL Operational Manual (portfolio method, CEDEFOP)"
+  },
+  {
+   "stem": "Under Presidential Order No 123/01 of 15/10/2020 establishing RTB, which of the following is NOT a source of RTB's property?",
+   "source": "Presidential Order 123/01 of 15/10/2020, Article 23 (Official Gazette No 32 bis of 19/10/2020)"
+  },
+  {
+   "stem": "Under Presidential Order No 123/01, to whom does the internal audit service of RTB submit its report?",
+   "source": "Presidential Order 123/01 of 15/10/2020, Article 25"
+  },
+  {
+   "stem": "Under Prime Minister's Order No 033/03 of 12/11/2024, what happens to an in-service teacher who has completed probation, sits the English examination on medium of instruction every three years, and fails it two consecutive times?",
+   "source": "Prime Minister's Order 033/03 of 12/11/2024, Article 46(1) (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "Which of the following is NOT a subject in which Continuing Professional Development courses are offered under Article 36 of Prime Minister's Order No 033/03 of 12/11/2024?",
+   "source": "Prime Minister's Order 033/03 of 12/11/2024, Article 36(2)"
+  },
+  {
+   "stem": "Ministerial Order No 001/MINEDUC/2021 requires a TVET school to have income-generating activities and, in addition, to keep what?",
+   "source": "Ministerial Order 001/MINEDUC/2021 of 20/10/2021, Article 16 (Official Gazette Special of 20/10/2021)"
+  },
+  {
+   "stem": "The Education Sector Strategic Plan (ESSP) 2024-2029 aims to raise the number of graduates of vocational training through workplace learning from 23,296 in 2023/24 to what number by 2028/29?",
+   "source": "Education Sector Strategic Plan 2024-2029 (abridged), Basic TVET and workplace learning outcome and indicator table"
+  },
+  {
+   "stem": "Under Article 8 of Presidential Order No 123/01 of 15/10/2020, which are the management organs of RTB?",
+   "source": "Presidential Order 123/01 of 15/10/2020, Article 8 (Official Gazette No 32 bis of 19/10/2020)"
+  },
+  {
+   "stem": "Under the Rwanda Qualifications Framework, which TVET qualification sits at level 4?",
+   "source": "Ministerial Order 003/MINEDUC/2021 of 20/10/2021 determining the Rwanda Qualifications Framework, Article 4 and qualification table"
+  },
+  {
+   "stem": "According to Ministerial Order No 001/MINEDUC/2021, what does the end-of-unit assessment evaluate?",
+   "source": "Ministerial Order 001/MINEDUC/2021 of 20/10/2021, Article 22 (Official Gazette Special of 20/10/2021)"
+  },
+  {
+   "stem": "Besides checking whether a learner has the knowledge and skills of a module, what else is the end-of-module assessment meant to do under Article 23?",
+   "source": "Ministerial Order 001/MINEDUC/2021 of 20/10/2021, Article 23"
+  },
+  {
+   "stem": "Under Article 24, what is the aim of the end of term three assessment?",
+   "source": "Ministerial Order 001/MINEDUC/2021 of 20/10/2021, Article 24"
+  },
+  {
+   "stem": "Under Article 25, who prepares and conducts sample-based assessment, and for what purpose?",
+   "source": "Ministerial Order 001/MINEDUC/2021 of 20/10/2021, Article 25"
+  },
+  {
+   "stem": "In a TVET school, who serves as the Secretary of the committee in charge of promotion, repetition and dismissal of learners under Article 31?",
+   "source": "Ministerial Order 001/MINEDUC/2021 of 20/10/2021, Article 31"
+  },
+  {
+   "stem": "Under Article 2 of the Law governing roads, which works are classified as periodic maintenance of roads?",
+   "source": "Law 55/2011 of 14/12/2011 governing roads in Rwanda, Article 2(3), (9), (10) and (11) (Official Gazette No 04 of 23/01/2012)"
+  },
+  {
+   "stem": "Under Article 22 as modified by Law No 42/2015, the road reserve of District roads Class 2 is delimited by two parallel lines at what distance on both sides of the road from its median line?",
+   "source": "Law 42/2015 of 29/08/2015 modifying and complementing Law 55/2011, Article 1 (Official Gazette Special of 03/12/2015)"
+  },
+  {
+   "stem": "Under Article 15 of the Law, what is the minimum viable width of a lane of the roadway of national roads and Class One roads, not including drainage ditches and embankments?",
+   "source": "Law 55/2011 of 14/12/2011 governing roads in Rwanda, Article 15"
+  },
+  {
+   "stem": "According to Article 20 of the Law, which body carries out the placing of beacons (bollards) that demarcate roads?",
+   "source": "Law 55/2011 of 14/12/2011 governing roads in Rwanda, Article 20"
+  },
+  {
+   "stem": "Under Article 32 of the Law, no dumping site, including wrecked motor vehicles and other metal pieces, may be situated at less than what distance from the road?",
+   "source": "Law 55/2011 of 14/12/2011 governing roads in Rwanda, Article 32"
+  }
+ ],
+ "public-works-teacher-a1-rtb-mock-exam-1": [
+  {
+   "stem": "On an ISO A-series drawing sheet, what are the dimensions of an A1 sheet?",
+   "source": "ISO 216 (Paper size, Wikipedia), A series"
+  },
+  {
+   "stem": "A wall 6 m long is shown on a drawing at a scale of 1:50. What length does the wall have on the drawing?",
+   "source": "Technical drawing (Wikipedia), Scale; ISO 5455 drawing scales"
+  },
+  {
+   "stem": "On a construction drawing, which line type is normally used to show hidden details?",
+   "source": "Technical drawing (Wikipedia), Line types; ISO 128-20 basic conventions for lines"
+  },
+  {
+   "stem": "A road longitudinal section is drawn with a horizontal scale of 1:1000 and a vertical scale of 1:100. What is the vertical exaggeration?",
+   "source": "Vertical exaggeration (Wikipedia); Road engineering textbooks, longitudinal sections"
+  },
+  {
+   "stem": "At one chainage on a longitudinal section, the ground level is 1,502.40 m and the formation (design) level is 1,503.15 m. What does this show?",
+   "source": "Earthworks (engineering) (Wikipedia), Cut and fill; Road engineering textbooks, longitudinal sections"
+  },
+  {
+   "stem": "Which drawing shows the carriageway width, the shoulders and the side drains of a road at a chosen chainage?",
+   "source": "Road engineering textbooks, road cross-sections; Cross section (geometry) (Wikipedia)"
+  },
+  {
+   "stem": "A trainee sets out a right angle with the 3-4-5 rule, marking 9 m along one line and 12 m along the other. What diagonal length confirms the right angle?",
+   "source": "Pythagorean triple (Wikipedia), 3-4-5 triangle; Building surveying textbooks, setting out right angles"
+  },
+  {
+   "stem": "A centre-line peg on a road is labelled chainage 2+375. How far is it along the centre line from the start of the road?",
+   "source": "Chainage (Wikipedia); Highway surveying textbooks, setting out centre-line pegs"
+  },
+  {
+   "stem": "A road rises 1.5 m over a horizontal distance of 75 m. What is its gradient in per cent?",
+   "source": "Grade (slope) (Wikipedia); Surveying textbooks, gradients"
+  },
+  {
+   "stem": "Why are profile boards fixed outside the corners of a trench excavation rather than at the corners themselves?",
+   "source": "Building surveying and setting out textbooks, profile boards (Setting out buildings)"
+  },
+  {
+   "stem": "A tape gives a slope distance of 100.00 m along a uniform slope of 5 degrees (cos 5 degrees = 0.9962). What is the horizontal distance?",
+   "source": "Surveying textbooks, slope correction in taping; Trigonometry (Wikipedia)"
+  },
+  {
+   "stem": "How does a levelling staff reading taken with the staff leaning compare with the true reading taken with the staff vertical?",
+   "source": "Levelling (Wikipedia), Errors in levelling; Surveying textbooks, staff verticality"
+  },
+  {
+   "stem": "In the hierarchy of controls used to manage workplace hazards, which measure is the most effective?",
+   "source": "NIOSH, Hierarchy of Controls (CDC)"
+  },
+  {
+   "stem": "Which description fits a mandatory-action safety sign, for example 'wear a safety helmet'?",
+   "source": "ISO 7010 (Wikipedia), Safety sign colours and shapes"
+  },
+  {
+   "stem": "Which of the following is NOT an acceptable way to protect workers in a deep trench?",
+   "source": "General construction safety practice for excavations and trenches (for example ILO Code of Practice, Safety and health in construction)"
+  },
+  {
+   "stem": "Before digging a trench beside a public road, what should be done first about buried services such as cables and pipes?",
+   "source": "General construction safety practice for excavation near buried services (for example ILO Code of Practice, Safety and health in construction)"
+  },
+  {
+   "stem": "Which extinguishing medium must NOT be used on a fire involving live electrical equipment?",
+   "source": "Fire extinguisher (Wikipedia), Classes of fires and electrical fires; HSE (UK) fire safety guidance"
+  },
+  {
+   "stem": "At the scene of an accident on a works site, what is the first step in the DR ABC sequence of first aid?",
+   "source": "First aid (Wikipedia), DRABC; St John Ambulance / Red Cross first aid guidance"
+  },
+  {
+   "stem": "Where should advance warning signs be placed on a road works site?",
+   "source": "General road-works safety practice: advance warning signs placed ahead of the works facing approaching traffic"
+  },
+  {
+   "stem": "Which pairing of hazard and personal protective equipment is NOT correct?",
+   "source": "Personal protective equipment (Wikipedia); general PPE practice (hazard-to-equipment matching)"
+  },
+  {
+   "stem": "Which assessment method is the most valid way to judge whether a trainee can set out a building line on site?",
+   "source": "RTB TVET Teacher's Pedagogical Training Material, Ch. 6 Competence-based assessment (tools and methods); Validity (Wikipedia, Educational assessment)"
+  },
+  {
+   "stem": "Which learning outcome is written in measurable, observable terms suitable for a session plan?",
+   "source": "Bloom's taxonomy (Wikipedia), Action verbs; RTB TVET Teacher's Pedagogical Training Material, Ch. 4 CBT session planning"
+  },
+  {
+   "stem": "What distinguishes competence-based training from time-based training?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), Glossary: Competency Based Assessment; Competency-based learning (Wikipedia)"
+  },
+  {
+   "stem": "In competence-based assessment, an assessor mainly uses a performance criteria checklist to:",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, Part C Tools (performance criteria checklist); RTB CBA pedagogy course"
+  },
+  {
+   "stem": "Which of the following is NOT an early warning sign that a trainee is at risk of dropping out?",
+   "source": "Early warning systems for school dropout (Wikipedia: Dropping out); RTB career guidance and counselling guide, tracking and support of learners"
+  },
+  {
+   "stem": "Which tool does RTB's Career Guidance and Counselling Manual recommend for the follow-up and assessment of trainees placed in companies?",
+   "source": "RTB Career Guidance and Counselling Manual (Jan 2024), Part 3, Establish links with companies"
+  },
+  {
+   "stem": "How does RTB's career guidance guide for basic TVET define an internship?",
+   "source": "RTB Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (Dec 2023), Glossary"
+  },
+  {
+   "stem": "A trainer schedules monthly checks, lubrication and bolt tightening on the workshop's concrete mixer so that it does not break down during practicals. What type of maintenance is this?",
+   "source": "Maintenance (technical) (Wikipedia), Preventive maintenance; Maintenance engineering textbooks"
+  },
+  {
+   "stem": "Which of the following is NOT a feature of effective feedback to a trainee after a practical test?",
+   "source": "Black and Wiliam, Assessment and classroom learning (1998); Feedback (Wikipedia: Educational assessment)"
+  },
+  {
+   "stem": "At the start of a practical session in the workshop, what should the trainer do first to manage the class safely?",
+   "source": "RTB TVET Teacher's Pedagogical Training Material, Ch. 5 (health and safety, class management); RTB 2022 trainer announcement, SHE competence"
+  },
+  {
+   "stem": "In RTB's Basic TVET School Leadership and Management Procedure Manual, which school official is responsible for conducting internal verification and facilitating external verification?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, Deputy School Manager in charge of Studies"
+  },
+  {
+   "stem": "According to RTB's career guidance guide, who organises the national TVET public awareness campaign and when is it usually held?",
+   "source": "RTB Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (Dec 2023), section 2.1"
+  },
+  {
+   "stem": "Under Prime Minister's Order No 033/03 of 12/11/2024, within how many working days from notification must a candidate dissatisfied with the recruitment results appeal at first level to the Ministry in charge of education?",
+   "source": "Prime Minister's Order 033/03 of 12/11/2024, Article 15 (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "Under Article 16 of Prime Minister's Order No 033/03, to which body may a candidate dissatisfied with the first-level decision appeal at second level?",
+   "source": "Prime Minister's Order 033/03 of 12/11/2024, Article 16"
+  },
+  {
+   "stem": "Under Article 17 of Prime Minister's Order No 033/03, the recruitment process for basic education institutions must not exceed how many working days from the last day of advertisement, not counting appeal days?",
+   "source": "Prime Minister's Order 033/03 of 12/11/2024, Article 17"
+  },
+  {
+   "stem": "Under Article 19 of Prime Minister's Order No 033/03, within how many working days must a successful candidate accept a job offer through the electronic recruitment system?",
+   "source": "Prime Minister's Order 033/03 of 12/11/2024, Article 19"
+  },
+  {
+   "stem": "Which of the following is NOT a criterion that Article 18(2) of Prime Minister's Order No 033/03 applies to choose between candidates with equal marks on one job position?",
+   "source": "Prime Minister's Order 033/03 of 12/11/2024, Article 18(2)"
+  },
+  {
+   "stem": "Which of the following documents is NOT required from a candidate before appointment under Article 20 of Prime Minister's Order No 033/03?",
+   "source": "Prime Minister's Order 033/03 of 12/11/2024, Article 20 (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "Under Article 60 of Prime Minister's Order No 033/03, proceedings on a first-category disciplinary fault must be concluded within how long from the date explanations were requested?",
+   "source": "Prime Minister's Order 033/03 of 12/11/2024, Article 60"
+  },
+  {
+   "stem": "Under Article 67 of Prime Minister's Order No 033/03, an employee who has abandoned work for at least how long may be dismissed without a prior recommendation of the internal disciplinary committee?",
+   "source": "Prime Minister's Order 033/03 of 12/11/2024, Article 67(4)"
+  },
+  {
+   "stem": "In RTB's 2026-2027 guidelines, how many periods per week are allocated in the school timetable in total, including the curriculum modules and the other scheduled activities?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 4.2"
+  },
+  {
+   "stem": "How many periods per week do the 2026-2027 guidelines set aside for Teachers' Continuous Professional Development, and on which day are they held?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 4.2"
+  },
+  {
+   "stem": "How are co-curricular activities (CCA) placed in the weekly timetable under the 2026-2027 guidelines?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 5"
+  },
+  {
+   "stem": "For all levels, the school-based and industrial attachment programme counts 300 periods. How are they divided between theoretical learning and practical works?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 2 (vi)"
+  },
+  {
+   "stem": "Which group of modules does the RTB 2026-2027 chronogram guideline give as its example of modules allocated 50% theoretical learning and 50% practical learning instead of the general provision?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 2 (ii)"
+  },
+  {
+   "stem": "Under Article 77 of the labour law, who bears the cost of measures aimed at ensuring occupational health and safety in an enterprise?",
+   "source": "Law 66/2018 of 30/08/2018 regulating labour in Rwanda, Article 77 (Official Gazette Special of 06/09/2018)"
+  },
+  {
+   "stem": "Under Article 78 of the labour law, which body must an enterprise establish for health and safety at work?",
+   "source": "Law 66/2018 of 30/08/2018 regulating labour in Rwanda, Article 78"
+  },
+  {
+   "stem": "Under Article 79, what must an employer do, in addition to providing suitable protective equipment to every person entering an area where injury or contamination is likely?",
+   "source": "Law 66/2018 of 30/08/2018 regulating labour in Rwanda, Article 79"
+  },
+  {
+   "stem": "Which of the following is NOT a measure that an employer takes under Article 81 to prevent and fight occupational accidents and diseases?",
+   "source": "Law 66/2018 of 30/08/2018 regulating labour in Rwanda, Article 81"
+  },
+  {
+   "stem": "Under Article 82, to which bodies does an employer declare an occupational accident, disease or death?",
+   "source": "Law 66/2018 of 30/08/2018 regulating labour in Rwanda, Article 82"
+  }
  ]
 }
