@@ -52906,5 +52906,409 @@
    "stem": "According to Article 45, when do the Ministerial Instructions come into force?",
    "source": "Ministerial Instructions No 001/2014 of 08/10/2014 governing the orthography of Kinyarwanda (Official Gazette no 41 bis of 13/10/2014), Article 45"
   }
+ ],
+ "legal-researcher-ilpd-mock-exam-5": [
+  {
+   "stem": "Which of the following is NOT a written product that the job advert says the Legal Researcher prepares?",
+   "source": "MIFOTRA advert 261100017 Legal Researcher ILPD, duty 4 (prepare legal analyses, research papers, policy briefs, concept notes and technical reports)"
+  },
+  {
+   "stem": "According to the job advert, the Legal Researcher contributes to which of the following in relation to research outputs?",
+   "source": "MIFOTRA advert 261100017 Legal Researcher ILPD, duty 11"
+  },
+  {
+   "stem": "The job advert says the Legal Researcher conducts legal research on issues relevant to the justice sector and on:",
+   "source": "MIFOTRA advert 261100017 Legal Researcher ILPD, duty 1"
+  },
+  {
+   "stem": "Which element of a written legal opinion is designed to let a busy reader see the conclusion without reading the whole analysis?",
+   "source": "General professional practice (legal writing); no statute applies"
+  },
+  {
+   "stem": "Which statement about the abstract of a research article is correct?",
+   "source": "General academic practice (research writing)"
+  },
+  {
+   "stem": "In a technical report on a research assignment, which section presents what the evidence shows before the report draws conclusions and makes recommendations?",
+   "source": "General professional practice (technical report structure)"
+  },
+  {
+   "stem": "Which drafting choice best follows plain-language principles in a legal text meant for ordinary readers?",
+   "source": "General professional practice (plain-language drafting)"
+  },
+  {
+   "stem": "Which stage of preparing a paper for publication is the last check of the typeset proofs for remaining typing and formatting errors?",
+   "source": "General publishing practice (editing stages)"
+  },
+  {
+   "stem": "In a concept note for a research project, which element states the tangible products the project will deliver, such as a report or a training manual?",
+   "source": "General professional practice (concept note anatomy)"
+  },
+  {
+   "stem": "Which of the following is an example of disseminating a legal research output?",
+   "source": "General professional practice; ILPD Strategic Plan 2024-2029 lists dissemination events and practitioner forums under Strategic Objective 2"
+  },
+  {
+   "stem": "Which two \"golden rules\" does the introduction to OSCOLA (4th edition) give for the citation of legal authorities?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), Introduction"
+  },
+  {
+   "stem": "Which method of citation does OSCOLA (4th edition) prescribe?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 1.1"
+  },
+  {
+   "stem": "Where does OSCOLA (4th edition) place the footnote marker in the text?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 1.1"
+  },
+  {
+   "stem": "How does OSCOLA (4th edition) tell authors to end a footnote and to separate several citations in one footnote?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 1.1 and s 1.1.4"
+  },
+  {
+   "stem": "Which of the following is NOT a rule in OSCOLA (4th edition) on the order of sources cited together in one footnote?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 1.1.4"
+  },
+  {
+   "stem": "A book by Stevens was cited in full in footnote 1. Which form does OSCOLA (4th edition) give for a later footnote pinpointing page 110 of that book?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 1.2.1 (Stevens (n 1) 110)"
+  },
+  {
+   "stem": "In OSCOLA (4th edition), what does the citation \"ibid 345\" mean?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 1.2.3"
+  },
+  {
+   "stem": "Which of the following is a form of cross-reference that OSCOLA (4th edition) itself gives as a good example?",
+   "source": "OSCOLA 4th edition (Oxford Faculty of Law, 2012), section 1.2.2 Cross-references"
+  },
+  {
+   "stem": "Which of the following does OSCOLA (4th edition) tell authors to avoid?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 1.2.3"
+  },
+  {
+   "stem": "A paper cites two different works by the same author. What does OSCOLA (4th edition) require in a subsequent citation of one of them?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 1.2.1 (Ashworth examples)"
+  },
+  {
+   "stem": "How does OSCOLA (4th edition) tell authors to present a quotation of two lines?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 1.5"
+  },
+  {
+   "stem": "A researcher italicises words in a quotation for emphasis. What does OSCOLA (4th edition) require?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 1.5"
+  },
+  {
+   "stem": "In a book or thesis following OSCOLA (4th edition), what is the usual order of the preliminary lists and tables?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 1.6"
+  },
+  {
+   "stem": "How should case names appear in a table of cases under OSCOLA (4th edition)?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 1.6.2"
+  },
+  {
+   "stem": "How does OSCOLA (4th edition) format an author's name in a bibliography entry?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 1.7"
+  },
+  {
+   "stem": "A book has four authors. How does OSCOLA (4th edition) tell authors to cite it?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 3.1.1"
+  },
+  {
+   "stem": "A journal article is available both in print and online. What does OSCOLA (4th edition) say about citing it?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 3.1.4"
+  },
+  {
+   "stem": "How does OSCOLA (4th edition) tell authors to cite an unreported case that has no neutral citation?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 2.1.4 (Unreported cases)"
+  },
+  {
+   "stem": "A footnote cites a statute of another country. How does OSCOLA (4th edition) direct that it be cited?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 1.4 and s 2.8.2"
+  },
+  {
+   "stem": "Which page range is correctly expressed under the OSCOLA (4th edition) rules on ranges of numbers?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 1.3.2"
+  },
+  {
+   "stem": "According to the IDRC guidance on how to write a policy brief, what should a researcher do when a long research report on the topic already exists?",
+   "source": "IDRC, How to write a policy brief (idrc-crdi.ca/en/funding/resources-idrc-grantees/how-write-policy-brief), Core purpose"
+  },
+  {
+   "stem": "According to the IDRC guidance, how many topics should a policy brief cover?",
+   "source": "IDRC, How to write a policy brief (idrc-crdi.ca/en/funding/resources-idrc-grantees/how-write-policy-brief), Core purpose and scope"
+  },
+  {
+   "stem": "Before drafting a policy brief, the IDRC guidance advises the author to assess the readers on which of the following?",
+   "source": "IDRC, How to write a policy brief (idrc-crdi.ca/en/funding/resources-idrc-grantees/how-write-policy-brief), Audience"
+  },
+  {
+   "stem": "In the standard structure in the IDRC guidance, which section describes the research approach and presents the results without yet interpreting them?",
+   "source": "IDRC, How to write a policy brief (idrc-crdi.ca/en/funding/resources-idrc-grantees/how-write-policy-brief), Standard structure, item 3"
+  },
+  {
+   "stem": "According to the IDRC guidance, which of the following do government officials generally value in a policy brief?",
+   "source": "IDRC, How to write a policy brief (idrc-crdi.ca/en/funding/resources-idrc-grantees/how-write-policy-brief), Audience"
+  },
+  {
+   "stem": "The IDRC guidance suggests that the headings of a policy brief can be made more engaging by using:",
+   "source": "IDRC, How to write a policy brief (idrc-crdi.ca/en/funding/resources-idrc-grantees/how-write-policy-brief), Design rules, titles and headings"
+  },
+  {
+   "stem": "What does the IDRC guidance say about graphics in a policy brief?",
+   "source": "IDRC, How to write a policy brief (idrc-crdi.ca/en/funding/resources-idrc-grantees/how-write-policy-brief), Design rules, graphics"
+  },
+  {
+   "stem": "When a policy brief is distributed, what does the IDRC guidance suggest including with it?",
+   "source": "IDRC, How to write a policy brief (idrc-crdi.ca/en/funding/resources-idrc-grantees/how-write-policy-brief), Using the brief"
+  },
+  {
+   "stem": "In double-blind peer review of a journal article, who knows whose identity?",
+   "source": "General publishing practice (peer review); cf Rwanda Law Journal peer review"
+  },
+  {
+   "stem": "What is the main purpose of peer review of a submission to a law journal?",
+   "source": "General publishing practice (peer review)"
+  },
+  {
+   "stem": "In the citation Corr v IBC Vehicles Ltd [2008] UKHL 13, [2008] 1 AC 884, what does the number 13 in the neutral citation indicate?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 2.1.1 (Corr v IBC Vehicles Ltd example) and s 2.1.3"
+  },
+  {
+   "stem": "Which of the following is a correct OSCOLA footnote citation of a book?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 3.2.1 and s 1.7"
+  },
+  {
+   "stem": "How does OSCOLA (4th edition) show that the book cited is a second edition?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 3.2.1"
+  },
+  {
+   "stem": "How does OSCOLA (4th edition) present the title of a journal article in a footnote?",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 3.1.2 and s 3.3.1"
+  },
+  {
+   "stem": "Paragraph (b) of subsection (1) of section 15 of the Human Rights Act 1998 is cited in an OSCOLA footnote as:",
+   "source": "OSCOLA 4th edn (Oxford Faculty of Law, Feb 2012), s 2.4.2"
+  },
+  {
+   "stem": "When should the executive summary of a policy brief be written, and where does it appear, according to the IDRC guidance?",
+   "source": "IDRC, How to write a policy brief (idrc-crdi.ca/en/funding/resources-idrc-grantees/how-write-policy-brief), Standard structure, item 1"
+  },
+  {
+   "stem": "Which of the following is NOT a quality that the IDRC guidance says the recommendations of a policy brief must have?",
+   "source": "IDRC, How to write a policy brief (idrc-crdi.ca/en/funding/resources-idrc-grantees/how-write-policy-brief), Recommendation criteria"
+  },
+  {
+   "stem": "How does the IDRC guidance say the conclusion of a policy brief should relate to its introduction?",
+   "source": "IDRC, How to write a policy brief (idrc-crdi.ca/en/funding/resources-idrc-grantees/how-write-policy-brief), Standard structure, item 5"
+  },
+  {
+   "stem": "What does the IDRC guidance say about bulleted lists in a policy brief?",
+   "source": "IDRC, How to write a policy brief (idrc-crdi.ca/en/funding/resources-idrc-grantees/how-write-policy-brief), Design rules, lists"
+  },
+  {
+   "stem": "In the revision tests of the IDRC guidance, what is the elevator pitch test?",
+   "source": "IDRC, How to write a policy brief (idrc-crdi.ca/en/funding/resources-idrc-grantees/how-write-policy-brief), Revision tests"
+  }
+ ],
+ "legal-researcher-ilpd-mock-exam-6": [
+  {
+   "stem": "Which three basic ethical principles does the Belmont Report identify for research involving human subjects?",
+   "source": "The Belmont Report (US National Commission, 1979; hhs.gov/ohrp/regulations-and-policy/belmont-report)"
+  },
+  {
+   "stem": "Which body issued the Declaration of Helsinki on ethical principles for medical research involving human participants?",
+   "source": "WMA Declaration of Helsinki (wma.net/policies-post/wma-declaration-of-helsinki)"
+  },
+  {
+   "stem": "What is the first principle of the Nuremberg Code on experiments with human subjects?",
+   "source": "Nuremberg Code (1947), principle 1"
+  },
+  {
+   "stem": "In the title of the CIOMS International Ethical Guidelines for Health-related Research Involving Humans, what does CIOMS stand for?",
+   "source": "CIOMS, International Ethical Guidelines for Health-related Research Involving Humans (2016), cioms.ch"
+  },
+  {
+   "stem": "A researcher writes up interview responses from participants who were never interviewed. Which form of research misconduct is this?",
+   "source": "US Office of Research Integrity, Definition of research misconduct (ori.hhs.gov/definition-misconduct)"
+  },
+  {
+   "stem": "A researcher submits to a second journal a paper that largely repeats her own published article, without disclosing the earlier publication. This is best described as:",
+   "source": "COPE (Committee on Publication Ethics) guidance on redundant (duplicate) publication; general research-integrity practice"
+  },
+  {
+   "stem": "A head of department is listed as a co-author of a paper to which he contributed nothing beyond providing office space. Which term describes this?",
+   "source": "ICMJE Recommendations, Defining the role of authors and contributors; general research-integrity practice"
+  },
+  {
+   "stem": "A researcher holds shares in a company that will be affected by the findings of her study. What should she do?",
+   "source": "General research-integrity practice (COPE and ICMJE conflict-of-interest disclosure)"
+  },
+  {
+   "stem": "Which of the following is NOT an element of valid informed consent as described in the Belmont Report?",
+   "source": "The Belmont Report, Part C.1 (Informed consent)"
+  },
+  {
+   "stem": "What is the main purpose of retracting a published research article?",
+   "source": "COPE Retraction guidelines (publicationethics.org)"
+  },
+  {
+   "stem": "Which body does Article 4 of Law No 015/2022 establish, and what determines its responsibilities, organisation, powers and functioning?",
+   "source": "Law No 015/2022 of 29/06/2022 relating to research on a human being (OG Special of 12/08/2022), Art 4"
+  },
+  {
+   "stem": "Under Article 5 of Law No 015/2022, the RNEC operates independently under the supervision of which ministry?",
+   "source": "Law No 015/2022 of 29/06/2022 relating to research on a human being (OG Special of 12/08/2022), Art 5"
+  },
+  {
+   "stem": "Which of the following is NOT among the circumstances in which Article 10 of Law No 015/2022 allows a vulnerable participant to be researched without personal and direct benefit?",
+   "source": "Law No 015/2022 of 29/06/2022 relating to research on a human being (OG Special of 12/08/2022), Art 10"
+  },
+  {
+   "stem": "Under Article 11 of Law No 015/2022, what may a researcher give a research participant?",
+   "source": "Law No 015/2022 of 29/06/2022 relating to research on a human being (OG Special of 12/08/2022), Art 11"
+  },
+  {
+   "stem": "Under Article 13 of Law No 015/2022, research carried out in Rwanda by a foreign researcher must associate at least:",
+   "source": "Law No 015/2022 of 29/06/2022 relating to research on a human being (OG Special of 12/08/2022), Art 13"
+  },
+  {
+   "stem": "A researcher wants to use research data for an end different from the one in the research agreement. What does Article 15 of Law No 015/2022 require first?",
+   "source": "Law No 015/2022 of 29/06/2022 relating to research on a human being (OG Special of 12/08/2022), Art 15"
+  },
+  {
+   "stem": "Under Article 19 of Law No 015/2022, if a deceased person left no written consent, who may consent to research on the body?",
+   "source": "Law No 015/2022 of 29/06/2022 relating to research on a human being (OG Special of 12/08/2022), Art 19"
+  },
+  {
+   "stem": "What does Article 20 of Law No 015/2022 provide about research on the bodies of victims of the Genocide against the Tutsi in 1994?",
+   "source": "Law No 015/2022 of 29/06/2022 relating to research on a human being (OG Special of 12/08/2022), Art 20"
+  },
+  {
+   "stem": "What does Article 31 of Law No 015/2022 provide for a person who conducts research on a human being without prior authorisation from the RNEC?",
+   "source": "Law No 015/2022 of 29/06/2022 relating to research on a human being (OG Special of 12/08/2022), Art 31"
+  },
+  {
+   "stem": "A researcher who conducts research on a participant without the consent of the participant or of his or her representative commits an offence. Upon conviction, Article 38 of Law No 015/2022 provides for imprisonment of:",
+   "source": "Law No 015/2022 of 29/06/2022 relating to research on a human being (OG Special of 12/08/2022), Art 38"
+  },
+  {
+   "stem": "How does Article 3 of Law No 058/2021 define the \"supervisory authority\"?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (OG Special of 15/10/2021), Art 3(23)"
+  },
+  {
+   "stem": "Article 3 of Law No 058/2021 defines the consent of the data subject as an indication of the data subject's wishes that is:",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (OG Special of 15/10/2021), Art 3(18)"
+  },
+  {
+   "stem": "Which of the following is NOT listed in Article 3 of Law No 058/2021 as sensitive personal data?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (OG Special of 15/10/2021), Art 3(2)"
+  },
+  {
+   "stem": "Under Article 14 of Law No 058/2021, from whom does a data controller or processor request personal data?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (OG Special of 15/10/2021), Art 14"
+  },
+  {
+   "stem": "Which of the following operations is NOT among those that Article 16 of Law No 058/2021 requires to be logged?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (OG Special of 15/10/2021), Art 16"
+  },
+  {
+   "stem": "Under Article 21 of Law No 058/2021, a data subject has the right not to be subject to a decision based solely on automated processing which may produce:",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (OG Special of 15/10/2021), Art 21"
+  },
+  {
+   "stem": "What does Article 25 of Law No 058/2021 provide about the personal data of a data subject who has died?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (OG Special of 15/10/2021), Art 25"
+  },
+  {
+   "stem": "Under Article 59 of Law No 058/2021, a person who sells personal data contrary to the Law is liable upon conviction to imprisonment of:",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (OG Special of 15/10/2021), Art 59"
+  },
+  {
+   "stem": "Under Article 62 of Law No 058/2021, a corporate body that commits one of the offences in Articles 56 to 61 is liable upon conviction to a fine of:",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (OG Special of 15/10/2021), Art 62"
+  },
+  {
+   "stem": "What transitional period does Article 67 of Law No 058/2021 give to a data controller or processor that is already in operation?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (OG Special of 15/10/2021), Art 67"
+  },
+  {
+   "stem": "Under Law No 44bis/2017, what is a \"code\" in relation to a whistle blower?",
+   "source": "Law No 44bis/2017 of 06/09/2017 relating to the protection of whistle blowers (OG No 41 of 09/10/2017), Art 2(3)"
+  },
+  {
+   "stem": "Under Article 3 of Law No 44bis/2017, besides the obligation to give information, a whistle blower must also:",
+   "source": "Law No 44bis/2017 of 06/09/2017 relating to the protection of whistle blowers (OG No 41 of 09/10/2017), Art 3"
+  },
+  {
+   "stem": "Article 4 of Law No 44bis/2017 provides that a whistle blower must always:",
+   "source": "Law No 44bis/2017 of 06/09/2017 relating to the protection of whistle blowers (OG No 41 of 09/10/2017), Art 4"
+  },
+  {
+   "stem": "Which of the following is NOT a prohibition imposed on a whistle blower by Article 5 of Law No 44bis/2017?",
+   "source": "Law No 44bis/2017 of 06/09/2017 relating to the protection of whistle blowers (OG No 41 of 09/10/2017), Art 5 and Art 4"
+  },
+  {
+   "stem": "An institution receives a disclosure that does not fall within its responsibilities or powers. What does Article 6 of Law No 44bis/2017 require it to do?",
+   "source": "Law No 44bis/2017 of 06/09/2017 relating to the protection of whistle blowers (OG No 41 of 09/10/2017), Art 6"
+  },
+  {
+   "stem": "If the head of an institution is the subject of whistleblowing, to whom does Article 8 of Law No 44bis/2017 say the officer receiving disclosures submits the report?",
+   "source": "Law No 44bis/2017 of 06/09/2017 relating to the protection of whistle blowers (OG No 41 of 09/10/2017), Art 8"
+  },
+  {
+   "stem": "Article 9 of Law No 44bis/2017 says that a person whose disclosures result in the recovery of property or the safety of the public interest must be:",
+   "source": "Law No 44bis/2017 of 06/09/2017 relating to the protection of whistle blowers (OG No 41 of 09/10/2017), Art 9"
+  },
+  {
+   "stem": "Which of the following is NOT listed in Article 11 of Law No 44bis/2017 as a measure that amounts to victimisation of an employee who made a disclosure?",
+   "source": "Law No 44bis/2017 of 06/09/2017 relating to the protection of whistle blowers (OG No 41 of 09/10/2017), Art 11 and Art 7"
+  },
+  {
+   "stem": "When a whistle blower is summoned before judicial organs, Article 12 of Law No 44bis/2017 provides that:",
+   "source": "Law No 44bis/2017 of 06/09/2017 relating to the protection of whistle blowers (OG No 41 of 09/10/2017), Art 12"
+  },
+  {
+   "stem": "Under Article 14 of Law No 44bis/2017, a whistle blower who is victimised as a result of his or her disclosure may:",
+   "source": "Law No 44bis/2017 of 06/09/2017 relating to the protection of whistle blowers (OG No 41 of 09/10/2017), Art 14"
+  },
+  {
+   "stem": "Under Article 16 of Law No 015/2022, in which language is a participant's consent given?",
+   "source": "Law No 015/2022 of 29/06/2022 relating to research on a human being (OG Special of 12/08/2022), Art 16"
+  },
+  {
+   "stem": "Article 17 of Law No 015/2022 allows consent to be given orally if:",
+   "source": "Law No 015/2022 of 29/06/2022 relating to research on a human being (OG Special of 12/08/2022), Art 17"
+  },
+  {
+   "stem": "Under Article 18 of Law No 015/2022, a participant who withdraws consent:",
+   "source": "Law No 015/2022 of 29/06/2022 relating to research on a human being (OG Special of 12/08/2022), Art 18"
+  },
+  {
+   "stem": "Within what period must a researcher notify the RNEC of the consequences and suspected consequences of research, counted from the time of the incident, under Article 24?",
+   "source": "Law No 015/2022 of 29/06/2022 relating to research on a human being (OG Special of 12/08/2022), Art 24"
+  },
+  {
+   "stem": "Under Article 26 of Law No 015/2022, what is the researcher's obligation concerning personal data collected from a participant?",
+   "source": "Law No 015/2022 of 29/06/2022 relating to research on a human being (OG Special of 12/08/2022), Art 26"
+  },
+  {
+   "stem": "Under Article 9 of Law No 058/2021, a controller who knows that personal data belong to a child under which age must obtain the consent of a holder of parental responsibility?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (OG Special of 15/10/2021), Art 9"
+  },
+  {
+   "stem": "Which of the following is one of the grounds on which Article 10 of Law No 058/2021 allows sensitive personal data to be processed?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (OG Special of 15/10/2021), Art 10"
+  },
+  {
+   "stem": "Under Article 8 of Law No 058/2021, withdrawal of consent by a data subject:",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (OG Special of 15/10/2021), Art 8"
+  },
+  {
+   "stem": "In which form may consent to the processing of personal data be given under Article 6 of Law No 058/2021?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (OG Special of 15/10/2021), Art 6"
+  },
+  {
+   "stem": "Under the principles in Article 37 of Law No 058/2021, personal data are kept in a form which permits identification of data subjects for:",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (OG Special of 15/10/2021), Art 37"
+  }
  ]
 }
