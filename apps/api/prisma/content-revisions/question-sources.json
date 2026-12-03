@@ -56744,5 +56744,409 @@
    "stem": "Under Article 128, the Regulatory Authority may direct a licensed electronic communications provider to develop a disaster management plan in consultation with:",
    "source": "Law No 24/2016 of 18/06/2016 governing information and communication technologies (Official Gazette n°26 of 27/06/2016), Article 128"
   }
+ ],
+ "mathematics-and-physics-teacher-a0-rtb-mock-exam-3": [
+  {
+   "stem": "What is the derivative of y = x² e^(3x) with respect to x?",
+   "source": "Product rule and chain rule (standard calculus; REB Mathematics S4 unit on differentiation)"
+  },
+  {
+   "stem": "What is the equation of the tangent to the curve y = x³ − 2x at the point where x = 2?",
+   "source": "Tangent to a curve (standard calculus; REB Mathematics S4 differentiation)"
+  },
+  {
+   "stem": "Using integration by parts, what is ∫ x e^x dx?",
+   "source": "Integration by parts (standard calculus; REB Mathematics S6 integration)"
+  },
+  {
+   "stem": "What is the area enclosed between the curves y = x and y = x² for 0 ≤ x ≤ 1?",
+   "source": "Area between curves (standard calculus; REB Mathematics S6 integration)"
+  },
+  {
+   "stem": "The region under the curve y = √x between x = 0 and x = 4 is rotated completely about the x-axis. What is the volume of the solid formed?",
+   "source": "Volume of revolution V = π∫y²dx (standard calculus; REB Mathematics S6 integration)"
+  },
+  {
+   "stem": "A quantity y satisfies dy/dx = 2xy and y = 1 when x = 0. Which expression gives y?",
+   "source": "Separable differential equations (standard calculus; REB Mathematics S6 differential equations)"
+  },
+  {
+   "stem": "Newton-Raphson iteration is used to find a root of f(x) = x² − 5, starting from x₀ = 2. What is the next approximation x₁?",
+   "source": "Newton-Raphson method (REB Mathematics S5 unit on numerical methods)"
+  },
+  {
+   "stem": "What is the coefficient of x³ in the Maclaurin series of e^(2x)?",
+   "source": "Maclaurin series (REB Mathematics S6 Taylor and Maclaurin expansions)"
+  },
+  {
+   "stem": "Which of the following limits is NOT equal to 1?",
+   "source": "Standard limits (REB Mathematics S4 unit on limits)"
+  },
+  {
+   "stem": "The trapezium rule with four equal strips is used to estimate the integral of x² from x = 0 to x = 2. What is the estimate?",
+   "source": "Trapezium rule (standard numerical integration; REB Mathematics S5 numerical methods)"
+  },
+  {
+   "stem": "A box is pulled 8.0 m along a horizontal floor by a rope that exerts a force of 50 N at 60° above the horizontal. How much work does this force do on the box?",
+   "source": "Work W = Fs cos θ (REB Physics S4 work, energy and power)"
+  },
+  {
+   "stem": "How much work must the engine do to increase the speed of a 1 000 kg car from 10 m/s to 20 m/s on level ground, ignoring friction and air resistance?",
+   "source": "Work-energy theorem (REB Physics S4 work, energy and power)"
+  },
+  {
+   "stem": "A hoist raises a 120 kg load through 15 m at constant speed in 30 s. Taking g = 10 m/s², what is the useful power output of the hoist?",
+   "source": "Power P = W/t (REB Physics S4 work, energy and power)"
+  },
+  {
+   "stem": "A block is released from rest at a height of 1.8 m on a smooth (frictionless) slope. Taking g = 10 m/s², what is its speed at the bottom of the slope?",
+   "source": "Conservation of mechanical energy (REB Physics S4 work, energy and power)"
+  },
+  {
+   "stem": "A uniform plank 4.0 m long and of mass 20 kg rests on a support at each end. A child of mass 30 kg stands 1.0 m from the left end. Taking g = 10 m/s², what force does the right-hand support exert on the plank?",
+   "source": "Moments and equilibrium (REB Physics S4 moments and equilibrium)"
+  },
+  {
+   "stem": "At a height above the Earth’s surface equal to the Earth’s radius, what is the gravitational field strength compared with its value at the surface?",
+   "source": "Newton’s law of gravitation g = GM/r² (REB Physics S4 gravitational field)"
+  },
+  {
+   "stem": "A cell of e.m.f. 6.0 V and internal resistance 0.50 Ω is connected to an external resistor of 2.5 Ω. What is the potential difference across the terminals of the cell?",
+   "source": "E.m.f. and internal resistance (REB Physics S4/S5 electric circuits)"
+  },
+  {
+   "stem": "Which statement about work, energy and power is NOT correct?",
+   "source": "Work, energy and power (REB Physics S4 work, energy and power)"
+  },
+  {
+   "stem": "A 100 µF capacitor is charged to a potential difference of 12 V. How much energy does it store?",
+   "source": "Energy stored in a capacitor (REB Physics S5 electric and complex circuits)"
+  },
+  {
+   "stem": "An ideal transformer has 1 200 turns on its primary coil, connected to a 240 V supply. How many turns must the secondary coil have to give 12 V?",
+   "source": "Transformer equation (REB Physics S5 electromagnetic induction)"
+  },
+  {
+   "stem": "Which of the following is NOT an essential project design element in the “Gold Standard” project-based learning framework of PBLWorks (Buck Institute for Education)?",
+   "source": "PBLWorks, Gold Standard PBL: Essential Project Design Elements, https://www.pblworks.org/what-is-pbl/gold-standard-project-design"
+  },
+  {
+   "stem": "A trainer wants to challenge the belief that a heavier ball always falls faster. In the predict-observe-explain (POE) strategy, what do trainees do before the two balls are dropped?",
+   "source": "White, R. and Gunstone, R. (1992) Probing Understanding; predict-observe-explain strategy"
+  },
+  {
+   "stem": "Many trainees believe that a bulb “uses up” current, so less current leaves the bulb than enters it. Which activity best challenges this idea?",
+   "source": "Common misconceptions in electric circuits (physics education research, e.g. McDermott and Shaffer)"
+  },
+  {
+   "stem": "Which of the following should a safety induction for trainees who are new to the physics workshop include?",
+   "source": "Laboratory and workshop safety induction (standard school laboratory safety practice, e.g. CLEAPSS guidance)"
+  },
+  {
+   "stem": "Which of the following is NOT safe when trainees change a connection in a circuit built on a bench?",
+   "source": "Electrical safety in school practical work (standard practice, e.g. CLEAPSS guidance)"
+  },
+  {
+   "stem": "A trainer assesses the competence “determine the resistance of a resistor with an ammeter and a voltmeter”. Which evidence is the most valid for this competence?",
+   "source": "Principles of competence-based assessment (RTB TVET Teacher’s Pedagogical Training Material; RTB RPL Operational Manual, glossary)"
+  },
+  {
+   "stem": "Masonry trainees must scale a 1 : 3 cement-to-sand mortar mix for different wall areas. Which task best develops the proportional reasoning they need?",
+   "source": "Mathematics for technicians: contextualised numeracy in trade modules (RTB general module Mathematics for Technology)"
+  },
+  {
+   "stem": "A trainee’s pressure calculation reaches the correct number, 4.5, but the answer is written with no unit. Which response best builds good habits in the use of units?",
+   "source": "Dimensional analysis and units in physics (SI Brochure, 9th edition: quantity = number × unit)"
+  },
+  {
+   "stem": "In a practical with four trainees per set of apparatus, one trainee usually does all the handling. Which strategy best spreads the hands-on work?",
+   "source": "Organising group practical work in science and technology teaching (cooperative learning; Johnson and Johnson)"
+  },
+  {
+   "stem": "Which task best assesses graph skills in a practical on Hooke’s law?",
+   "source": "Assessing practical and data-handling skills in physics (standard practical assessment practice)"
+  },
+  {
+   "stem": "A trainee uses a wrong value from part (a) of a question but applies the correct method in part (b). Awarding follow-through (error-carried-forward) marks means that:",
+   "source": "Marking schemes with method and accuracy marks and error carried forward (standard examination marking practice, e.g. Cambridge Assessment guidance)"
+  },
+  {
+   "stem": "Which of the following is NOT good practice when giving a demonstration to a large class?",
+   "source": "Planning and giving effective science demonstrations (standard practice, e.g. Institute of Physics teaching guidance)"
+  },
+  {
+   "stem": "Under Article 31 of Ministerial Order No 001/MINEDUC/2021, who is the Vice-Chairperson of the committee in charge of promotion, repetition and dismissal of learners in a TVET school?",
+   "source": "Official Gazette Special of 20/10/2021, Ministerial Order n° 001/MINEDUC/2021 determining standards in education, Article 31"
+  },
+  {
+   "stem": "Under Article 24 of Ministerial Order No 001/MINEDUC/2021, what is the aim of the end of term one or term two assessment?",
+   "source": "Official Gazette Special of 20/10/2021, Ministerial Order n° 001/MINEDUC/2021 determining standards in education, Article 24"
+  },
+  {
+   "stem": "In the NST2 (2024-2029) results framework, what is the 2023/24 baseline for the percentage of S3 learners at or above basic proficiency in Mathematics?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, results framework, outcome 21 (S3 basic proficiency)"
+  },
+  {
+   "stem": "Article 128 of Law No 010/2021 punishes a person who, without written authorisation from the national agency in charge of inspecting basic education institutions, commits certain acts. Which of the following is NOT one of those acts?",
+   "source": "Official Gazette Special of 18/02/2021, Law n° 010/2021 of 16/02/2021 determining the organisation of education, Article 128"
+  },
+  {
+   "stem": "Under Article 8 of Ministerial Order No 001/MINEDUC/2021, a secondary school shall have at least how many smart classrooms?",
+   "source": "Official Gazette Special of 20/10/2021, Ministerial Order n° 001/MINEDUC/2021 determining standards in education, Article 8"
+  },
+  {
+   "stem": "Under Article 8 of Ministerial Order No 001/MINEDUC/2021, a secondary school shall have laboratories corresponding to what?",
+   "source": "Official Gazette Special of 20/10/2021, Ministerial Order n° 001/MINEDUC/2021 determining standards in education, Article 8"
+  },
+  {
+   "stem": "Under Article 129 of Law No 010/2021, a teacher or support staff member of an institution of higher learning who is involved in causing a learner to cheat in an assessment is liable to what, for each learner concerned?",
+   "source": "Official Gazette Special of 18/02/2021, Law n° 010/2021 of 16/02/2021 determining the organisation of education, Article 129"
+  },
+  {
+   "stem": "In the NST2 (2024-2029) results framework, the number of Technical Secondary School (TSS) Centres of Excellence established starts from 1 in 2023/24. What is the mid-term target for 2026/27?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, results framework, outcome 22 (TSS Centres of Excellence)"
+  },
+  {
+   "stem": "Which of the following is NOT among the main responsibilities of NESA listed in Article 6 of the Order?",
+   "source": "Official Gazette n° 32 bis of 19/10/2020, Presidential Order n° 121/01 of 15/10/2020 establishing the National Examination and School Inspection Authority, Article 6"
+  },
+  {
+   "stem": "Under Article 7 of the Order, NESA has the power to award a certificate to students who pass the national examination of basic education and of which TVET level?",
+   "source": "Official Gazette n° 32 bis of 19/10/2020, Presidential Order n° 121/01 of 15/10/2020 establishing the National Examination and School Inspection Authority, Article 7(1)"
+  },
+  {
+   "stem": "Which of the following is among the powers of NESA under Article 7 of the Order?",
+   "source": "Official Gazette n° 32 bis of 19/10/2020, Presidential Order n° 121/01 of 15/10/2020 establishing the National Examination and School Inspection Authority, Article 7(4)"
+  },
+  {
+   "stem": "Under Article 24 of the Order, loans granted to NESA are among the sources of its property if they are approved by:",
+   "source": "Official Gazette n° 32 bis of 19/10/2020, Presidential Order n° 121/01 of 15/10/2020 establishing the National Examination and School Inspection Authority, Article 24"
+  },
+  {
+   "stem": "According to Article 5 of the Order, the primary mission of NESA is to ensure the quality of education in basic education and TVET and to:",
+   "source": "Official Gazette n° 32 bis of 19/10/2020, Presidential Order n° 121/01 of 15/10/2020 establishing the National Examination and School Inspection Authority, Article 5"
+  },
+  {
+   "stem": "Using the derivative of arcsin z given in section 4.24(ii), what is d/dz arcsin z at z = 1/2?",
+   "source": "NIST Digital Library of Mathematical Functions, https://dlmf.nist.gov/4.24, section 4.24(ii), equation 4.24.7"
+  },
+  {
+   "stem": "Using the derivative of arctan z given in section 4.24(ii), what is d/dz arctan z at z = 3?",
+   "source": "NIST Digital Library of Mathematical Functions, https://dlmf.nist.gov/4.24, section 4.24(ii), equation 4.24.9"
+  },
+  {
+   "stem": "The addition formula in section 4.24(iii) gives Arctan u + Arctan v = Arctan((u + v)/(1 − uv)). Using it with u = 1/2 and v = 1/3, what is arctan(1/2) + arctan(1/3)?",
+   "source": "NIST Digital Library of Mathematical Functions, https://dlmf.nist.gov/4.24, section 4.24(iii), equation 4.24.15"
+  },
+  {
+   "stem": "Using the first three terms of the power series for arctan z in section 4.24.3 (z − z³/3 + z⁵/5), what is the approximate value of arctan 0.1?",
+   "source": "NIST Digital Library of Mathematical Functions, https://dlmf.nist.gov/4.24, section 4.24(i), equation 4.24.3"
+  },
+  {
+   "stem": "For which values of z does section 4.24.3 state the power series arctan z = z − z³/3 + z⁵/5 − …?",
+   "source": "NIST Digital Library of Mathematical Functions, https://dlmf.nist.gov/4.24, section 4.24(i), equation 4.24.3"
+  }
+ ],
+ "biology-and-chemistry-teacher-a0-rtb-mock-exam-3": [
+  {
+   "stem": "In the reaction N₂ + 3H₂ → 2NH₃, 28 g of nitrogen react with 8.0 g of hydrogen (A_r: N = 14, H = 1). What is the maximum mass of ammonia that can form?",
+   "source": "Limiting reagent and reacting masses (REB Chemistry S4/S5; standard stoichiometry)"
+  },
+  {
+   "stem": "Heating 25.0 g of calcium carbonate (M = 100 g/mol) gives calcium oxide (M = 56 g/mol) and carbon dioxide. If 11.2 g of calcium oxide is collected, what is the percentage yield?",
+   "source": "Percentage yield (REB Chemistry; standard stoichiometry)"
+  },
+  {
+   "stem": "A sample of 0.50 mol of an ideal gas is held at 300 K and 100 kPa. Taking R = 8.31 J mol⁻¹ K⁻¹, what is its volume?",
+   "source": "Ideal gas equation pV = nRT (REB Chemistry; standard gas laws)"
+  },
+  {
+   "stem": "The standard enthalpies of formation are CH₄(g) = −75, CO₂(g) = −394 and H₂O(l) = −286 kJ/mol. What is ΔH for CH₄ + 2O₂ → CO₂ + 2H₂O(l)?",
+   "source": "Hess’s law and enthalpies of formation (REB Chemistry S5 enthalpy change of reactions)"
+  },
+  {
+   "stem": "The bond enthalpies are H–H 436, Cl–Cl 243 and H–Cl 432 kJ/mol. What is ΔH for H₂ + Cl₂ → 2HCl?",
+   "source": "Bond enthalpies (REB Chemistry S5 enthalpy change of reactions)"
+  },
+  {
+   "stem": "At equilibrium in the reaction N₂O₄ ⇌ 2NO₂, the concentrations are [N₂O₄] = 0.050 mol/dm³ and [NO₂] = 0.020 mol/dm³. What is Kc?",
+   "source": "Equilibrium constant Kc (REB Chemistry S6 quantitative equilibrium)"
+  },
+  {
+   "stem": "The Contact process reaction 2SO₂ + O₂ ⇌ 2SO₃ is exothermic. Which change would NOT increase the equilibrium yield of SO₃?",
+   "source": "Le Chatelier’s principle (REB Chemistry S6 quantitative equilibrium)"
+  },
+  {
+   "stem": "Raising the temperature of a reaction mixture by 10 K roughly doubles the rate of many reactions. What is the main reason?",
+   "source": "Collision theory and activation energy (REB Chemistry S6 factors affecting rate)"
+  },
+  {
+   "stem": "A reaction has ΔH = +40 kJ/mol and ΔS = +100 J mol⁻¹ K⁻¹, both assumed constant. Above which temperature is the reaction spontaneous?",
+   "source": "Gibbs energy ΔG = ΔH − TΔS (REB Chemistry; standard chemical thermodynamics)"
+  },
+  {
+   "stem": "Propan-2-ol is heated under reflux with acidified potassium dichromate(VI). Which product forms?",
+   "source": "Oxidation of alcohols (REB Chemistry S5 alcohols and ethers)"
+  },
+  {
+   "stem": "In a sample of double-stranded DNA, 30% of the bases are adenine. What percentage of the bases are cytosine?",
+   "source": "Chargaff’s rules, base pairing (REB Biology S5 chromosomes and nucleic acids)"
+  },
+  {
+   "stem": "A recessive condition affects 1 person in 100 in a population in Hardy-Weinberg equilibrium (q² = 0.01). What percentage of the population are heterozygous carriers?",
+   "source": "Hardy-Weinberg equation p² + 2pq + q² = 1 (REB Biology S5 genetics)"
+  },
+  {
+   "stem": "Two plants are both AaBb, where A and B are dominant alleles of two unlinked genes. What proportion of their offspring show both dominant phenotypes?",
+   "source": "Mendel’s law of independent assortment (REB Biology S5 genetics)"
+  },
+  {
+   "stem": "The coding region of an mRNA, from the start codon to the end of the stop codon, is 270 nucleotides long. Assuming the start codon’s methionine is kept and the stop codon codes for no amino acid, how many amino acids does the polypeptide contain?",
+   "source": "Genetic code, codons and stop codons (REB Biology S5 protein synthesis)"
+  },
+  {
+   "stem": "Bacteria grown for many generations in a medium containing heavy nitrogen (¹⁵N) are moved to a medium containing ¹⁴N. After two generations of replication, what fraction of the DNA molecules are hybrid (¹⁵N/¹⁴N)?",
+   "source": "Semi-conservative DNA replication, Meselson-Stahl experiment (REB Biology S5 DNA replication)"
+  },
+  {
+   "stem": "A segment of the template DNA strand reads 3′-TACGGTCAT-5′. What mRNA sequence is transcribed from it?",
+   "source": "Transcription (REB Biology S5 protein synthesis)"
+  },
+  {
+   "stem": "In sickle-cell disease a single base substitution changes the codon for amino acid 6 of the β-globin chain of haemoglobin. Which amino-acid change results?",
+   "source": "Point mutations; sickle-cell disease (REB Biology S5 mutations)"
+  },
+  {
+   "stem": "During which stage of mitosis do the sister chromatids separate and move to opposite poles of the cell?",
+   "source": "Stages of mitosis (REB Biology S5 cell and nuclear division)"
+  },
+  {
+   "stem": "A woman who carries the X-linked recessive allele for red-green colour blindness has children with a man of normal colour vision. What proportion of their sons are expected to be colour-blind?",
+   "source": "Sex-linked inheritance (REB Biology S5 genetics)"
+  },
+  {
+   "stem": "Which statement about meiosis is NOT correct?",
+   "source": "Meiosis (REB Biology S5 cell and nuclear division)"
+  },
+  {
+   "stem": "Some trainees say that sugar “melts” when it dissolves in water. Which activity best helps them to revise this idea?",
+   "source": "Common misconceptions about dissolving and matter (science education research; conceptual change teaching)"
+  },
+  {
+   "stem": "After a practical, trainees have 50 cm³ of used halogenated organic solvent. How should this waste be handled?",
+   "source": "Laboratory waste segregation and disposal (standard school laboratory safety practice, e.g. CLEAPSS guidance)"
+  },
+  {
+   "stem": "Which of the following is NOT correct when heating a liquid in a test tube over a flame?",
+   "source": "Safe heating of liquids in the laboratory (standard school laboratory safety practice)"
+  },
+  {
+   "stem": "A reagent bottle carries the GHS pictogram of a test tube pouring liquid onto a hand and onto a metal bar. Which hazard does it indicate?",
+   "source": "Globally Harmonized System (GHS) of classification and labelling of chemicals, hazard pictograms (UN)"
+  },
+  {
+   "stem": "A trainer assesses the competence “prepare a standard solution in a volumetric flask”. Which criterion belongs on the observation checklist?",
+   "source": "Observation checklists for practical assessment (RTB competence-based assessment; standard analytical technique)"
+  },
+  {
+   "stem": "Food-processing trainees will run a fermentation project in the school production unit. Which driving question best suits project-based learning?",
+   "source": "PBLWorks, Gold Standard PBL: driving question and authenticity, https://www.pblworks.org/what-is-pbl/gold-standard-project-design"
+  },
+  {
+   "stem": "Food-processing trainees often mix wrong volumes when diluting 5.0% chlorine stock to a 0.50% sanitising solution. Which teaching approach best improves their accuracy?",
+   "source": "Mathematics for technicians in trade modules: contextualised numeracy (RTB general modules; applied chemistry for food processing)"
+  },
+  {
+   "stem": "In an enzyme practical, one group’s results differ from the expected trend. Which advice is NOT appropriate?",
+   "source": "Scientific integrity and evaluation of practical results (standard science practical teaching practice)"
+  },
+  {
+   "stem": "A trainer compares the plasma membrane to a school gate that lets some people through. What should the trainer do to prevent a misconception?",
+   "source": "Teaching with analogies (Glynn, TWA model; science education research)"
+  },
+  {
+   "stem": "Which of the following is NOT acceptable in a school practical on cells?",
+   "source": "Safety in microbiology and biology practical work (standard school laboratory safety practice, e.g. CLEAPSS guidance)"
+  },
+  {
+   "stem": "Many trainees say giraffes grew long necks “because they needed to reach leaves”. Which activity best helps them to understand natural selection?",
+   "source": "Misconceptions about evolution and natural selection (science education research)"
+  },
+  {
+   "stem": "Which section of a 16-section Safety Data Sheet (SDS) tells a trainer which personal protective equipment to use with a chemical?",
+   "source": "GHS Safety Data Sheet 16-section format (UN GHS; OSHA Hazard Communication Standard)"
+  },
+  {
+   "stem": "In the NST2 (2024-2029) results framework, what is the 2023/24 baseline for the percentage of S3 learners at or above basic proficiency in science?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, results framework, outcome 21 (S3 basic proficiency)"
+  },
+  {
+   "stem": "Under Article 8 of Ministerial Order No 001/MINEDUC/2021, a secondary school shall have at least how many classrooms?",
+   "source": "Official Gazette Special of 20/10/2021, Ministerial Order n° 001/MINEDUC/2021 determining standards in education, Article 8"
+  },
+  {
+   "stem": "Under Article 7 of Ministerial Order No 003/MINEDUC/2021, to whom does a person who wants equivalence of a secondary school certificate issued abroad submit the application file?",
+   "source": "Official Gazette Special of 20/10/2021, Ministerial Order n° 003/MINEDUC/2021 determining the Rwanda Qualifications Framework, Article 7"
+  },
+  {
+   "stem": "According to Article 65 of Law No 010/2021, the criteria for the award of a degree or certificate in the cycles of higher education are determined by:",
+   "source": "Official Gazette Special of 18/02/2021, Law n° 010/2021 of 16/02/2021 determining the organisation of education, Article 65"
+  },
+  {
+   "stem": "Under Article 8 of Ministerial Order No 001/MINEDUC/2021, a secondary school with ICT in its combinations shall have an ICT laboratory with at least how many computers, with fast internet connectivity?",
+   "source": "Official Gazette Special of 20/10/2021, Ministerial Order n° 001/MINEDUC/2021 determining standards in education, Article 8"
+  },
+  {
+   "stem": "According to Article 69 of Law No 010/2021, a private institution of higher learning is founded by:",
+   "source": "Official Gazette Special of 18/02/2021, Law n° 010/2021 of 16/02/2021 determining the organisation of education, Article 69"
+  },
+  {
+   "stem": "Under Article 11 of Ministerial Order No 003/MINEDUC/2021, how is the application file for authentication of a certificate or degree issued in Rwanda submitted?",
+   "source": "Official Gazette Special of 20/10/2021, Ministerial Order n° 003/MINEDUC/2021 determining the Rwanda Qualifications Framework, Article 11"
+  },
+  {
+   "stem": "In the NST2 (2024-2029) results framework, which institution is responsible for reporting the indicator “percentage of students enrolled in TVET as a proportion of total upper secondary students”?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, results framework, outcome 22 (indicator on TVET enrolment share)"
+  },
+  {
+   "stem": "Under Article 7 of the Order, REB is supervised by:",
+   "source": "Official Gazette n° 32 bis of 19/10/2020, Presidential Order n° 122/01 of 15/10/2020 establishing the Rwanda Basic Education Board, Article 7"
+  },
+  {
+   "stem": "Which of the following is NOT among the main responsibilities of REB listed in Article 6 of the Order?",
+   "source": "Official Gazette n° 32 bis of 19/10/2020, Presidential Order n° 122/01 of 15/10/2020 establishing the Rwanda Basic Education Board, Article 6"
+  },
+  {
+   "stem": "Article 6 of the Order gives REB the responsibility to establish and monitor which programme in basic education?",
+   "source": "Official Gazette n° 32 bis of 19/10/2020, Presidential Order n° 122/01 of 15/10/2020 establishing the Rwanda Basic Education Board, Article 6(2)"
+  },
+  {
+   "stem": "Under Article 4 of the Order, REB is:",
+   "source": "Official Gazette n° 32 bis of 19/10/2020, Presidential Order n° 122/01 of 15/10/2020 establishing the Rwanda Basic Education Board, Article 4"
+  },
+  {
+   "stem": "According to Article 8 of the Order, what are the management organs of REB?",
+   "source": "Official Gazette n° 32 bis of 19/10/2020, Presidential Order n° 122/01 of 15/10/2020 establishing the Rwanda Basic Education Board, Article 8"
+  },
+  {
+   "stem": "According to section 12.4, which plot of concentration data against time gives a straight line for a zero-order reaction?",
+   "source": "OpenStax Chemistry 2e, https://openstax.org/books/chemistry-2e/pages/12-4-integrated-rate-laws, section 12.4 Integrated Rate Laws"
+  },
+  {
+   "stem": "In section 12.4, what are the units of the rate constant k for a second-order reaction?",
+   "source": "OpenStax Chemistry 2e, https://openstax.org/books/chemistry-2e/pages/12-4-integrated-rate-laws, section 12.4 Integrated Rate Laws"
+  },
+  {
+   "stem": "A zero-order reaction has [A]0 = 0.80 mol/dm³ and k = 0.020 mol dm⁻³ s⁻¹. Using the half-life expression in section 12.4, what is its half-life?",
+   "source": "OpenStax Chemistry 2e, https://openstax.org/books/chemistry-2e/pages/12-4-integrated-rate-laws, section 12.4 Integrated Rate Laws"
+  },
+  {
+   "stem": "A second-order reaction has k = 0.50 dm³ mol⁻¹ min⁻¹ and [A]0 = 0.40 mol/dm³. Using the half-life expression in section 12.4, what is its half-life?",
+   "source": "OpenStax Chemistry 2e, https://openstax.org/books/chemistry-2e/pages/12-4-integrated-rate-laws, section 12.4 Integrated Rate Laws"
+  },
+  {
+   "stem": "A first-order reaction has a half-life of 6.0 h. Using the half-life idea from section 12.4, what fraction of the reactant remains after 24 h?",
+   "source": "OpenStax Chemistry 2e, https://openstax.org/books/chemistry-2e/pages/12-4-integrated-rate-laws, section 12.4 Integrated Rate Laws"
+  }
  ]
 }
