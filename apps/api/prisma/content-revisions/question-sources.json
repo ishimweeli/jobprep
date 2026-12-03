@@ -56340,5 +56340,409 @@
    "stem": "Which ITU-R Recommendation defines the algorithms to measure programme loudness, introducing the units LU and LUFS used in R 128?",
    "source": "EBU R 128 Loudness normalisation and permitted maximum level of audio signals (version 5.0, November 2023), https://tech.ebu.ch/docs/r/r128.pdf, considering (e) and reference [3]"
   }
+ ],
+ "electronic-and-telecommunication-teacher-a0-rtb-mock-exam-3": [
+  {
+   "stem": "An ideal inverting differentiator uses R = 10 kΩ and C = 0.1 µF. Its input voltage rises steadily at 5 V per millisecond. During the ramp, the output voltage is:",
+   "source": "Operational amplifier applications (Wikipedia), differentiator: Vout = -RC dVin/dt"
+  },
+  {
+   "stem": "A symmetrical square wave with no DC component is applied to an ideal inverting integrator. In the steady state, the output is:",
+   "source": "Operational amplifier applications (Wikipedia), integrator: Vout(t) = Vout(t0) - (1/RC) x integral of Vin"
+  },
+  {
+   "stem": "A differential amplifier with an ideal op-amp has R1 = R2 = 10 kΩ and Rf = Rg = 100 kΩ. V1 = 2.2 V is applied through R1 to the inverting input, and V2 = 2.3 V through R2 to the non-inverting input (which also has Rg to ground). The output voltage is:",
+   "source": "Operational amplifier applications (Wikipedia), differential amplifier: Vout = (Rf/R1)(V2 - V1)"
+  },
+  {
+   "stem": "An op-amp has a differential gain of 20,000 and a common-mode gain of 0.2. Its common-mode rejection ratio is:",
+   "source": "Common-mode rejection ratio (Wikipedia): CMRR = 20 log10(Ad/|Acm|) dB"
+  },
+  {
+   "stem": "An op-amp has a slew rate of 0.5 V/µs. For an undistorted sine wave of 5 V peak amplitude, the highest usable frequency is about:",
+   "source": "Slew rate (Wikipedia): SR >= 2 pi f Vpk"
+  },
+  {
+   "stem": "A Wien-bridge oscillator uses two equal resistors of 10 kΩ and two equal capacitors of 15.9 nF in its frequency-selective network. The oscillation frequency is about:",
+   "source": "Wien bridge oscillator (Wikipedia): f = 1/(2 pi RC)"
+  },
+  {
+   "stem": "In an op-amp Wien-bridge oscillator, which closed-loop gain of the non-inverting amplifier sustains oscillation (with slightly more needed to start it)?",
+   "source": "Wien bridge oscillator (Wikipedia): amplifier gain is 3 at equilibrium"
+  },
+  {
+   "stem": "An inverting Schmitt trigger uses an op-amp that saturates at ±10 V. A divider of R1 = 10 kΩ (to ground) and R2 = 90 kΩ (from the output) feeds the non-inverting input. The width of the hysteresis band, the upper threshold minus the lower threshold, is:",
+   "source": "Schmitt trigger (Wikipedia), inverting op-amp version: V± = ±Vs R1/(R1+R2)"
+  },
+  {
+   "stem": "A 1 kHz sine wave of ±2 V is applied to the inverting input of an op-amp used without feedback. The non-inverting input is at 0 V and the supplies are ±12 V. The output is:",
+   "source": "Operational amplifier applications (Wikipedia), comparator: output swings to nearly the supply voltage"
+  },
+  {
+   "stem": "An inverting amplifier built with an ideal op-amp has Rin = 4.7 kΩ and Rf = 47 kΩ. The input resistance seen by the signal source is about:",
+   "source": "Operational amplifier applications (Wikipedia), inverting amplifier: input impedance equals Rin"
+  },
+  {
+   "stem": "An ideal inverting amplifier has Rf = 100 kΩ and Rin = 10 kΩ and runs from ±9 V supplies. A DC input of +1.2 V is applied. The output is:",
+   "source": "Operational amplifier applications (Wikipedia), inverting amplifier Vout = -(Rf/Rin) Vin; output limited by supply rails"
+  },
+  {
+   "stem": "A non-inverting amplifier with an ideal op-amp must have a voltage gain of 11. The resistor from the inverting input to ground is 2.2 kΩ. The feedback resistor should be:",
+   "source": "Operational amplifier applications (Wikipedia), non-inverting amplifier: Vout = (1 + R2/R1) Vin"
+  },
+  {
+   "stem": "Which statement about the 'virtual ground' of an inverting amplifier, whose non-inverting input is grounded, is NOT correct?",
+   "source": "Operational amplifier applications (Wikipedia), virtual ground method"
+  },
+  {
+   "stem": "Why do the input sources of an inverting summing amplifier not disturb one another?",
+   "source": "Operational amplifier applications (Wikipedia), summing amplifier: nth input impedance Zn = Rn"
+  },
+  {
+   "stem": "A 555 astable has R1 = 1 kΩ, R2 = 10 kΩ and C = 10 µF. The output stays low for about:",
+   "source": "Texas Instruments NA555, NE555, SA555, SE555 precision timers datasheet SLFS022K (revised March 2026), section 6.3.2, equations (1) and (2)"
+  },
+  {
+   "stem": "In the basic 555 astable circuit, R1 = 1 kΩ and R2 = 2 kΩ. The percentage of each cycle in which the output is high is:",
+   "source": "Texas Instruments NA555, NE555, SA555, SE555 precision timers datasheet SLFS022K (revised March 2026), section 6.3.2, equation (6)"
+  },
+  {
+   "stem": "A 555 monostable must give an output pulse of 10 ms with C = 100 nF. The timing resistor should be about:",
+   "source": "Texas Instruments NA555, NE555, SA555, SE555 precision timers datasheet SLFS022K (revised March 2026), section 6.3.1: tw = 1.1 RA C"
+  },
+  {
+   "stem": "In a standard 555 monostable circuit, what happens if another trigger pulse arrives while the output pulse is still high?",
+   "source": "555 timer IC (Wikipedia), monostable mode: subsequent triggering before the end of the interval does not affect the pulse; Texas Instruments NA555, NE555, SA555, SE555 precision timers datasheet SLFS022K (revised March 2026), section 6.3.3: retriggering cannot occur during the timing cycle"
+  },
+  {
+   "stem": "A 555 astable oscillator running from a stable 9 V supply is moved to a stable 12 V supply, with all other components unchanged. What happens to its output frequency?",
+   "source": "Texas Instruments NA555, NE555, SA555, SE555 precision timers datasheet SLFS022K (revised March 2026), sections 6.3.1 and 6.3.2"
+  },
+  {
+   "stem": "Which statement about the basic 555 astable circuit is NOT correct?",
+   "source": "Texas Instruments NA555, NE555, SA555, SE555 precision timers datasheet SLFS022K (revised March 2026), section 6.3.2; 555 timer IC (Wikipedia), astable mode"
+  },
+  {
+   "stem": "Which of the following is NOT one of the Essential Project Design Elements of Gold Standard Project Based Learning (PBLWorks)?",
+   "source": "PBLWorks, Gold Standard Project Design: Essential Project Design Elements (pblworks.org)"
+  },
+  {
+   "stem": "In the Gold Standard PBL element 'Critique & Revision', what do trainees do?",
+   "source": "PBLWorks, Gold Standard Project Design (pblworks.org)"
+  },
+  {
+   "stem": "According to the worked-example effect (Sweller and Cooper, 1985), novice learners generally learn more from:",
+   "source": "Worked-example effect (Wikipedia), Sweller and Cooper (1985)"
+  },
+  {
+   "stem": "A trainer gives advanced trainees, who already troubleshoot amplifier faults confidently, the same detailed step-by-step worked examples written for beginners. According to the expertise reversal effect, this is likely to:",
+   "source": "Worked-example effect (Wikipedia): expertise reversal effect, Kalyuga et al."
+  },
+  {
+   "stem": "A trainer shows a fully solved circuit calculation, then another with the last step left blank, then another with two steps blank, until trainees solve whole problems alone. What is this technique called?",
+   "source": "Worked-example effect (Wikipedia): successively fading out worked solution steps"
+  },
+  {
+   "stem": "A job sheet prints a circuit diagram on one page and the component values in a list on another page, so trainees keep flipping between them. Which effect does this design cause, and what is the remedy?",
+   "source": "Split-attention effect (Wikipedia), Chandler and Sweller (1992)"
+  },
+  {
+   "stem": "Two assessors independently rate 100 trainees' soldering as 'competent' or 'not yet competent'. They agree on 90% of the trainees, and the agreement expected by chance is 50%. Cohen's kappa is:",
+   "source": "Cohen's kappa (Wikipedia): kappa = (po - pe)/(1 - pe)"
+  },
+  {
+   "stem": "A kappa of 0 between two assessors who classify the same practical tasks means that their agreement is:",
+   "source": "Cohen's kappa (Wikipedia), interpretation"
+  },
+  {
+   "stem": "According to HSE guidance GS38, what should a technician do with a voltage indicator before and after using it to prove that a circuit is dead?",
+   "source": "HSE GS38, Electrical test equipment for use on low voltage electrical systems (4th edition, 2015); prove-test-prove"
+  },
+  {
+   "stem": "According to HSE guidance, why should fume extraction be fitted at a bench where rosin-cored solder is used?",
+   "source": "HSE INDG249, Controlling health risks from rosin (colophony)-based solder flux fume; HSE, Solderer (asthma): rosin-based solder flux fume and fume extraction"
+  },
+  {
+   "stem": "Which of the following is NOT one of the five key strategies of formative assessment described by Wiliam and Thompson (2007)?",
+   "source": "Formative assessment (Wikipedia), Wiliam and Thompson (2007)"
+  },
+  {
+   "stem": "Why does a metallised static-shielding bag protect MOS integrated circuits better than a pink antistatic polyethylene bag?",
+   "source": "Antistatic bag (Wikipedia): pink versus shielding bags, Faraday cage effect"
+  },
+  {
+   "stem": "Under Article 9 of Law No 24/2016 of 18/06/2016 governing information and communication technologies, which institution is responsible for making ICT policy?",
+   "source": "Law No 24/2016 of 18/06/2016 governing information and communication technologies (Official Gazette n°26 of 27/06/2016), Article 9"
+  },
+  {
+   "stem": "Which of the following is NOT consistent with the objectives of ICT regulation set by Article 10 of Law No 24/2016?",
+   "source": "Law No 24/2016 of 18/06/2016 governing information and communication technologies (Official Gazette n°26 of 27/06/2016), Article 10"
+  },
+  {
+   "stem": "Article 14 of Law No 24/2016 requires the Regulatory Authority to establish a permanent committee to advise on the ICT-related interests of which people?",
+   "source": "Law No 24/2016 of 18/06/2016 governing information and communication technologies (Official Gazette n°26 of 27/06/2016), Article 14"
+  },
+  {
+   "stem": "According to Article 18 of Law No 24/2016, what is the main mission of the Universal Access Fund?",
+   "source": "Law No 24/2016 of 18/06/2016 governing information and communication technologies (Official Gazette n°26 of 27/06/2016), Article 18"
+  },
+  {
+   "stem": "Which of the following is NOT among the requirements that the special committee for the settlement of disputes must meet under Article 16 of Law No 24/2016?",
+   "source": "Law No 24/2016 of 18/06/2016 governing information and communication technologies (Official Gazette n°26 of 27/06/2016), Article 16"
+  },
+  {
+   "stem": "According to RTB's 'TVET Programs and TVET Opportunities' (Vol II), which higher-study pathway is listed after the Diploma and Advanced Diploma of Electronics and Telecommunication?",
+   "source": "RTB, TVET Programs and TVET Opportunities Vol II, Electronic and Telecommunication pages 15-16"
+  },
+  {
+   "stem": "Which development-cooperation agency implemented with RTB the Digital Skills for Quality TVET Project (RWA/027) that supported the Blended Learning Guidelines for Technical Secondary Schools (April 2025)?",
+   "source": "Blended Learning Guidelines for TSSs: A TVET Trainer's Guide (MINEDUC and RTB, April 2025), Acknowledgement"
+  },
+  {
+   "stem": "The Blended Learning Guidelines for TSSs say that digital content taken from other sources should be selected following which licensing guidelines?",
+   "source": "Blended Learning Guidelines for TSSs: A TVET Trainer's Guide (April 2025), section 7.2.1"
+  },
+  {
+   "stem": "In the TVET Quality Standards 2023 used in the audit, which is the lowest level of the structure, the one at which schools were actually inspected?",
+   "source": "NESA, TVET Quality Audit Report 2023 (July 2023), section II.C Inspection Criteria"
+  },
+  {
+   "stem": "Which of the following is NOT one of the four quality categories of the TVET Quality Standards 2023?",
+   "source": "NESA, TVET Quality Audit Report 2023 (July 2023), section II.C, Table 1"
+  },
+  {
+   "stem": "According to short-term recommendation 3 of the report, how often should internal verification be conducted in TSSs and VTCs, and to whom should they report?",
+   "source": "NESA, TVET Quality Audit Report 2023 (July 2023), Executive Summary, strategic recommendations"
+  },
+  {
+   "stem": "What minimum share of trainers in TSSs and VTCs should be pedagogically certified by the Rwanda TVET Trainer Institute (RTTI), according to the report's short-term recommendation 4?",
+   "source": "NESA, TVET Quality Audit Report 2023 (July 2023), Executive Summary, strategic recommendations"
+  },
+  {
+   "stem": "Within what period did the report say its long-term recommendations should be planned and conducted?",
+   "source": "NESA, TVET Quality Audit Report 2023 (July 2023), Executive Summary"
+  },
+  {
+   "stem": "What output current can the output circuit of the Nx555 timers sink or source, according to the datasheet?",
+   "source": "Texas Instruments NA555, NE555, SA555, SE555 precision timers datasheet SLFS022K (revised March 2026), section 1 Features"
+  },
+  {
+   "stem": "Which operating free-air temperature range does the datasheet give for the NE555?",
+   "source": "Texas Instruments NA555, NE555, SA555, SE555 precision timers datasheet SLFS022K (revised March 2026), section 5.3 Recommended Operating Conditions"
+  },
+  {
+   "stem": "When the trigger is grounded, the comparator storage time limits the minimum monostable pulse width to about:",
+   "source": "Texas Instruments NA555, NE555, SA555, SE555 precision timers datasheet SLFS022K (revised March 2026), section 6.3.1 Monostable Operation"
+  },
+  {
+   "stem": "To reduce distortion in astable operation, the datasheet advises a maximum frequency of:",
+   "source": "Texas Instruments NA555, NE555, SA555, SE555 precision timers datasheet SLFS022K (revised March 2026), section 6.3.2 Astable Operation"
+  },
+  {
+   "stem": "What does the datasheet say to do with the RESET pin when the reset function is not used?",
+   "source": "Texas Instruments NA555, NE555, SA555, SE555 precision timers datasheet SLFS022K (revised March 2026), section 6.3.1 and Table 6-1 notes"
+  }
+ ],
+ "electronic-and-telecommunication-teacher-a1-rtb-mock-exam-3": [
+  {
+   "stem": "In a basic block diagram of a communication system, where is unwanted noise normally added to the signal?",
+   "source": "Communications system / Shannon-Weaver model (Wikipedia): noise enters in the channel"
+  },
+  {
+   "stem": "A telephone channel passes frequencies from 300 Hz to 3,400 Hz. Its bandwidth is:",
+   "source": "Voice frequency (Wikipedia): telephony voice band about 300 to 3,400 Hz"
+  },
+  {
+   "stem": "What is the main reason for modulating a message signal onto a high-frequency carrier before radio transmission?",
+   "source": "Modulation (Wikipedia); Radio spectrum (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following is NOT an analogue modulation technique?",
+   "source": "Modulation (Wikipedia): analogue (AM, FM, PM) and digital (FSK) modulation"
+  },
+  {
+   "stem": "In frequency-division multiplexing, as used by radio and television broadcasting, how do the stations share the medium?",
+   "source": "Multiplexing (Wikipedia): frequency-division multiplexing"
+  },
+  {
+   "stem": "Which multiplexing method sends several signals along one optical fibre by giving each signal a different wavelength of light?",
+   "source": "Multiplexing (Wikipedia): wavelength-division multiplexing"
+  },
+  {
+   "stem": "Which characteristic impedance is standard for the coaxial cable that distributes cable television and carries CCTV video?",
+   "source": "Coaxial cable (Wikipedia): 75 ohm for broadcast TV and baseband video; 50 ohm for radio frequency applications"
+  },
+  {
+   "stem": "A single-mode fibre has an attenuation of 0.3 dB/km at 1550 nm. The total loss of a 20 km link, ignoring connectors and splices, is:",
+   "source": "Fiber-optic communication (Wikipedia): modern fibre attenuation around 0.3 dB/km"
+  },
+  {
+   "stem": "Three stages of a link have gains of +20 dB, -6 dB and +10 dB. The total gain of the link is:",
+   "source": "Decibel (Wikipedia): ratios in dB add when stages are cascaded"
+  },
+  {
+   "stem": "A radio transmitter has an output power of 20 dBm. In milliwatts, this is:",
+   "source": "Decibel (Wikipedia): 0 dBm corresponds to one milliwatt"
+  },
+  {
+   "stem": "A signal at a level of -10 dBm enters a cable run with a total loss of 4 dB. The level at the far end is:",
+   "source": "Decibel (Wikipedia): dBm is a power level relative to 1 mW; losses are negative gains"
+  },
+  {
+   "stem": "At the output of a receiver the signal is 2 V and the noise is 20 mV, both RMS voltages. The signal-to-noise ratio is:",
+   "source": "Signal-to-noise ratio (Wikipedia): SNR(dB) = 20 log10(Asignal/Anoise)"
+  },
+  {
+   "stem": "The signal power at a receiver stays the same, but the noise power doubles. The signal-to-noise ratio:",
+   "source": "Signal-to-noise ratio and Decibel (Wikipedia): a factor of 2 in power is about 3 dB"
+  },
+  {
+   "stem": "When the key '5' of a standard DTMF telephone keypad is pressed, which pair of tones is sent?",
+   "source": "Dual-tone multi-frequency signaling (Wikipedia): row and column frequencies"
+  },
+  {
+   "stem": "A channel has a bandwidth of 4 kHz and a signal-to-noise ratio of 15 (as a power ratio, not in dB). According to the Shannon-Hartley theorem, the maximum error-free data rate is:",
+   "source": "Shannon-Hartley theorem (Wikipedia): C = B log2(1 + S/N), with S/N as a linear power ratio"
+  },
+  {
+   "stem": "In a fixed telephone network, what does the local loop connect?",
+   "source": "Local loop (Wikipedia)"
+  },
+  {
+   "stem": "Which description fits a normal telephone conversation?",
+   "source": "Duplex (telecommunications) (Wikipedia)"
+  },
+  {
+   "stem": "Which international country calling code is assigned to Rwanda under ITU-T Recommendation E.164?",
+   "source": "ITU-T E.164 country calling codes; Telephone numbers in Rwanda (Wikipedia)"
+  },
+  {
+   "stem": "A quarter-wave whip antenna is to be cut for a 150 MHz two-way radio. Taking the speed of radio waves as 3 x 10^8 m/s, its length should be about:",
+   "source": "Antenna (radio) and Wavelength (Wikipedia): wavelength = c/f; quarter-wave monopole"
+  },
+  {
+   "stem": "Which of the following is NOT a guided transmission medium?",
+   "source": "Transmission medium (Wikipedia): guided and unguided media"
+  },
+  {
+   "stem": "What does a residual-current device (RCD) in a workshop supply detect in order to switch off?",
+   "source": "Residual-current device (Wikipedia): interrupts a circuit when line and neutral currents are not equal"
+  },
+  {
+   "stem": "For additional protection of people against electric shock in a workshop, an RCD should typically have a rated sensitivity of no more than:",
+   "source": "Residual-current device (Wikipedia): sensitivity of no greater than 30 mA for shock protection"
+  },
+  {
+   "stem": "What should a trainer do if the RCD of a workshop circuit does not trip when its test button is pressed?",
+   "source": "Residual-current device (Wikipedia): built-in test button; if it does not trip the device must be replaced"
+  },
+  {
+   "stem": "Which hazard is an RCD alone NOT able to protect against?",
+   "source": "Residual-current device (Wikipedia): cannot protect a person touching both circuit conductors"
+  },
+  {
+   "stem": "Under IEC 61140 and IEC 60364-4-41, extra-low voltage (ELV) is defined as not exceeding:",
+   "source": "Extra-low voltage (Wikipedia), citing IEC 61140:2016 and IEC 60364-4-41:2017"
+  },
+  {
+   "stem": "In Gold Standard Project Based Learning, which design element asks trainees to present or explain their work to people beyond the classroom?",
+   "source": "PBLWorks, Gold Standard Project Design: Essential Project Design Elements (pblworks.org)"
+  },
+  {
+   "stem": "A trainer lets teams choose which telecom problem to investigate and decide how the team will build its prototype. Which Gold Standard PBL design element does this support?",
+   "source": "PBLWorks, Gold Standard Project Design: Essential Project Design Elements (pblworks.org)"
+  },
+  {
+   "stem": "Before using a 10x oscilloscope probe, trainees adjust it on the scope's calibrator output. Which signal is used, and what is adjusted?",
+   "source": "Oscilloscope probe (Wikipedia): compensation with a 1 kHz square wave"
+  },
+  {
+   "stem": "How does a 10x oscilloscope probe obtain its tenfold attenuation?",
+   "source": "Oscilloscope probe (Wikipedia): 9 MΩ series resistor with 1 MΩ input forms a 10x divider"
+  },
+  {
+   "stem": "Why should the ground lead of an oscilloscope probe be kept as short as possible when measuring fast signals?",
+   "source": "Oscilloscope probe (Wikipedia): ground lead inductance"
+  },
+  {
+   "stem": "A trainer ends every lab session with a short low-stakes quiz and gives feedback on the answers. What does research on the testing effect suggest about this practice?",
+   "source": "Testing effect (Wikipedia)"
+  },
+  {
+   "stem": "Where should a sealed static-shielding bag containing CMOS integrated circuits be opened?",
+   "source": "Antistatic bag (Wikipedia): bags should only be opened at static-free workstations"
+  },
+  {
+   "stem": "In the definitions of Rwanda's National Broadband Policy and Strategy (October 2022), a third-generation (3G) mobile network is described as carrying high-speed data at speeds ranging up to:",
+   "source": "Ministry of ICT and Innovation, The National Broadband Policy and Strategy (October 2022), Acronyms, Abbreviations and Definitions"
+  },
+  {
+   "stem": "Which body does the National Broadband Policy and Strategy establish as the mechanism to coordinate its implementation, using working groups?",
+   "source": "Ministry of ICT and Innovation, The National Broadband Policy and Strategy (October 2022), Implications of Policy Implementation: governance framework"
+  },
+  {
+   "stem": "The National Broadband Policy and Strategy estimates a budget of RWF 200 billion to achieve its targets. Who is expected to invest it?",
+   "source": "Ministry of ICT and Innovation, The National Broadband Policy and Strategy (October 2022), Financial implications"
+  },
+  {
+   "stem": "Which of the following is listed as a career opportunity of the Electronic and Telecommunication programme in RTB's 'TVET Programs and TVET Opportunities' (Vol II)?",
+   "source": "RTB, TVET Programs and TVET Opportunities Vol II, Electronic and Telecommunication pages 15-16"
+  },
+  {
+   "stem": "Which of the following is NOT listed as a potential employer of Electronic and Telecommunication graduates in RTB's 'TVET Programs and TVET Opportunities' (Vol II)?",
+   "source": "RTB, TVET Programs and TVET Opportunities Vol II, Electronic and Telecommunication pages 15-16 and Tailoring and fashion design page"
+  },
+  {
+   "stem": "How many technical secondary schools (TSSs) did NESA audit in its TVET Quality Audit 2023?",
+   "source": "NESA, TVET Quality Audit Report 2023 (July 2023), Executive Summary and section II.E"
+  },
+  {
+   "stem": "The TVET Quality Management Project (TQUM), which supported NESA's audit, was co-funded by MINEDUC and which agency?",
+   "source": "NESA, TVET Quality Audit Report 2023 (July 2023), section I Introduction"
+  },
+  {
+   "stem": "Who served as the chief of inspection for the TVET Quality Audit 2023?",
+   "source": "NESA, TVET Quality Audit Report 2023 (July 2023), section II.D Preparation of Inspection"
+  },
+  {
+   "stem": "Which of the following is NOT an activity of the Analysis phase of the guidelines' five-step process?",
+   "source": "Blended Learning Guidelines for TSSs: A TVET Trainer's Guide (MINEDUC and RTB, April 2025), section 6.1, Phase 1: Analysis"
+  },
+  {
+   "stem": "In the Development phase, on which platform do trainers set up the course so that students can access materials, submit assignments and track their progress?",
+   "source": "Blended Learning Guidelines for TSSs: A TVET Trainer's Guide (MINEDUC and RTB, April 2025), section 6.1, Phase 3: Development"
+  },
+  {
+   "stem": "For low-bandwidth areas, which compressed format does the guide give for videos?",
+   "source": "Blended Learning Guidelines for TSSs: A TVET Trainer's Guide (MINEDUC and RTB, April 2025), section 7.2.1, Development and compliance of digital content in TSSs (low-bandwidth environments)"
+  },
+  {
+   "stem": "According to the guide, the theoretical content of digital materials should be developed interactively with which packages?",
+   "source": "Blended Learning Guidelines for TSSs: A TVET Trainer's Guide (MINEDUC and RTB, April 2025), section 7.2.1, Development and compliance of digital content in TSSs"
+  },
+  {
+   "stem": "Which section of the trainer's scheme of work does the guide say must be revised to state which resources are used online and which in face-to-face practical sessions?",
+   "source": "Blended Learning Guidelines for TSSs: A TVET Trainer's Guide (MINEDUC and RTB, April 2025), section 7.1.3, adaptation of the scheme of work"
+  },
+  {
+   "stem": "Under Article 109 of Law No 24/2016, what must a licensed public electronic communications operator do when another licensed operator asks in writing?",
+   "source": "Law No 24/2016 of 18/06/2016 governing information and communication technologies (Official Gazette n°26 of 27/06/2016), Article 109"
+  },
+  {
+   "stem": "If service providers cannot reach agreement on interconnection, Article 109 says that any of them may:",
+   "source": "Law No 24/2016 of 18/06/2016 governing information and communication technologies (Official Gazette n°26 of 27/06/2016), Article 109, last paragraph"
+  },
+  {
+   "stem": "Under Article 114 of Law No 24/2016, an international connectivity agreement must be:",
+   "source": "Law No 24/2016 of 18/06/2016 governing information and communication technologies (Official Gazette n°26 of 27/06/2016), Article 114"
+  },
+  {
+   "stem": "According to Article 122, how must a licensed electronic communications service provider supply itemised bills for the use of its network or service?",
+   "source": "Law No 24/2016 of 18/06/2016 governing information and communication technologies (Official Gazette n°26 of 27/06/2016), Article 122"
+  },
+  {
+   "stem": "Under Article 128, the Regulatory Authority may direct a licensed electronic communications provider to develop a disaster management plan in consultation with:",
+   "source": "Law No 24/2016 of 18/06/2016 governing information and communication technologies (Official Gazette n°26 of 27/06/2016), Article 128"
+  }
  ]
 }
