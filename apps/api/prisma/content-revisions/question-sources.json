@@ -46442,5 +46442,409 @@
    "stem": "Under Clause 12.3 of the General Conditions in the 2014 MINECOFIN standard bidding document for large works, until an appropriate new rate or price is agreed or determined, what must the Engineer determine for the purposes of Interim Payment Certificates?",
    "source": "FIDIC 1999-based General Conditions in MINECOFIN, Standard Bidding Document for Procurement of Large Works (February 2014), Clause 12 Measurement and Evaluation, 12.3"
   }
+ ],
+ "ict-teacher-a0-rtb-mock-exam-2": [
+  {
+   "stem": "Which of the following is NOT a function of an operating system?",
+   "source": "Operating system (Wikipedia); Silberschatz, Galvin and Gagne, Operating System Concepts, ch. 1"
+  },
+  {
+   "stem": "A process has asked for a file from the disk and cannot continue until the transfer is complete. In the standard three-state process model, which state is it in?",
+   "source": "Process management (computing) (Wikipedia), three-state model: running, ready, blocked"
+  },
+  {
+   "stem": "What is the role of a device driver?",
+   "source": "Device driver (Wikipedia)"
+  },
+  {
+   "stem": "What is the maximum size of a single file on a FAT32 volume?",
+   "source": "Design of the FAT file system (Wikipedia), FAT32 limits"
+  },
+  {
+   "stem": "Which statement about the GUID Partition Table (GPT) is NOT correct?",
+   "source": "GUID Partition Table (Wikipedia); Master boot record (Wikipedia)"
+  },
+  {
+   "stem": "By convention, how many primary partition entries does a classic MBR partition table contain?",
+   "source": "Master boot record (Wikipedia), partition table"
+  },
+  {
+   "stem": "In the Linux Filesystem Hierarchy Standard, which directory holds host-specific, system-wide configuration files?",
+   "source": "Filesystem Hierarchy Standard (Wikipedia; FreeDesktop.org, version 3.0)"
+  },
+  {
+   "stem": "A listing produced by ls -l shows the permissions -rw-r--r-- for a file. Which octal mode gives exactly these permissions?",
+   "source": "chmod (Wikipedia), numeric notation"
+  },
+  {
+   "stem": "On a Unix-like system, what user ID does the superuser (root) account always have?",
+   "source": "Superuser (Wikipedia)"
+  },
+  {
+   "stem": "Which predefined key of the Windows registry holds the configuration information of the user who is currently logged on?",
+   "source": "Microsoft Learn: Windows registry for advanced users, predefined keys"
+  },
+  {
+   "stem": "Cells B2 to B6 contain 45, 60, 50, 38 and 72. What does =COUNTIF(B2:B6,\">=50\") return?",
+   "source": "Microsoft Support: COUNTIF function"
+  },
+  {
+   "stem": "What does =ROUND(21.5,-1) return in Excel?",
+   "source": "Microsoft Support: ROUND function (e.g. =ROUND(21.5,-1) returns 20)"
+  },
+  {
+   "stem": "Cells A1 to A4 contain 10, 20, the word absent, and 0. What does =AVERAGE(A1:A4) return?",
+   "source": "Microsoft Support: AVERAGE function"
+  },
+  {
+   "stem": "In Excel, what does =LEFT(\"Rwanda\") return when the number of characters is omitted?",
+   "source": "Microsoft Support: LEFT, LEFTB functions"
+  },
+  {
+   "stem": "A trainee wants a word processor to build a table of contents automatically. What must be done to the chapter titles first?",
+   "source": "Microsoft Support: Insert a table of contents"
+  },
+  {
+   "stem": "Which type of chart shows the size of the items in one data series as proportions of the sum of the items?",
+   "source": "Microsoft Support: Available chart types in Office"
+  },
+  {
+   "stem": "Which statement about UTF-8, as specified in RFC 3629, is NOT correct?",
+   "source": "RFC 3629 UTF-8, a transformation format of ISO 10646 (November 2003)"
+  },
+  {
+   "stem": "In standard ASCII, what is the decimal code of the capital letter A?",
+   "source": "ASCII (Wikipedia)"
+  },
+  {
+   "stem": "A school wants its backups to follow the 3-2-1 rule. Which arrangement meets the rule?",
+   "source": "Backup (Wikipedia), 3-2-1 rule"
+  },
+  {
+   "stem": "Which of the following is NOT one of the three principles of Universal Design for Learning (UDL)?",
+   "source": "CAST, Universal Design for Learning Guidelines"
+  },
+  {
+   "stem": "Which sequence describes the think-pair-share strategy?",
+   "source": "Think-pair-share (Wikipedia), proposed by Frank Lyman"
+  },
+  {
+   "stem": "What does constructive alignment, associated with John Biggs, require of a trainer who designs a module?",
+   "source": "Constructive alignment (Wikipedia); Biggs, Teaching for Quality Learning at University"
+  },
+  {
+   "stem": "Which of the following is NOT typical of a flipped classroom?",
+   "source": "Flipped classroom (Wikipedia)"
+  },
+  {
+   "stem": "Which description fits blended learning?",
+   "source": "Blended learning (Wikipedia)"
+  },
+  {
+   "stem": "A learner who is blind needs to read the text shown on a computer screen. Which assistive technology is designed for this?",
+   "source": "Screen reader (Wikipedia); Revised Special Needs and Inclusive Education Policy (MINEDUC, 2018)"
+  },
+  {
+   "stem": "Why does a trainer require trainees to wear an anti-static wrist strap when handling internal computer components?",
+   "source": "Electrostatic discharge (Wikipedia), ESD precautions: wrist straps and grounding"
+  },
+  {
+   "stem": "Which of the following is NOT an example of preventive maintenance in a computer laboratory?",
+   "source": "Preventive maintenance (Wikipedia); advert 261100043: maintain tools and equipment used by the trade"
+  },
+  {
+   "stem": "A trainer must report on the utilisation of training consumables. Which record gives the most direct basis for this report?",
+   "source": "MIFOTRA advert 261100043 (RTB), duty: provide report on utilization of training consumables"
+  },
+  {
+   "stem": "Which of the following learning outcomes is NOT written in observable and measurable terms?",
+   "source": "Bloom's taxonomy (Wikipedia), action verbs for learning outcomes"
+  },
+  {
+   "stem": "RTB's Career Guidance and Counselling Manual recommends that a TVET school build and use which resource to organise links with companies?",
+   "source": "RTB Career Guidance and Counselling Manual (January 2024), part 3.1 Establish links with companies"
+  },
+  {
+   "stem": "What is the main purpose of a memorandum of understanding (MoU) between a TVET school and an industry partner?",
+   "source": "Memorandum of understanding (standard definition); advert 261100043: collaborate with industry partners"
+  },
+  {
+   "stem": "Moodle, used by many schools and training institutions for online courses, is best described as:",
+   "source": "Moodle (Wikipedia)"
+  },
+  {
+   "stem": "Under Article 15 of Prime Minister's Order No 033/03 of 12/11/2024, within how long from the date of notification of the decision must a candidate lodge a first-level appeal with the Ministry in charge of education?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 15"
+  },
+  {
+   "stem": "Under Article 18(1) of Prime Minister's Order No 033/03, after the publication of the final results, in what order does the Ministry in charge of education offer the job to successful candidates?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 18(1)"
+  },
+  {
+   "stem": "Under Article 19 of Prime Minister's Order No 033/03, within how long from receiving a job offer must a successful candidate accept it through the electronic recruitment system?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 19"
+  },
+  {
+   "stem": "Under Article 21(2) of Prime Minister's Order No 033/03, the salary of a newly placed employee is calculated from which date?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 21(2)"
+  },
+  {
+   "stem": "Under Article 6 of Ministerial Order No 002/MINEDUC/2021, what do levels one and two of technical and vocational education and training provide?",
+   "source": "Ministerial Order No 002/MINEDUC/2021 of 20/10/2021 establishing curriculum, Article 6(a) (Official Gazette Special of 20/10/2021)"
+  },
+  {
+   "stem": "According to the TVET Policy of April 2008, TVET institutions are encouraged to introduce which approach alongside traditional teaching and learning methods?",
+   "source": "MINEDUC, Technical and Vocational Education and Training Policy in Rwanda (April 2008), section 12 Cross-cutting issues"
+  },
+  {
+   "stem": "Which of the following is NOT one of the key instruments that the TVET Policy of April 2008 says the proposed TVET Authority should establish?",
+   "source": "MINEDUC, TVET Policy in Rwanda (April 2008), section 13 Institutional framework"
+  },
+  {
+   "stem": "Under Article 20 of the Constitution of the Republic of Rwanda of 2003 revised in 2023, which level of education is compulsory and free in public schools?",
+   "source": "Constitution of the Republic of Rwanda of 2003 revised in 2023 (Official Gazette Special of 04/08/2023), Article 20(3)"
+  },
+  {
+   "stem": "Under Article 25 of Law No 010/2021, a learner who is trained to become a professional teacher in general education or technical and vocational education institutions is selected from:",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 25"
+  },
+  {
+   "stem": "Under Article 19 of Law No 010/2021, a curriculum is revised:",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 19"
+  },
+  {
+   "stem": "Under Article 24 of Law No 010/2021, who is responsible for getting a place where a learner carries out the internship required by the curriculum?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 24"
+  },
+  {
+   "stem": "Under Article 26 of Law No 010/2021, a beginning teacher is assisted in:",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 26"
+  },
+  {
+   "stem": "Which of the following is NOT part of the Government's contribution to learners under Article 23 of Law No 010/2021?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 23"
+  },
+  {
+   "stem": "Under RFC 4180, how are the records of a CSV file separated from one another?",
+   "source": "RFC 4180 Common Format and MIME Type for CSV Files (October 2005), section 2, item 1"
+  },
+  {
+   "stem": "According to RFC 4180, which of the following fields should be enclosed in double quotes?",
+   "source": "RFC 4180, section 2, item 6"
+  },
+  {
+   "stem": "How does RFC 4180 say a literal double-quote character must be written inside a field that is enclosed in double quotes?",
+   "source": "RFC 4180, section 2, item 7"
+  },
+  {
+   "stem": "Which statement about the CSV format described in RFC 4180 is NOT correct?",
+   "source": "RFC 4180, section 2, items 2 to 4"
+  },
+  {
+   "stem": "Which MIME type does RFC 4180 register for CSV files?",
+   "source": "RFC 4180, section 3 MIME type registration of text/csv"
+  }
+ ],
+ "software-development-teacher-a0-rtb-mock-exam-2": [
+  {
+   "stem": "Which description best fits encapsulation in object-oriented programming?",
+   "source": "Encapsulation (computer programming) (Wikipedia)"
+  },
+  {
+   "stem": "A subclass supplies its own version of a method that its superclass already provides, using the same name and the same parameters. What is this called?",
+   "source": "Method overriding (Wikipedia)"
+  },
+  {
+   "stem": "Which statement about method overloading is NOT correct?",
+   "source": "Function overloading (Wikipedia)"
+  },
+  {
+   "stem": "A designer lets an Employee class contain a Person object instead of inheriting from the Person class. Which design guideline is being applied?",
+   "source": "Object-oriented programming (Wikipedia), composition over inheritance"
+  },
+  {
+   "stem": "Which SOLID principle says that software entities should be open for extension but closed for modification?",
+   "source": "SOLID (Wikipedia), open-closed principle"
+  },
+  {
+   "stem": "Which SOLID principle states that clients should not be forced to depend upon interface methods that they do not use?",
+   "source": "SOLID (Wikipedia), interface segregation principle"
+  },
+  {
+   "stem": "According to the dependency inversion principle, code should depend upon:",
+   "source": "SOLID (Wikipedia), dependency inversion principle"
+  },
+  {
+   "stem": "In a UML class diagram, which symbol is placed before an attribute to show that it is private?",
+   "source": "Class diagram (Wikipedia), visibility markers"
+  },
+  {
+   "stem": "In a UML class diagram, a filled diamond at the end of a line next to the containing class shows:",
+   "source": "Class diagram (Wikipedia), association, aggregation and composition"
+  },
+  {
+   "stem": "Which of the following is NOT a creational design pattern in the catalogue of the 'Gang of Four'?",
+   "source": "Design Patterns: Elements of Reusable Object-Oriented Software (Gamma, Helm, Johnson, Vlissides, 1994); Design Patterns (Wikipedia)"
+  },
+  {
+   "stem": "A table in first normal form is in second normal form (2NF) when:",
+   "source": "Database normalization (Wikipedia), second normal form"
+  },
+  {
+   "stem": "In a trainee table the trade name is repeated in every trainee's row. Renaming a trade in only some of the rows leaves the data inconsistent. Which kind of anomaly is this?",
+   "source": "Database normalization (Wikipedia), anomalies: insertion, update and deletion"
+  },
+  {
+   "stem": "Which statement about a foreign key is NOT correct?",
+   "source": "Foreign key (Wikipedia)"
+  },
+  {
+   "stem": "Which condition correctly selects the rows in which the column phone has no value?",
+   "source": "Null (SQL) (Wikipedia); ISO/IEC 9075 SQL"
+  },
+  {
+   "stem": "Table A has 4 rows and table B has 6 rows. How many rows does A CROSS JOIN B return?",
+   "source": "Join (SQL) (Wikipedia), cross join"
+  },
+  {
+   "stem": "What is the main trade-off of adding an index to a table?",
+   "source": "Database index (Wikipedia)"
+  },
+  {
+   "stem": "A money transfer debits account A and then credits account B. If the credit fails, the debit is undone. Which ACID property ensures this?",
+   "source": "ACID (Wikipedia), atomicity"
+  },
+  {
+   "stem": "Which of the following is NOT a recognised defence against SQL injection?",
+   "source": "SQL injection (Wikipedia); OWASP SQL Injection Prevention"
+  },
+  {
+   "stem": "Which of the following SQL statements belongs to the data definition language (DDL)?",
+   "source": "SQL (Wikipedia), language elements: DDL and DML"
+  },
+  {
+   "stem": "Which statement about pair programming is NOT correct?",
+   "source": "Pair programming (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following is NOT a feature of mastery learning as proposed by Benjamin Bloom?",
+   "source": "Mastery learning (Wikipedia); Bloom (1968), Learning for Mastery"
+  },
+  {
+   "stem": "Which of the following is NOT one of the three types of cognitive load in John Sweller's cognitive load theory?",
+   "source": "Cognitive load (Wikipedia); Sweller (1988)"
+  },
+  {
+   "stem": "What best characterises project-based learning in a programming course?",
+   "source": "Project-based learning (Wikipedia)"
+  },
+  {
+   "stem": "In the Revised Special Needs and Inclusive Education Policy (MINEDUC, 2018), what is a resource room?",
+   "source": "Revised Special Needs and Inclusive Education Policy (MINEDUC, October 2018), definitions: resource room"
+  },
+  {
+   "stem": "What is peer observation of teaching?",
+   "source": "Peer observation of teaching (standard professional-development practice); PM Order 033/03 Art 36: right and duty to CPD"
+  },
+  {
+   "stem": "What characterises dual training in technical and vocational education?",
+   "source": "Dual education system (Wikipedia); RTB Career Guidance and Counselling Manual (2024), part 3.1: internships or dual training"
+  },
+  {
+   "stem": "At the end of a lesson on loops, a trainer asks each trainee to write a short answer to one question and hand it in on leaving the room. What is this technique?",
+   "source": "Formative assessment (standard classroom technique); Ministerial Order 001/MINEDUC/2021, Art 21 lesson assessment"
+  },
+  {
+   "stem": "Why can automated unit tests help a trainer who assesses programming practicals?",
+   "source": "Software testing (unit testing): standard practice; advert 261100052: mark assessments and provide timely feedback"
+  },
+  {
+   "stem": "A trainer writes code in front of the class and explains aloud the reasons for each decision. Which teaching technique is this?",
+   "source": "Worked example and demonstration methods in programming education (standard practice); advert 261100052: technology demonstrations"
+  },
+  {
+   "stem": "Before a practical programming session, the trainer must verify that the required equipment is available and working. Which check best supports uninterrupted training?",
+   "source": "MIFOTRA advert 261100052 (RTB), duty: plan, requisition and verify the availability and proper functioning of tools, equipment and consumables"
+  },
+  {
+   "stem": "In the Kirkpatrick model for evaluating training, which level measures the extent to which trainees acquired the intended knowledge and skills?",
+   "source": "Kirkpatrick four-level training evaluation model (Kirkpatrick, 1959; Kirkpatrick and Kirkpatrick)"
+  },
+  {
+   "stem": "At the start of a Python module, a trainer gives a short test to find out what the trainees already know. Which type of assessment is this?",
+   "source": "Diagnostic assessment (standard assessment terminology)"
+  },
+  {
+   "stem": "Which of the following is NOT among the powers of the Ministry in charge of education in the management of employees under Article 38 of Prime Minister's Order No 033/03?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Articles 37 and 38"
+  },
+  {
+   "stem": "Under Article 37 of Prime Minister's Order No 033/03, how often do the City of Kigali and the Districts submit a report on the management, performance and conduct of employees to the Ministry in charge of education?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 37(d)"
+  },
+  {
+   "stem": "Under Article 31 of Law No 010/2021, how is a public general or technical and vocational basic education institution established and named?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 31"
+  },
+  {
+   "stem": "Under Article 28 of Law No 010/2021, what determines the standards in education and the modalities of inspecting their implementation?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 28"
+  },
+  {
+   "stem": "Under Article 32 of Law No 010/2021, which detail appears on the registration certificate of a Government-subsidised or private basic education institution but not on that of a public one?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 32"
+  },
+  {
+   "stem": "According to the TVET Policy of April 2008, which support does the proposed business incubation facility provide?",
+   "source": "MINEDUC, Technical and Vocational Education and Training Policy in Rwanda (April 2008), section 13 Institutional framework, instrument (e)"
+  },
+  {
+   "stem": "According to the TVET Policy of April 2008, initial and further training of TVET teachers should concentrate on which skills?",
+   "source": "MINEDUC, Technical and Vocational Education and Training Policy in Rwanda (April 2008), section 7 Summary of sector strategies, teachers"
+  },
+  {
+   "stem": "According to the TVET Policy of April 2008, efforts should be made to orient girls to extend their education and careers in which kind of fields?",
+   "source": "MINEDUC, Technical and Vocational Education and Training Policy in Rwanda (April 2008), section 12 Cross-cutting issues"
+  },
+  {
+   "stem": "Which of the following is NOT among the transfers that a teacher may request through the electronic system under Article 42(1) of the Prime Minister's Order?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 42(1)"
+  },
+  {
+   "stem": "Under Article 42(2), a teacher may request a transfer from or to a basic education institution of general education, technical and vocational education or professional education if:",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 42(2)"
+  },
+  {
+   "stem": "Under Article 43, after a transfer, a teacher has the right to request a new transfer after how long, unless there are specific reasons for an earlier request?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 43(1) and (2)"
+  },
+  {
+   "stem": "Under Article 43(3), who may transfer a teacher in the interest of education, on its own initiative or at the request of the Mayor of the City of Kigali or of the District?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 43(3)"
+  },
+  {
+   "stem": "Under Article 44(1), what is the effect of a transfer on the grade and the work experience of a transferred teacher?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 44(1)"
+  },
+  {
+   "stem": "When a Python class defines an __init__() method, when is it invoked?",
+   "source": "Python 3 Tutorial, chapter 9 Classes (docs.python.org/3/tutorial/classes.html), section 9.3.2 Class objects"
+  },
+  {
+   "stem": "In the examples of the Python tutorial, what does the first argument of a method, conventionally named self, refer to?",
+   "source": "Python 3 Tutorial, chapter 9 Classes (docs.python.org/3/tutorial/classes.html), section 9.3.4 Method objects"
+  },
+  {
+   "stem": "In a Python class, tricks = [] is written as a class variable, and a method add_trick(self, trick) runs self.tricks.append(trick). Two instances each call add_trick. What happens?",
+   "source": "Python 3 Tutorial, chapter 9 Classes (docs.python.org/3/tutorial/classes.html), section 9.3.5 Class and instance variables"
+  },
+  {
+   "stem": "Inside a class named Mapping, an identifier __update (at least two leading underscores and at most one trailing underscore) is textually replaced by what?",
+   "source": "Python 3 Tutorial, chapter 9 Classes (docs.python.org/3/tutorial/classes.html), section 9.6 Private Variables"
+  },
+  {
+   "stem": "Which statement about a name with a single leading underscore, such as _spam, is NOT correct according to the Python tutorial?",
+   "source": "Python 3 Tutorial, chapter 9 Classes (docs.python.org/3/tutorial/classes.html), section 9.6 Private Variables"
+  }
  ]
 }
