@@ -44220,5 +44220,409 @@
    "stem": "A resistor marked with only three colour bands has a tolerance of:",
    "source": "Electronic color code (Wikipedia); IEC 60062:2016 marking codes for resistors and capacitors"
   }
+ ],
+ "mathematics-and-physics-teacher-a0-rtb-mock-exam-1": [
+  {
+   "stem": "What is the nature of the roots of the quadratic equation 2x² − 3x + 5 = 0?",
+   "source": "Quadratic equation (Wikipedia), discriminant; REB Mathematics S4-S6 (2015), S4 quadratic equations and inequalities"
+  },
+  {
+   "stem": "When P(x) = x³ − 2x² + 3x − 5 is divided by (x − 2), what is the remainder?",
+   "source": "Polynomial remainder theorem (Wikipedia); REB Mathematics S4-S6 (2015), polynomial functions"
+  },
+  {
+   "stem": "What is the sum to infinity of the geometric series 12 + 4 + 4/3 + 4/9 + …?",
+   "source": "Geometric series (Wikipedia), sum to infinity; REB Mathematics S4-S6 (2015), S5 sequences"
+  },
+  {
+   "stem": "A 2.0 kg trolley moving at 3.0 m/s collides with a stationary 1.0 kg trolley and the two stick together. What is their common velocity immediately after the collision?",
+   "source": "Momentum and Inelastic collision (Wikipedia), conservation of momentum"
+  },
+  {
+   "stem": "Two resistors of 6 Ω and 3 Ω are connected in parallel across a 12 V supply of negligible internal resistance. What total current does the supply deliver?",
+   "source": "Series and parallel circuits (Wikipedia), Ohm's law"
+  },
+  {
+   "stem": "If sin A = 3/5 and A is an acute angle, what is the value of sin 2A?",
+   "source": "List of trigonometric identities (Wikipedia), double-angle formulae; REB Mathematics S4-S6 (2015), S4 fundamentals of trigonometry"
+  },
+  {
+   "stem": "Two sides of a triangle measure 5 cm and 8 cm, and the angle between them is 60°. What is the length of the third side?",
+   "source": "Law of cosines (Wikipedia); REB Mathematics S4-S6 (2015), trigonometry units"
+  },
+  {
+   "stem": "What is the radius of the circle x² + y² − 6x + 4y − 12 = 0?",
+   "source": "Circle (Wikipedia), equations in Cartesian coordinates; REB Mathematics S4-S6 (2015), S4 points, straight lines and circles in 2D"
+  },
+  {
+   "stem": "An ellipse has the equation x²/25 + y²/9 = 1. What is its eccentricity?",
+   "source": "Ellipse (Wikipedia), eccentricity; REB Mathematics S4-S6 (2015), S6 conics"
+  },
+  {
+   "stem": "What is the derivative of y = ln(3x² + 1) with respect to x?",
+   "source": "Chain rule (Wikipedia); REB Mathematics S4-S6 (2015), S4 differentiation"
+  },
+  {
+   "stem": "The function f(x) = x³ − 3x² has a local minimum at x equal to:",
+   "source": "Second derivative test (Wikipedia); REB Mathematics S4-S6 (2015), S4 differentiation"
+  },
+  {
+   "stem": "What is the value of ∫₀² (3x² + 2) dx?",
+   "source": "Fundamental theorem of calculus (Wikipedia); REB Mathematics S4-S6 (2015), S6 integration"
+  },
+  {
+   "stem": "A sound wave of frequency 500 Hz travels in air at 340 m/s. What is its wavelength?",
+   "source": "Wavelength (Wikipedia), wave speed equation"
+  },
+  {
+   "stem": "The length of a simple pendulum is increased to four times its original value. Its period for small oscillations then becomes:",
+   "source": "Pendulum (mechanics) (Wikipedia), period; REB Physics S5 simple harmonic motion"
+  },
+  {
+   "stem": "A ball is thrown at 20 m/s at 30° above the horizontal. Taking g = 10 m/s² and ignoring air resistance, what is its maximum height above the launch point?",
+   "source": "Projectile motion (Wikipedia), maximum height; REB Physics S4 projectile and uniform circular motion"
+  },
+  {
+   "stem": "A converging lens has a focal length of 10 cm and an object is placed 30 cm from it. Using 1/f = 1/u + 1/v with real distances taken as positive, the image distance is:",
+   "source": "Thin lens (Wikipedia), thin lens equation; REB Physics S4 thin lenses"
+  },
+  {
+   "stem": "A nucleus of uranium-238 (atomic number 92) decays by emitting one alpha particle. The daughter nucleus has:",
+   "source": "Alpha decay (Wikipedia); REB Physics S6 atomic nuclei and radioactive decay"
+  },
+  {
+   "stem": "Which statement about the photoelectric effect is NOT correct?",
+   "source": "Photoelectric effect (Wikipedia); REB Physics S5 atomic models and photoelectric effect"
+  },
+  {
+   "stem": "Which of the following is NOT a learner-centred facilitation approach used in competence-based training?",
+   "source": "RTB e-learning, TVET Teacher's Pedagogical Training Material, course outline, Chapter 5 CBT delivery (facilitation approaches); competence-based training principles"
+  },
+  {
+   "stem": "At the start of a module on trigonometry, a trainer gives an ungraded quiz to find out what trainees already know about angles and ratios, so that teaching can be planned. This assessment is best described as:",
+   "source": "Educational assessment (Wikipedia), diagnostic and formative assessment; RTB pedagogy course Chapter 6 (types, purposes and levels of assessment)"
+  },
+  {
+   "stem": "A trainee lost marks in a physics practical report. Which feedback would best support the trainee's learning?",
+   "source": "Black and Wiliam (1998), Assessment and classroom learning; Formative assessment (Wikipedia), feedback"
+  },
+  {
+   "stem": "When should the marking scheme for a written test be prepared?",
+   "source": "Educational assessment (Wikipedia), marking schemes and moderation; RTB pedagogy course Chapter 6 (assessment tools, assessment paper standards)"
+  },
+  {
+   "stem": "What is the main purpose of a test blueprint (table of specifications) when a trainer sets an end-of-module paper?",
+   "source": "Table of specifications / test blueprint (Wikipedia, Educational assessment); RTB pedagogy course Chapter 6 (assessment paper standards)"
+  },
+  {
+   "stem": "A trainer suspects that part of a trainee's portfolio of evidence was not produced by the trainee. Which action best checks the authenticity of the evidence?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), evidence rules; RTB pedagogy course Chapter 7 Portfolio management"
+  },
+  {
+   "stem": "Which of the following is NOT part of a trainer's preparation for a practical physics session?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, tools for teaching (assessment guideline, performance criteria checklist); RTB pedagogy course Chapter 5 (health and safety)"
+  },
+  {
+   "stem": "Which task is most consistent with a competence-based approach to teaching trigonometry to building-construction trainees?",
+   "source": "RTB pedagogy course Chapters 4-5 (CBT planning and delivery); RTB TVET Chronogram Guidelines 2026-2027 (mathematics and sciences 50% practical)"
+  },
+  {
+   "stem": "Which of the following is NOT a way of differentiating instruction in a mixed-ability class?",
+   "source": "Differentiated instruction (Wikipedia); MINEDUC Revised Special Needs and Inclusive Education Policy (2018), curriculum differentiation"
+  },
+  {
+   "stem": "What is the main advantage of marking a project report with an analytic rubric?",
+   "source": "Rubric (academic) (Wikipedia), analytic rubrics"
+  },
+  {
+   "stem": "In constructive alignment (Biggs), which three elements of a module must match each other?",
+   "source": "Constructive alignment (Wikipedia), John Biggs"
+  },
+  {
+   "stem": "Which order describes the usual stages of a competence-based session plan?",
+   "source": "Lesson plan (Wikipedia); RTB pedagogy course Chapter 4 CBT session planning"
+  },
+  {
+   "stem": "Which of the following is NOT among the responsibilities of school leaders in leading the teaching process, according to RTB's Basic TVET School Leadership and Management Procedure Manual?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.2 A. Leading the Teaching Process"
+  },
+  {
+   "stem": "Under Article 16 of Presidential Order No 123/01 of 15/10/2020, what is the position of a person whom the RTB Board of Directors invites to its meeting to give advice on one item on the agenda?",
+   "source": "Presidential Order No 123/01 of 15/10/2020 establishing RTB, Article 16 (Official Gazette No 32 bis of 19/10/2020)"
+  },
+  {
+   "stem": "Which of the following is NOT a duty of the Chairperson of the RTB Board of Directors under Article 13 of Presidential Order No 123/01 of 15/10/2020?",
+   "source": "Presidential Order No 123/01 of 15/10/2020, Articles 13 and 22"
+  },
+  {
+   "stem": "Under Article 35 of Prime Minister's Order No 033/03 of 12/11/2024, a teacher with a Bachelor's degree who meets the other conditions is entitled to a scholarship up to Master's level after completing at least how many years as a teacher?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 35(1)(b) (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "Under Article 25 of Prime Minister's Order No 033/03 of 12/11/2024, if the assessment at the end of probation shows that a teacher is not competent, the City of Kigali or the District may, for justified reasons, extend the probationary period by:",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 25(3)"
+  },
+  {
+   "stem": "Under Article 29 of Ministerial Order No 001/MINEDUC/2021, a learner in a TVET school may be dismissed for misconduct upon approval by which body?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021, Article 29 (Official Gazette Special of 20/10/2021)"
+  },
+  {
+   "stem": "In the Rwanda Qualifications Framework (Ministerial Order No 003/MINEDUC/2021), at which level is the TVET Certificate III placed?",
+   "source": "Ministerial Order No 003/MINEDUC/2021 of 20/10/2021 determining the Rwanda Qualifications Framework, qualification levels table"
+  },
+  {
+   "stem": "In RTB's Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels, students first develop self-awareness. Which domain do they work on second?",
+   "source": "RTB Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (Dec 2023), section 3"
+  },
+  {
+   "stem": "In Rwanda's Revised Special Needs and Inclusive Education Policy (2018), an itinerant (peripatetic) teacher is:",
+   "source": "MINEDUC, Revised Special Needs and Inclusive Education Policy (October 2018), glossary"
+  },
+  {
+   "stem": "Under Article 20 of Presidential Order No 123/01 of 15/10/2020, the Executive Organ of RTB is composed of:",
+   "source": "Presidential Order No 123/01 of 15/10/2020, Article 20"
+  },
+  {
+   "stem": "Under Article 28 of the Order, a newly recruited teacher who has successfully completed the probationary period is placed in which category and starts at which grade?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 28 (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "Under Article 27 of the Order, which grades make up the third category (Senior Teacher)?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 27"
+  },
+  {
+   "stem": "Which of the following is NOT a requirement of Article 29 for a teacher to be promoted to a higher grade within a category?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 29"
+  },
+  {
+   "stem": "Article 30(2) sets a rule for teachers in technical and vocational education and training schools. Which rule is it?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 30(2)"
+  },
+  {
+   "stem": "Under Article 32 of the Order, a teacher is placed in the special category (Honorary Teacher) only if, among other conditions, he or she retired as a teacher in which category?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 32"
+  },
+  {
+   "stem": "According to the SI Brochure, how are unit symbols printed?",
+   "source": "BIPM, The International System of Units (SI Brochure), 9th edition (2019), section 5.2 Unit symbols"
+  },
+  {
+   "stem": "A length of 5 × 10⁻⁹ m is written with a single SI prefix, because compound prefixes are never used. Which expression is correct?",
+   "source": "BIPM SI Brochure, 9th edition (2019), section 5.2 Unit symbols and chapter 3 (Table 7, SI prefixes)"
+  },
+  {
+   "stem": "Which of the following is NOT permitted by the rules of the SI Brochure on unit symbols?",
+   "source": "BIPM SI Brochure, 9th edition (2019), section 5.2 Unit symbols"
+  },
+  {
+   "stem": "In the SI Brochure (9th edition), the kilogram is defined by fixing the numerical value of the Planck constant h. What is that exact value?",
+   "source": "BIPM SI Brochure, 9th edition (2019), section 2.1 (Table 1, defining constants); bipm.org SI defining constants"
+  },
+  {
+   "stem": "In the SI Brochure (9th edition), the mole is defined by fixing the numerical value of the Avogadro constant N_A. What is that exact value?",
+   "source": "BIPM SI Brochure, 9th edition (2019), section 2.1 (Table 1) and section 2.3.1; bipm.org SI defining constants"
+  }
+ ],
+ "biology-and-chemistry-teacher-a0-rtb-mock-exam-1": [
+  {
+   "stem": "What is the ground-state electron configuration of a chromium atom (atomic number 24)?",
+   "source": "Electron configuration (Wikipedia), exceptions to the Madelung rule; REB A-level Chemistry S4-S6 (2015), S4 electron configurations"
+  },
+  {
+   "stem": "Chlorine has two isotopes: chlorine-35 (75% abundance) and chlorine-37 (25% abundance). What relative atomic mass does chlorine have, calculated from these data?",
+   "source": "Relative atomic mass (Wikipedia), isotopic abundance; REB A-level Chemistry S4-S6 (2015), S4 structure of the atom and mass spectrum"
+  },
+  {
+   "stem": "According to VSEPR theory, what is the shape of an ammonia (NH₃) molecule?",
+   "source": "VSEPR theory (Wikipedia), AX3E1 molecules; REB A-level Chemistry S4-S6 (2015), S4 covalent bond and molecular shapes"
+  },
+  {
+   "stem": "Which of the following Period 3 oxides is amphoteric?",
+   "source": "Amphoterism (Wikipedia), aluminium oxide; REB A-level Chemistry S4-S6 (2015), S4 Period 3 elements"
+  },
+  {
+   "stem": "A 250 cm³ solution contains 5.85 g of sodium chloride (molar mass 58.5 g/mol). What is its concentration?",
+   "source": "Molar concentration (Wikipedia); REB A-level Chemistry S4-S6 (2015), quantitative chemistry"
+  },
+  {
+   "stem": "The temperature of 50.0 g of water rises by 5.0 °C in a reaction. Taking the specific heat capacity of water as 4.18 J g⁻¹ K⁻¹, how much heat did the water absorb?",
+   "source": "Specific heat capacity (Wikipedia), q = mcΔT; REB A-level Chemistry S4-S6 (2015), S4 energy changes"
+  },
+  {
+   "stem": "Which statement about the equilibrium constant Kc of a reaction is NOT correct?",
+   "source": "Equilibrium constant (Wikipedia); REB A-level Chemistry S4-S6 (2015), S6 quantitative equilibrium"
+  },
+  {
+   "stem": "What is the approximate limit of resolution of a light microscope?",
+   "source": "Optical microscope (Wikipedia), resolution; REB Biology S4-S6, S4 microscopy"
+  },
+  {
+   "stem": "A drawing of a cell is 45 mm long. The actual cell is 30 µm long. What is the magnification of the drawing?",
+   "source": "Magnification (Wikipedia), microscopy; REB Biology S4-S6, S4 microscopy"
+  },
+  {
+   "stem": "Which of the following is NOT a feature of a typical prokaryotic cell?",
+   "source": "Prokaryote (Wikipedia), cell structure; REB Biology S4-S6, S4 cell structure and specialisation"
+  },
+  {
+   "stem": "Who proposed the fluid mosaic model of the cell membrane in 1972?",
+   "source": "Fluid mosaic model (Wikipedia), history"
+  },
+  {
+   "stem": "Cell P has a water potential of −400 kPa and cell Q, in direct contact with it, has a water potential of −700 kPa. What happens by osmosis?",
+   "source": "Water potential (Wikipedia); REB Biology S4-S6, S5 transport across the cell membrane"
+  },
+  {
+   "stem": "A food sample is heated with Benedict's reagent and a brick-red precipitate forms. Which sample was most likely tested?",
+   "source": "Benedict's reagent (Wikipedia); REB Biology S4-S6, S4 testing for biological molecules"
+  },
+  {
+   "stem": "Which disaccharide is formed from one molecule of glucose and one molecule of fructose?",
+   "source": "Sucrose (Wikipedia); REB Biology S4-S6, S4 carbohydrates and lipids"
+  },
+  {
+   "stem": "Which type of bond mainly holds the alpha helix in the secondary structure of a protein?",
+   "source": "Protein secondary structure (Wikipedia), alpha helix; REB Biology S4-S6, S4 proteins and water"
+  },
+  {
+   "stem": "Which statement about a competitive enzyme inhibitor is correct?",
+   "source": "Enzyme inhibitor (Wikipedia), competitive inhibition; REB Biology S4-S6, S4 enzymes"
+  },
+  {
+   "stem": "Which statement about enzymes is NOT correct?",
+   "source": "Enzyme (Wikipedia), catalysis; REB Biology S4-S6, S4 enzymes"
+  },
+  {
+   "stem": "In an enzyme experiment the enzyme concentration is constant and the rate stops rising when more substrate is added. What is the best explanation?",
+   "source": "Enzyme kinetics (Wikipedia), saturation; REB Biology S4-S6, S4 enzymes"
+  },
+  {
+   "stem": "In Kolb's experiential learning cycle, which sequence of stages is correct?",
+   "source": "Experiential learning (Wikipedia), Kolb's cycle; RTB pedagogy course Chapter 5 (experiential approach)"
+  },
+  {
+   "stem": "How does a scheme of work differ from a session plan?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.2 C. Tools (scheme of work, session plan); Lesson plan (Wikipedia)"
+  },
+  {
+   "stem": "The outcome of a chemistry unit is \"perform an acid-base titration to the required accuracy\", but the end-of-unit test only asks trainees to write out the steps of a titration. Which quality of the assessment is most affected?",
+   "source": "Validity (statistics) and Educational assessment (Wikipedia); RTB pedagogy course Chapter 6 (competence-based assessment)"
+  },
+  {
+   "stem": "Which of the following is NOT a purpose of moderating the marking of practical reports by two trainers?",
+   "source": "Moderation (assessment) (Wikipedia, Educational assessment); RTB Basic TVET Manual (internal verification of assessment)"
+  },
+  {
+   "stem": "Which statement best describes a showcase portfolio of a trainee?",
+   "source": "Portfolio assessment (Wikipedia), types of portfolio; RTB pedagogy course Chapter 7 Portfolio management"
+  },
+  {
+   "stem": "A trainer must report on the utilisation of training consumables for a chemistry module. Which content makes the report most useful to the school?",
+   "source": "MIFOTRA advert 261100039 (RTB), duty: provide a report on utilisation of training consumables; RTB Basic TVET Manual, physical resources management"
+  },
+  {
+   "stem": "How should a trainee dilute concentrated sulfuric acid in the laboratory?",
+   "source": "Sulfuric acid (Wikipedia), handling and dilution; laboratory safety guidance (add acid to water)"
+  },
+  {
+   "stem": "Which of the following is NOT a recommended practice in a school laboratory?",
+   "source": "Laboratory safety (Wikipedia), good laboratory practice; RTB pedagogy course Chapter 5 (health and safety)"
+  },
+  {
+   "stem": "Which feature is essential for a group task to count as cooperative learning rather than simply seating trainees in groups?",
+   "source": "Cooperative learning (Wikipedia), Johnson and Johnson; RTB pedagogy course Chapter 5 (cooperative approach)"
+  },
+  {
+   "stem": "A trainee judged \"not yet competent\" in a practical unit is reassessed. Which of the following is NOT an appropriate way to conduct the reassessment?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), assessment principles; MIFOTRA advert 261100039 (reassess where need be)"
+  },
+  {
+   "stem": "In the \"I do, we do, you do\" sequence used for a practical demonstration, what does the trainer do first?",
+   "source": "Gradual release of responsibility (Wikipedia), Pearson and Gallagher (1983); RTB pedagogy course Chapter 5"
+  },
+  {
+   "stem": "During a practical assessment, a trainee starts to handle a hot flask unsafely. What should the assessor do?",
+   "source": "RTB pedagogy course Chapter 5 (health and safety) and Chapter 6 (assessment planning and implementation); Laboratory safety (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following is NOT among the points that RTB's Basic TVET School Leadership and Management Procedure Manual says a school's internal rules and regulations should address?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.2 D. Rules and Regulations"
+  },
+  {
+   "stem": "Under Article 3 of Presidential Order No 123/01 of 15/10/2020, RTB may have branches within the country where necessary, upon:",
+   "source": "Presidential Order No 123/01 of 15/10/2020 establishing RTB, Article 3 (Official Gazette No 32 bis of 19/10/2020)"
+  },
+  {
+   "stem": "Under Article 14 of Presidential Order No 123/01 of 15/10/2020, the Deputy Chairperson of the RTB Board of Directors is responsible, among other things, for:",
+   "source": "Presidential Order No 123/01 of 15/10/2020, Article 14"
+  },
+  {
+   "stem": "Which of the following is among the additional responsibilities of the Executive Organ of RTB under Article 21 of Presidential Order No 123/01 of 15/10/2020?",
+   "source": "Presidential Order No 123/01 of 15/10/2020, Article 21"
+  },
+  {
+   "stem": "Under Article 24(1) of Prime Minister's Order No 033/03 of 12/11/2024, who provides a teacher on probation with one or more experienced teachers to help him or her build capacity?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 24(1) (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "Under Article 23 of Prime Minister's Order No 033/03 of 12/11/2024, who informs in writing an employee who starts probation of his or her duties and obligations?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 23(1)"
+  },
+  {
+   "stem": "Under Article 18 of Law No 010/2021 of 16/02/2021 determining the organisation of education, the code of conduct of teachers, learners and other employees of education institutions is determined by:",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education, Article 18 (Official Gazette Special of 18/02/2021)"
+  },
+  {
+   "stem": "Under Article 30 of Ministerial Order No 001/MINEDUC/2021, the school committee in charge of promotion, repetition and dismissal may transfer a learner to another school or combination upon:",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021, Article 30 (Official Gazette Special of 20/10/2021)"
+  },
+  {
+   "stem": "In the Rwanda Qualifications Framework (Ministerial Order No 003/MINEDUC/2021), at which level is the Diploma placed?",
+   "source": "Ministerial Order No 003/MINEDUC/2021 of 20/10/2021 determining the Rwanda Qualifications Framework, qualification levels table"
+  },
+  {
+   "stem": "RTB's Career Guidance and Counselling Manual (January 2024) is a 27-hour training in three parts. How many hours are given to Part 1, on organising collective career guidance activities?",
+   "source": "RTB Career Guidance and Counselling Manual (January 2024), structure of the training manual"
+  },
+  {
+   "stem": "When a competent authority asks in writing for explanations from an employee suspected of a disciplinary fault, within how many working days from receipt of the letter must the employee reply in writing (Article 55)?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 55(1) (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "If the employee admits the disciplinary fault in writing, what does Article 55 provide?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 55(3)"
+  },
+  {
+   "stem": "Under Article 53, a member of the internal disciplinary committee does not take part in a meeting that examines a fault suspected of:",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 53"
+  },
+  {
+   "stem": "What happens, under Article 56, when the period of suspension for investigation ends without a decision having been taken on the employee's case?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 56(4)"
+  },
+  {
+   "stem": "Which statement about an employee suspended for investigation of a second-category fault is NOT correct under Article 56?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 56(1) and (3)"
+  },
+  {
+   "stem": "IUPAC named element 113 nihonium (Nh). What is the origin of the name?",
+   "source": "IUPAC, \"IUPAC announces the names of the elements 113, 115, 117, and 118\" (30 November 2016)"
+  },
+  {
+   "stem": "IUPAC named element 118 (Og) oganesson. In whose honour is it named?",
+   "source": "IUPAC, \"IUPAC announces the names of the elements 113, 115, 117, and 118\" (30 November 2016)"
+  },
+  {
+   "stem": "Which of the four newly named elements is placed in group 17 (the halogens) of the periodic table?",
+   "source": "IUPAC, \"IUPAC announces the names of the elements 113, 115, 117, and 118\" (30 November 2016); IUPAC Periodic Table of the Elements"
+  },
+  {
+   "stem": "What chemical symbol was approved for moscovium, element 115?",
+   "source": "IUPAC, \"IUPAC announces the names of the elements 113, 115, 117, and 118\" (30 November 2016)"
+  },
+  {
+   "stem": "The four names approved by IUPAC in November 2016 were for elements 113, 115, 117 and 118. Which row of the periodic table did they complete?",
+   "source": "IUPAC, \"IUPAC announces the names of the elements 113, 115, 117, and 118\" (30 November 2016): the periodic table is complete down to the seventh row"
+  }
  ]
 }
