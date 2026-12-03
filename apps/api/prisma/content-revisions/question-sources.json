@@ -54320,5 +54320,409 @@
    "stem": "Under Article 49 of the organic law, a multiannual commitment of a decentralised entity whose execution needs more than one fiscal year requires approval by:",
    "source": "Organic Law n° 002/2022.OL of 12/12/2022 on public finance management, Official Gazette n° 50 of 12/12/2022, art 49"
   }
+ ],
+ "ict-teacher-a0-rtb-mock-exam-3": [
+  {
+   "stem": "In the OSI reference model, which layer is responsible for establishing, managing and terminating dialogues (sessions) between communicating applications?",
+   "source": "ISO/IEC 7498-1 (ITU-T X.200); https://en.wikipedia.org/wiki/OSI_model"
+  },
+  {
+   "stem": "In the usual textbook naming for the TCP/IP stack mapped onto the OSI model, which list gives the protocol data units at layer 4 (for TCP), layer 3, layer 2 and layer 1, in that order?",
+   "source": "ISO/IEC 7498-1 (ITU-T X.200); https://en.wikipedia.org/wiki/OSI_model"
+  },
+  {
+   "stem": "How many layers does the Internet protocol suite described for hosts in RFC 1122 contain, and which are they?",
+   "source": "RFC 1122 (October 1989), section 1.1.3, https://www.rfc-editor.org/rfc/rfc1122"
+  },
+  {
+   "stem": "A host has the address 172.16.45.200 and the subnet mask 255.255.240.0. What is the network address of its subnet?",
+   "source": "RFC 4632 (CIDR); https://en.wikipedia.org/wiki/Subnet"
+  },
+  {
+   "stem": "How many usable host addresses does a subnet with the mask 255.255.252.0 provide?",
+   "source": "RFC 4632; https://en.wikipedia.org/wiki/Subnet"
+  },
+  {
+   "stem": "The network 192.168.50.0/24 must be divided into 16 equal subnets. Which subnet mask should be used?",
+   "source": "RFC 4632; https://en.wikipedia.org/wiki/Subnet"
+  },
+  {
+   "stem": "Which single prefix summarises the four networks 192.168.4.0/24, 192.168.5.0/24, 192.168.6.0/24 and 192.168.7.0/24 without covering any other address?",
+   "source": "RFC 4632 (CIDR aggregation)"
+  },
+  {
+   "stem": "Which IPv4 address range is reserved for multicast?",
+   "source": "IANA IPv4 Multicast Address Space Registry; RFC 5771"
+  },
+  {
+   "stem": "Which of the following is NOT a type of IPv6 address defined in RFC 4291?",
+   "source": "RFC 4291 (IP Version 6 Addressing Architecture), section 2.1"
+  },
+  {
+   "stem": "Which statement about the text form of an IPv6 address is NOT correct?",
+   "source": "RFC 4291, section 2.2; RFC 5952"
+  },
+  {
+   "stem": "Which field is NOT part of the UDP header defined in RFC 768?",
+   "source": "RFC 768 (User Datagram Protocol, 1980), \"Format\""
+  },
+  {
+   "stem": "In a TCP header (RFC 9293), which field tells the sender how much data the receiver is currently willing to accept?",
+   "source": "RFC 9293 (TCP, August 2022), section 3.1"
+  },
+  {
+   "stem": "According to RFC 1035, what is the maximum length of a single label of a domain name?",
+   "source": "RFC 1035 (Domain Names - Implementation and Specification), sections 2.3.4 and 3.1"
+  },
+  {
+   "stem": "Which DNS resource record type holds the IPv6 address that belongs to a host name?",
+   "source": "RFC 3596 (DNS Extensions to Support IP Version 6), section 2"
+  },
+  {
+   "stem": "A trainee reads school e-mail on a phone and on a laptop and wants the messages to stay on the server so that folders and read status stay synchronised. Which mail-retrieval protocol is designed for this?",
+   "source": "RFC 9051 (IMAP4rev2); RFC 5321 (SMTP)"
+  },
+  {
+   "stem": "How long is an Ethernet (EUI-48) MAC address, and what do its first three octets identify?",
+   "source": "IEEE 802 / EUI-48; https://en.wikipedia.org/wiki/MAC_address"
+  },
+  {
+   "stem": "Eight computers are connected to an unmanaged 8-port Ethernet switch, with no VLANs configured. How many collision domains and how many broadcast domains does the switch create?",
+   "source": "IEEE 802.1D / 802.3; https://en.wikipedia.org/wiki/Collision_domain"
+  },
+  {
+   "stem": "Which routing protocol uses hop count as its metric and treats a metric of 16 as meaning \"unreachable\"?",
+   "source": "RFC 2453 (RIP Version 2), sections 3.4 and 3.6"
+  },
+  {
+   "stem": "Which standard provides port-based network access control and is used by WPA2-Enterprise to authenticate each user against a RADIUS server?",
+   "source": "IEEE 802.1X; https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access"
+  },
+  {
+   "stem": "Which Windows command-line tool lists the active TCP connections and the ports on which the computer is listening?",
+   "source": "Microsoft Learn, netstat command reference; https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat"
+  },
+  {
+   "stem": "Why do many trainers let trainees configure routers and switches in a network simulator before they use real equipment?",
+   "source": "Competence-based training practice; Chickering and Gamson, Seven Principles for Good Practice in Undergraduate Education (1987)"
+  },
+  {
+   "stem": "In a predict-observe-explain (POE) activity in a network laboratory, what do trainees do first?",
+   "source": "White and Gunstone, Probing Understanding (1992)"
+  },
+  {
+   "stem": "In backward design (Wiggins and McTighe, Understanding by Design), what is planned immediately after the desired learning results have been identified?",
+   "source": "Wiggins and McTighe, Understanding by Design (2005)"
+  },
+  {
+   "stem": "Why should every patch cable, wall socket and patch-panel port of a networking laboratory be labelled and recorded in a diagram?",
+   "source": "ANSI/TIA-606 (administration standard for telecommunications infrastructure); structured-cabling practice"
+  },
+  {
+   "stem": "Which of the following is an example of synchronous online learning?",
+   "source": "UNESCO, Distance learning and online education glossary; Moore and Kearsley, Distance Education: A Systems View"
+  },
+  {
+   "stem": "Which of the following would NOT help to reduce copying during an online quiz on networking terms?",
+   "source": "Moodle documentation, Quiz settings (shuffle and random questions); assessment-integrity practice"
+  },
+  {
+   "stem": "In peer instruction (Mazur), what do learners do after answering a concept question when the class answers are split?",
+   "source": "Mazur, Peer Instruction: A User's Manual (1997)"
+  },
+  {
+   "stem": "What does gamification mean in education?",
+   "source": "Deterding et al., 'From game design elements to gamefulness: defining gamification' (2011)"
+  },
+  {
+   "stem": "What is the purpose of an acceptable use policy (AUP) for a school computer laboratory?",
+   "source": "Common ICT-in-education practice; UNESCO ICT Competency Framework for Teachers"
+  },
+  {
+   "stem": "What characterises microlearning?",
+   "source": "Hug, 'Micro learning and narration' (2005); e-learning design practice"
+  },
+  {
+   "stem": "In the SAMR model of technology integration, which level comes directly after Augmentation?",
+   "source": "Puentedura, SAMR model (2006)"
+  },
+  {
+   "stem": "The European Digital Competence Framework for Citizens (DigComp 2.2) groups digital competence into areas. Which of the following is NOT one of them?",
+   "source": "European Commission JRC, DigComp 2.2 (2022)"
+  },
+  {
+   "stem": "In the organisational structure shown in RTB's Brochure Edition 1 (2021), the post of Competence Based Training (CBT) Verification Officer belongs to which unit?",
+   "source": "RTB Brochure Edition 1 (2021), section 3 RTB structure"
+  },
+  {
+   "stem": "Under Article 128 of Law No 010/2021, a person who opens a basic education institution without written authorisation from the national inspection agency is liable to an administrative fine of:",
+   "source": "Law No 010/2021, Art 128 (OG Special of 18/02/2021)"
+  },
+  {
+   "stem": "Under Article 55 of Law No 058/2021 relating to the protection of personal data and privacy, where is an administrative fine imposed by the supervisory authority deposited?",
+   "source": "Law No 058/2021 of 13/10/2021, Art 55 (OG Special of 15/10/2021)"
+  },
+  {
+   "stem": "In RTB's Client Service Charter, which RTB division takes the leading role in digitising TVET curricula, modules and training materials and in promoting TVET e-learning platforms in schools?",
+   "source": "RTB Client Service Charter, \"Services provided by RTB: Digital Technologies\""
+  },
+  {
+   "stem": "Which of the following is a strategic intervention listed under PA-29, \"Enhance ICT integration in education at all levels of General Basic Education and TVET\", in NST2 (2024-2029)?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, Education sector, PA-29"
+  },
+  {
+   "stem": "Which of the following is listed among the technical-skills co-curricular activities for Networking and Internet Technologies in RTB's TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, appendix 3.2"
+  },
+  {
+   "stem": "Under Article 54 of Law No 058/2021, who has the right to file an application to the competent court when dissatisfied with an administrative sanction taken against him or her?",
+   "source": "Law No 058/2021, Art 54"
+  },
+  {
+   "stem": "Which of the following is a duty of the supervisory authority under Article 27 of Law No 058/2021?",
+   "source": "Law No 058/2021, Art 27"
+  },
+  {
+   "stem": "According to the Manual, who is ultimately responsible for the strategic planning of a TVET school, although the whole school community should take part in all stages of the process?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.1"
+  },
+  {
+   "stem": "Which of the following is NOT one of the five qualities that the Manual requires of the specific objectives of a strategic plan (SMART)?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.1"
+  },
+  {
+   "stem": "For what period are action plans mostly designed at school level, according to the Manual?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.1 \"Developing an Annual Action Plan\""
+  },
+  {
+   "stem": "Which step comes immediately after \"List tasks\" in the main steps for developing an action plan in the Manual?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.1"
+  },
+  {
+   "stem": "How often must the Manual's procedure evaluate the conditions of budget implementation, so that spending does not exceed the planned budget?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.1 \"Budget Planning\""
+  },
+  {
+   "stem": "What is the minimum correct value of the Internet Header Length (IHL) field in RFC 791?",
+   "source": "RFC 791 (September 1981), section 3.1, \"IHL\""
+  },
+  {
+   "stem": "In which unit is the Fragment Offset field of the IP header measured?",
+   "source": "RFC 791, section 3.1, \"Fragment Offset\""
+  },
+  {
+   "stem": "What does the More Fragments (MF) flag, when set to 1, indicate?",
+   "source": "RFC 791, section 3.1, \"Flags\""
+  },
+  {
+   "stem": "Up to what datagram size, in octets, must all hosts be prepared to accept, whether it arrives whole or in fragments, according to RFC 791?",
+   "source": "RFC 791, section 3.1, \"Total Length\""
+  },
+  {
+   "stem": "Which statement about the Header Checksum field in RFC 791 is NOT correct?",
+   "source": "RFC 791, section 3.1, \"Header Checksum\""
+  }
+ ],
+ "software-development-teacher-a0-rtb-mock-exam-3": [
+  {
+   "stem": "A relation has 5 attributes and 40 tuples. What are its degree and its cardinality in relational-model terminology?",
+   "source": "Codd, \"A Relational Model of Data for Large Shared Data Banks\", CACM (1970); Date, An Introduction to Database Systems"
+  },
+  {
+   "stem": "Which statement defines a candidate key of a relation?",
+   "source": "Codd, \"A Relational Model of Data for Large Shared Data Banks\", CACM (1970); Date, An Introduction to Database Systems"
+  },
+  {
+   "stem": "In standard SQL, what does the referential action ON DELETE CASCADE on a foreign key do?",
+   "source": "ISO/IEC 9075 (SQL standard); https://en.wikipedia.org/wiki/SQL (referential actions)"
+  },
+  {
+   "stem": "Which table design violates first normal form (1NF)?",
+   "source": "https://en.wikipedia.org/wiki/First_normal_form; Codd, \"A Relational Model of Data for Large Shared Data Banks\", CACM (1970); Date, An Introduction to Database Systems"
+  },
+  {
+   "stem": "In relational-model terminology, what is the domain of an attribute?",
+   "source": "Codd, \"A Relational Model of Data for Large Shared Data Banks\", CACM (1970); Date, An Introduction to Database Systems"
+  },
+  {
+   "stem": "A TRAINEE table holds trainee_id (primary key), trade_code and trade_name, and trade_name is determined by trade_code. What should be done to reach third normal form?",
+   "source": "https://en.wikipedia.org/wiki/Third_normal_form"
+  },
+  {
+   "stem": "A relation is in Boyce-Codd normal form (BCNF) when, for every non-trivial functional dependency X -> Y that holds in it, X is:",
+   "source": "https://en.wikipedia.org/wiki/Boyce%E2%80%93Codd_normal_form; Codd (1974)"
+  },
+  {
+   "stem": "Each trainee may enrol in many modules and each module may have many trainees. How is this many-to-many relationship implemented in a relational database?",
+   "source": "https://en.wikipedia.org/wiki/Associative_entity"
+  },
+  {
+   "stem": "In entity-relationship modelling, what is a weak entity?",
+   "source": "Chen, \"The Entity-Relationship Model\" (1976); https://en.wikipedia.org/wiki/Weak_entity"
+  },
+  {
+   "stem": "Which of the following is NOT a property of a primary key in a table in standard SQL?",
+   "source": "ISO/IEC 9075 (SQL standard); https://en.wikipedia.org/wiki/SQL (PRIMARY KEY constraint)"
+  },
+  {
+   "stem": "A query SELECT SUM(mark), COUNT(mark) FROM results WHERE module = 'X' matches no rows. What does it return in standard SQL?",
+   "source": "PostgreSQL 17 documentation, section 9.21 Aggregate Functions; ISO/IEC 9075 (SQL standard); https://en.wikipedia.org/wiki/SQL"
+  },
+  {
+   "stem": "Table A has the ids 1, 2 and 3, and table B has the ids 2, 3, 4 and 5. How many rows does A FULL OUTER JOIN B ON A.id = B.id return in standard SQL?",
+   "source": "ISO/IEC 9075 (SQL standard); https://en.wikipedia.org/wiki/SQL (joined tables)"
+  },
+  {
+   "stem": "What makes a subquery correlated?",
+   "source": "PostgreSQL 17 documentation, section 4.2.11 Scalar Subqueries and 9.24 Subquery Expressions"
+  },
+  {
+   "stem": "In the logical processing order of a SELECT statement in standard SQL, which clause is evaluated first?",
+   "source": "ISO/IEC 9075 (SQL standard); https://en.wikipedia.org/wiki/SQL (query specification evaluation)"
+  },
+  {
+   "stem": "What is the difference between UNION and UNION ALL in SQL?",
+   "source": "PostgreSQL 17 documentation, section 7.4 Combining Queries"
+  },
+  {
+   "stem": "Which statement about an ordinary (non-materialised) view is correct?",
+   "source": "PostgreSQL 17 documentation, CREATE VIEW; ISO/IEC 9075 (SQL standard); https://en.wikipedia.org/wiki/SQL"
+  },
+  {
+   "stem": "In Microsoft SQL Server, how many clustered indexes can a single table have?",
+   "source": "Microsoft Learn, Clustered and nonclustered indexes described"
+  },
+  {
+   "stem": "Which three properties does the CAP theorem for distributed data stores refer to?",
+   "source": "Gilbert and Lynch, \"Brewer's Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services\" (2002)"
+  },
+  {
+   "stem": "Which SQL statement takes back a privilege that was previously given to a user?",
+   "source": "ISO/IEC 9075 (SQL standard); https://en.wikipedia.org/wiki/SQL (privileges, GRANT and REVOKE)"
+  },
+  {
+   "stem": "Which of the following is NOT a constraint that can be declared on a column in standard SQL?",
+   "source": "ISO/IEC 9075 (SQL standard); https://en.wikipedia.org/wiki/SQL (column constraints)"
+  },
+  {
+   "stem": "In the SOLO taxonomy (Biggs and Collis), which level of understanding comes directly after the multistructural level?",
+   "source": "Biggs and Collis, Evaluating the Quality of Learning: The SOLO Taxonomy (1982)"
+  },
+  {
+   "stem": "In the gradual release of responsibility model (\"I do, we do, you do\"), what happens in the \"we do\" stage?",
+   "source": "Pearson and Gallagher, \"The instruction of reading comprehension\" (1983)"
+  },
+  {
+   "stem": "A trainer asks trainees to follow a short loop on paper line by line, writing down the value of each variable after every step, before running it. What is this technique called?",
+   "source": "Computing education practice; https://en.wikipedia.org/wiki/Rubber_duck_debugging (related debugging techniques)"
+  },
+  {
+   "stem": "A trainer suspects that a submitted program was copied. Which assessment step best checks that the trainee understands the code?",
+   "source": "Competence-based assessment principle of authenticity (RTB RPL Operational Manual, assessment principles); academic-integrity practice"
+  },
+  {
+   "stem": "Which of the following is NOT a sensible use of the commit history of a team project in a Git repository when the trainer assesses the project?",
+   "source": "Pro Git book, \"Viewing the commit history\"; https://git-scm.com/docs/git-log"
+  },
+  {
+   "stem": "Before a practical on SQL, a trainer wants every trainee to start with the same clean practice database, even after earlier mistakes. Which preparation is most suitable?",
+   "source": "Database teaching practice; Law No 058/2021 (protection of personal data) principle of limiting use of real data"
+  },
+  {
+   "stem": "In the Scrum Guide (2020), who is accountable for maximising the value of the product resulting from the work of the Scrum Team?",
+   "source": "Schwaber and Sutherland, The Scrum Guide (November 2020), https://scrumguides.org/scrum-guide.html"
+  },
+  {
+   "stem": "A trainer uses Scrum for a class software project. According to the Scrum Guide (2020), what is the maximum length of a Sprint?",
+   "source": "The Scrum Guide (2020), \"The Sprint\""
+  },
+  {
+   "stem": "In Zimmerman's model of self-regulated learning, which are the three cyclical phases?",
+   "source": "Zimmerman, \"Becoming a self-regulated learner: an overview\", Theory into Practice (2002)"
+  },
+  {
+   "stem": "In test-driven development, which step is performed first in each cycle?",
+   "source": "Beck, Test-Driven Development: By Example (2002)"
+  },
+  {
+   "stem": "Which of the following is NOT an appropriate adjustment for a trainee with dyslexia in a programming practical?",
+   "source": "British Dyslexia Association, Dyslexia Style Guide; Revised Special Needs and Inclusive Education Policy (MINEDUC, 2018)"
+  },
+  {
+   "stem": "Which practice makes peer code review a useful learning activity?",
+   "source": "Computing education practice; Hattie and Timperley, \"The power of feedback\" (2007)"
+  },
+  {
+   "stem": "Under Article 130 of Law No 010/2021 of 16/02/2021, a person who opens a college or school of higher education without the written authorisation of the national agency in charge of inspection of higher education institutions is liable to an administrative fine of:",
+   "source": "Law No 010/2021 of 16/02/2021, Art 130 (OG Special of 18/02/2021)"
+  },
+  {
+   "stem": "Under Article 61 of Law No 010/2021, which are the cycles of higher education?",
+   "source": "Law No 010/2021, Art 61"
+  },
+  {
+   "stem": "Which of the following is NOT among the data operations that a data controller or processor must log, at least, under Article 16 of Law No 058/2021?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy, Art 16 (OG Special of 15/10/2021)"
+  },
+  {
+   "stem": "Under Article 49 of Law No 058/2021, what must a data controller enter into when it authorises a third party outside Rwanda to access, share or transfer personal data?",
+   "source": "Law No 058/2021, Art 49"
+  },
+  {
+   "stem": "Under Article 39 of Law No 058/2021, what must a data controller that is neither established nor resident in Rwanda do when it processes the personal data of data subjects located in Rwanda?",
+   "source": "Law No 058/2021, Art 39"
+  },
+  {
+   "stem": "Under Article 36 of Law No 058/2021, who keeps and manages the register of data controllers and data processors?",
+   "source": "Law No 058/2021, Art 36"
+  },
+  {
+   "stem": "Which of the following is a feature of the Rwanda Qualifications Framework (RQF) according to Article 3 of Ministerial Order No 003/MINEDUC/2021?",
+   "source": "Ministerial Order No 003/MINEDUC/2021 of 20/10/2021 determining the Rwanda Qualifications Framework, Art 3 (OG Special of 20/10/2021)"
+  },
+  {
+   "stem": "Which of the following is NOT a feature of the RQF under Article 3 of Ministerial Order No 003/MINEDUC/2021?",
+   "source": "Ministerial Order No 003/MINEDUC/2021, Art 3"
+  },
+  {
+   "stem": "In which periods of the week are co-curricular activities (CCA) scheduled in the 2026-2027 TVET timetable guidelines?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 5"
+  },
+  {
+   "stem": "Which of the following is listed among the technical-skills co-curricular activities for Software Development in the guidelines?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, appendix 3.2"
+  },
+  {
+   "stem": "Whose position is printed as the preparer of the Weekly Plan for Co-Curricular Activities (CCA) in the planning tool attached to the guidelines?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, CCA planning, implementation, monitoring and reporting tools"
+  },
+  {
+   "stem": "Which of the following is NOT among the documents that the note on the CCA report form says must be attached to the report?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, Report on Co-Curricular Activities (CCA)"
+  },
+  {
+   "stem": "Which of the following is listed among the life-skills activities for communication skills in the appendix of the guidelines?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, appendix 3.1 Life skills"
+  },
+  {
+   "stem": "Which transaction isolation level is the default in PostgreSQL?",
+   "source": "PostgreSQL 17 documentation, section 13.2.1 Read Committed Isolation Level"
+  },
+  {
+   "stem": "How many distinct isolation levels does PostgreSQL implement internally, although it accepts all four standard level names?",
+   "source": "PostgreSQL 17 documentation, section 13.2 Transaction Isolation"
+  },
+  {
+   "stem": "What is a nonrepeatable read, as defined in the documentation?",
+   "source": "PostgreSQL 17 documentation, section 13.2 Transaction Isolation"
+  },
+  {
+   "stem": "Which phenomenon, permitted by the SQL standard at the Repeatable Read level, does PostgreSQL's Repeatable Read implementation not allow?",
+   "source": "PostgreSQL 17 documentation, Table 13.1 Transaction Isolation Levels"
+  },
+  {
+   "stem": "A transaction at the Repeatable Read level fails with the error \"could not serialize access due to concurrent update\". What does the documentation say the application should do?",
+   "source": "PostgreSQL 17 documentation, section 13.2.2 Repeatable Read Isolation Level"
+  }
  ]
 }
