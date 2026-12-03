@@ -55532,5 +55532,409 @@
    "stem": "The article says that Ramsden's (the engineer's) chain, devised in the late 18th century, was how long and made of how many links?",
    "source": "https://en.wikipedia.org/wiki/Gunter%27s_chain (Ramsden's (engineer's) chain)"
   }
+ ],
+ "laboratory-technician-a0-rtb-mock-exam-3": [
+  {
+   "stem": "According to the WHO Laboratory Biosafety Manual, fourth edition, which description fits the laboratory coats that must be used as a core requirement?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 3.6.1 Laboratory coats"
+  },
+  {
+   "stem": "What does the WHO Laboratory Biosafety Manual, fourth edition, say about disposable gloves worn for procedures that involve blood, body fluids or other potentially infectious materials?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 3.6.3 Gloves"
+  },
+  {
+   "stem": "Which statement about eye protection is correct under the core requirements of the WHO Laboratory Biosafety Manual, fourth edition?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 3.6.4 Eye protection"
+  },
+  {
+   "stem": "How does the WHO Laboratory Biosafety Manual, fourth edition, treat respiratory protection against biological agents?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 3.6.5 Respiratory protection"
+  },
+  {
+   "stem": "Which practice with pipettes does the WHO Laboratory Biosafety Manual, fourth edition, require to prevent the generation of aerosols?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 3.7.1 Specialized laboratory equipment (Pipettes)"
+  },
+  {
+   "stem": "According to the WHO Laboratory Biosafety Manual, fourth edition, how must tubes be loaded in a centrifuge so that it stays balanced during operation?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 3.7.1 Specialized laboratory equipment (Centrifuges)"
+  },
+  {
+   "stem": "Which type of refrigerator or freezer does the WHO Laboratory Biosafety Manual, fourth edition, require for storing flammable solutions?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 3.7.1 Specialized laboratory equipment (Refrigerators and freezers)"
+  },
+  {
+   "stem": "How does the WHO Laboratory Biosafety Manual, fourth edition, say unlabelled materials found in a refrigerator or freezer must be treated?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 3.7.1 (Refrigerators and freezers)"
+  },
+  {
+   "stem": "Which waste must NOT be treated in an autoclave, according to the WHO Laboratory Biosafety Manual, fourth edition?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 3.5.2 Autoclaving (general safety precautions)"
+  },
+  {
+   "stem": "Which of the following is NOT among the details that the WHO Laboratory Biosafety Manual, fourth edition, says should be written in the autoclave log for each cycle?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 3.5.2 Autoclaving"
+  },
+  {
+   "stem": "How does Table 3.2 of the WHO Laboratory Biosafety Manual, fourth edition, say contaminated sharps, such as needles, scalpels and broken glass, must be collected?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), Table 3.2 Categories of segregated laboratory waste materials and their recommended treatment"
+  },
+  {
+   "stem": "In the transport rules summarised in the WHO Laboratory Biosafety Manual, fourth edition, which UN number is assigned to 'Biological substance, Category B'?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 6.4 and Figure 6.2 / Table 6.1 (classification of infectious substances for transport)"
+  },
+  {
+   "stem": "Which hazards does the GHS pictogram of a skull and crossbones represent?",
+   "source": "Wikipedia, GHS hazard pictograms (GHS06 Toxic); UN GHS (Purple Book)"
+  },
+  {
+   "stem": "A reagent is classified as a carcinogen under the GHS. Which pictogram does its label carry for this hazard?",
+   "source": "Wikipedia, GHS hazard pictograms (GHS08 Serious health hazard); UN GHS (Purple Book)"
+  },
+  {
+   "stem": "On a GHS label, what kind of element is the phrase 'Keep container tightly closed'?",
+   "source": "UN GHS (Purple Book), label elements; Wikipedia, Globally Harmonized System (precautionary statements)"
+  },
+  {
+   "stem": "In which section of a 16-section GHS-format safety data sheet would a technician look for advice on how to dispose of a chemical?",
+   "source": "Wikipedia, Safety data sheet (16-section GHS format); UN GHS Purple Book Annex 4"
+  },
+  {
+   "stem": "On the NFPA 704 hazard diamond, which hazard does the red quadrant show?",
+   "source": "Wikipedia, NFPA 704; NFPA 704 Standard System for the Identification of the Hazards of Materials"
+  },
+  {
+   "stem": "Which class of fire involves flammable liquids such as ethanol and acetone in both the European EN 2 and the US NFPA 10 classification systems?",
+   "source": "BS EN 2 Classification of fires; NFPA 10 Standard for Portable Fire Extinguishers; Wikipedia, Fire class"
+  },
+  {
+   "stem": "Which toxic gas is released when sodium hypochlorite (bleach) is mixed with an acid cleaner?",
+   "source": "CDC MMWR, Chlorine gas from mixing sodium hypochlorite and acidic cleaners; Washington State Department of Health, Dangers of mixing bleach with cleaners"
+  },
+  {
+   "stem": "When diluting concentrated sulphuric acid in the laboratory, which procedure is correct?",
+   "source": "Standard laboratory practice: add acid to water (e.g. University chemical safety guides; ACS Guidelines for Chemical Laboratory Safety)"
+  },
+  {
+   "stem": "Which of the following solvent wastes belongs in the halogenated organic waste container?",
+   "source": "University of Birmingham, Hazardous substances guide chem10 (halogenated and non-halogenated solvent waste); Cornell EHS waste guidance"
+  },
+  {
+   "stem": "Which pair of chemicals must NOT be stored together in the same cabinet?",
+   "source": "ACS, Guidelines for Chemical Laboratory Safety; Safety data sheet Section 10 (stability and reactivity) and GHS oxidiser hazard class"
+  },
+  {
+   "stem": "According to the WHO Laboratory Biosafety Manual, fourth edition, to whom must all incidents be reported, and how?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 3.8 Emergency/incident response"
+  },
+  {
+   "stem": "What does the WHO Laboratory Biosafety Manual, fourth edition, say personnel must do immediately when a spill with a high initial risk occurs, for example one with a large formation of aerosols?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 3.8.1 Biological spill response"
+  },
+  {
+   "stem": "Who must be informed as soon as possible after a high-risk biological spill, according to the WHO Laboratory Biosafety Manual, fourth edition?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 3.8.1 Biological spill response"
+  },
+  {
+   "stem": "A parcel of samples arrives at the laboratory with a breach in the packaging. What does the WHO Laboratory Biosafety Manual, fourth edition, say should be done?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 3.4.1 Receiving specimens"
+  },
+  {
+   "stem": "What does the WHO Laboratory Biosafety Manual, fourth edition, require regarding the health status information of laboratory personnel?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 3.9 Occupational health"
+  },
+  {
+   "stem": "How does Section 7.4 of the WHO Laboratory Biosafety Manual, fourth edition, describe a biosafety manual?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 7.4 Biosafety manual"
+  },
+  {
+   "stem": "Which tool lists the possible causes of a contamination problem in categories on a diagram shaped like a fish skeleton?",
+   "source": "Wikipedia, Ishikawa diagram; Wikipedia, Corrective and preventive action"
+  },
+  {
+   "stem": "In what unit do ATP bioluminescence swabs, used to monitor the cleanliness of food-contact surfaces, report their results?",
+   "source": "Manitoba Agriculture, Luminometers improve rapid hygiene monitoring; Yale EHS, ATP monitoring"
+  },
+  {
+   "stem": "Why can a cracked or improperly sealed tube break or explode when it is removed from liquid nitrogen storage, according to the WHO Laboratory Biosafety Manual, fourth edition?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 3.4.2 Storing specimens"
+  },
+  {
+   "stem": "Which material does the WHO Laboratory Biosafety Manual, fourth edition, prefer for specimen storage containers whenever possible?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 3.4.2 Storing specimens"
+  },
+  {
+   "stem": "According to RTB's Basic TVET School Leadership and Management Procedure Manual, the management of a TVET school makes a report every three months. To whom is it submitted?",
+   "source": "RTB, Basic TVET School Leadership and Management Procedure Manual, section 2.2 B (Management of the TVET school)"
+  },
+  {
+   "stem": "According to Section 5.6.3 of the Revised Special Needs and Inclusive Education Policy (2018), the Ministry of Public Service and Labour will ensure what about the personnel implementing special needs and inclusive education services?",
+   "source": "MINEDUC, Revised Special Needs and Inclusive Education Policy (October 2018), section 5.6.3"
+  },
+  {
+   "stem": "According to Section 6.6 of the Revised Special Needs and Inclusive Education Policy (2018), which institution shall be supported to design and deliver special needs and inclusive education training programmes for all levels of professional development?",
+   "source": "MINEDUC, Revised Special Needs and Inclusive Education Policy (October 2018), section 6.6"
+  },
+  {
+   "stem": "Which of the following is named in Section 6.5 of the Revised Special Needs and Inclusive Education Policy (2018) as a unique communication medium for people who are Deaf-Blind?",
+   "source": "MINEDUC, Revised Special Needs and Inclusive Education Policy (October 2018), section 6.5 Media of communication"
+  },
+  {
+   "stem": "Under Article 64 of Law No 010/2021 of 16/02/2021, which degree concludes the postgraduate cycle of higher education?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (OG Special 18/02/2021), Articles 62 to 64"
+  },
+  {
+   "stem": "Under Article 68 of Law No 010/2021 of 16/02/2021, how is a Government-subsidised institution of higher learning granted accreditation and legal personality?",
+   "source": "Law No 010/2021 of 16/02/2021 (OG Special 18/02/2021), Article 68"
+  },
+  {
+   "stem": "According to RTB's Guide to Career Orientation, Guidance and Counselling (December 2023), what does self-knowledge development include for technical secondary schools (TSSs)?",
+   "source": "RTB, Guide to Career Orientation, Guidance and Counselling (Dec 2023), section 3.1.2 Self-knowledge development"
+  },
+  {
+   "stem": "In RTB's Guide to Career Orientation, Guidance and Counselling, which of the following is a role of the District offices, especially the Education Unit, Employment Service Centres and YEGO Centres?",
+   "source": "RTB, Guide to Career Orientation, Guidance and Counselling (Dec 2023), section 1.2.1 Involved institutions"
+  },
+  {
+   "stem": "Under Presidential Order No 128/01 of 03/12/2020, the recruitment process must not exceed how many working days, counted from the deadline of the advertisement and excluding the days provided for the appeal?",
+   "source": "Presidential Order No 128/01 of 03/12/2020 relating to recruitment of public servants and induction programme (OG Special 04/12/2020), Article 15"
+  },
+  {
+   "stem": "Under Article 16 of Presidential Order No 128/01 of 03/12/2020, in which of the following cases may an institution use direct recruitment?",
+   "source": "Presidential Order No 128/01 of 03/12/2020 relating to recruitment of public servants and induction programme (OG Special 04/12/2020), Article 16"
+  },
+  {
+   "stem": "If two or more candidates obtain equal marks for one job position, which candidate does Article 17 of Presidential Order No 128/01 of 03/12/2020 place first for the job offer?",
+   "source": "Presidential Order No 128/01 of 03/12/2020 relating to recruitment of public servants and induction programme (OG Special 04/12/2020), Article 17"
+  },
+  {
+   "stem": "Which of the following is NOT among the documents that a successful candidate must submit before provisional appointment, under Article 19 of Presidential Order No 128/01 of 03/12/2020?",
+   "source": "Presidential Order No 128/01 of 03/12/2020 relating to recruitment of public servants and induction programme (OG Special 04/12/2020), Article 19"
+  },
+  {
+   "stem": "Within how many working days from the date of the acceptance of the job offer is a successful candidate provisionally appointed, under Article 20 of Presidential Order No 128/01 of 03/12/2020?",
+   "source": "Presidential Order No 128/01 of 03/12/2020 relating to recruitment of public servants and induction programme (OG Special 04/12/2020), Articles 18 and 20"
+  },
+  {
+   "stem": "Which list gives the capabilities that an effective physical security system should enhance, according to Section 8.5 of the WHO Laboratory Biosafety Manual, fourth edition?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 8.5 Physical security control"
+  },
+  {
+   "stem": "Which of the following is NOT among the details that Section 8.2 of the manual says a detailed inventory of biological agents should include?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 8.2 Inventory control"
+  },
+  {
+   "stem": "At least how often does Section 8.7 of the manual say that incident response plans should be reviewed and updated?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 8.7 Emergency/incident response"
+  },
+  {
+   "stem": "How does Section 8.9 of the manual define dual use research of concern?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 8.9 Dual use research of concern"
+  },
+  {
+   "stem": "According to Section 8.4 of the manual, what should succession planning for management, scientific, technical and administrative personnel ensure?",
+   "source": "WHO, Laboratory biosafety manual, fourth edition (2020), section 8.4 Personnel control"
+  }
+ ],
+ "manufacturing-technology-teacher-a0-rtb-mock-exam-3": [
+  {
+   "stem": "In submerged arc welding (SAW), what shields the arc and the molten weld pool from the atmosphere?",
+   "source": "Wikipedia, Submerged arc welding (flux role, continuously fed wire electrode)"
+  },
+  {
+   "stem": "Submerged arc welding is normally limited to which welding positions?",
+   "source": "Wikipedia, Submerged arc welding (welding positions: 1F, 1G and 2F)"
+  },
+  {
+   "stem": "Which group of metals is submerged arc welding mainly limited to?",
+   "source": "Wikipedia, Submerged arc welding (limitations: ferrous metals and some nickel alloys)"
+  },
+  {
+   "stem": "Which current type is the usual choice for gas tungsten arc welding (GTAW) of aluminium and magnesium, because it gives a cleaning action on the surface oxide film?",
+   "source": "Wikipedia, Gas tungsten arc welding (polarity: AC for aluminium and magnesium)"
+  },
+  {
+   "stem": "In the AWS colour code for GTAW tungsten electrodes, which colour identifies a pure tungsten (EWP) electrode?",
+   "source": "Wikipedia, Gas tungsten arc welding (tungsten electrode colour codes); AWS A5.12"
+  },
+  {
+   "stem": "An E7024 covered electrode, classified under AWS A5.1, is intended for which welding positions?",
+   "source": "AWS A5.1 classification digits (Lincoln Electric AWS classifications; TWI Welding consumables part 3)"
+  },
+  {
+   "stem": "In the classification ER70S-6 for a GMAW filler wire (AWS A5.18), what does the letter S show?",
+   "source": "AWS A5.18 classification (AWS forum answer on ER70S6; TWI Welding consumables part 5)"
+  },
+  {
+   "stem": "A GMAW run is made at 24 V and 200 A with a travel speed of 240 mm/min. Ignoring thermal efficiency, what is the arc energy per unit length, using E = (V x I x 60) / (1000 x v) in kJ/mm?",
+   "source": "TWI FAQ, difference between heat input and arc energy; SSAB, welding heat input (Q = 60 U I K / (1000 v))"
+  },
+  {
+   "stem": "In resistance spot welding, a current of 8,000 A passes for 0.2 s through a total resistance of 100 micro-ohm (0.0001 ohm). Using Joule's law, Q = I squared x R x t, how much heat is generated?",
+   "source": "Joule heating (Wikipedia, Joule's first law Q = I^2 R t); Wikipedia, Resistance spot welding"
+  },
+  {
+   "stem": "A welding power source is rated 300 A at a 60% duty cycle, with duty cycle based on a 10-minute period as in IEC 60974-1. For how long can it deliver 300 A in each 10 minutes?",
+   "source": "IEC 60974-1 duty cycle definition (10-minute basis); Miller Welds, Duty cycle"
+  },
+  {
+   "stem": "Which temperature is usually taken as the practical dividing line between soldering and brazing, with brazing using filler metals that melt above it?",
+   "source": "Wikipedia, Soldering (450 C demarcation between soldering and brazing); AWS definition of brazing"
+  },
+  {
+   "stem": "A 63/37 tin-lead solder is called eutectic. How does it melt?",
+   "source": "Wikipedia, Soldering (63/37 eutectic, 183 C; 60/40 183-190 C)"
+  },
+  {
+   "stem": "Which action best prevents slag inclusions in a multi-pass weld made with a flux-based process such as shielded metal arc welding?",
+   "source": "Wikipedia, Welding defect (slag inclusion: clean slag from each bead between passes)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the conditions that together cause hydrogen-induced (cold) cracking in the heat-affected zone of a steel weld?",
+   "source": "Wikipedia, Welding defect (cold/hydrogen-induced cracking: hydrogen, residual tensile stress, high hardness, martensite)"
+  },
+  {
+   "stem": "A steel has these contents in per cent: C 0.20, Mn 1.20, Cr 0.10, Mo 0.05, V 0.05, Ni 0.30 and Cu 0.15. Using the IIW formula CE = C + Mn/6 + (Cr + Mo + V)/5 + (Ni + Cu)/15, what is the carbon equivalent?",
+   "source": "Wikipedia, Carbon equivalent (IIW formula adopted 1967); IIW/EN 1011-2"
+  },
+  {
+   "stem": "In the AWS and ASME welding position designations, what does 3G indicate?",
+   "source": "AWS D1.1 / ASME Section IX test position designations (Lincoln Tech; Red-D-Arc welding positions guide)"
+  },
+  {
+   "stem": "In back-step welding used to control distortion, how are the short weld lengths deposited?",
+   "source": "TWI Job Knowledge, Distortion control: prevention by fabrication techniques (back-step and skip welding)"
+  },
+  {
+   "stem": "Which non-destructive testing method can be used only on ferromagnetic materials such as carbon steel?",
+   "source": "Wikipedia, Nondestructive testing (magnetic particle inspection: ferrous materials)"
+  },
+  {
+   "stem": "Welding or cutting galvanised steel without enough ventilation can cause which illness, from zinc oxide fume?",
+   "source": "HSE, Health risks from welding; CDC/NIOSH on metal fume fever (zinc oxide fume)"
+  },
+  {
+   "stem": "Weld decay in the heat-affected zone of an austenitic stainless steel weld is intergranular corrosion caused by the precipitation of what at the grain boundaries?",
+   "source": "University of Cambridge, Phase Transformations group, Sensitisation of stainless steels; Project Materials, What is weld decay"
+  },
+  {
+   "stem": "In the Fitts and Posner model of skill acquisition, which stage is reached when a trainee's performance becomes more consistent and the attention needed to carry out the skill begins to fall?",
+   "source": "Fitts and Posner (1967), Human Performance; Taylor and Francis chapter on the three stages of skill acquisition"
+  },
+  {
+   "stem": "In Dave's taxonomy of the psychomotor domain, which level comes immediately after 'manipulation'?",
+   "source": "Dave, R. H. (1970), Psychomotor levels, in Armstrong (ed.), Developing and Writing Behavioral Objectives"
+  },
+  {
+   "stem": "A teacher observes trainees at an industrial attachment while they weld in real production work. At which level of Miller's pyramid of assessment is the trainees' performance being judged?",
+   "source": "Miller, G. E. (1990), The assessment of clinical skills/competence/performance; NUS Medicine, Miller's Pyramid of Assessment"
+  },
+  {
+   "stem": "In the SOLO taxonomy, a trainee names several relevant weld defects correctly but cannot explain how they are linked. At which level is this understanding?",
+   "source": "Wikipedia, Structure of observed learning outcome (Biggs and Collis, 1982)"
+  },
+  {
+   "stem": "In Gibbs' reflective cycle (1988), which stage comes immediately after 'feelings'?",
+   "source": "Gibbs, G. (1988), Learning by Doing; University of Edinburgh, Gibbs' Reflective Cycle"
+  },
+  {
+   "stem": "Which of the following is NOT one of the four processes of Bandura's observational learning?",
+   "source": "Bandura (1977), Social Learning Theory; Simply Psychology, Albert Bandura's Social Learning Theory"
+  },
+  {
+   "stem": "In cognitive load theory, which type of load is caused by the way a demonstration or handout is presented, and can be reduced by clearer design?",
+   "source": "Sweller (1988), Cognitive load during problem solving; Wikipedia, Cognitive load"
+  },
+  {
+   "stem": "Which stage did Tuckman and Jensen add in 1977 to the four stages of Tuckman's original model of group development?",
+   "source": "Tuckman and Jensen (1977), Stages of small-group development revisited, Group and Organization Studies 2(4)"
+  },
+  {
+   "stem": "A trainer carries out a job hazard analysis before a welding practical. Following OSHA's approach, what is done immediately after the job to be analysed has been selected?",
+   "source": "OSHA Publication 3071, Job Hazard Analysis"
+  },
+  {
+   "stem": "In the five-stage design thinking process taught at Stanford's d.school, which stage immediately follows 'define'?",
+   "source": "Stanford d.school, Design thinking process (empathize, define, ideate, prototype, test)"
+  },
+  {
+   "stem": "In Bloom's mastery learning approach, what do trainees who fall short of the mastery standard on a formative test receive?",
+   "source": "Bloom (1968), Learning for Mastery; Guskey (2005), Formative classroom assessment and Benjamin S. Bloom"
+  },
+  {
+   "stem": "In Lave and Wenger's theory of situated learning (1991), how do newcomers learn in a community of practice?",
+   "source": "Lave and Wenger (1991), Situated Learning: Legitimate Peripheral Participation"
+  },
+  {
+   "stem": "According to RTB's Basic TVET School Leadership and Management Procedure Manual, which of the following is part of the mandate of the Rwanda TVET Board?",
+   "source": "RTB, Basic TVET School Leadership and Management Procedure Manual, sections 2.1 B, 2.1 C and 2.1 D"
+  },
+  {
+   "stem": "In relation to TVET, which of the following is a power of the National Examination and School Inspection Authority (NESA) according to RTB's Basic TVET School Leadership and Management Procedure Manual?",
+   "source": "RTB, Basic TVET School Leadership and Management Procedure Manual, sections 2.1 B, 2.1 C, 2.1 D and 2.2 A"
+  },
+  {
+   "stem": "What is the vision of Rwanda's Revised Special Needs and Inclusive Education Policy (MINEDUC, 2018)?",
+   "source": "MINEDUC, Revised Special Needs and Inclusive Education Policy (October 2018), section 3.1 Vision"
+  },
+  {
+   "stem": "Section 5.3.1 of the Revised Special Needs and Inclusive Education Policy (2018) says the REB and WDA departments concerned will ensure that which skills are incorporated into the school curricula for some learners with special educational needs who may require them?",
+   "source": "MINEDUC, Revised Special Needs and Inclusive Education Policy (October 2018), section 5.3.1 Curriculum and pedagogical material development"
+  },
+  {
+   "stem": "According to RTB's Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (December 2023), what is the capacity development plan limited to in vocational schools (VSs)?",
+   "source": "RTB, Guide to Career Orientation, Guidance and Counselling (Dec 2023), section 3.1.3 Capacity development plan"
+  },
+  {
+   "stem": "In RTB's Guide to Career Orientation, Guidance and Counselling, RTB monitors the implementation of career orientation, guidance and counselling in VSs and TSSs and provides data to which institution?",
+   "source": "RTB, Guide to Career Orientation, Guidance and Counselling (Dec 2023), section 1.2.1 Involved institutions"
+  },
+  {
+   "stem": "Which of the following is NOT a type of institution of higher learning listed in Article 66 of Law No 010/2021 of 16/02/2021 determining the organisation of education?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (OG Special 18/02/2021), Article 66"
+  },
+  {
+   "stem": "Under Article 67 of Law No 010/2021 of 16/02/2021, how is a public institution of higher learning established?",
+   "source": "Law No 010/2021 of 16/02/2021 (OG Special 18/02/2021), Articles 67 to 69"
+  },
+  {
+   "stem": "According to RTB's TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, which periods of the school week are reserved for Co-Curricular Activities (CCA)?",
+   "source": "RTB, TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 5"
+  },
+  {
+   "stem": "For all levels, how many periods does the school-based and industrial attachment programme count in the 2026-2027 chronogram guidelines?",
+   "source": "RTB, TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 2 (vi)"
+  },
+  {
+   "stem": "On which day of the week are the two periods of Teachers' Continuous Professional Development (CPD) conducted, according to the 2026-2027 guidelines?",
+   "source": "RTB, TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 4.2"
+  },
+  {
+   "stem": "The weekly curricular workload is 50 periods spread over the five working days. How many periods per day are allocated to curriculum modules?",
+   "source": "RTB, TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 4.2"
+  },
+  {
+   "stem": "Which of the following is listed among the co-curricular activities for the Manufacturing Technology trade in the appendix of the 2026-2027 guidelines?",
+   "source": "RTB, TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, appendix 3.2 Technical skills"
+  },
+  {
+   "stem": "In an ISO 2553 (BS EN 22553) weld symbol, what does the dimension marked z give for a fillet weld?",
+   "source": "TWI Job Knowledge, Weld symbols (reissued 27/04/2020): dimension placement"
+  },
+  {
+   "stem": "Under ISO 2553 / EN 22553, how is a weld on the other side of the joint from the arrow shown?",
+   "source": "TWI Job Knowledge, Weld symbols: symbol positions"
+  },
+  {
+   "stem": "According to the TWI note, process numbers from ISO 4063 can be given in the tail of the weld symbol. Which number identifies MAG welding?",
+   "source": "TWI Job Knowledge, Weld symbols: supplementary symbols (ISO 4063 process numbers)"
+  },
+  {
+   "stem": "If a butt weld symbol carries no dimension, what does the TWI note say is normally assumed?",
+   "source": "TWI Job Knowledge, Weld symbols: dimension placement (Fig. 10)"
+  },
+  {
+   "stem": "Where are the longitudinal dimensions of an intermittent fillet weld, such as the number of welds, the weld length and the spacing, written in relation to the weld symbol?",
+   "source": "TWI Job Knowledge, Weld symbols: dimension placement (Fig. 11)"
+  }
  ]
 }
