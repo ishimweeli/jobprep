@@ -43412,5 +43412,409 @@
    "stem": "Why must low-hydrogen (basic, calcium fluoride) electrodes be kept in dry conditions?",
    "source": "Wikipedia, Shielded metal arc welding (calcium fluoride electrodes are hygroscopic; hydrogen embrittlement and cracking)"
   }
+ ],
+ "multimedia-production-teacher-a0-rtb-mock-exam-1": [
+  {
+   "stem": "On a screen that uses the additive RGB colour model, what colour results when red and green light are both shown at full intensity with no blue?",
+   "source": "Colour model (Wikipedia), additive RGB primaries"
+  },
+  {
+   "stem": "In the CMYK model used for printing, why is black ink (the K or 'key' plate) added to cyan, magenta and yellow?",
+   "source": "CMYK color model (Wikipedia), key plate"
+  },
+  {
+   "stem": "In the HSV/HSL colour model, hue is an angle on the colour wheel, with red at 0°, green at 120° and blue at 240°. Which hue angle gives the complementary colour of a colour whose hue is 30° (orange)?",
+   "source": "Color model (Wikipedia), HSL and HSV hue angles; colour wheel theory"
+  },
+  {
+   "stem": "How many different colours can an RGB image with 8 bits per channel (24 bits per pixel) represent?",
+   "source": "Raster graphics (Wikipedia), 24 bits per pixel"
+  },
+  {
+   "stem": "An uncompressed Full HD frame of 1920 × 1080 pixels is stored as RGB with 8 bits per channel and no alpha channel. About how large is one frame? (1 MB = 1,000,000 bytes)",
+   "source": "Raster graphics (Wikipedia); arithmetic from 24 bits per pixel"
+  },
+  {
+   "stem": "In colour theory, what is the gamut of a display or a printer?",
+   "source": "Color model (Wikipedia), gamut"
+  },
+  {
+   "stem": "A designer places the caption, credit and date of a poster close together so that they are read as one group. Which design principle is mainly applied?",
+   "source": "Standard graphic design principles (proximity, alignment, contrast, repetition)"
+  },
+  {
+   "stem": "In typography, what does kerning adjust?",
+   "source": "Kerning (Wikipedia)"
+  },
+  {
+   "stem": "How many times more pixels does a UHD frame of 3840 × 2160 contain than a Full HD frame of 1920 × 1080?",
+   "source": "4K resolution (Wikipedia), UHD 3840 × 2160"
+  },
+  {
+   "stem": "Which colour scheme uses hues that sit next to each other on the colour wheel, such as blue, blue-green and green?",
+   "source": "Colour wheel and colour harmony (standard design theory)"
+  },
+  {
+   "stem": "The twelve basic principles of animation were set out by two Disney animators in which book?",
+   "source": "Twelve basic principles of animation (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the twelve basic principles of animation?",
+   "source": "Twelve basic principles of animation (Wikipedia)"
+  },
+  {
+   "stem": "In the principle of 'slow in and slow out', how are the drawings of an action distributed?",
+   "source": "Twelve basic principles of animation (Wikipedia), slow in and slow out"
+  },
+  {
+   "stem": "An animator draws 'on twos' for a 5-second shot that plays at 24 frames per second. How many drawings are needed?",
+   "source": "Frame rate (Wikipedia), animation on twos at 24 fps"
+  },
+  {
+   "stem": "Which list orders camera shot sizes from the widest framing to the tightest?",
+   "source": "Shot (filmmaking) (Wikipedia), shot sizes"
+  },
+  {
+   "stem": "Which of the following is NOT consistent with the 180-degree rule in a two-person dialogue scene?",
+   "source": "Shot (filmmaking) (Wikipedia); 180-degree rule"
+  },
+  {
+   "stem": "In three-point lighting, what is the main purpose of the backlight (rim light)?",
+   "source": "Three-point lighting (Wikipedia)"
+  },
+  {
+   "stem": "H.264, widely used to deliver video online, is also known by which designation?",
+   "source": "Advanced Video Coding (Wikipedia)"
+  },
+  {
+   "stem": "A 90-second clip is exported at a total (video plus audio) bitrate of 12 megabits per second. What is the approximate file size? (1 byte = 8 bits; 1 MB = 1,000,000 bytes)",
+   "source": "Bitrate × duration ÷ 8 (standard calculation)"
+  },
+  {
+   "stem": "A cut is placed at timecode 00:01:10:12 (HH:MM:SS:FF) on a 24 frames-per-second non-drop-frame timeline. How many frames come before it, counting from 00:00:00:00?",
+   "source": "SMPTE timecode (Wikipedia), SMPTE 12M format HH:MM:SS:FF"
+  },
+  {
+   "stem": "When a trainer designs a module using constructive alignment, which three elements must be aligned with one another?",
+   "source": "Biggs, constructive alignment (standard curriculum design theory)"
+  },
+  {
+   "stem": "Which of the following learning outcomes is NOT written in measurable terms?",
+   "source": "Competence-based curriculum design; Bloom's taxonomy action verbs"
+  },
+  {
+   "stem": "A trainer assesses the practical skill of setting up studio lighting only through a written test. Which quality of assessment is mainly weakened?",
+   "source": "Principles of assessment (validity, reliability, fairness); RTB RPL Operational Manual lists validity among principles"
+  },
+  {
+   "stem": "A rubric scores a trainee's animation separately on timing, drawing quality and presentation, and then adds the three scores. What is this type of rubric called?",
+   "source": "Standard assessment theory (analytic and holistic rubrics)"
+  },
+  {
+   "stem": "At the start of a module, a trainer gives a short practical task to find out what trainees can already do. What type of assessment is this?",
+   "source": "Standard assessment theory; Ministerial Order 001/MINEDUC/2021 Arts 20-26 for the other terms"
+  },
+  {
+   "stem": "Which type of portfolio presents a trainee's selected best finished work for display, for example to a prospective employer or client?",
+   "source": "Portfolio assessment (standard types of portfolio); RTB pedagogy course, portfolio management chapter"
+  },
+  {
+   "stem": "Which ILO instrument sets out international guidance on quality apprenticeships?",
+   "source": "ILO, Quality Apprenticeships Recommendation, 2023 (No. 208), ILC 111th session"
+  },
+  {
+   "stem": "In RTB's Basic TVET School Leadership and Management Procedure Manual, which member of the school management conducts internal verification and facilitates external verification?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, Deputy School Manager in charge of Studies"
+  },
+  {
+   "stem": "Under Article 30 of Ministerial Order No 001/MINEDUC/2021, on what condition may the school committee in charge of promotion, repetition and dismissal transfer a student to another school or combination?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021, Art 30"
+  },
+  {
+   "stem": "Which of the following is NOT a purpose of moderation in assessment?",
+   "source": "Standard assessment theory (moderation and internal verification)"
+  },
+  {
+   "stem": "In the Kirkpatrick model for evaluating training, which level measures whether trainees apply what they learned in their work after the training?",
+   "source": "Kirkpatrick four-level training evaluation model"
+  },
+  {
+   "stem": "What is the main purpose of a training needs analysis?",
+   "source": "Standard training-management theory; RTB Basic TVET Manual lists training-needs assessment among the Deputy's duties"
+  },
+  {
+   "stem": "Under Law No 010/2021 of 16/02/2021 determining the organisation of education, into which three types are education institutions divided?",
+   "source": "Law No 010/2021 of 16/02/2021, Art 8 (Official Gazette Special of 18/02/2021)"
+  },
+  {
+   "stem": "According to Article 17 of Law No 010/2021, which instrument establishes the special statute governing teachers in basic, technical and vocational education institutions?",
+   "source": "Law No 010/2021 of 16/02/2021, Art 17"
+  },
+  {
+   "stem": "Under Article 19 of Law No 010/2021, how are the curricula for technical and vocational education and training from level 1 to level 5 established?",
+   "source": "Law No 010/2021 of 16/02/2021, Art 19"
+  },
+  {
+   "stem": "Under Article 12 of Presidential Order No 123/01 of 15/10/2020, a member of the RTB Board of Directors loses membership if he or she is absent from meetings, without valid reasons, how many consecutive times?",
+   "source": "Presidential Order No 123/01 of 15/10/2020, Art 12 (Official Gazette No 32 bis of 19/10/2020)"
+  },
+  {
+   "stem": "Article 6 of Ministerial Order No 002/MINEDUC/2021 says that TVET programmes at levels 3 to 5 are based on economic pillars. Which of the following is NOT one of those pillars?",
+   "source": "Ministerial Order No 002/MINEDUC/2021 of 20/10/2021, Art 6 (Official Gazette Special of 20/10/2021)"
+  },
+  {
+   "stem": "Which earlier Ministerial Order does Ministerial Order No 002/MINEDUC/2021 repeal in its repealing provision?",
+   "source": "Ministerial Order No 002/MINEDUC/2021 of 20/10/2021, Art 9"
+  },
+  {
+   "stem": "The Rwanda Qualifications Framework (Ministerial Order No 003/MINEDUC/2021) is anchored to five domains. Which of the following is NOT one of them?",
+   "source": "Ministerial Order No 003/MINEDUC/2021 of 20/10/2021, Art 3"
+  },
+  {
+   "stem": "NST2 (2024-2029) targets raising the share of upper-secondary learners enrolled in technical and vocational training from 43% to what level by 2028/29?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, PA-28 and results framework"
+  },
+  {
+   "stem": "The manual says that physical resource management in a TVET school should have seven prominent characteristics. Which of the following is NOT one of them?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, Physical Resources Management"
+  },
+  {
+   "stem": "In the manual, what does the characteristic of 'coordination' require of the sections of a TVET school?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, Physical Resources Management"
+  },
+  {
+   "stem": "What does the manual call the 'new concept' for managing physical resources?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, Physical Resources Management"
+  },
+  {
+   "stem": "According to the manual, which step comes first in the procedure for improving the management of physical resources?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, Physical Resources Management"
+  },
+  {
+   "stem": "Which of the following does the manual require of the School Manager in the supervision of physical resources?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, Physical Resources Management"
+  },
+  {
+   "stem": "Under the Law, for how long are the economic rights in an ordinary work protected?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 307"
+  },
+  {
+   "stem": "Under the Law, when is a work original?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 284"
+  },
+  {
+   "stem": "Which of the following is NOT among the moral rights of an author listed in the Law?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Arts 288 and 289"
+  },
+  {
+   "stem": "Under the Law, if a person commissions a work in exchange for remuneration, who owns the economic rights in that work, unless a written contract states otherwise?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 316"
+  },
+  {
+   "stem": "Under Article 294 of the Law, which statement about the use of a work for teaching purposes is correct?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 294"
+  }
+ ],
+ "multimedia-production-teacher-a1-rtb-mock-exam-1": [
+  {
+   "stem": "A photographer closes the aperture from f/5.6 by one full stop. Which f-number does the lens now show?",
+   "source": "F-number (Wikipedia), standard full-stop series"
+  },
+  {
+   "stem": "A correctly exposed photograph is taken at f/8 and 1/125 s. The photographer then opens the aperture to f/5.6, which lets in twice as much light. Which shutter speed keeps the same exposure at the same ISO?",
+   "source": "Exposure (photography) (Wikipedia); f-number (Wikipedia)"
+  },
+  {
+   "stem": "With the same lens, focal length and distance to the subject, which aperture gives the shallowest depth of field?",
+   "source": "F-number (Wikipedia), depth of field"
+  },
+  {
+   "stem": "Which of the following is NOT a way to let more light reach the sensor?",
+   "source": "Exposure (photography) (Wikipedia)"
+  },
+  {
+   "stem": "A trainee's photograph of a running athlete shows motion blur. Which adjustment is the most direct fix?",
+   "source": "Exposure (photography) (Wikipedia), shutter speed and motion blur"
+  },
+  {
+   "stem": "What is the usual drawback of setting a very high ISO value?",
+   "source": "Exposure (photography) (Wikipedia), ISO"
+  },
+  {
+   "stem": "How does the rule of thirds divide the frame, and where does it suggest placing key elements?",
+   "source": "Rule of thirds (Wikipedia)"
+  },
+  {
+   "stem": "Compared with a JPEG file produced by the camera, what is the main advantage of shooting in RAW?",
+   "source": "Standard digital photography practice (RAW versus JPEG)"
+  },
+  {
+   "stem": "A logo drawn as a vector graphic is enlarged to the size of a billboard. What happens to its quality?",
+   "source": "Raster graphics (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following image formats does NOT support transparency?",
+   "source": "PNG and GIF (Wikipedia); JPEG does not support transparency"
+  },
+  {
+   "stem": "A 6 × 4 inch photographic print is to be produced at 300 pixels per inch. What minimum pixel dimensions should the image file have?",
+   "source": "Pixel density arithmetic (pixels = inches × pixels per inch)"
+  },
+  {
+   "stem": "In desktop publishing (PostScript) units, how many inches is a type size of 36 points?",
+   "source": "Point (typography) (Wikipedia), 72 points per inch"
+  },
+  {
+   "stem": "When preparing a poster file for a printer, what is bleed?",
+   "source": "Bleed (printing) (Wikipedia)"
+  },
+  {
+   "stem": "In a layered image editor, a trainee hides part of a layer without erasing any pixels by painting on its layer mask. By common convention, which mask colour hides the layer's pixels?",
+   "source": "Standard layer-mask convention in image editors"
+  },
+  {
+   "stem": "How many colours can a single frame of a GIF image contain at most?",
+   "source": "GIF (Wikipedia)"
+  },
+  {
+   "stem": "In video editing, what is a J-cut?",
+   "source": "Split edit (Wikipedia), J cut and L cut"
+  },
+  {
+   "stem": "A trainee exports a file named interview.mp4. What is MP4 in this case?",
+   "source": "MP4 file format (Wikipedia), MPEG-4 Part 14"
+  },
+  {
+   "stem": "In non-destructive video editing, what happens to the original media files when a trainee trims a clip on the timeline?",
+   "source": "Standard non-linear editing practice"
+  },
+  {
+   "stem": "On a timeline, a trainee uses a ripple delete on a clip between two other clips. What does this do?",
+   "source": "Standard non-linear editing terminology (ripple delete)"
+  },
+  {
+   "stem": "In an interview video, the extra footage cut over the speaker's voice, such as shots of the workshop that the speaker is describing, is called:",
+   "source": "Standard video editing terminology (A-roll and B-roll)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the facilitation approaches named in the CBT delivery chapter of RTB's TVET teacher pedagogical training course?",
+   "source": "RTB e-learning, TVET Teacher's Pedagogical Training Material, chapter on CBT delivery (course outline)"
+  },
+  {
+   "stem": "Which assessment method is the most suitable for judging how a trainee sets up and operates a studio camera?",
+   "source": "Competence-based assessment (standard practice); Ministerial Order No 001/MINEDUC/2021, Art 26"
+  },
+  {
+   "stem": "In a competency standard, which part specifies what a trainee must do, and to what standard, to show competence in an element of competence?",
+   "source": "Competence-based training and assessment (standard structure of competency standards)"
+  },
+  {
+   "stem": "Under Article 17 of Ministerial Order No 001/MINEDUC/2021, what must a TVET school or training centre have?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021, Art 17"
+  },
+  {
+   "stem": "How does Rwanda's Revised Special Needs and Inclusive Education Policy (2018) describe inclusive education?",
+   "source": "MINEDUC, Revised Special Needs and Inclusive Education Policy (October 2018), definitions"
+  },
+  {
+   "stem": "A trainee is judged not yet competent in a practical assessment. Which action fits competence-based assessment?",
+   "source": "Competence-based assessment (standard practice); advert duty 'reassess where need be'"
+  },
+  {
+   "stem": "Which document describes, for one lesson, the objectives, the activities of trainer and trainees, the resources and the assessment?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual (tools for managing teaching and learning); standard practice"
+  },
+  {
+   "stem": "Cleaning lenses and checking cables on a fixed schedule, before any fault appears, is an example of which kind of maintenance?",
+   "source": "Standard maintenance management terminology"
+  },
+  {
+   "stem": "In cooperative learning, what does 'individual accountability' mean?",
+   "source": "Cooperative learning (Johnson and Johnson); RTB pedagogy course lists the cooperative approach"
+  },
+  {
+   "stem": "According to RTB's Basic TVET School Leadership and Management Procedure Manual, over what period is strategic planning conducted at TVET school level?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.1"
+  },
+  {
+   "stem": "Which of the following is NOT a feature of effective feedback to a trainee on a practical task?",
+   "source": "Standard assessment practice; advert duty 'provide timely feedback to students'"
+  },
+  {
+   "stem": "Trainees check their own photographs against the performance criteria and rate themselves before handing the work in. Which technique is this?",
+   "source": "Standard assessment theory"
+  },
+  {
+   "stem": "Which of the following is listed in Article 3(3) of Prime Minister's Order No 033/03 of 12/11/2024 among the employees of general secondary, professional, and technical and vocational education and training schools?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Art 3"
+  },
+  {
+   "stem": "Under Article 10 of Prime Minister's Order No 033/03 of 12/11/2024, which examination does a teacher candidate sit in addition to the recruitment examination, failing which he or she cannot be recruited?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Art 10(2)"
+  },
+  {
+   "stem": "Which of the following is NOT a category of teachers in basic education under Article 26 of Prime Minister's Order No 033/03 of 12/11/2024?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Art 26"
+  },
+  {
+   "stem": "According to RTB's Client Service Charter, which unit coordinates all the projects and development partners that support skills development up to level 5?",
+   "source": "RTB Client Service Charter, core responsibilities and structure"
+  },
+  {
+   "stem": "Under Article 66 of Prime Minister's Order No 033/03 of 12/11/2024, which fault is sanctioned with suspension for a period not exceeding three months?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Arts 63, 64 and 66"
+  },
+  {
+   "stem": "What does an employee who is suspended for a period not exceeding three months under Prime Minister's Order No 033/03 receive during the suspension?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Art 66(3)"
+  },
+  {
+   "stem": "Which of the following is NOT listed among what a TVET school shall have under Article 13 of Ministerial Order No 001/MINEDUC/2021?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021, Art 13"
+  },
+  {
+   "stem": "Under Article 7 of Ministerial Order No 002/MINEDUC/2021, on which approaches are all the subjects provided by the curriculum taught?",
+   "source": "Ministerial Order No 002/MINEDUC/2021 of 20/10/2021, Art 7"
+  },
+  {
+   "stem": "Who organises the national TVET Public Awareness Campaign, and when is it usually held?",
+   "source": "Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (RTB, December 2023), section 2.1"
+  },
+  {
+   "stem": "During the campaign, how many surrounding secondary schools are Technical Secondary Schools asked to visit to reach O-Level students?",
+   "source": "Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (RTB, December 2023), section 2.1"
+  },
+  {
+   "stem": "In a Technical Secondary School, at which level is the development of students' self-awareness implemented, for the whole year?",
+   "source": "Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (RTB, December 2023), sections 3.1 to 3.3"
+  },
+  {
+   "stem": "For the career fair in a Technical Secondary School, how long must at least one company expert or entrepreneur for each trade spend with each Level 4 class?",
+   "source": "Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (RTB, December 2023), section 3.2"
+  },
+  {
+   "stem": "Which of the following is NOT listed among the additional possible orientation activities in the guide?",
+   "source": "Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (RTB, December 2023), section 2.3"
+  },
+  {
+   "stem": "WCAG 2.2 is organised around four principles. Which of the following is NOT one of them?",
+   "source": "W3C Web Content Accessibility Guidelines (WCAG) 2.2, quick reference"
+  },
+  {
+   "stem": "Which success criterion requires text alternatives for non-text content such as photographs, and at which conformance level?",
+   "source": "W3C Web Content Accessibility Guidelines (WCAG) 2.2, quick reference, SC 1.1.1"
+  },
+  {
+   "stem": "What does Success Criterion 1.2.2 (Level A) require for the videos on the site?",
+   "source": "W3C Web Content Accessibility Guidelines (WCAG) 2.2, quick reference, SC 1.2.2"
+  },
+  {
+   "stem": "What contrast ratio does Success Criterion 1.4.3 (Level AA) require between text and its background?",
+   "source": "W3C Web Content Accessibility Guidelines (WCAG) 2.2, quick reference, SC 1.4.3"
+  },
+  {
+   "stem": "Under Success Criterion 2.3.1 (Level A), what is the limit for flashing content on a page?",
+   "source": "W3C Web Content Accessibility Guidelines (WCAG) 2.2, quick reference, SC 2.3.1 and SC 2.2.2"
+  }
  ]
 }
