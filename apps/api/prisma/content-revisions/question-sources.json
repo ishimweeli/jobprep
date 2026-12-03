@@ -55128,5 +55128,409 @@
    "stem": "Which smaller and more flexible form factor has superseded mSATA for solid-state drives?",
    "source": "Serial ATA (Wikipedia), M.2 (NGFF)"
   }
+ ],
+ "public-work-teacher-a0-rtb-mock-exam-3": [
+  {
+   "stem": "In the cement designation CEM I 42.5 R under the European standard EN 197-1, what do \"42.5\" and \"R\" mean?",
+   "source": "EN 197-1 strength classes as printed in cement data sheets, e.g. Dyckerhoff CEM I 42,5 N/R technical data (res.dyckerhoff.com)"
+  },
+  {
+   "stem": "A sand sample has cumulative percentages retained of 3, 15, 33, 56, 83 and 96 on the 4.75, 2.36, 1.18, 0.600, 0.300 and 0.150 mm sieves. What is its fineness modulus (sum of these cumulative percentages divided by 100)?",
+   "source": "Fineness modulus method (ASTM C136 / C125 sieve series), Iowa DOT IM 302; JoVE Fineness Modulus"
+  },
+  {
+   "stem": "How does ASTM C125 distinguish coarse aggregate from fine aggregate?",
+   "source": "ASTM C125 Standard Terminology Relating to Concrete and Concrete Aggregates (coarse aggregate, fine aggregate)"
+  },
+  {
+   "stem": "In the Los Angeles abrasion test for small-size coarse aggregate (ASTM C131), the sample and steel spheres are rotated in the drum for how many revolutions?",
+   "source": "ASTM C131; Wikipedia, Los Angeles abrasion test; Pavement Interactive, Los Angeles Abrasion"
+  },
+  {
+   "stem": "A concrete mix contains 320 kg of cement and 192 litres of free water per cubic metre. What is its water/cement ratio by mass?",
+   "source": "Wikipedia, Concrete (Abrams' law, water-cement ratio); definition of w/c ratio by mass"
+  },
+  {
+   "stem": "According to the Wikipedia article on concrete, superplasticizers are added to fresh concrete mainly so that the water content can be reduced, at the same workability, by roughly how much?",
+   "source": "Wikipedia, Concrete (Composition, Admixtures)"
+  },
+  {
+   "stem": "In a compression test under EN 12390-3, a 150 mm concrete cube fails at a maximum load of 675 kN. What is its compressive strength to the nearest 0.1 MPa?",
+   "source": "EN 12390-3 Testing hardened concrete: compressive strength of test specimens (strength = F / Ac, to nearest 0.1 MPa)"
+  },
+  {
+   "stem": "A 150 mm diameter by 300 mm high concrete cylinder is tested under ASTM C39 and fails at 477 kN. Taking the loaded area as 17,671 mm2, what is its compressive strength to the nearest 0.1 MPa?",
+   "source": "ASTM C39/C39M Compressive Strength of Cylindrical Concrete Specimens (150 x 300 mm cylinder; stress = load / area)"
+  },
+  {
+   "stem": "According to the Wikipedia article on concrete, provided it is kept moist, a mix typically reaches over 90 per cent of its final strength within about how long?",
+   "source": "Wikipedia, Concrete (Production, Curing: maintaining optimal conditions for cement hydration)"
+  },
+  {
+   "stem": "How does a liquid membrane curing compound sprayed on fresh concrete work?",
+   "source": "Wikipedia, Concrete (Curing techniques avoiding water loss by evaporation)"
+  },
+  {
+   "stem": "Taking the density of steel as 7,850 kg/m3, what is the mass per metre of a plain round reinforcing bar of 16 mm diameter?",
+   "source": "Wikipedia, Rebar (metric bar sizes: 16.0 mm, 1.58 kg/m, 201 mm2); steel density 7,850 kg/m3"
+  },
+  {
+   "stem": "In United States reinforcing-bar grading (for example ASTM A615 or A706), what minimum yield strength does Grade 60 correspond to?",
+   "source": "Wikipedia, Rebar (Grades: Grade 60 (420 MPa) is the most widely used rebar grade in the US)"
+  },
+  {
+   "stem": "Why does corrosion of reinforcing steel crack and spall the surrounding concrete cover?",
+   "source": "Wikipedia, Rebar (Corrosion: rust occupies more volume than steel, oxide jacking)"
+  },
+  {
+   "stem": "Of the five standard premixed mortar types M, S, N, O and K, which has the highest compressive strength?",
+   "source": "Wikipedia, Mortar (masonry), table of mortar types (ASTM mortar types M, S, N, O, K)"
+  },
+  {
+   "stem": "Why should Portland cement mortar not be used to repoint a building that was built with lime mortar?",
+   "source": "Wikipedia, Mortar (masonry) (lime mortar is softer than cement mortar; Portland cement should not be used for repointing older lime-mortar buildings; mortar is the sacrificial element)"
+  },
+  {
+   "stem": "A modern UK brick measures 215 x 102.5 x 65 mm and is laid with 10 mm joints. About how many bricks are needed per square metre of a half-brick (single-skin) stretcher-bond wall face, ignoring waste?",
+   "source": "Wikipedia, Brick (UK size 215 x 102.5 x 65 mm; unit size with 10 mm joint 225 x 112.5 x 75 mm); standard half-brick stretcher bond tables (59 per m2)"
+  },
+  {
+   "stem": "A timber sample weighs 1.20 kg when cut and 1.00 kg after oven-drying to constant mass. What is its moisture content on the oven-dry basis?",
+   "source": "Wikipedia, Wood drying (moisture content calculated as the mass change as a proportion of the dry mass)"
+  },
+  {
+   "stem": "As timber dries below its fibre saturation point, in which direction is shrinkage greatest?",
+   "source": "Wikipedia, Wood drying (shrinkage direction; fibre saturation point 25 to 30 per cent)"
+  },
+  {
+   "stem": "A bitumen is specified as \"60/70 penetration grade\". What do the figures 60 and 70 express?",
+   "source": "Designing Buildings Wiki, Penetration bitumen; Bharat Petroleum bitumen specification (penetration at 25 C, 100 g, 5 s, 0.1 mm)"
+  },
+  {
+   "stem": "According to the Wikipedia article on asphalt concrete, at about what temperature is the aggregate mixed with the binder in hot-mix asphalt made with unmodified (virgin) bitumen?",
+   "source": "Wikipedia, Asphalt concrete (hot-mix: aggregate mixed at about 150 C (300 F) for virgin asphalt)"
+  },
+  {
+   "stem": "In Simpson's (1972) taxonomy of the psychomotor domain, which level describes a trainee who creates new procedures to solve a particular problem, going beyond modifying a known procedure?",
+   "source": "Simpson (1972) psychomotor domain; UIC Teaching guide, Bloom's Taxonomy of Educational Objectives (psychomotor levels)"
+  },
+  {
+   "stem": "In the Job Instruction method developed by Training Within Industry, which step comes immediately after \"Present the operation\"?",
+   "source": "Training Within Industry Job Instruction (lean.org TWI lexicon; TWI Job Instruction Card)"
+  },
+  {
+   "stem": "In Krathwohl's taxonomy of the affective domain, which is the lowest level, at which a trainee is only willing to pay attention to something, for example a safety demonstration?",
+   "source": "Wikipedia, Bloom's taxonomy (affective domain: receiving, responding, valuing, organizing, characterizing); Krathwohl, Bloom and Masia (1964), Handbook II: Affective Domain"
+  },
+  {
+   "stem": "A trainer begins each practical day with a five-minute briefing on the hazards, controls and emergency arrangements of that day's task. What is this short pre-start briefing commonly called?",
+   "source": "Designing Buildings Wiki, Toolbox talk for construction workers; WorkSafe WA, Toolbox and pre-start talks"
+  },
+  {
+   "stem": "During a concrete-mixing practical, wet cement splashes onto a trainee's forearm. What should the trainer have the trainee do first?",
+   "source": "Wikipedia, Portland cement (Safety issues: wet cement is strongly caustic; wash off promptly)"
+  },
+  {
+   "stem": "When assessing a trainee's preparation and placing of concrete in a practical test, why should the assessor observe the process and not only inspect the finished slab?",
+   "source": "RTB TVET Teacher's Pedagogical Training Material, Ch.6 Competence-based assessment (tools and planning); Ministerial Order 001/MINEDUC/2021 Art 26"
+  },
+  {
+   "stem": "A checklist lists \"wears the required PPE throughout\" as a critical criterion. A trainee builds the masonry task to standard but removes safety glasses during cutting. What is the correct judgement?",
+   "source": "RTB RPL Operational Manual, glossary (competency-based assessment, NYC) and RTB TVET Teacher's Pedagogical Training Material Ch.6"
+  },
+  {
+   "stem": "A trainee on industrial attachment at a road site is told to operate a roller alone, without any training. What should the school's supervising trainer do first?",
+   "source": "RTB Career Guidance and Counselling Manual (Jan 2024), Part 3: internship/apprenticeship agreement and follow-up of trainees; Law 66/2018 Art 77"
+  },
+  {
+   "stem": "Which of the following is NOT a normal purpose of a school trainer's supervision visit to a trainee on industrial attachment?",
+   "source": "RTB Career Guidance and Counselling Manual (Jan 2024), Part 3 (links with companies, trainee booklet, follow-up and assessment of trainees in companies)"
+  },
+  {
+   "stem": "A trainee who uses a wheelchair joins a site practical on uneven ground. Which approach best includes the trainee while keeping the competence standard?",
+   "source": "Revised Special Needs and Inclusive Education Policy (MINEDUC, Oct 2018), glossary: inclusive education; individualized teaching strategies"
+  },
+  {
+   "stem": "Several trainees read slowly in English. Which way of giving safety instructions before a practical best helps them?",
+   "source": "RTB TVET Teacher's Pedagogical Training Material, Ch.5 (health and safety, class management); Revised SNE and Inclusive Education Policy 2018 (inclusive teaching strategies)"
+  },
+  {
+   "stem": "A workshop has four sets of bricklaying tools for 24 trainees. Which arrangement gives every trainee practice time in the session?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, 3.3 B (maximum use of available resources); RTB pedagogical training material Ch.5 (facilitation approaches)"
+  },
+  {
+   "stem": "RTB's 2026-2027 chronogram guidelines list technical-skills co-curricular activities for each trade. Which of the following is listed for the Public Works trade?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027 (Aug 2026), Appendix 3.2 Technical skills (20. Public Works)"
+  },
+  {
+   "stem": "The Education Sector Strategic Plan 2024-2029 aims to raise the number of schools with standard workshops from 522 in 2023/24 to how many by 2028/29?",
+   "source": "ESSP 2024-2029 (abridged), results framework: # of schools with standard workshops, baseline 522, target 606 (2028/29)"
+  },
+  {
+   "stem": "Under Article 8 of Ministerial Order No 002/MINEDUC/2021, what happens to learners in TVET who are studying trades that are not provided for in the Order?",
+   "source": "Ministerial Order No 002/MINEDUC/2021 of 20/10/2021, Art 8 Transitional period (Official Gazette Special of 20/10/2021)"
+  },
+  {
+   "stem": "Under Article 6 of Ministerial Order No 003/MINEDUC/2021 determining the Rwanda Qualifications Framework, where are the modalities for a learner to move from one category of education to another indicated?",
+   "source": "Ministerial Order No 003/MINEDUC/2021 of 20/10/2021, Art 6 (Official Gazette Special of 20/10/2021)"
+  },
+  {
+   "stem": "RTB's Guide to Career Orientation, Guidance and Counselling sets key messages for orientation activities. Which of the following is NOT one of them?",
+   "source": "RTB Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (Dec 2023), Section Two (key messages)"
+  },
+  {
+   "stem": "In the Guide to Career Orientation, Guidance and Counselling, when does the career orientation period of a Technical Secondary School occur?",
+   "source": "RTB Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (Dec 2023), Section Two: Career orientation activities"
+  },
+  {
+   "stem": "In the glossary of Rwanda's Revised Special Needs and Inclusive Education Policy (2018), what are \"mainstream schools\"?",
+   "source": "Revised Special Needs and Inclusive Education Policy (MINEDUC, October 2018), glossary: Mainstream schools"
+  },
+  {
+   "stem": "In the glossary of the Revised Special Needs and Inclusive Education Policy (2018), the Child-Friendly School is based on the principle that every child should study in an environment that is:",
+   "source": "Revised Special Needs and Inclusive Education Policy (MINEDUC, October 2018), glossary: Child-Friendly School"
+  },
+  {
+   "stem": "According to the manual, what is the primary goal of school human resource management?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 A (HR Management), pp 79-81"
+  },
+  {
+   "stem": "Which of the following is NOT among the personnel-related activities that the manual says school human resource management coordinates?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 A (HR Management), pp 79-81"
+  },
+  {
+   "stem": "For underperforming staff, which action does the manual list among its performance management strategies?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 A (HR Management), pp 79-81"
+  },
+  {
+   "stem": "Which of the following does the manual list as a way to promote work-life balance among staff?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 A (HR Management), pp 79-81"
+  },
+  {
+   "stem": "Under communication and collaboration, which strategy does the manual recommend for school staff?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 A (HR Management), pp 79-81"
+  },
+  {
+   "stem": "According to the article, Joseph Aspdin's 1824 patent named the cement \"Portland\" because of its resemblance to what?",
+   "source": "https://en.wikipedia.org/wiki/Portland_cement (History)"
+  },
+  {
+   "stem": "At about what temperature does fusion take place in the kiln when modern Portland cement clinker is made?",
+   "source": "https://en.wikipedia.org/wiki/Portland_cement (Manufacturing)"
+  },
+  {
+   "stem": "Which typical compressive strength does the article give for Portland cement concrete at 3 days?",
+   "source": "https://en.wikipedia.org/wiki/Portland_cement (Use)"
+  },
+  {
+   "stem": "Under EN 197-1, as quoted in the article, the magnesium oxide content of Portland cement must not exceed what share by mass?",
+   "source": "https://en.wikipedia.org/wiki/Portland_cement (Composition)"
+  },
+  {
+   "stem": "The article says that making white Portland cement requires sintering at around what temperature, instead of the normal one?",
+   "source": "https://en.wikipedia.org/wiki/Portland_cement (Types: White Portland cement)"
+  }
+ ],
+ "public-works-teacher-a1-rtb-mock-exam-3": [
+  {
+   "stem": "A 30 m steel tape is standardised at 20 degrees C and is used at 36 degrees C to measure a distance of 80.00 m. Taking the coefficient of expansion of steel as 0.0000116 per degree C, what temperature correction applies to the measured length?",
+   "source": "https://en.wikipedia.org/wiki/Tape_correction_(surveying) (Temperature: Ct = C L (Tm - Ts), C = 0.0000116 per degree C, Ts often 20 C, Ct added)"
+  },
+  {
+   "stem": "A steel tape is held at its two ends only, with no support between them, while a distance is measured. How does the sag of the tape affect the reading, and how is it corrected?",
+   "source": "https://en.wikipedia.org/wiki/Tape_correction_(surveying) (Sag: Cs subtracted, d = L - Cs; a sagging tape reads too large)"
+  },
+  {
+   "stem": "A tape laid along a uniform gentle slope measures 40.000 m between two pegs whose heights differ by 1.200 m. Using the approximation Ch = h^2 / (2s), what is the horizontal distance between the pegs?",
+   "source": "https://en.wikipedia.org/wiki/Tape_correction_(surveying) (Slope: gentle slopes m < 20 per cent, Ch = h^2/(2s), subtracted)"
+  },
+  {
+   "stem": "A tape marked \"30 m\" is found, by comparison with a standard, to be 30.015 m long. Four whole tape lengths are laid out and recorded as 120.000 m. What is the true length measured?",
+   "source": "https://en.wikipedia.org/wiki/Tape_correction_(surveying) (Incorrect tape length: systematic error corrected by standardisation)"
+  },
+  {
+   "stem": "A steel tape used in hot sun repeatedly gives distances that are all slightly too short by an amount that can be calculated. Into which class of survey error does this fall?",
+   "source": "Wikipedia, Surveying (Errors and accuracy: gross, systematic and random errors; temperature on a chain)"
+  },
+  {
+   "stem": "In differential levelling, what must happen to the staff at a change (turning) point while the level is moved forward to its next set-up?",
+   "source": "https://en.wikipedia.org/wiki/Levelling (Optical levelling, 1.1.1 Turning a level)"
+  },
+  {
+   "stem": "What does the compensator inside an automatic level do?",
+   "source": "https://en.wikipedia.org/wiki/Levelling (Instruments: Automatic level)"
+  },
+  {
+   "stem": "A level is set up and the backsight on a bench mark of reduced level 1,450.250 m reads 1.380 m. What is the height of the instrument (height of collimation)?",
+   "source": "https://en.wikipedia.org/wiki/Levelling (height of instrument H.I. computed from the backsight reading)"
+  },
+  {
+   "stem": "With the height of instrument at 101.400 m, a staff held upside down against the underside of a beam reads 0.850 m. What is the reduced level of the underside of the beam?",
+   "source": "Surveying textbooks, levelling with an inverted staff (reduced level = HI + inverted reading); Wikipedia, Levelling"
+  },
+  {
+   "stem": "In the rise and fall method of booking levels, the arithmetic check requires which quantities to agree?",
+   "source": "https://en.wikipedia.org/wiki/Levelling (BS, FS, change in elevation = BS - FS); standard levelling booking check"
+  },
+  {
+   "stem": "In chain surveying, what is the main purpose of a check (proof) line measured across a triangle of the framework?",
+   "source": "Chain surveying notes (check or proof line, tie line, base line), e.g. theconstructor.org Chain survey; slideshare Chain surveying"
+  },
+  {
+   "stem": "A rectangular foundation is set out 5 m by 12 m. How long must each diagonal be if the corners are square?",
+   "source": "Pythagoras theorem; 5-12-13 set-out check (RTB Public Works Level 3: set out road alignment / building set-out)"
+  },
+  {
+   "stem": "On a circular curve of radius 80 m, the offset y from the tangent at a distance x = 8 m from the tangent point is set out using the approximation y = x^2 / (2R). What is y?",
+   "source": "Engineering Surveying (perpendicular offsets from the tangent, y = x^2/2R for short chords); surveying course notes on circular curves"
+  },
+  {
+   "stem": "A circular curve of radius 200 m has a deflection angle of 60 degrees. Taking tan 30 degrees as 0.5774, what is the tangent length T = R tan(delta/2)?",
+   "source": "Circular curve geometry, tangent length T = R tan(delta/2) (RTB Public Works Level 3: set out road alignment)"
+  },
+  {
+   "stem": "A fence line measures 38 mm on a 1:500 site plan. What is its length on the ground?",
+   "source": "Plan scales: ground length = plan length x scale denominator"
+  },
+  {
+   "stem": "A plot measures 24 square centimetres on a 1:1,000 plan. What is its area on the ground?",
+   "source": "Plan scales: area scale is the square of the linear scale"
+  },
+  {
+   "stem": "An embankment 40 m long has a uniform trapezoidal cross-section with a top width of 6 m, a base width of 12 m and a height of 1.5 m. What is its volume?",
+   "source": "Earthworks volume by cross-section area x length (Wikipedia, Earthworks (engineering)); trapezoid area"
+  },
+  {
+   "stem": "A rectangular pit 10 m long and 6 m wide is excavated to a depth of 1.2 m. A tipper carries 6 cubic metres per load. Ignoring any change of volume on excavation, how many loads carry the soil away?",
+   "source": "Earthworks quantities: volume = length x width x depth; load count"
+  },
+  {
+   "stem": "A drain invert starts at a reduced level of 1,603.200 m and must fall at 1 in 80 along a 36 m length. What is the invert level at the far end?",
+   "source": "Gradient 1 in n = fall / length (RTB Public Works Level 3: construct drainage structures; set out road alignment)"
+  },
+  {
+   "stem": "What are boning rods used for in drainage and trench work?",
+   "source": "Drainage construction handbooks (boning rods, sight rails, traveller), e.g. Chest of Books, Construction of Drains; PavingExpert, Setting out"
+  },
+  {
+   "stem": "In the 5S method for organising a workshop, what does the step \"Shine\" involve?",
+   "source": "Wikipedia, 5S (methodology); ASQ, Five S tutorial"
+  },
+  {
+   "stem": "Before a roadside surveying exercise, a trainer pairs the trainees and tells each pair to look out for one another and report any problem. What is this arrangement commonly called?",
+   "source": "Occupational safety practice for field work and site visits; RTB TVET Teacher's Pedagogical Training Material Ch.5 (health and safety, class management)"
+  },
+  {
+   "stem": "A trainee refuses to wear a safety helmet during a visit to a works site. What should the trainer do?",
+   "source": "Law No 66/2018 Art 79 (protective equipment: instructions and verification of use); RTB Pedagogical Training Material Ch.5"
+  },
+  {
+   "stem": "In a field party of four trainees sharing one level, why should the roles of booker, staffman and instrument operator be rotated between practicals?",
+   "source": "RTB TVET Teacher's Pedagogical Training Material Ch.5 (facilitation approaches: cooperative, experiential); competence-based training practice"
+  },
+  {
+   "stem": "A trainee's levelling booking fails the arithmetic check by 0.012 m. Which feedback best develops the trainee's competence?",
+   "source": "RTB TVET Teacher's Pedagogical Training Material Ch.6 (formative assessment and feedback)"
+  },
+  {
+   "stem": "Before trainees leave for industrial attachment, which content should the school's pre-attachment orientation include?",
+   "source": "RTB Career Guidance and Counselling Manual (Jan 2024), Part 3 (links with companies, internship agreement, trainee booklet for follow-up)"
+  },
+  {
+   "stem": "During industrial attachment, who normally gives the trainee daily guidance and completes the host company's evaluation of the trainee?",
+   "source": "RTB Career Guidance and Counselling Manual (Jan 2024), Part 3 (follow-up and assessment of trainees placed in companies)"
+  },
+  {
+   "stem": "A trainee with colour-vision deficiency has difficulty with colour-coded pegs and ranging rods. Which adjustment suits the trainee best?",
+   "source": "Revised Special Needs and Inclusive Education Policy (MINEDUC, Oct 2018), individualized teaching strategies; inclusive education principle (flexibly adapting to every learner)"
+  },
+  {
+   "stem": "A trainee who joined Level 3 from a Kinyarwanda-medium school finds technical English terms hard. Which support helps most?",
+   "source": "Law No 010/2021 Art 20 (medium of instruction); RTB Pedagogical Training Material Ch.5; Revised SNE and Inclusive Education Policy 2018"
+  },
+  {
+   "stem": "Before a practical test in which trainees take level readings, why should the assessor check that all the instruments are in adjustment?",
+   "source": "RTB RPL Operational Manual (principles of assessment: fairness, equity, validity, reliability, feasibility)"
+  },
+  {
+   "stem": "What is the best way to close a field practical on setting out?",
+   "source": "Kolb-style reflection in RTB TVET Teacher's Pedagogical Training Material Ch.5; feedback practice in competence-based training"
+  },
+  {
+   "stem": "Which practice best encourages girls to take part fully in a field practical?",
+   "source": "RTB Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (Dec 2023), Section Two (key messages: promote inclusion and gender equality in TVET)"
+  },
+  {
+   "stem": "In the 2026-2027 guidelines, which items does the note on the Report on Co-Curricular Activities (CCA) say should be attached to the report?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027 (Aug 2026), Appendix: CCA planning, implementation, monitoring and reporting tools (note under the report template)"
+  },
+  {
+   "stem": "The Education Sector Strategic Plan 2024-2029 sets a target for career guidance and counselling corners in TVET schools, from none in 2023/24 to how many by 2028/29?",
+   "source": "ESSP 2024-2029 (abridged), Outcome 1 of basic TVET and results framework: number of career guidance and counselling corners"
+  },
+  {
+   "stem": "According to RTB's Guide to Career Orientation, Guidance and Counselling, which body established a guidance and counselling unit to monitor guidance activities in schools and organise teacher training in the field?",
+   "source": "RTB Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (Dec 2023), 1.1 Policy framework"
+  },
+  {
+   "stem": "In the glossary of the Revised Special Needs and Inclusive Education Policy (2018), what is a multidisciplinary team?",
+   "source": "Revised Special Needs and Inclusive Education Policy (MINEDUC, October 2018), glossary: Multidisciplinary team"
+  },
+  {
+   "stem": "In the glossary of the Revised Special Needs and Inclusive Education Policy (2018), \"support services\" are special services offered by professionals in support of ordinary teachers. Which of the following is given as an example?",
+   "source": "Revised Special Needs and Inclusive Education Policy (MINEDUC, October 2018), glossary: Support services"
+  },
+  {
+   "stem": "The Education Sector Strategic Plan 2024-2029 gives a baseline of 2,223 TVET classrooms constructed in 2023/24. What is its target for 2028/29?",
+   "source": "ESSP 2024-2029 (abridged), results framework table (page 9) and narrative: # of TVET classrooms constructed, baseline 2,223, target 3,153 (2028/29)"
+  },
+  {
+   "stem": "In the 2026-2027 timetable guidelines for TVET schools, how many periods a week are set aside for research, library work and clubs?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027 (Aug 2026), 4.2 Timetabling and weekly allocation summary"
+  },
+  {
+   "stem": "In RTB's Guide to Career Orientation, Guidance and Counselling, which of the following is a task of RTB itself?",
+   "source": "RTB Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (Dec 2023), 1.2.1 Involved institutions"
+  },
+  {
+   "stem": "Under Article 13 of the Order, what must a TVET school with a boarding system have in addition to the facilities that every TVET school needs?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021 determining standards in education, Official Gazette Special of 20/10/2021, Art 13(8)"
+  },
+  {
+   "stem": "Which dedicated space does Article 13 list for girls in a TVET school?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021 determining standards in education, Official Gazette Special of 20/10/2021, Art 13(9)"
+  },
+  {
+   "stem": "Which of the following must the school leadership of a TVET school demonstrate, according to Article 14?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021 determining standards in education, Official Gazette Special of 20/10/2021, Art 14"
+  },
+  {
+   "stem": "What does Article 19 require of the administrative and support staff of a school?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021 determining standards in education, Official Gazette Special of 20/10/2021, Art 19"
+  },
+  {
+   "stem": "Which of the following is NOT among the facilities that Article 13 requires of a TVET school?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021 determining standards in education, Official Gazette Special of 20/10/2021, Art 13(1)-(12)"
+  },
+  {
+   "stem": "According to the article, who devised the chain, and in which year?",
+   "source": "https://en.wikipedia.org/wiki/Gunter%27s_chain (lead)"
+  },
+  {
+   "stem": "What is the length of a single link of Gunter's chain?",
+   "source": "https://en.wikipedia.org/wiki/Gunter%27s_chain (lead: 66 feet (20.1 m), 100 links, link 7.92 inches (201 mm))"
+  },
+  {
+   "stem": "According to the article, how many square chains make one acre?",
+   "source": "https://en.wikipedia.org/wiki/Gunter%27s_chain (Acre: 10 square chains; Ogilby 1675)"
+  },
+  {
+   "stem": "How many Gunter's chains make a statute mile, according to the article?",
+   "source": "https://en.wikipedia.org/wiki/Gunter%27s_chain (Furlong 10 chains; statute mile 80 chains)"
+  },
+  {
+   "stem": "The article says that Ramsden's (the engineer's) chain, devised in the late 18th century, was how long and made of how many links?",
+   "source": "https://en.wikipedia.org/wiki/Gunter%27s_chain (Ramsden's (engineer's) chain)"
+  }
  ]
 }
