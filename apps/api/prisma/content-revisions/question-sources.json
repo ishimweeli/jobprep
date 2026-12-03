@@ -43816,5 +43816,409 @@
    "stem": "Under Success Criterion 2.3.1 (Level A), what is the limit for flashing content on a page?",
    "source": "W3C Web Content Accessibility Guidelines (WCAG) 2.2, quick reference, SC 2.3.1 and SC 2.2.2"
   }
+ ],
+ "electronic-and-telecommunication-teacher-a0-rtb-mock-exam-1": [
+  {
+   "stem": "Kirchhoff's current law states that, at any node of a circuit:",
+   "source": "Kirchhoff's circuit laws (Wikipedia), KCL"
+  },
+  {
+   "stem": "A 12 V battery supplies three resistors connected in series. The voltage drops across the first two are 5 V and 4 V. By Kirchhoff's voltage law, the voltage across the third resistor is:",
+   "source": "Kirchhoff's circuit laws (Wikipedia), KVL"
+  },
+  {
+   "stem": "A resistor of 1.2 kΩ is connected across a 24 V DC supply. The current through it is:",
+   "source": "Ohm's law (standard circuit theory; Wikipedia, Ohm's law)"
+  },
+  {
+   "stem": "Two resistors of 120 Ω and 60 Ω are connected in parallel. The equivalent resistance is:",
+   "source": "Series and parallel circuits (Wikipedia)"
+  },
+  {
+   "stem": "A 220 Ω resistor carries a current of 50 mA. The power dissipated in it is:",
+   "source": "Electric power (Wikipedia), P = I²R"
+  },
+  {
+   "stem": "A 10 kΩ resistor is connected in series with a 22 µF capacitor. The time constant τ = RC of the circuit is:",
+   "source": "RC circuit (Wikipedia), time constant"
+  },
+  {
+   "stem": "An ideal 0.5 H inductor is connected to a 50 Hz supply. Its inductive reactance X_L = 2πfL is approximately:",
+   "source": "Electrical reactance (Wikipedia), inductive reactance"
+  },
+  {
+   "stem": "A series RLC circuit has L = 10 mH and C = 0.1 µF. Its resonant frequency is approximately:",
+   "source": "RLC circuit (Wikipedia), resonance"
+  },
+  {
+   "stem": "A sinusoidal voltage has a peak value of 325 V. Its RMS value is approximately:",
+   "source": "Root mean square (Wikipedia), sinusoid"
+  },
+  {
+   "stem": "A linear source network is replaced by its Thévenin equivalent, a voltage source Vth in series with a resistance Rth. Maximum power is delivered to a load resistor RL when:",
+   "source": "Maximum power transfer theorem (Wikipedia)"
+  },
+  {
+   "stem": "A silicon junction diode conducting in the forward direction has a voltage drop of approximately:",
+   "source": "Rectifier (Wikipedia), diode forward drop"
+  },
+  {
+   "stem": "Which statement about a full-wave bridge rectifier supplied from 50 Hz mains is NOT correct?",
+   "source": "Rectifier (Wikipedia)"
+  },
+  {
+   "stem": "An ideal half-wave rectifier is fed with a sine wave of 10 V peak. The average (DC) output voltage is about:",
+   "source": "Rectifier (Wikipedia), half-wave"
+  },
+  {
+   "stem": "An ideal transformer has 1,000 turns on its primary winding and 100 turns on its secondary winding. With 240 V AC applied to the primary, the secondary voltage is:",
+   "source": "Transformer (Wikipedia), ideal transformer equation"
+  },
+  {
+   "stem": "Which statement about the operating regions of an NPN bipolar junction transistor is NOT correct?",
+   "source": "Bipolar junction transistor (Wikipedia), regions of operation"
+  },
+  {
+   "stem": "A bipolar transistor with a current gain β = 100 operates in the forward-active region with a base current of 40 µA. The collector current is approximately:",
+   "source": "Bipolar junction transistor (Wikipedia), current gain"
+  },
+  {
+   "stem": "Which of the following is NOT a property of an ideal operational amplifier?",
+   "source": "Operational amplifier (Wikipedia), ideal op-amps"
+  },
+  {
+   "stem": "An ideal inverting amplifier has an input resistor of 10 kΩ and a feedback resistor of 100 kΩ. Its voltage gain is:",
+   "source": "Inverting amplifier (standard op-amp theory; Wikipedia, Operational amplifier applications)"
+  },
+  {
+   "stem": "A non-inverting amplifier built with an ideal op-amp has Rf = 20 kΩ and Rg = 10 kΩ. Its voltage gain is:",
+   "source": "Operational amplifier (Wikipedia), non-inverting amplifier"
+  },
+  {
+   "stem": "According to the glossary of RTB's RPL Operational Manual, which of the following does NOT describe competency-based assessment?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, Glossary"
+  },
+  {
+   "stem": "RTB's Recognition of Prior Learning (RPL) Operational Manual is limited to the recognition of competences aligned with which levels of the Rwanda Qualifications Framework?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, section 1.5"
+  },
+  {
+   "stem": "Which of the following is NOT a principle underpinning the Rwandan RPL system, as listed in RTB's RPL Operational Manual?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, section 2.1.1"
+  },
+  {
+   "stem": "Which of the following learning outcomes for an electronics module is written in observable, measurable terms?",
+   "source": "Bloom's taxonomy (Wikipedia); RTB TVET Teacher's Pedagogical Training Material, Chapters 4 and 6 (competence-based planning and assessment)"
+  },
+  {
+   "stem": "In a TVET school, what is the purpose of internal verification of assessment?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, responsibilities of the Deputy School Manager in charge of Studies"
+  },
+  {
+   "stem": "Which of the following belongs in a trainee's portfolio of evidence for a practical unit in electronics?",
+   "source": "RTB TVET Teacher's Pedagogical Training Material (e-learning), Chapter 7 Portfolio management; RPL Operational Manual (portfolio method)"
+  },
+  {
+   "stem": "Which of the following is NOT part of safe preparation before servicing a switched-mode power supply that contains large electrolytic capacitors?",
+   "source": "Electrical safety in workshops (HSE, Electrical safety at work INDG231); standard TVET workshop practice"
+  },
+  {
+   "stem": "A fire starts in live electrical equipment in the workshop. Which extinguishing agent is suitable?",
+   "source": "UK HSE / fire extinguisher types guidance (Wikipedia, Fire extinguisher: carbon dioxide for electrical fires)"
+  },
+  {
+   "stem": "Why do trainees wear an earthed anti-static wrist strap when handling CMOS integrated circuits?",
+   "source": "Electrostatic discharge (Wikipedia), wrist straps and ESD control"
+  },
+  {
+   "stem": "In RTB's 2026-2027 guidelines, from which document is a training chronogram developed for each level of each trade?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 2"
+  },
+  {
+   "stem": "Which of the following is listed among the technical-skills co-curricular activities for Electronics and Telecommunication in RTB's 2026-2027 guidelines?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, Appendix 3.2 Technical skills"
+  },
+  {
+   "stem": "Which of the following is NOT a responsibility of RTB in the RPL arrangements described in its RPL Operational Manual?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, roles and responsibilities (RTB; trade unions)"
+  },
+  {
+   "stem": "In RTB's Guide to Career Orientation, Guidance and Counselling for basic TVET, an internship is defined as:",
+   "source": "RTB Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (Dec 2023), Glossary"
+  },
+  {
+   "stem": "What did RTB's 2026-2027 timetable guidelines introduce regarding Teachers' Continuous Professional Development (CPD)?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 1 Introduction"
+  },
+  {
+   "stem": "While observing a trainee wire a circuit in a practical assessment, against what should the assessor judge the performance?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, Glossary (competency-based assessment, evidence)"
+  },
+  {
+   "stem": "According to RTB's Basic TVET School Leadership and Management Procedure Manual, the rules and regulations of a school should give particular focus to the prevention of:",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section on Rules and Regulations"
+  },
+  {
+   "stem": "Which of the following is NOT a duty of the Director General of RTB under Article 22 of Presidential Order No 123/01 of 15/10/2020?",
+   "source": "Presidential Order No 123/01 of 15/10/2020 establishing RTB (Official Gazette No 32 bis of 19/10/2020), Articles 10 and 22"
+  },
+  {
+   "stem": "Under Presidential Order No 123/01 of 15/10/2020, which category of institution is RTB?",
+   "source": "Presidential Order No 123/01 of 15/10/2020 establishing RTB (Official Gazette No 32 bis of 19/10/2020), Article 4"
+  },
+  {
+   "stem": "Rwanda's Vision 2050 aims for upper-middle-income status by 2035. What GDP per capita does it set as the target for 2035?",
+   "source": "Vision 2050 (abridged version), Government of Rwanda"
+  },
+  {
+   "stem": "In the Rwanda Qualifications Framework (Ministerial Order No 003/MINEDUC/2021), which TVET qualification is placed at level 5?",
+   "source": "Ministerial Order No 003/MINEDUC/2021 of 20/10/2021 determining the Rwanda Qualifications Framework (Official Gazette Special of 20/10/2021), table of levels"
+  },
+  {
+   "stem": "Prime Minister's Order No 033/03 of 12/11/2024 lists the categories of employees of TVET schools. Which of the following is NOT one of them?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 3(3)"
+  },
+  {
+   "stem": "Under Article 39 of the Prime Minister's Order, the City of Kigali or the District temporarily replaces a teacher who suspends work for more than how many days?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 39"
+  },
+  {
+   "stem": "How is the period served by a substitute teacher in replacement treated under Article 40?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 40(3)"
+  },
+  {
+   "stem": "What is the length of the employment contract signed by a substitute teacher under Article 40?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 40(2)"
+  },
+  {
+   "stem": "When the employment contract of a substitute teacher expires, what happens to him or her under Article 40?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 40(4)"
+  },
+  {
+   "stem": "Under Article 41, the salary of a substitute teacher is equivalent to the salary of:",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Article 41"
+  },
+  {
+   "stem": "Which engineer designed the 555 timer IC in 1971 under contract to Signetics?",
+   "source": "555 timer IC (Wikipedia), history"
+  },
+  {
+   "stem": "A 555 timer is wired as a one-shot with R = 100 kΩ and C = 10 µF. The output pulse width is approximately:",
+   "source": "555 timer IC (Wikipedia), monostable mode"
+  },
+  {
+   "stem": "A 555 timer astable oscillator uses R1 = 1 kΩ, R2 = 7 kΩ and C = 0.1 µF. Its output frequency is approximately:",
+   "source": "555 timer IC (Wikipedia), astable mode"
+  },
+  {
+   "stem": "The supply voltage range of the original bipolar 555 timer is approximately:",
+   "source": "555 timer IC (Wikipedia), specifications"
+  },
+  {
+   "stem": "Inside the 555 timer, three equal resistors form a voltage divider that sets the reference levels of the two comparators at:",
+   "source": "555 timer IC (Wikipedia), internal structure"
+  }
+ ],
+ "electronic-and-telecommunication-teacher-a1-rtb-mock-exam-1": [
+  {
+   "stem": "A capacitor is marked 0.47 µF. The same value expressed in nanofarads is:",
+   "source": "SI prefixes (Wikipedia, Metric prefix): micro = 10^-6, nano = 10^-9"
+  },
+  {
+   "stem": "To measure the current drawn by a lamp with a multimeter, the meter must be connected:",
+   "source": "Multimeter (Wikipedia); standard electrical measurement practice"
+  },
+  {
+   "stem": "A trainee wants to measure the resistance of a resistor that is soldered into a circuit board. Which of the following is NOT correct procedure?",
+   "source": "Multimeter (Wikipedia), resistance measurement; standard workshop practice"
+  },
+  {
+   "stem": "How many terminals does a standard potentiometer used as an adjustable voltage divider have?",
+   "source": "Potentiometer (Wikipedia): a three-terminal resistor with a sliding or rotating contact that forms an adjustable voltage divider"
+  },
+  {
+   "stem": "Resistors of 100 Ω, 220 Ω and 330 Ω are connected in series. The total resistance is:",
+   "source": "Series and parallel circuits (Wikipedia)"
+  },
+  {
+   "stem": "A 12 V DC motor draws a current of 2.5 A. The electrical power it takes from the supply is:",
+   "source": "Electric power (Wikipedia)"
+  },
+  {
+   "stem": "In a parallel circuit connected to a single supply, which quantity is always the same across every branch?",
+   "source": "Series and parallel circuits (Wikipedia)"
+  },
+  {
+   "stem": "In a string of lamps connected in series, the filament of one lamp burns out and becomes an open circuit. What happens to the other lamps?",
+   "source": "Series and parallel circuits (Wikipedia)"
+  },
+  {
+   "stem": "How does a fuse protect an electrical circuit?",
+   "source": "Fuse (electrical) (Wikipedia)"
+  },
+  {
+   "stem": "A colleague is holding a damaged mains appliance and is being shocked. Which of the following should you NOT do?",
+   "source": "Electric shock first aid guidance (HSE; Red Cross)"
+  },
+  {
+   "stem": "A red LED has a forward voltage of 2 V and is to carry 15 mA from a 5 V supply. The series resistor needed is:",
+   "source": "LED circuit (Wikipedia), series resistor calculation"
+  },
+  {
+   "stem": "A digital multimeter is set to its diode-test range and its probes are connected across a good silicon diode in the reverse direction. The display normally shows:",
+   "source": "Diode (Wikipedia); Multimeter (Wikipedia), diode test range"
+  },
+  {
+   "stem": "What is the likely result of connecting a polarised electrolytic capacitor the wrong way round in a power supply?",
+   "source": "Electrolytic capacitor (Wikipedia), polarity and failure"
+  },
+  {
+   "stem": "Radio waves with frequencies from 30 MHz to 300 MHz belong to which ITU band?",
+   "source": "Radio spectrum (Wikipedia), ITU designations"
+  },
+  {
+   "stem": "A 7805 fixed voltage regulator provides an output of:",
+   "source": "78xx (Wikipedia)"
+  },
+  {
+   "stem": "What is the function of the large electrolytic capacitor connected across the output of a rectifier in a power supply?",
+   "source": "Rectifier (Wikipedia), smoothing and reservoir capacitor"
+  },
+  {
+   "stem": "In a basic block diagram of a communication system, which block converts the message from the source into a signal suitable for sending through the channel?",
+   "source": "Communications system (Wikipedia), Shannon-Weaver block diagram"
+  },
+  {
+   "stem": "A radio wave has a frequency of 100 MHz. Taking the speed of radio waves as 3 x 10^8 m/s, its wavelength is:",
+   "source": "Wavelength (Wikipedia), λ = c/f"
+  },
+  {
+   "stem": "An amplifier increases signal power by a factor of 100. Its power gain in decibels is:",
+   "source": "Decibel (Wikipedia): power ratio = 10 log10(P2/P1)"
+  },
+  {
+   "stem": "According to RTB's RPL Operational Manual, which step opens the RPL implementation process?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, section 2.2.1"
+  },
+  {
+   "stem": "In RTB's RPL Operational Manual, what is 'evidence'?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, Glossary"
+  },
+  {
+   "stem": "According to RTB's RPL Operational Manual, RPL facilitators and assessors should be competent, independent and:",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, section 2.1.2 Standards of RPL"
+  },
+  {
+   "stem": "A trainer uses an observation checklist while trainees solder a joint during a practical assessment. What is the main advantage of the checklist?",
+   "source": "RTB TVET Teacher's Pedagogical Training Material (e-learning), Chapter 6 Competence-based assessment (tools); Basic TVET Manual (performance criteria checklist)"
+  },
+  {
+   "stem": "Which feedback best helps a trainee to improve after a marked practical assessment?",
+   "source": "RTB TVET Teacher's Pedagogical Training Material, Chapter 6; advert duties (mark assessments and provide feedback)"
+  },
+  {
+   "stem": "Which of the following would NOT normally appear in a trainer's session plan?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual (session plan among the teaching tools); RTB pedagogy course Chapter 4 (CBT session planning)"
+  },
+  {
+   "stem": "In the electronics workshop, where should a hot soldering iron be placed when it is not being used?",
+   "source": "Soldering iron safety (HSE electronics workshop guidance); standard workshop practice"
+  },
+  {
+   "stem": "Which method gives a good soldered joint on a through-hole component?",
+   "source": "Soldering (Wikipedia), technique; standard electronics workshop practice"
+  },
+  {
+   "stem": "A trainee measures a voltage of unknown size with a multimeter that has manual ranging. Which range should be selected first?",
+   "source": "Multimeter (Wikipedia), ranges; standard measurement practice"
+  },
+  {
+   "stem": "Where do RTB's 2026-2027 guidelines say the online training chronograms can be accessed?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 3"
+  },
+  {
+   "stem": "In RTB's 2026-2027 TVET chronogram guidelines, one learning period in the class timetable is equivalent to how many minutes?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 2: \"one (1) learning period equivalent to 40 minutes\""
+  },
+  {
+   "stem": "Which of the following is NOT one of the seven characteristics of physical resource management in a TVET school, according to RTB's Basic TVET School Leadership and Management Procedure Manual?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, Physical Resource Management"
+  },
+  {
+   "stem": "In RTB's Guide to Career Orientation, Guidance and Counselling for basic TVET, which institution organises the national TVET public awareness campaign, usually held once a year in February?",
+   "source": "RTB Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (Dec 2023), section 2.1"
+  },
+  {
+   "stem": "Which of the following is NOT required of the school leadership of a TVET school by Article 18 of Ministerial Order No 001/MINEDUC/2021?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021 determining standards in education (Official Gazette Special of 20/10/2021), Article 18"
+  },
+  {
+   "stem": "Which of the following is NOT one of the six types of Holland's RIASEC typology, used in RTB's Career Guidance and Counselling Manual?",
+   "source": "RTB Career Guidance and Counselling Manual (Jan 2024), Holland typology; Holland codes (Wikipedia)"
+  },
+  {
+   "stem": "What is the total duration, in hours, of RTB's Career Guidance and Counselling Manual (training manual)?",
+   "source": "RTB Career Guidance and Counselling Manual (Jan 2024), structure"
+  },
+  {
+   "stem": "Under Article 7 of Presidential Order No 123/01 of 15/10/2020, RTB is supervised by:",
+   "source": "Presidential Order No 123/01 of 15/10/2020 establishing RTB (Official Gazette No 32 bis of 19/10/2020), Article 7"
+  },
+  {
+   "stem": "Which of the following is NOT among the core values listed in the RTB Client Service Charter?",
+   "source": "Rwanda TVET Board Client Service Charter, RTB core values"
+  },
+  {
+   "stem": "The Education Sector Strategic Plan (ESSP) 2024-2029 aims to increase the number of TVET classrooms constructed from 2,223 to how many?",
+   "source": "Education Sector Strategic Plan 2024-2029 (abridged), outcome on basic TVET and workplace learning"
+  },
+  {
+   "stem": "In the Rwanda Qualifications Framework (Ministerial Order No 003/MINEDUC/2021), at which level is the Advanced Diploma placed?",
+   "source": "Ministerial Order No 003/MINEDUC/2021 of 20/10/2021 determining the Rwanda Qualifications Framework (Official Gazette Special of 20/10/2021), table of levels"
+  },
+  {
+   "stem": "Under Article 15 of Presidential Order No 123/01 of 15/10/2020, how often does the RTB Board of Directors meet in the ordinary course?",
+   "source": "Presidential Order No 123/01 of 15/10/2020 establishing RTB (Official Gazette No 32 bis of 19/10/2020), Article 15"
+  },
+  {
+   "stem": "What is the aim of the assessment of knowledge and skills to which, under Article 21, every learner in every cycle is subject?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 21"
+  },
+  {
+   "stem": "On what basis is a learner promoted from one level to another or from one cycle to another under Article 22?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 22"
+  },
+  {
+   "stem": "Under Article 23, the Government contributes in covering which costs for a learner in public and Government-subsidised technical and vocational secondary schools?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 23"
+  },
+  {
+   "stem": "Under Article 24, which body is responsible for getting a place where a learner carries out the internship required by the curriculum?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 24"
+  },
+  {
+   "stem": "Which of the following is a category of technical and vocational basic education institution under Article 30?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 30"
+  },
+  {
+   "stem": "In the resistor colour code, which colour stands for the digit 5?",
+   "source": "Electronic color code (Wikipedia); IEC 60062:2016 marking codes for resistors and capacitors"
+  },
+  {
+   "stem": "A four-band resistor is coloured red, red, orange, gold. Its value and tolerance are:",
+   "source": "Electronic color code (Wikipedia); IEC 60062:2016 marking codes for resistors and capacitors"
+  },
+  {
+   "stem": "A four-band resistor is coloured brown, black, green, silver. Its value and tolerance are:",
+   "source": "Electronic color code (Wikipedia); IEC 60062:2016 marking codes for resistors and capacitors"
+  },
+  {
+   "stem": "A five-band precision resistor is coloured orange, orange, black, red, brown. Its value and tolerance are:",
+   "source": "Electronic color code (Wikipedia); IEC 60062:2016 marking codes for resistors and capacitors"
+  },
+  {
+   "stem": "A resistor marked with only three colour bands has a tolerance of:",
+   "source": "Electronic color code (Wikipedia); IEC 60062:2016 marking codes for resistors and capacitors"
+  }
  ]
 }
