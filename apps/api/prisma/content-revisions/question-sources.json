@@ -46846,5 +46846,409 @@
    "stem": "Which statement about a name with a single leading underscore, such as _spam, is NOT correct according to the Python tutorial?",
    "source": "Python 3 Tutorial, chapter 9 Classes (docs.python.org/3/tutorial/classes.html), section 9.6 Private Variables"
   }
+ ],
+ "senior-civil-engineer-minema-mock-exam-5": [
+  {
+   "stem": "In the Casagrande liquid limit test (ASTM D4318), the liquid limit is the water content at which the groove cut in the soil pat closes over a distance of 12.7 mm after how many blows of the cup?",
+   "source": "Wikipedia, Atterberg limits (Casagrande's method, ASTM D4318): https://en.wikipedia.org/wiki/Atterberg_limits"
+  },
+  {
+   "stem": "In the plastic limit test (ASTM D4318), the plastic limit is the water content at which a soil thread rolled out on a flat surface begins to break apart at a diameter of about:",
+   "source": "Wikipedia, Atterberg limits (Plastic limit, ASTM D4318): https://en.wikipedia.org/wiki/Atterberg_limits"
+  },
+  {
+   "stem": "A clay has a liquid limit of 60%, a plastic limit of 25% and a natural water content of 40%. Its consistency index, Ic = (LL − w) / (LL − PL), is closest to:",
+   "source": "Wikipedia, Atterberg limits (liquidity index and consistency index): https://en.wikipedia.org/wiki/Atterberg_limits"
+  },
+  {
+   "stem": "The activity of a clay is the ratio of its plasticity index to its clay-size fraction. The clay is termed active when its activity exceeds:",
+   "source": "Wikipedia, Atterberg limits (Activity): https://en.wikipedia.org/wiki/Atterberg_limits"
+  },
+  {
+   "stem": "In terms of effective stress, the Mohr–Coulomb expression for the shear strength tau_f of a soil on a failure plane carrying a normal effective stress sigma' (with effective cohesion c' and effective friction angle phi') is:",
+   "source": "Wikipedia, Shear strength (soil), Mohr–Coulomb: https://en.wikipedia.org/wiki/Shear_strength_(soil)"
+  },
+  {
+   "stem": "In Darcy's law for flow through a saturated soil, Q = k i A, where i is the hydraulic gradient (dimensionless) and A the cross-sectional area. The coefficient of permeability k therefore has the dimensions of:",
+   "source": "Wikipedia, Darcy's law: https://en.wikipedia.org/wiki/Darcy%27s_law"
+  },
+  {
+   "stem": "A footing has an ultimate bearing capacity of 540 kPa. Using a factor of safety of 3, the allowable bearing capacity is:",
+   "source": "Wikipedia, Bearing capacity (Factor of safety): https://en.wikipedia.org/wiki/Bearing_capacity"
+  },
+  {
+   "stem": "According to the classical description of the bearing capacity failure of foundations, which of the following is NOT one of the three modes of failure?",
+   "source": "Wikipedia, Bearing capacity (modes of failure): https://en.wikipedia.org/wiki/Bearing_capacity"
+  },
+  {
+   "stem": "Which of the following statements about the laboratory California bearing ratio (CBR) test, as commonly specified (for example ASTM D1883 or IS 2720 Part 16), is NOT correct?",
+   "source": "Wikipedia, California bearing ratio (Definition, Test procedure): https://en.wikipedia.org/wiki/California_bearing_ratio"
+  },
+  {
+   "stem": "In a flexible road pavement, the layers from the top surface downwards are normally:",
+   "source": "Standard highway engineering practice; see Wikipedia, Pavement engineering: https://en.wikipedia.org/wiki/Pavement_engineering"
+  },
+  {
+   "stem": "A roadside drain has a Manning coefficient n = 0.025, a hydraulic radius of 0.125 m and a bed slope of 1 in 100. Using Manning's equation in SI units, V = (1/n) R^(2/3) S^(1/2), the mean velocity is:",
+   "source": "Wikipedia, Manning formula (SI form): https://en.wikipedia.org/wiki/Manning_formula"
+  },
+  {
+   "stem": "A small catchment has a runoff coefficient C = 0.5, a design rainfall intensity i = 60 mm/h and an area A = 2 km². Using the rational formula in SI form, Q = 0.278 C i A (Q in m³/s, i in mm/h, A in km²), the peak discharge is about:",
+   "source": "Standard rational method, Q = 0.278 C i A (SI units); see Wikipedia, Time of concentration: https://en.wikipedia.org/wiki/Time_of_concentration"
+  },
+  {
+   "stem": "A culvert is said to operate under inlet control when its discharge capacity is governed mainly by:",
+   "source": "FHWA Hydraulic Design of Highway Culverts (HDS-5), culvert flow types; see Wikipedia, Culvert: https://en.wikipedia.org/wiki/Culvert"
+  },
+  {
+   "stem": "Weep holes and a free-draining backfill are provided behind a retaining wall mainly to:",
+   "source": "Wikipedia, Retaining wall (drainage and hydrostatic pressure): https://en.wikipedia.org/wiki/Retaining_wall"
+  },
+  {
+   "stem": "A simply supported beam of span 6 m carries a uniformly distributed load of 10 kN/m over its full length, self-weight included. The maximum bending moment, at midspan, is:",
+   "source": "Standard beam theory; see Wikipedia, Beam (structure): https://en.wikipedia.org/wiki/Beam_(structure)"
+  },
+  {
+   "stem": "In Euler's buckling formula P = π²EI / (KL)², the theoretical effective length factor K for a column fixed at its base and free at its top is:",
+   "source": "Wikipedia, Euler's critical load (effective length factors): https://en.wikipedia.org/wiki/Euler%27s_critical_load"
+  },
+  {
+   "stem": "Under article 3 of Law n° 55/2011 governing roads in Rwanda, national roads comprise several categories. Which of the following is NOT one of them?",
+   "source": "Law n° 55/2011 of 14/12/2011 governing roads in Rwanda, Official Gazette n° 04 of 23/01/2012, art. 3"
+  },
+  {
+   "stem": "Under article 8 of Law n° 55/2011, maintenance works on District roads of Class One are funded by:",
+   "source": "Law n° 55/2011 of 14/12/2011 governing roads in Rwanda, Official Gazette n° 04 of 23/01/2012, art. 8"
+  },
+  {
+   "stem": "Under article 15 of Law n° 55/2011, the minimum viable width of one lane of a national road or a District road of Class One, not including drainage ditches and embankments, is:",
+   "source": "Law n° 55/2011 of 14/12/2011 governing roads in Rwanda, Official Gazette n° 04 of 23/01/2012, art. 15"
+  },
+  {
+   "stem": "Under article 16 of Law n° 55/2011, the minimum width of the roadway on District roads of Class 2, not including drainage ditches and embankments, is:",
+   "source": "Law n° 55/2011 of 14/12/2011 governing roads in Rwanda, Official Gazette n° 04 of 23/01/2012, art. 16"
+  },
+  {
+   "stem": "Article 1 of Law n° 42/2015 of 29/08/2015, which modified article 22 of Law n° 55/2011, delimits the road reserve of national roads and District roads of Class 1 by two parallel lines at how many metres on each side of the median line?",
+   "source": "Law n° 42/2015 of 29/08/2015 modifying and complementing Law n° 55/2011, Official Gazette Special of 03/12/2015, art. 1: https://archive.gazettes.africa/archive/rw/2015/rw-government-gazette-dated-2015-12-03-no-special.pdf"
+  },
+  {
+   "stem": "Under article 1 of Law n° 42/2015 of 29/08/2015, the dimensions of the road reserve in the City of Kigali and in other urban areas are determined in accordance with:",
+   "source": "Law n° 42/2015 of 29/08/2015, Official Gazette Special of 03/12/2015, art. 1 (modified art. 22 of Law n° 55/2011)"
+  },
+  {
+   "stem": "Under article 20 of Law n° 55/2011, the placing of the beacons (bollards) that mark the limits of a road is carried out by:",
+   "source": "Law n° 55/2011 of 14/12/2011 governing roads in Rwanda, Official Gazette n° 04 of 23/01/2012, art. 20"
+  },
+  {
+   "stem": "According to article 11 of Law n° 55/2011, the technical and service standards for roads are defined by:",
+   "source": "Law n° 55/2011 of 14/12/2011 governing roads in Rwanda, Official Gazette n° 04 of 23/01/2012, art. 11"
+  },
+  {
+   "stem": "Under article 14 of Law n° 55/2011, no new road or traffic way may be opened to the public without the approval of:",
+   "source": "Law n° 55/2011 of 14/12/2011 governing roads in Rwanda, Official Gazette n° 04 of 23/01/2012, art. 14"
+  },
+  {
+   "stem": "According to article 23 of Law n° 55/2011, the decision to place a road in a given class automatically has which effect?",
+   "source": "Law n° 55/2011 of 14/12/2011 governing roads in Rwanda, Official Gazette n° 04 of 23/01/2012, art. 23"
+  },
+  {
+   "stem": "Under article 2 of Law n° 55/2011, routine maintenance means works required on a continuous basis. Which of the following is NOT part of routine maintenance?",
+   "source": "Law n° 55/2011 of 14/12/2011 governing roads in Rwanda, Official Gazette n° 04 of 23/01/2012, art. 2(3) and 2(10)"
+  },
+  {
+   "stem": "Under article 2 of Law n° 55/2011, recurrent maintenance means works carried out at intervals throughout the year. Which of the following is NOT part of recurrent maintenance?",
+   "source": "Law n° 55/2011 of 14/12/2011 governing roads in Rwanda, Official Gazette n° 04 of 23/01/2012, art. 2(9) and 2(10)"
+  },
+  {
+   "stem": "Under article 78 of Ministerial Order n° 001/23/10/TC of 10/10/2023, after the meeting with the beneficiary community the procuring entity establishes a list of the members committed to take part in the works, and each member affixes:",
+   "source": "Ministerial Order n° 001/23/10/TC of 10/10/2023 establishing regulations governing public procurement, Official Gazette Special of 10/10/2023, art. 78(c): https://archive.gazettes.africa/archive/rw/2023/rw-government-gazette-dated-2023-10-10-no-Special.pdf"
+  },
+  {
+   "stem": "Under article 77 of Law n° 66/2018 regulating labour in Rwanda, an employer must ensure health, safety and welfare in the workplace for his or her employees and for:",
+   "source": "Law n° 66/2018 of 30/08/2018 regulating labour in Rwanda, art. 77: https://www.minijust.gov.rw/fileadmin/user_upload/Minijust/Publications/Laws/Labour_law_2018.pdf"
+  },
+  {
+   "stem": "Which of the following statements on the general health and safety conditions in article 77 of Law n° 66/2018 regulating labour in Rwanda is NOT correct?",
+   "source": "Law n° 66/2018 of 30/08/2018 regulating labour in Rwanda, art. 77: https://www.minijust.gov.rw/fileadmin/user_upload/Minijust/Publications/Laws/Labour_law_2018.pdf"
+  },
+  {
+   "stem": "The Environmental and Social Review Summary for Phase II of the Socio-Economic Inclusion of Refugees and Host Communities project (World Bank, September 2024) names several community health and safety exposures from the infrastructure works. Which of the following is NOT among them?",
+   "source": "World Bank, Environmental and Social Review Summary P181483 (Sep 2024), ESS4: https://documents1.worldbank.org/curated/en/099092724093020083/txt/P181483-84101f23-4795-4b99-a2c7-f1bb53e96c07.txt"
+  },
+  {
+   "stem": "The same review summary notes that biodiversity risks under ESS6 may arise when primary suppliers obtain which raw materials from environmentally sensitive areas, legally or illegally?",
+   "source": "World Bank, Environmental and Social Review Summary P181483 (Sep 2024), ESS6: https://documents1.worldbank.org/curated/en/099092724093020083/txt/P181483-84101f23-4795-4b99-a2c7-f1bb53e96c07.txt"
+  },
+  {
+   "stem": "Under the second phase of the World Bank-financed Socio-Economic Inclusion of Refugees and Host Communities Project (Jya Mbere II), roads are to be rehabilitated to improve market access in which districts?",
+   "source": "World Bank press release, 25 June 2025: https://www.worldbank.org/en/news/press-release/2025/06/25/rwanda-afe-to-expand-economic-opportunities-for-refugees-and-host-communities"
+  },
+  {
+   "stem": "On a road construction site, the sand replacement (sand cone) method, for example ASTM D1556, is used to determine:",
+   "source": "ASTM D1556 sand-cone method; see Wikipedia, Soil compaction (determination of adequate compaction): https://en.wikipedia.org/wiki/Soil_compaction"
+  },
+  {
+   "stem": "Proofrolling a prepared subgrade with a heavily loaded roller or truck is carried out mainly to reveal:",
+   "source": "Wikipedia, Soil compaction (In construction, proofrolling): https://en.wikipedia.org/wiki/Soil_compaction"
+  },
+  {
+   "stem": "Under article 19 of Law n° 55/2011, the construction or transformation of a fuel distribution facility near a District road of Class One is subject to the authorisation of:",
+   "source": "Law n° 55/2011 of 14/12/2011 governing roads in Rwanda, Official Gazette n° 04 of 23/01/2012, art. 19"
+  },
+  {
+   "stem": "Rwanda's Vision 2050 sets the target of becoming an upper-middle income country by:",
+   "source": "Rwanda Vision 2050 (abridged version): https://lmis.rdb.rw/media/resources/English-Vision_2050_Abridged_version_WEB_Final.pdf"
+  },
+  {
+   "stem": "According to the Government of Rwanda's description of local government structure, how many Sectors does Rwanda have?",
+   "source": "Government of Rwanda, overview: https://www.gov.rw/overview"
+  },
+  {
+   "stem": "Under article 12 of Law n° 55/2011, which body must identify and provide a quarry from which materials for road construction and maintenance are extracted?",
+   "source": "Law n° 55/2011 of 14/12/2011 governing roads in Rwanda, Official Gazette n° 04 of 23/01/2012, art. 12"
+  },
+  {
+   "stem": "Under article 24 of Law n° 55/2011, changing the usage of a road is prohibited unless it is authorised by:",
+   "source": "Law n° 55/2011 of 14/12/2011 governing roads in Rwanda, Official Gazette n° 04 of 23/01/2012, art. 24: https://www.lands.rw/fileadmin/user_upload/LANDS/Publications/Laws/LAW_GOVERNING_ROADS_IN_RWANDA.pdf"
+  },
+  {
+   "stem": "Under article 25 of Law n° 55/2011, no person may construct a sidewalk, a drinking water supply system, a wastewater collection system or any other element within the road reserve without the authorisation of:",
+   "source": "Law n° 55/2011 of 14/12/2011 governing roads in Rwanda, Official Gazette n° 04 of 23/01/2012, art. 25"
+  },
+  {
+   "stem": "Under article 28 of Law n° 55/2011, all water flowing on the road must be directed into well-built conduits. As a rule, the construction and maintenance of these conduits are the responsibility of:",
+   "source": "Law n° 55/2011 of 14/12/2011 governing roads in Rwanda, Official Gazette n° 04 of 23/01/2012, art. 28(3)"
+  },
+  {
+   "stem": "Under article 28 of Law n° 55/2011, a pathway that ends at a road must collect its water at the intersection by means of an aqueduct. The aqueduct is the responsibility of:",
+   "source": "Law n° 55/2011 of 14/12/2011 governing roads in Rwanda, Official Gazette n° 04 of 23/01/2012, art. 28(9)"
+  },
+  {
+   "stem": "Under article 32 of Law n° 55/2011, no dumping site, including one holding wrecked motor vehicles and other metal pieces, may be situated at less than what distance from the road?",
+   "source": "Law n° 55/2011 of 14/12/2011 governing roads in Rwanda, Official Gazette n° 04 of 23/01/2012, art. 32"
+  },
+  {
+   "stem": "Which of the following statements about the Proctor compaction tests is NOT correct?",
+   "source": "Wikipedia, Proctor compaction test (Comparison of tests): https://en.wikipedia.org/wiki/Proctor_compaction_test"
+  },
+  {
+   "stem": "The modified Proctor test uses a 10 lb (4.54 kg) hammer falling 18 inches (457 mm) in the standard 4-inch mould. In how many layers is the soil compacted, each layer receiving 25 blows?",
+   "source": "Wikipedia, Proctor compaction test (Comparison of tests): https://en.wikipedia.org/wiki/Proctor_compaction_test"
+  },
+  {
+   "stem": "In a Proctor test the dry density is determined at several moisture contents and plotted against moisture content. The peak of the resulting compaction curve gives:",
+   "source": "Wikipedia, Proctor compaction test: https://en.wikipedia.org/wiki/Proctor_compaction_test"
+  },
+  {
+   "stem": "When more water is added to a soil that is already wetter than its optimum moisture content, the dry density obtained for the same compactive effort:",
+   "source": "Wikipedia, Proctor compaction test (Theory of soil compaction): https://en.wikipedia.org/wiki/Proctor_compaction_test"
+  },
+  {
+   "stem": "Both Proctor tests allow a 6-inch (152 mm) mould instead of the 4-inch mould when the soil contains too large a proportion of gravel-sized particles. To keep about the same compactive effort, the number of blows per layer is increased to:",
+   "source": "Wikipedia, Proctor compaction test (Comparison of tests): https://en.wikipedia.org/wiki/Proctor_compaction_test"
+  }
+ ],
+ "senior-civil-engineer-minema-mock-exam-6": [
+  {
+   "stem": "In earned value management, a works contract has a planned value (PV) of FRW 50,000,000 and an earned value (EV) of FRW 40,000,000 at the status date. Using SPI = EV / PV, the schedule performance index is:",
+   "source": "Wikipedia, Earned value management (SPI, PV and EV); PMBOK Guide, Sixth Edition: https://en.wikipedia.org/wiki/Earned_value_management"
+  },
+  {
+   "stem": "In a network diagram, activity A has an early finish at the end of day 10. Its two successors, B and C, have early starts at the end of day 14 and at the end of day 12 respectively. The free float of A is:",
+   "source": "Wikipedia, Float (project management): https://en.wikipedia.org/wiki/Float_(project_management)"
+  },
+  {
+   "stem": "An activity has an early start on day 6, a late start on day 11 and a duration of 4 days. Its total float, calculated as late start minus early start, is:",
+   "source": "Wikipedia, Float (project management) (total float is LS − ES): https://en.wikipedia.org/wiki/Float_(project_management)"
+  },
+  {
+   "stem": "In the backward pass of a critical path calculation, an activity with a duration of 6 days has a late finish at the end of day 20. Its late start is at the end of day:",
+   "source": "Standard critical path method (late start = late finish − duration); see Wikipedia, Critical path method: https://en.wikipedia.org/wiki/Critical_path_method"
+  },
+  {
+   "stem": "Formwork to a concrete slab may be removed only seven days after the concrete is poured. In a precedence diagram this seven-day delay between the two activities is best modelled as:",
+   "source": "PMBOK Guide, Sixth Edition, Sequence Activities (leads and lags)"
+  },
+  {
+   "stem": "Which of the following statements about resource leveling, as described in the PMBOK Guide (Sixth Edition), is NOT correct?",
+   "source": "Wikipedia, Resource leveling; Critical path method (Expansion, citing PMBOK Guide 6th ed. 6.5.2.3): https://en.wikipedia.org/wiki/Resource_leveling"
+  },
+  {
+   "stem": "In schedule compression, fast tracking means:",
+   "source": "Wikipedia, Critical path method (fast tracking and crashing): https://en.wikipedia.org/wiki/Critical_path_method"
+  },
+  {
+   "stem": "A three-point estimate for an activity gives an optimistic duration of 10 days, a most likely duration of 16 days and a pessimistic duration of 40 days. The PERT expected duration, (o + 4m + p) / 6, is:",
+   "source": "Wikipedia, Program evaluation and review technique: https://en.wikipedia.org/wiki/Program_evaluation_and_review_technique"
+  },
+  {
+   "stem": "The '100% rule' for a work breakdown structure (WBS) states that:",
+   "source": "Wikipedia, Work breakdown structure (100% rule): https://en.wikipedia.org/wiki/Work_breakdown_structure"
+  },
+  {
+   "stem": "In the PMBOK Guide (Sixth Edition), a work package is:",
+   "source": "Wikipedia, Work breakdown structure (Work package, WBS dictionary): https://en.wikipedia.org/wiki/Work_breakdown_structure"
+  },
+  {
+   "stem": "According to the PMBOK Guide (Sixth Edition), the scope baseline consists of the approved project scope statement, the WBS and the:",
+   "source": "PMBOK Guide, Sixth Edition, Create WBS (scope baseline)"
+  },
+  {
+   "stem": "A typical risk register records information about each identified risk. Which of the following is NOT normally recorded in it?",
+   "source": "Wikipedia, Risk register: https://en.wikipedia.org/wiki/Risk_register"
+  },
+  {
+   "stem": "Under the PMBOK Guide (Sixth Edition), the District Civil Engineer recommends that the contractor provides a bank performance guarantee, so that the financial consequence of a contractor default passes to the guarantor. This threat response strategy is:",
+   "source": "PMBOK Guide, Sixth Edition, Plan Risk Responses (strategies for threats)"
+  },
+  {
+   "stem": "Which of the following is NOT a strategy for responding to negative risks (threats) in the PMBOK Guide (Sixth Edition)?",
+   "source": "PMBOK Guide, Sixth Edition, Plan Risk Responses"
+  },
+  {
+   "stem": "In the PMBOK Guide (Sixth Edition), which of the following is a quality control activity, rather than a quality assurance activity?",
+   "source": "PMBOK Guide, Sixth Edition, Control Quality and Manage Quality"
+  },
+  {
+   "stem": "In the PMBOK Guide (Sixth Edition) cost of quality model, the cost of reworking defective works found by the supervisor's inspection before handover is classed as:",
+   "source": "PMBOK Guide, Sixth Edition, Plan Quality Management (cost of quality)"
+  },
+  {
+   "stem": "Under the World Bank Procurement Regulations for IPF Borrowers (7th Edition, September 2025), the Borrower must update the Project Procurement Strategy for Development (PPSD) on at least:",
+   "source": "World Bank Procurement Regulations for IPF Borrowers, 7th ed. (Sep 2025), Section IV, para 4.3: https://thedocs.worldbank.org/en/doc/c84273d1b230aeb2b0b8134de5dc8cd7-0290012025/original/Procurement-Regulations-7th-Edition-Sep-2025.pdf"
+  },
+  {
+   "stem": "Under the World Bank Procurement Regulations for IPF Borrowers (7th Edition), the initial Procurement Plan normally covers at least the first how many months of project implementation?",
+   "source": "World Bank Procurement Regulations for IPF Borrowers, 7th ed. (Sep 2025), para 4.5"
+  },
+  {
+   "stem": "Under the World Bank Environmental and Social Framework, which standard deals with Stakeholder Engagement and Information Disclosure?",
+   "source": "World Bank, Environmental and Social Standards: https://www.worldbank.org/en/projects-operations/environmental-and-social-framework/brief/environmental-and-social-standards"
+  },
+  {
+   "stem": "The Environmental and Social Review Summary for Phase II of the SEIRHC project states that the ESMF will include an annex with which procedure to protect cultural heritage during excavation works?",
+   "source": "World Bank, Environmental and Social Review Summary P181483 (Sep 2024), ESS8: https://documents1.worldbank.org/curated/en/099092724093020083/txt/P181483-84101f23-4795-4b99-a2c7-f1bb53e96c07.txt"
+  },
+  {
+   "stem": "In World Bank-financed investment projects, the acronym ESCP stands for:",
+   "source": "World Bank, Environmental and Social Framework; Environmental and Social Review Summary P181483 (Sep 2024): https://documents1.worldbank.org/curated/en/099092724093020083/txt/P181483-84101f23-4795-4b99-a2c7-f1bb53e96c07.txt"
+  },
+  {
+   "stem": "Under the World Bank Environmental and Social Framework, an Environmental and Social Management Framework (ESMF) is normally prepared when:",
+   "source": "World Bank, Environmental and Social Framework (ESS1); Environmental and Social Review Summary P181483 (Sep 2024), ESMF and site-specific ESMPs"
+  },
+  {
+   "stem": "The Environmental and Social Review Summary prepared for Phase II of the SEIRHC project (September 2024) classifies both the environmental risk and the social risk of the project as:",
+   "source": "World Bank, Environmental and Social Review Summary P181483 (Sep 2024), sections A.1 and A.2: https://documents1.worldbank.org/curated/en/099092724093020083/txt/P181483-84101f23-4795-4b99-a2c7-f1bb53e96c07.txt"
+  },
+  {
+   "stem": "Which standard did the same review summary find not currently relevant to Phase II, because there are no Sub-Saharan African Historically Underserved Traditional Local Communities in the project area?",
+   "source": "World Bank, Environmental and Social Review Summary P181483 (Sep 2024), ESS7"
+  },
+  {
+   "stem": "Under article 78 of Law n° 66/2018 regulating labour in Rwanda, the general occupational health and safety conditions are determined by an Order of:",
+   "source": "Law n° 66/2018 of 30/08/2018 regulating labour in Rwanda, art. 78: https://www.minijust.gov.rw/fileadmin/user_upload/Minijust/Publications/Laws/Labour_law_2018.pdf"
+  },
+  {
+   "stem": "Article 81 of Law n° 66/2018 lists what an employer does to prevent and fight occupational accidents and diseases. Which of the following is NOT one of them?",
+   "source": "Law n° 66/2018 of 30/08/2018 regulating labour in Rwanda, art. 81"
+  },
+  {
+   "stem": "A project team has 8 members who may all communicate with one another. Using n(n − 1) / 2, the number of potential communication channels is:",
+   "source": "PMBOK Guide, Sixth Edition, Plan Communications Management (communication channels)"
+  },
+  {
+   "stem": "In a power/interest grid used for stakeholder analysis, a stakeholder with high power and high interest in the project should be:",
+   "source": "PMBOK Guide, Sixth Edition, Identify Stakeholders (power/interest grid); see Wikipedia, Project stakeholder: https://en.wikipedia.org/wiki/Project_stakeholder"
+  },
+  {
+   "stem": "Which of the following is NOT one of the engagement levels in the stakeholder engagement assessment matrix of the PMBOK Guide (Sixth Edition)?",
+   "source": "PMBOK Guide, Sixth Edition, Plan Stakeholder Engagement (stakeholder engagement assessment matrix)"
+  },
+  {
+   "stem": "In the PMBOK Guide (Sixth Edition), the formally chartered group responsible for reviewing, approving, deferring or rejecting changes to the project is the:",
+   "source": "PMBOK Guide, Sixth Edition, Perform Integrated Change Control"
+  },
+  {
+   "stem": "In the PMBOK Guide (Sixth Edition), a monthly progress report that compiles analysed progress, variances and forecasts so that decisions can be taken is classified as:",
+   "source": "PMBOK Guide, Sixth Edition, Monitor and Control Project Work (work performance data, information and reports)"
+  },
+  {
+   "stem": "In the PMBOK Guide (Sixth Edition), the process of formalising acceptance of the completed project deliverables by the client or sponsor is:",
+   "source": "PMBOK Guide, Sixth Edition, Validate Scope"
+  },
+  {
+   "stem": "In the PMBOK Guide (Sixth Edition), how many processes does the Closing process group contain?",
+   "source": "PMBOK Guide, Sixth Edition, project management process group and knowledge area mapping"
+  },
+  {
+   "stem": "Minutes of a monthly site progress meeting between the District Civil Engineer, the contractor and the supervising consultant are most useful when they record:",
+   "source": "PMBOK Guide, Sixth Edition, Manage Communications (meeting minutes) and common site supervision practice"
+  },
+  {
+   "stem": "The second phase of the Socio-Economic Inclusion of Refugees and Host Communities Project is supported by a financing package from the International Development Association (IDA) of:",
+   "source": "World Bank press release, 25 June 2025: https://www.worldbank.org/en/news/press-release/2025/06/25/rwanda-afe-to-expand-economic-opportunities-for-refugees-and-host-communities"
+  },
+  {
+   "stem": "The World Bank expects Jya Mbere II to create more than how many jobs through labour-based public works and support to small enterprises?",
+   "source": "World Bank press release, 25 June 2025"
+  },
+  {
+   "stem": "Jya Mbere II is expected to reach an estimated 380,000 people, including 115,000 refugees and 265,000 host community members, across how many districts of Rwanda?",
+   "source": "World Bank press release, 25 June 2025"
+  },
+  {
+   "stem": "Under article 6 of Presidential Order n° 128/01 of 03/12/2020 relating to the recruitment of public servants, the advertisement of a vacant job position contains several details. Which of the following is NOT one of them?",
+   "source": "Presidential Order n° 128/01 of 03/12/2020, Official Gazette Special of 04/12/2020, art. 6: https://archive.gazettes.africa/archive/rw/2020/rw-government-gazette-dated-2020-12-04-no-special.pdf"
+  },
+  {
+   "stem": "Under article 9 of the same Presidential Order, the panel of oral examiners for a public service recruitment is composed of at least how many members?",
+   "source": "Presidential Order n° 128/01 of 03/12/2020, Official Gazette Special of 04/12/2020, art. 9"
+  },
+  {
+   "stem": "In the PMBOK Guide (Sixth Edition), the document that formally authorises the project and gives the project manager the authority to apply organisational resources to project activities is the:",
+   "source": "PMBOK Guide, Sixth Edition, Develop Project Charter"
+  },
+  {
+   "stem": "In PMBOK Guide (Sixth Edition) terms, where a project has a management reserve, how is it normally treated in the budget at completion (BAC)?",
+   "source": "Wikipedia, Earned value management (Budget at completion, citing PMBOK Guide 7th ed. glossary): https://en.wikipedia.org/wiki/Earned_value_management"
+  },
+  {
+   "stem": "Under the 50/50 earning rule used to measure earned value of a work package, credit is earned as follows:",
+   "source": "Wikipedia, Earned value management (Simple implementations, earning rules): https://en.wikipedia.org/wiki/Earned_value_management"
+  },
+  {
+   "stem": "The estimate at completion formula EAC = BAC / CPI is based on the assumption that:",
+   "source": "Wikipedia, Earned value management (Estimate at completion): https://en.wikipedia.org/wiki/Earned_value_management"
+  },
+  {
+   "stem": "A contract has BAC = FRW 200 million, EV = FRW 80 million and AC = FRW 100 million. The to-complete performance index based on BAC, TCPI = (BAC − EV) / (BAC − AC), is:",
+   "source": "Wikipedia, Earned value management (To-complete performance index): https://en.wikipedia.org/wiki/Earned_value_management"
+  },
+  {
+   "stem": "A work package has a budget of FRW 60,000,000 and is measured as 45% complete at the status date, when its planned value is FRW 30,000,000. Using EV = percent complete x BAC and SV = EV - PV, the schedule variance in value terms is:",
+   "source": "Wikipedia, Earned value management (EV = percent complete x BAC; schedule variance SV = EV - PV; PMBOK Guide 6th ed. section 7.4 Control Costs): https://en.wikipedia.org/wiki/Earned_value_management"
+  },
+  {
+   "stem": "According to Annex XI of the World Bank Procurement Regulations for IPF Borrowers (7th Edition, September 2025), a Contract Management Plan is developed during contract creation and is completed:",
+   "source": "World Bank Procurement Regulations for IPF Borrowers, 7th ed. (Sep 2025), Annex XI para 2.3: https://thedocs.worldbank.org/en/doc/c84273d1b230aeb2b0b8134de5dc8cd7-0290012025/original/Procurement-Regulations-7th-Edition-Sep-2025.pdf"
+  },
+  {
+   "stem": "Annex XI of the World Bank Procurement Regulations for IPF Borrowers (7th Edition, September 2025) says a Contract Management Plan typically contains a summary of several details. Which of the following is NOT one of them?",
+   "source": "World Bank Procurement Regulations for IPF Borrowers, 7th ed. (Sep 2025), Annex XI para 3.1"
+  },
+  {
+   "stem": "Which of the following is NOT among the points that Annex XI of the World Bank Procurement Regulations for IPF Borrowers (7th Edition, September 2025) says the Borrower monitors to determine whether value for money is achieved?",
+   "source": "World Bank Procurement Regulations for IPF Borrowers, 7th ed. (Sep 2025), Annex XI para 3.3"
+  },
+  {
+   "stem": "According to Annex XI of the World Bank Procurement Regulations for IPF Borrowers (7th Edition, September 2025), where required, key performance indicators (KPIs) are set to ensure that:",
+   "source": "World Bank Procurement Regulations for IPF Borrowers, 7th ed. (Sep 2025), Annex XI para 2.4"
+  },
+  {
+   "stem": "Annex XI of the World Bank Procurement Regulations for IPF Borrowers (7th Edition, September 2025) requires an evaluation of the contract execution to assess performance and identify any lessons learned for future contracts. When is it carried out?",
+   "source": "World Bank Procurement Regulations for IPF Borrowers, 7th ed. (Sep 2025), Annex XI para 2.4"
+  }
  ]
 }
