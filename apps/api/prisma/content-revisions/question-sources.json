@@ -47250,5 +47250,409 @@
    "stem": "Annex XI of the World Bank Procurement Regulations for IPF Borrowers (7th Edition, September 2025) requires an evaluation of the contract execution to assess performance and identify any lessons learned for future contracts. When is it carried out?",
    "source": "World Bank Procurement Regulations for IPF Borrowers, 7th ed. (Sep 2025), Annex XI para 2.4"
   }
+ ],
+ "public-work-teacher-a0-rtb-mock-exam-2": [
+  {
+   "stem": "A survey line has a forward whole-circle bearing of 235°30'. What is its back bearing?",
+   "source": "Surveying textbooks, whole-circle bearings (back bearing = forward bearing +/- 180 degrees); Wikipedia, Azimuth, back azimuth"
+  },
+  {
+   "stem": "A traverse leg has a latitude (northing) of 36.00 m and a departure (easting) of 48.00 m. What is the length of the leg?",
+   "source": "Surveying textbooks, traverse computation: latitude and departure (Pythagoras)"
+  },
+  {
+   "stem": "Using the prismoidal formula V = L(A1 + 4Am + A2)/6, what is the volume of an earthwork section 12 m long with end areas of 10 m² and 18 m² and a mid-section area of 15 m²?",
+   "source": "Earthworks (engineering), Wikipedia, volume calculation; Surveying textbooks, prismoidal formula"
+  },
+  {
+   "stem": "A circular curve of radius 250 m deflects the road through 36°. What is the length of the curve measured along its arc?",
+   "source": "Road surveying textbooks, circular curve elements (L = R x delta in radians; T = R tan(delta/2); C = 2R sin(delta/2))"
+  },
+  {
+   "stem": "On a 1:2,000 plan, two adjacent contours with a vertical interval of 5 m are 25 mm apart on the sheet. What is the average ground gradient between them?",
+   "source": "Surveying textbooks, scale and contour gradient; Contour line (Wikipedia)"
+  },
+  {
+   "stem": "In a levelling run the first reduced level is 250.000 m, the sum of all backsights is 7.380 m and the sum of all foresights is 9.115 m. What must the last reduced level be if the booking is arithmetically correct?",
+   "source": "Levelling (Wikipedia), backsight, foresight and arithmetic check; Surveying textbooks"
+  },
+  {
+   "stem": "A total station at A measures a slope distance of 150.00 m and a zenith angle of 80°00'00\" to a prism at B. Ignoring instrument and target heights, curvature and refraction, and taking cos 80° = 0.17365, what is the height of B above A?",
+   "source": "Total station (Wikipedia); Surveying textbooks, trigonometric heighting with zenith angles"
+  },
+  {
+   "stem": "On a mass-haul diagram in which cut is plotted as positive and fill as negative, what does a stretch where the curve is falling show?",
+   "source": "Earthworks (engineering), Wikipedia, cut and fill and haul; Highway engineering textbooks, mass-haul diagram"
+  },
+  {
+   "stem": "A trench is 40 m long, 1.0 m wide at the bottom and 1.5 m deep, with side slopes of 1 horizontal to 1 vertical. What volume of soil is excavated?",
+   "source": "Earthworks (engineering), Wikipedia; Construction engineering textbooks, trapezoidal trench section"
+  },
+  {
+   "stem": "Why should a level be set up about midway between the backsight and foresight staves wherever possible?",
+   "source": "Levelling (Wikipedia), errors in levelling; Surveying textbooks, balancing sights"
+  },
+  {
+   "stem": "Which of the following is NOT needed to set out a design point by polar coordinates with a total station?",
+   "source": "Total station (Wikipedia), setting out; Surveying textbooks, polar setting out"
+  },
+  {
+   "stem": "A GNSS receiver gives an ellipsoidal height h of 1,500.00 m at a point where the geoid undulation N (geoid height above the ellipsoid) is -10.00 m. Using H = h - N, what is the orthometric height H of the point above the geoid?",
+   "source": "Geoid (Wikipedia), geoid undulation and orthometric height; Geodesy textbooks, H = h - N"
+  },
+  {
+   "stem": "A circular concrete pipe of 0.60 m internal diameter (Manning n = 0.013) flows full on a slope of 0.01 m/m. Using V = (1/n) R^(2/3) S^(1/2) with R = D/4 for a full pipe, what is the mean velocity?",
+   "source": "Manning formula (Wikipedia), hydraulic radius of a full circular pipe R = D/4"
+  },
+  {
+   "stem": "Using the SI rational method Q = 0.278 C i A (Q in m³/s, i in mm/h, A in km²), what peak discharge comes from a 0.40 km² catchment with runoff coefficient C = 0.50 and rainfall intensity 80 mm/h?",
+   "source": "Rational method (hydrology) (Wikipedia), SI form of Q = C i A"
+  },
+  {
+   "stem": "In hydrology, what is the time of concentration of a drainage basin?",
+   "source": "Time of concentration (Wikipedia)"
+  },
+  {
+   "stem": "Water flows at a mean velocity of 2.0 m/s in a full pipe of 0.50 m internal diameter. What is the discharge?",
+   "source": "Hydraulics textbooks, continuity equation Q = A V"
+  },
+  {
+   "stem": "In an open channel the Froude number Fr = V/√(g y) is 1.4. How is the flow classified?",
+   "source": "Open-channel hydraulics textbooks; Froude number (Wikipedia)"
+  },
+  {
+   "stem": "A rectangular channel is 3.0 m wide and carries water 1.5 m deep. What is its hydraulic radius?",
+   "source": "Hydraulic radius (Wikipedia); Manning formula (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following is NOT a purpose of a riprap apron or stilling basin at the outlet of a culvert?",
+   "source": "Culvert (Wikipedia), scour and erosion protection; Hydrodynamic scour (Wikipedia)"
+  },
+  {
+   "stem": "The Hazen-Williams equation for friction loss in pipes is intended for which fluid?",
+   "source": "Hazen-Williams equation (Wikipedia), limitations"
+  },
+  {
+   "stem": "In Gagné's nine events of instruction, which event comes immediately after informing learners of the objectives?",
+   "source": "Gagné, The Conditions of Learning (1965); Gagné's Nine Events of Instruction (Wikipedia, Instructional theory)"
+  },
+  {
+   "stem": "In Fitts and Posner's model of skill acquisition, which stage follows the cognitive stage?",
+   "source": "Fitts and Posner (1967), Human Performance; Fitts's law and skill acquisition (Wikipedia, Motor skill)"
+  },
+  {
+   "stem": "In Dave's (1970) taxonomy of the psychomotor domain, which level comes immediately after imitation?",
+   "source": "Dave (1970), Psychomotor Levels; Bloom's taxonomy (Wikipedia), psychomotor domain"
+  },
+  {
+   "stem": "A trainer gives a trainee step-by-step hints while teaching a new levelling procedure and gradually withdraws the hints as the trainee gains confidence. Which concept from Vygotsky's work does this illustrate?",
+   "source": "Vygotsky, Mind in Society (1978); Zone of proximal development (Wikipedia), scaffolding"
+  },
+  {
+   "stem": "Which of the following is NOT one of the three principles of the Universal Design for Learning (UDL) framework?",
+   "source": "CAST, Universal Design for Learning Guidelines; Universal design for learning (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following does Rwanda's Revised Special Needs and Inclusive Education Policy (2018) give as an example of an assistive device?",
+   "source": "MINEDUC, Revised Special Needs and Inclusive Education Policy (October 2018), definitions: assistive devices"
+  },
+  {
+   "stem": "Before taking trainees to survey a road section, the trainer lists the hazards, rates the likelihood and severity of harm for each, and decides on controls. What is this process called?",
+   "source": "Risk assessment (Wikipedia); HSE, Five steps to risk assessment"
+  },
+  {
+   "stem": "Pairs of trainees check each other's levelling booking sheets against a marking checklist before handing them in. Which type of assessment is this?",
+   "source": "Peer assessment (Wikipedia); Black and Wiliam (1998), Assessment and classroom learning"
+  },
+  {
+   "stem": "Which assessment tool describes performance at several levels (for example excellent, satisfactory, needs improvement) for each criterion of a task such as a site layout project?",
+   "source": "Rubric (academic) (Wikipedia), analytic rubrics"
+  },
+  {
+   "stem": "Which of the following is NOT named in RTB's Career Guidance and Counselling Manual (January 2024) as a body with which TVET schools formalise links when linking up with companies?",
+   "source": "RTB, Career Guidance and Counselling Manual (January 2024), Part 3, establishing links with companies"
+  },
+  {
+   "stem": "A trainer plans an end-of-module written test by listing the topics and the number of questions or marks given to each topic and thinking level. This plan, which supports content validity, is called a:",
+   "source": "Test validity (Wikipedia), content validity; educational measurement textbooks, table of specifications (test blueprint)"
+  },
+  {
+   "stem": "In Kirkpatrick's four-level model of training evaluation, which level shows whether graduates apply the skills in their jobs?",
+   "source": "Kirkpatrick, Evaluating Training Programs; Kirkpatrick's Four-Level Training Evaluation Model (Wikipedia)"
+  },
+  {
+   "stem": "Under Article 26 of Presidential Order No 123/01 of 15/10/2020 establishing RTB, within what period after the closure of the financial year does the Director General submit the annual financial statements to the supervising authority?",
+   "source": "Presidential Order No 123/01 of 15/10/2020, Article 26 (Official Gazette No 32 bis of 19/10/2020)"
+  },
+  {
+   "stem": "What role does the Director General of RTB play at meetings of the Board of Directors under Article 18 of Presidential Order No 123/01?",
+   "source": "Presidential Order No 123/01 of 15/10/2020, Article 18"
+  },
+  {
+   "stem": "Under Article 20 of Law No 010/2021 of 16/02/2021 determining the organisation of education, which education institutions are authorised to teach in a language other than English?",
+   "source": "Law No 010/2021 of 16/02/2021, Article 20 (Official Gazette Special of 18/02/2021)"
+  },
+  {
+   "stem": "Under Article 33 of Law No 010/2021, who may close a general or technical and vocational basic education institution, and on what basis?",
+   "source": "Law No 010/2021 of 16/02/2021, Article 33"
+  },
+  {
+   "stem": "Which of the following is NOT a benefit of a teacher placed in the special category (Honorary Teacher) under Article 34 of Prime Minister's Order No 033/03 of 12/11/2024?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 34 (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "Under Article 47 of Prime Minister's Order No 033/03, who establishes the internal disciplinary committee that handles the faults of a headteacher and a deputy headteacher?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 47(2)"
+  },
+  {
+   "stem": "Which of the following is NOT a responsibility of an internal disciplinary committee under Article 48 of Prime Minister's Order No 033/03?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 48"
+  },
+  {
+   "stem": "According to the TVET level entry requirements annexed to Ministerial Order No 002/MINEDUC/2021, what is the minimum education background for entry to TVET Level 2, in addition to the minimum age of 16?",
+   "source": "Ministerial Order No 002/MINEDUC/2021 of 20/10/2021, annex: Basic TVET levels and their entry requirements (Official Gazette Special of 20/10/2021, p. 226)"
+  },
+  {
+   "stem": "Under Article 61 of the Order, a disciplinary fault subject to a first-category sanction is limited to what period from the date on which the competent authority became aware of it?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 61"
+  },
+  {
+   "stem": "Under Article 63 of the Order, an employee is sanctioned with a warning if he or she:",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Articles 63 and 64"
+  },
+  {
+   "stem": "Which of the following is NOT a ground for a reprimand under Article 64 of the Order?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Articles 63(d) and 64(k), (l), (m)"
+  },
+  {
+   "stem": "Which of the following is NOT an aggravating circumstance of a disciplinary fault under Article 71 of the Order?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Articles 70(a) and 71"
+  },
+  {
+   "stem": "Under Article 74 of the Order, within how many working days must the authority to which an application for reconsideration is addressed respond in writing to the employee?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 74(2)"
+  },
+  {
+   "stem": "Article 5 of the Law fixes the Central roundabout of the City of Kigali as the starting point from which the length of national roads is calculated. Which altitude does the Law give for this point?",
+   "source": "Law No 55/2011 of 14/12/2011 governing roads in Rwanda, Article 5 (Official Gazette No 04 of 23/01/2012)"
+  },
+  {
+   "stem": "Article 27 restricts activities on the road reserve. Which of the following is prohibited only where it is done without the authorisation of the authority responsible for the road?",
+   "source": "Law No 55/2011 of 14/12/2011, Article 27"
+  },
+  {
+   "stem": "Article 28 requires water flowing on the road to be routed through well-built conduits. As a general rule, who bears the construction and maintenance of those conduits?",
+   "source": "Law No 55/2011 of 14/12/2011, Article 28(3)"
+  },
+  {
+   "stem": "Under Article 28, outside towns and grouped settlements, public or private fountains must be installed at least how far from the edge of the road?",
+   "source": "Law No 55/2011 of 14/12/2011, Article 28(6)"
+  },
+  {
+   "stem": "Under Article 28, who is responsible for the aqueduct that collects the water of a pathway at the point where the pathway ends at a road?",
+   "source": "Law No 55/2011 of 14/12/2011, Article 28(9)"
+  }
+ ],
+ "public-works-teacher-a1-rtb-mock-exam-2": [
+  {
+   "stem": "On a works site, which shape and colour combination is used for a warning sign such as 'Danger: open excavation'?",
+   "source": "ISO 7010 (Wikipedia), safety sign colours and shapes; ISO 3864-1"
+  },
+  {
+   "stem": "Which observation beside an open trench warns the supervisor that a trench wall may be about to collapse?",
+   "source": "HSE and OSHA excavation guidance, signs of trench instability (tension cracks parallel to the trench edge)"
+  },
+  {
+   "stem": "Which of the following is NOT correct when lifting a heavy block from the ground?",
+   "source": "HSE, Manual handling at work: a brief guide (INDG143); NIOSH lifting guidance"
+  },
+  {
+   "stem": "Under the EU Physical Agents (Noise) Directive 2003/10/EC, at which upper exposure action value (daily exposure) must workers use hearing protection?",
+   "source": "Directive 2003/10/EC of the European Parliament and of the Council, Article 3 (exposure limit and action values); Noise (Wikipedia), occupational noise"
+  },
+  {
+   "stem": "In the European classification of fires (EN 2), a fire in petrol or diesel fuel is classified as:",
+   "source": "EN 2:1992 classification of fires; Fire class (Wikipedia), European classification"
+  },
+  {
+   "stem": "Which of the following is NOT appropriate first aid for a minor scald on a worker's hand?",
+   "source": "First aid (Wikipedia), burns; St John Ambulance and NHS first aid advice for burns and scalds"
+  },
+  {
+   "stem": "A casualty is unconscious but breathing normally and no spinal injury is suspected. What should the first aider do?",
+   "source": "Recovery position (Wikipedia); Red Cross and St John Ambulance first aid manuals"
+  },
+  {
+   "stem": "What is the main purpose of a silt fence or check dam placed downslope of an earthworks area?",
+   "source": "Erosion control and sediment control (Wikipedia), silt fence"
+  },
+  {
+   "stem": "Why should water ponding in unfinished drains and borrow pits at a works camp be drained or filled?",
+   "source": "WHO, vector control and environmental management for mosquitoes; RTB 2022 Public Works competence: Maintain SHE at workplace"
+  },
+  {
+   "stem": "On a works site, what is a 'near miss'?",
+   "source": "Near miss (Wikipedia); OSHA, Incident investigation guidance"
+  },
+  {
+   "stem": "Which of the following is NOT a safe way of guiding a dump truck that is reversing near workers on a works site?",
+   "source": "HSE, Safe use of vehicles on construction sites (HSG144), reversing and banksmen"
+  },
+  {
+   "stem": "Which feature of a high-visibility vest makes the wearer visible to drivers in low light?",
+   "source": "High-visibility clothing (Wikipedia); EN ISO 20471 high visibility clothing"
+  },
+  {
+   "stem": "In chain surveying, what is 'ranging'?",
+   "source": "Surveying textbooks, chain surveying: ranging; Chain (unit) and Gunter's chain (Wikipedia)"
+  },
+  {
+   "stem": "Which check shows that the corners of a rectangular foundation set out with a tape are square?",
+   "source": "Building surveying and setting out textbooks, checking squareness by diagonals; Rectangle (Wikipedia)"
+  },
+  {
+   "stem": "A builder's level set up midway between pegs A and B reads 1.640 m on the staff at A and 1.215 m on the staff at B. Which statement is correct?",
+   "source": "Levelling (Wikipedia), staff readings and height difference"
+  },
+  {
+   "stem": "A side drain is to fall at 1 in 200. How much lower is the drain invert at the end of a 50 m length than at its start?",
+   "source": "Grade (slope) (Wikipedia), gradient expressed as 1 in n"
+  },
+  {
+   "stem": "Centre-line pegs are set at 20 m intervals from chainage 0+000 to chainage 0+300 inclusive. How many pegs are set?",
+   "source": "Chainage (Wikipedia); Highway setting out textbooks, centre-line pegs"
+  },
+  {
+   "stem": "What does a slope stake (catch peg) mark in road earthworks?",
+   "source": "Highway engineering textbooks, slope stakes (catch points) in setting out earthworks; Earthworks (engineering) (Wikipedia)"
+  },
+  {
+   "stem": "What is an optical square or cross staff mainly used for when setting out?",
+   "source": "Surveying textbooks, optical square and cross staff; Cross staff (surveying)"
+  },
+  {
+   "stem": "A trainee notices a wrong staff reading already written in the level book. What is the correct action?",
+   "source": "Surveying textbooks, field book rules (strike through errors, never erase)"
+  },
+  {
+   "stem": "In a practical session plan, which stage normally follows the trainer's demonstration of a task?",
+   "source": "RTB TVET Teacher's Pedagogical Training Material, Ch. 5 CBT delivery (session delivery); competence-based training practice"
+  },
+  {
+   "stem": "In a masonry practical some trainees finish quickly while others struggle with the bond. Which approach best supports both groups?",
+   "source": "MINEDUC, Revised Special Needs and Inclusive Education Policy (2018), differentiation of teaching and materials; differentiated instruction (Wikipedia)"
+  },
+  {
+   "stem": "A trainee with a hearing impairment joins your site-safety class. Which action best includes this trainee?",
+   "source": "MINEDUC, Revised Special Needs and Inclusive Education Policy (2018); Inclusion (education) (Wikipedia)"
+  },
+  {
+   "stem": "A trainee has missed practicals for three days in a row. What is the most appropriate first response from the trainer?",
+   "source": "Early warning systems for school dropout (Wikipedia, Dropout prevention); RTB Public Works Teacher A1 advert duty: tracking and reporting on at-risk students"
+  },
+  {
+   "stem": "Which of the following is NOT a good way to keep survey tools such as levels, tapes and staffs under control during practical sessions?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, supervision of physical resources (inventory, controlled use); Public Works Teacher A1 advert duty: maintain trade machines and equipment"
+  },
+  {
+   "stem": "Which type of portfolio holds a trainee's best selected work to show competence to a possible employer?",
+   "source": "Portfolio (Wikipedia, Educational portfolio); RTB TVET Teacher's Pedagogical Training Material, Ch. 7 Portfolio management (types of portfolios)"
+  },
+  {
+   "stem": "According to RTB's Career Guidance and Counselling Manual (January 2024), what do a TVET school and a partner company draw up and sign to regulate a trainee's internship or apprenticeship?",
+   "source": "RTB, Career Guidance and Counselling Manual (January 2024), Part 3, establishing links with companies"
+  },
+  {
+   "stem": "Which of the following is NOT good practice when demonstrating the use of a level to a group of trainees?",
+   "source": "Demonstration (teaching method), Wikipedia; RTB TVET Teacher's Pedagogical Training Material, Ch. 5 CBT delivery"
+  },
+  {
+   "stem": "During a demonstration the trainer asks 'Why must the bubble be centred before the staff is read?' What is the main purpose of this question?",
+   "source": "Formative assessment (Wikipedia); Black and Wiliam (1998), Assessment and classroom learning"
+  },
+  {
+   "stem": "Several trainees chat while you demonstrate at the workshop bench. Which of the following is NOT an appropriate response?",
+   "source": "Classroom management (Wikipedia); RTB TVET Teacher's Pedagogical Training Material, Ch. 5 class management"
+  },
+  {
+   "stem": "Giving trainees the performance criteria and the marking checklist before a practical test mainly applies which assessment principle named in RTB's RPL manual?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual (January 2024), assessment principles"
+  },
+  {
+   "stem": "A trainer invites a contractor to show trainees how a compaction roller is operated on a real site. What is the main benefit of such a technology demonstration?",
+   "source": "RTB Public Works Teacher A1 advert duty: organise technology demonstration, training and coaching programmes; RTB Career Guidance Manual (2024), links with companies"
+  },
+  {
+   "stem": "Under Article 7 of Prime Minister's Order No 033/03 of 12/11/2024, which of the following is NOT among the details contained in a vacancy announcement for a job in a basic education institution?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 7(2) (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "Under Article 57 of Prime Minister's Order No 033/03, who conducts the proceedings and imposes a first-category sanction on an employee of a school, on the recommendation of the internal disciplinary committee?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 57(1)"
+  },
+  {
+   "stem": "According to RTB's Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (December 2023), when and for how long should a TSS or VS hold its yearly Open Day?",
+   "source": "RTB, Guide to Career Orientation, Guidance and Counselling for TVET at Basic Education Levels (December 2023), section 2.2 Open Day"
+  },
+  {
+   "stem": "According to the TVET level entry requirements annexed to Ministerial Order No 002/MINEDUC/2021, what is the minimum entry requirement for TVET Level 4?",
+   "source": "Ministerial Order No 002/MINEDUC/2021 of 20/10/2021, annex: Basic TVET levels and their entry requirements (Official Gazette Special of 20/10/2021, p. 227)"
+  },
+  {
+   "stem": "According to RTB's Client Service Charter, which RTB unit organises and monitors the capacity-building programme for teaching staff and school management and handles trainers' placement?",
+   "source": "RTB Client Service Charter, services provided: Training Management"
+  },
+  {
+   "stem": "Into which two categories do RTB's 2026-2027 chronogram guidelines divide TVET co-curricular activities?",
+   "source": "RTB, TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, Appendix 1"
+  },
+  {
+   "stem": "Under Article 10 of the Constitution of Rwanda of 2003 revised in 2015, women must occupy at least what share of the positions in decision-making organs?",
+   "source": "Constitution of the Republic of Rwanda of 2003 revised in 2015, Article 10 (fundamental principles)"
+  },
+  {
+   "stem": "Under Article 8 of Prime Minister's Order No 033/03, where is the list of shortlisted and non-shortlisted candidates published?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 8(2)"
+  },
+  {
+   "stem": "Under Article 46 of the Law, who composes the Teachers' Council of an education institution?",
+   "source": "Law No 010/2021 of 16/02/2021, Article 46 (Official Gazette Special of 18/02/2021)"
+  },
+  {
+   "stem": "Which of the following is NOT a responsibility of the Teachers' Council under Article 46?",
+   "source": "Law No 010/2021 of 16/02/2021, Articles 37 and 46"
+  },
+  {
+   "stem": "Article 35 lists the members of the General Assembly. How many learners' representatives does it include, a male and a female where possible, elected by their peers?",
+   "source": "Law No 010/2021 of 16/02/2021, Article 35(4)"
+  },
+  {
+   "stem": "Which of the following is a responsibility of the Audit Committee under Article 41?",
+   "source": "Law No 010/2021 of 16/02/2021, Articles 39 and 41"
+  },
+  {
+   "stem": "Under Article 39, to which authority does the Executive Committee submit its meeting reports, and who receives a copy?",
+   "source": "Law No 010/2021 of 16/02/2021, Article 39(7)"
+  },
+  {
+   "stem": "Under Article 5 of the Law, what is the minimum age for admission to employment?",
+   "source": "Law No 66/2018 of 30/08/2018 regulating labour in Rwanda, Article 5 (Official Gazette Special of 06/09/2018)"
+  },
+  {
+   "stem": "Which of the following forms of work is prohibited for a child below eighteen years under Article 6?",
+   "source": "Law No 66/2018 of 30/08/2018, Article 6"
+  },
+  {
+   "stem": "Which of the following is NOT excluded from the definition of forced labour under Article 7?",
+   "source": "Law No 66/2018 of 30/08/2018, Article 7"
+  },
+  {
+   "stem": "Under Article 8, how is the resignation of an employee treated where there is tangible evidence that he or she resigned because of sexual harassment by a supervisor?",
+   "source": "Law No 66/2018 of 30/08/2018, Article 8"
+  },
+  {
+   "stem": "Under Article 9, what must every employer pay employees for work of equal value?",
+   "source": "Law No 66/2018 of 30/08/2018, Article 9"
+  }
  ]
 }
