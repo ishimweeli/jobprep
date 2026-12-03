@@ -52502,5 +52502,409 @@
    "stem": "According to the guide, what must always be done to each seam before it is crossed by another line of stitching?",
    "source": "NMSU Guide C-309, Pressing Pointers (seams)"
   }
+ ],
+ "english-and-french-teacher-a0-rtb-mock-exam-2": [
+  {
+   "stem": "Which of the following French verbs belongs to the second group, whose members take the extension -iss- in the present plural (as in 'nous grandissons', we grow)?",
+   "source": "Wikipedia, French grammar (verbs, auxiliaries, participle agreement); standard French conjugation (Bescherelle-type reference) (the three verb groups)"
+  },
+  {
+   "stem": "Which set of present-tense endings do regular first-group verbs such as 'parler' (to speak) take with je, tu, il, nous, vous and ils, in that order?",
+   "source": "Wikipedia, French grammar (verbs, auxiliaries, participle agreement); standard French conjugation (Bescherelle-type reference) (present tense of -er verbs)"
+  },
+  {
+   "stem": "Which of the following French verbs does NOT take 'être' as its auxiliary in the passé composé?",
+   "source": "Wikipedia, French grammar (verbs, auxiliaries, participle agreement); standard French conjugation (Bescherelle-type reference) (passé composé auxiliaries)"
+  },
+  {
+   "stem": "In the sentence 'Marie est partie hier' (Marie left yesterday), why does the participle 'partie' end in -e?",
+   "source": "Wikipedia, French grammar (verbs, auxiliaries, participle agreement); standard French conjugation (Bescherelle-type reference) (participle agreement with être)"
+  },
+  {
+   "stem": "Which sentence applies the agreement rule for a pronominal verb in the passé composé correctly?",
+   "source": "Wikipedia, French grammar (verbs, auxiliaries, participle agreement); standard French conjugation (Bescherelle-type reference) (reflexive verbs in compound tenses)"
+  },
+  {
+   "stem": "To form the imparfait of a regular verb, which endings are added to the stem of the 'nous' form of the present tense (for example 'parl-' from 'nous parlons')?",
+   "source": "Wikipedia, French grammar (verbs, auxiliaries, participle agreement); standard French conjugation (Bescherelle-type reference) (imparfait formation)"
+  },
+  {
+   "stem": "In 'Il pleuvait quand je suis sorti' (It was raining when I went out), why are two different past tenses used?",
+   "source": "Wikipedia, French grammar (verbs, auxiliaries, participle agreement); standard French conjugation (Bescherelle-type reference) (use of imparfait and passé composé)"
+  },
+  {
+   "stem": "How is the plus-que-parfait formed in French, and what does it express?",
+   "source": "Wikipedia, French grammar (verbs, auxiliaries, participle agreement); standard French conjugation (Bescherelle-type reference); REB, Programme de français, combinaisons non littéraires (2022), concordance des temps"
+  },
+  {
+   "stem": "How does the conditionnel présent differ in formation from the futur simple, as in 'je parlerais' (I would speak) and 'je parlerai' (I will speak)?",
+   "source": "Wikipedia, French grammar (verbs, auxiliaries, participle agreement); standard French conjugation (Bescherelle-type reference) (futur and conditionnel formation)"
+  },
+  {
+   "stem": "Which is the correct affirmative imperative of 'regarder' (to look at) when you tell one friend, addressed as 'tu', to look at the board?",
+   "source": "Wikipedia, French grammar (verbs, auxiliaries, participle agreement); standard French conjugation (Bescherelle-type reference) (imperative mood)"
+  },
+  {
+   "stem": "Which of the following words does NOT contain the consonant /ʒ/, the sound in the middle of 'vision'?",
+   "source": "Wikipedia, English phonology; standard English grammar (Cambridge Dictionary Grammar) (consonant phonemes /ʒ/, /ʃ/, /tʃ/, /dʒ/)"
+  },
+  {
+   "stem": "Where does the vowel /ə/ (schwa) normally occur in English words such as 'about' and 'letter'?",
+   "source": "Wikipedia, English phonology; standard English grammar (Cambridge Dictionary Grammar) (schwa)"
+  },
+  {
+   "stem": "The noun 'INcrease' and the verb 'inCREASE' are written alike and differ in the place of the stress. What does this pair show about English?",
+   "source": "Wikipedia, English phonology; standard English grammar (Cambridge Dictionary Grammar) (lexical stress)"
+  },
+  {
+   "stem": "Which statement gives the traditional classification of the rhythm of English and French?",
+   "source": "Wikipedia, English phonology; standard English grammar (Cambridge Dictionary Grammar); Wikipedia, French phonology (rhythm and stress)"
+  },
+  {
+   "stem": "How is the ending -s pronounced in 'cats', 'dogs' and 'buses', in that order?",
+   "source": "Wikipedia, English phonology; standard English grammar (Cambridge Dictionary Grammar) (plural and third-person -s allomorphs)"
+  },
+  {
+   "stem": "Which pair correctly gives the default (neutral) intonation of 'Is the workshop open?' and 'Where is the workshop?', in that order?",
+   "source": "Wikipedia, English phonology; standard English grammar (Cambridge Dictionary Grammar); standard intonation teaching reference (Roach, English Phonetics and Phonology)"
+  },
+  {
+   "stem": "In casual speech 'ten boys' may be pronounced like 'tem boys', because /n/ becomes more like the /b/ that follows it. Which term names this process?",
+   "source": "Wikipedia, English phonology; standard English grammar (Cambridge Dictionary Grammar) (connected speech: assimilation, elision, linking)"
+  },
+  {
+   "stem": "Which of the following sentences is NOT correct in standard English?",
+   "source": "Wikipedia, English phonology; standard English grammar (Cambridge Dictionary Grammar) (relative clauses: defining and non-defining)"
+  },
+  {
+   "stem": "Which of the following sentences has two independent clauses and one dependent clause?",
+   "source": "Wikipedia, English phonology; standard English grammar (Cambridge Dictionary Grammar) (simple, compound, complex and compound-complex sentences)"
+  },
+  {
+   "stem": "Which sentence does NOT use an uncountable noun correctly in standard English?",
+   "source": "Wikipedia, English phonology; standard English grammar (Cambridge Dictionary Grammar) (countable and uncountable nouns)"
+  },
+  {
+   "stem": "A teacher gives learners ten sentences that contain the present perfect, asks them to work out when it is used and only then confirms the rule. Which approach to grammar teaching is this?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching) (deductive and inductive grammar teaching)"
+  },
+  {
+   "stem": "Before hearing a recorded radio interview about hotel jobs, learners predict the ideas and words from its title and photographs, and later use that knowledge to interpret what they hear. Which listening process do they mainly use?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching) (top-down and bottom-up listening)"
+  },
+  {
+   "stem": "In which of the following speaking activities is there a genuine information gap between the learners?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching) (information-gap activities in communicative teaching)"
+  },
+  {
+   "stem": "What is the main purpose of choral drilling of a new phrase at the start of a speaking lesson?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching) (drilling)"
+  },
+  {
+   "stem": "A teacher presents the sentence 'The train has already left' and wants to check that learners understand its meaning. Which concept-checking question is most suitable?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching); British Council TeachingEnglish glossary (concept checking questions)"
+  },
+  {
+   "stem": "A trainee recognises the word 'invoice' when reading a business letter but never uses it in writing or speech. What kind of vocabulary knowledge is this?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching) (receptive and productive vocabulary)"
+  },
+  {
+   "stem": "Which statement about collocations is NOT correct?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching) (vocabulary: collocation; lexical approach)"
+  },
+  {
+   "stem": "In a product-oriented approach to teaching writing, which sequence is typical?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching) (product and process approaches to writing)"
+  },
+  {
+   "stem": "Which of the following is NOT a criterion normally found in a rating scale for assessing speaking?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching) (assessing speaking: rating scales)"
+  },
+  {
+   "stem": "During a speaking unit, the teacher listens to pairs of trainees, notes what each pair still finds difficult and uses these notes to plan the next lesson, without giving marks that count towards the module result. What kind of assessment is this?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching); Black and Wiliam (1998), Assessment and classroom learning (formative assessment)"
+  },
+  {
+   "stem": "Which of the following is the best-written learning objective for a lesson on formal correspondence?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching) (lesson aims and observable learning objectives)"
+  },
+  {
+   "stem": "A teacher wants learners to hear and produce the difference between /ɪ/ and /iː/ in 'ship' and 'sheep'. Which activity directly targets this?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching); Wikipedia, English phonology (minimal pairs)"
+  },
+  {
+   "stem": "Under Article 37 of Prime Minister's Order No 033/03 of 12/11/2024, on what basis do the City of Kigali and the Districts promote employees?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Article 37(b)"
+  },
+  {
+   "stem": "Under Article 38(d) of Prime Minister's Order No 033/03 of 12/11/2024, which authority issues the teaching licence and the school leadership licence to teachers of basic education institutions?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Article 38(d)"
+  },
+  {
+   "stem": "Under Article 44(2) of Prime Minister's Order No 033/03 of 12/11/2024, what is said about the effect of the transfer of a teacher on his or her career?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Article 44(2)"
+  },
+  {
+   "stem": "Under Article 25 of Law No 010/2021 of 16/02/2021, which instrument determines the benefits granted to a learner admitted to be trained to become a professional teacher?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 25"
+  },
+  {
+   "stem": "Under Article 26 of Law No 010/2021 of 16/02/2021, for what purpose is a beginning teacher assisted to pursue professional training?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 26"
+  },
+  {
+   "stem": "According to Article 116 of Law No 010/2021 of 16/02/2021, technical and vocational education and training may be provided at the workplace after what?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 116"
+  },
+  {
+   "stem": "Under Article 12 of Presidential Order No 123/01 of 15/10/2020 establishing RTB, a member of the Board of Directors loses membership when he or she is absent from meetings, without valid reasons, how many consecutive times?",
+   "source": "Presidential Order No 123/01 of 15/10/2020 establishing the Rwanda TVET Board (Official Gazette No 32 bis of 19/10/2020), Article 12(5)"
+  },
+  {
+   "stem": "Under Article 35(2) of Prime Minister's Order No 033/03 of 12/11/2024, with whom does a teacher who obtains a scholarship sign a contract?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Article 35(2)"
+  },
+  {
+   "stem": "Under Article 26, which category of teachers is the fifth category?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Article 26"
+  },
+  {
+   "stem": "Under Article 27, which grades make up the sixth category of teachers?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Article 27(f)"
+  },
+  {
+   "stem": "Article 29 sets conditions for promotion to a higher grade in a category. Which document issued by the Ministry in charge of education must the teacher possess?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Article 29(a)"
+  },
+  {
+   "stem": "In addition to experience and a performance evaluation, which condition does Article 30(1) set for a teacher to be promoted to a higher category?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Article 30(1)(c)"
+  },
+  {
+   "stem": "Article 30(1)(b) requires that a teacher meets the requirements for promotion based on a performance evaluation. Over what period is this evaluation conducted?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Article 30(1)(b)"
+  },
+  {
+   "stem": "The Senior 4 to Senior 6 English syllabus (2022 edition adapted for the Associate Nursing programme) says that the single paper at Advanced Level has four sections. Which of the following is NOT one of them?",
+   "source": "REB, English syllabus Senior 4-6, Associate Nursing programme adaptation (2022), section 2.4.3, structure and format of the examination"
+  },
+  {
+   "stem": "Before a question paper is developed, the syllabus says that a plan must be elaborated. What does this plan show?",
+   "source": "REB, English syllabus Senior 4-6, Associate Nursing programme adaptation (2022), section 2.4.3, item writing in summative assessment"
+  },
+  {
+   "stem": "In a competence-based curriculum, which questions does the syllabus say should be given more weight in a test?",
+   "source": "REB, English syllabus Senior 4-6, Associate Nursing programme adaptation (2022), section 2.4.3"
+  },
+  {
+   "stem": "At which levels does the syllabus say that assessment will be organised?",
+   "source": "REB, English syllabus Senior 4-6, Associate Nursing programme adaptation (2022), section 2.4, assessment approaches"
+  },
+  {
+   "stem": "How does the syllabus describe a portfolio?",
+   "source": "REB, English syllabus Senior 4-6, Associate Nursing programme adaptation (2022), section 2.4.2, record keeping"
+  }
+ ],
+ "kinyarwanda-and-english-teacher-a0-rtb-mock-exam-2": [
+  {
+   "stem": "Which sentence is a zero conditional, stating a general truth?",
+   "source": "REB, English syllabus Senior 4-6, Associate Nursing programme adaptation (2022), grammar progression (conditionals, modal verbs, passive, reported speech); standard English grammar (Cambridge Dictionary Grammar) (zero conditional)"
+  },
+  {
+   "stem": "Which sentence is a correct first conditional about a real possibility in the future?",
+   "source": "REB, English syllabus Senior 4-6, Associate Nursing programme adaptation (2022), grammar progression (conditionals, modal verbs, passive, reported speech); standard English grammar (Cambridge Dictionary Grammar) (first conditional)"
+  },
+  {
+   "stem": "Which sentence correctly expresses ability in the future?",
+   "source": "REB, English syllabus Senior 4-6, Associate Nursing programme adaptation (2022), grammar progression (conditionals, modal verbs, passive, reported speech); standard English grammar (Cambridge Dictionary Grammar) (be able to replaces can where it has no form)"
+  },
+  {
+   "stem": "The lights went out, so the generator ___ failed. Which modal perfect best completes the sentence as a confident deduction about the past?",
+   "source": "REB, English syllabus Senior 4-6, Associate Nursing programme adaptation (2022), grammar progression (conditionals, modal verbs, passive, reported speech); standard English grammar (Cambridge Dictionary Grammar) (modal perfects)"
+  },
+  {
+   "stem": "Which is the correct passive form of 'The college will hold the examination in July'?",
+   "source": "REB, English syllabus Senior 4-6, Associate Nursing programme adaptation (2022), grammar progression (conditionals, modal verbs, passive, reported speech); standard English grammar (Cambridge Dictionary Grammar) (passive voice)"
+  },
+  {
+   "stem": "Which sentence cannot be turned into a passive sentence, because its verb takes no object?",
+   "source": "REB, English syllabus Senior 4-6, Associate Nursing programme adaptation (2022), grammar progression (conditionals, modal verbs, passive, reported speech); standard English grammar (Cambridge Dictionary Grammar) (transitive verbs and the passive)"
+  },
+  {
+   "stem": "A week later, a trainer reports what the trainees said: 'We have finished the module.' Which report uses standard backshift correctly?",
+   "source": "REB, English syllabus Senior 4-6, Associate Nursing programme adaptation (2022), grammar progression (conditionals, modal verbs, passive, reported speech); standard English grammar (Cambridge Dictionary Grammar) (reported speech)"
+  },
+  {
+   "stem": "The trainer asked, 'Have you submitted your portfolios?' Which sentence reports this question correctly?",
+   "source": "REB, English syllabus Senior 4-6, Associate Nursing programme adaptation (2022), grammar progression (conditionals, modal verbs, passive, reported speech); standard English grammar (Cambridge Dictionary Grammar) (reported questions)"
+  },
+  {
+   "stem": "Which sentence does NOT use 'tell' correctly in reported speech in standard English?",
+   "source": "REB, English syllabus Senior 4-6, Associate Nursing programme adaptation (2022), grammar progression (conditionals, modal verbs, passive, reported speech); standard English grammar (Cambridge Dictionary Grammar) (say and tell in reported speech)"
+  },
+  {
+   "stem": "Which sentence does NOT correctly express regret about the past?",
+   "source": "REB, English syllabus Senior 4-6, Associate Nursing programme adaptation (2022), grammar progression (conditionals, modal verbs, passive, reported speech); standard English grammar (Cambridge Dictionary Grammar) (wishes)"
+  },
+  {
+   "stem": "Kinyarwanda nouns such as 'umuntu' (person) and 'abantu' (people) belong to which pair of noun classes, as shown by their prefixes?",
+   "source": "Wikipedia, Kinyarwanda (noun classes); REB, Ikinyarwanda Senior 2 Student Book (2020), unit on noun classes (inteko)"
+  },
+  {
+   "stem": "In the REB Senior 2 Kinyarwanda Student Book, the noun 'akagabo' is derived from 'umugabo' (man, class 1) by moving it to class 12. What kind of meaning does this class change mainly express?",
+   "source": "REB, Ikinyarwanda Senior 2 Student Book (2020), unit 4, ikomorazina mvazina (derivation of nouns by class)"
+  },
+  {
+   "stem": "According to the REB Senior 2 Kinyarwanda Student Book, how are many personal names, such as 'Mugisha' from 'umugisha' (blessing), derived from common nouns?",
+   "source": "REB, Ikinyarwanda Senior 2 Student Book (2020), unit 4, ikomorazina mvazina (derivation based on the augment)"
+  },
+  {
+   "stem": "Which derivation device forms 'umwamikazi' (queen) from 'umwami' (king) in the REB Senior 2 Kinyarwanda Student Book?",
+   "source": "REB, Ikinyarwanda Senior 2 Student Book (2020), unit 4, ikomorazina mvazina (derivation by suffix)"
+  },
+  {
+   "stem": "The REB Senior 2 Kinyarwanda Student Book lists 'isuku' (cleanliness) and 'umwanda' (dirt) as 'imbusane'. Which lexical relation does this term name?",
+   "source": "REB, Ikinyarwanda Senior 2 Student Book (2020), section 4.2 (impuzanyito, imvugwakimwe, impuzashusho, ingwizanyito n'imbusane)"
+  },
+  {
+   "stem": "In the REB Senior 2 Kinyarwanda Student Book, the word 'inka' means a cow and also, figuratively, a very foolish person. Which relation, called 'ingwizanyito', does this illustrate?",
+   "source": "REB, Ikinyarwanda Senior 2 Student Book (2020), section 4.2, ingwizanyito"
+  },
+  {
+   "stem": "According to the REB Senior 2 Kinyarwanda Student Book, how does an 'igitekerezo' (a tale rich in marvels) differ from an 'umugani' (folktale)?",
+   "source": "REB, Ikinyarwanda Senior 2 Student Book (2020), section 5.3, igitekerezo"
+  },
+  {
+   "stem": "According to the REB Senior 2 Kinyarwanda Student Book, for what is an 'umuvugo' (poem) primarily composed?",
+   "source": "REB, Ikinyarwanda Senior 2 Student Book (2020), section 7.5, umuvugo"
+  },
+  {
+   "stem": "In the REB Senior 2 Kinyarwanda Student Book, what is an 'inshoberamahanga'?",
+   "source": "REB, Ikinyarwanda Senior 2 Student Book (2020), section 7.2, inshoberamahanga"
+  },
+  {
+   "stem": "Which of the following is NOT the theme of a unit in the REB Senior 2 Kinyarwanda Student Book (2020)?",
+   "source": "REB, Ikinyarwanda Senior 2 Student Book (2020), table of contents (nine units)"
+  },
+  {
+   "stem": "Learners read: 'Claire arrived late, carrying a wet umbrella, and she hung her dripping coat near the heater.' Which question requires the reader to make an inference rather than to find an answer that is stated in the text?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Nuttall, Teaching Reading Skills in a Foreign Language) (literal and inferential comprehension questions)"
+  },
+  {
+   "stem": "A trainee meets an unknown word in a trade-related text and has no dictionary. Which reading strategy is the most useful?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching) (teaching reading strategies: inferring meaning from context)"
+  },
+  {
+   "stem": "A teacher shows two model formal letters and draws attention to their purpose, the reader, the layout and typical phrases before the learners write their own. Which approach to teaching writing is this?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching) (genre approach to writing)"
+  },
+  {
+   "stem": "What is the main purpose of the lead-in (warm-up) stage at the beginning of a lesson on 'Giving instructions at work'?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching) (lesson planning: lead-in)"
+  },
+  {
+   "stem": "Trainees walk around the room, ask classmates questions from a prompt card and record the answers. What type of speaking activity is this?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching) (speaking activities: mingle and survey)"
+  },
+  {
+   "stem": "Which question is a referential question rather than a display question?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching) (teacher questioning: display and referential questions; Long and Sato 1983)"
+  },
+  {
+   "stem": "What is a cloze test?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching); Wikipedia, Cloze test"
+  },
+  {
+   "stem": "In a multiple-choice test item, what is a distractor?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching) (writing multiple-choice items)"
+  },
+  {
+   "stem": "Why is a new test usually tried out with a small group before its final use?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching) (test development: piloting)"
+  },
+  {
+   "stem": "Which change would most probably increase the reliability of a short reading test?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching); Wikipedia, Language assessment (reliability)"
+  },
+  {
+   "stem": "In a mixed-ability class of trainees, which strategy best helps all of them to take part in a reading task?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching) (teaching mixed-ability classes: differentiation)"
+  },
+  {
+   "stem": "Learners swap first drafts of a report and comment on each other's work with a short checklist before the teacher reads them. What is a main benefit of this peer review?",
+   "source": "Standard ELT methodology (Harmer, The Practice of English Language Teaching; Ur, A Course in Language Teaching) (teaching writing: peer review)"
+  },
+  {
+   "stem": "Which of the following is NOT a public education institution under Article 9 of Law No 010/2021 of 16/02/2021?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 9"
+  },
+  {
+   "stem": "Under Article 8 of Ministerial Order No 001/MINEDUC/2021, a classroom in a secondary school shall not exceed how many learners?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021 determining standards in education (Official Gazette Special of 20/10/2021), Article 8(2)"
+  },
+  {
+   "stem": "In Article 2 of Prime Minister's Order No 033/03 of 12/11/2024, what is a 'grade'?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Article 2(d)"
+  },
+  {
+   "stem": "Under Article 23(2) of Prime Minister's Order No 033/03 of 12/11/2024, what rights does an employee on probation enjoy?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Article 23(2)"
+  },
+  {
+   "stem": "Under Article 22(2) of Prime Minister's Order No 033/03 of 12/11/2024, what is the position of an employee who has successfully completed the probationary period?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 (Official Gazette Special of 14/11/2024), Article 22(2)"
+  },
+  {
+   "stem": "Under Article 13 of Presidential Order No 123/01 of 15/10/2020 establishing RTB, to whom does the Chairperson of the Board of Directors submit the minutes of the Board's meetings?",
+   "source": "Presidential Order No 123/01 of 15/10/2020 establishing the Rwanda TVET Board (Official Gazette No 32 bis of 19/10/2020), Articles 7 and 13(3)"
+  },
+  {
+   "stem": "Which of the following is NOT among the things that the leadership of a secondary school must have under Article 12 of Ministerial Order No 001/MINEDUC/2021?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021 determining standards in education (Official Gazette Special of 20/10/2021), Article 12"
+  },
+  {
+   "stem": "Under Article 13 of Law No 010/2021 of 16/02/2021, which cycles make up the category of technical and vocational education?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 13"
+  },
+  {
+   "stem": "Article 15 provides that a public education institution is managed by the Government. How else may a public education institution be managed?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 15"
+  },
+  {
+   "stem": "Under Article 16, how is property invested by the Government in a Government-subsidised education institution treated?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 16"
+  },
+  {
+   "stem": "According to Article 17, which instruments govern teachers, researchers and other support staff of private education institutions?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 17"
+  },
+  {
+   "stem": "Under Article 19, who develops the curricula for pre-primary, primary, secondary and TVET levels 1 to 5, and how are they established?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 19"
+  },
+  {
+   "stem": "Under Article 19, which authority may allow a private school in Rwanda to follow an international curriculum?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Article 19, last paragraph"
+  },
+  {
+   "stem": "Under Article 3 of the Ministerial Instructions, with which letters are Kinyarwanda vowels written?",
+   "source": "Ministerial Instructions No 001/2014 of 08/10/2014 governing the orthography of Kinyarwanda (Official Gazette no 41 bis of 13/10/2014), Article 3"
+  },
+  {
+   "stem": "Under Article 9, with which letters are the Kinyarwanda semi-vowels written?",
+   "source": "Ministerial Instructions No 001/2014 of 08/10/2014 governing the orthography of Kinyarwanda (Official Gazette no 41 bis of 13/10/2014), Article 9"
+  },
+  {
+   "stem": "Article 13 gives the written forms of the complex consonants 'ts', 'pf' and 'c' when each is preceded by a nasal consonant. Which list is correct, in that order?",
+   "source": "Ministerial Instructions No 001/2014 of 08/10/2014 governing the orthography of Kinyarwanda (Official Gazette no 41 bis of 13/10/2014), Article 13"
+  },
+  {
+   "stem": "Which statement about the vowels that end possessive pronouns and the conjunctions 'na' and 'nka' is correct under Article 14?",
+   "source": "Ministerial Instructions No 001/2014 of 08/10/2014 governing the orthography of Kinyarwanda (Official Gazette no 41 bis of 13/10/2014), Article 14"
+  },
+  {
+   "stem": "According to Article 45, when do the Ministerial Instructions come into force?",
+   "source": "Ministerial Instructions No 001/2014 of 08/10/2014 governing the orthography of Kinyarwanda (Official Gazette no 41 bis of 13/10/2014), Article 45"
+  }
  ]
 }
