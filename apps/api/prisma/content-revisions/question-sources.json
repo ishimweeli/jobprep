@@ -48462,5 +48462,409 @@
    "stem": "In implementing land acquisition and resettlement, which practice does ESS5 say the Borrower will not resort to?",
    "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS5 objectives, paras 16, 28 and 31"
   }
+ ],
+ "laboratory-technician-a0-rtb-mock-exam-2": [
+  {
+   "stem": "Under clause 4.2.2 of ISO/IEC 17025:2017, what must a laboratory do when the law requires it to release confidential customer information?",
+   "source": "ISO/IEC 17025:2017, clause 4.2.2"
+  },
+  {
+   "stem": "If a risk to its impartiality is identified, what must the laboratory be able to demonstrate under clause 4.1.5 of ISO/IEC 17025:2017?",
+   "source": "ISO/IEC 17025:2017, clause 4.1.5"
+  },
+  {
+   "stem": "Which of the following is NOT among the activities for which clause 6.2.6 of ISO/IEC 17025:2017 requires the laboratory to authorise personnel?",
+   "source": "ISO/IEC 17025:2017, clause 6.2.6"
+  },
+  {
+   "stem": "Which of the following is NOT among the measures to control facilities listed in clause 6.3.4 of ISO/IEC 17025:2017?",
+   "source": "ISO/IEC 17025:2017, clause 6.3.4"
+  },
+  {
+   "stem": "A sample arrives at the laboratory in a condition that deviates from the specified condition. What does clause 7.4.3 of ISO/IEC 17025:2017 require?",
+   "source": "ISO/IEC 17025:2017, clause 7.4.3"
+  },
+  {
+   "stem": "Which pair of activities does clause 7.7.2 of ISO/IEC 17025:2017 give as ways to monitor the laboratory's performance by comparison with other laboratories?",
+   "source": "ISO/IEC 17025:2017, clauses 7.7.1 and 7.7.2"
+  },
+  {
+   "stem": "Which of the following is NOT information that each report must include under clause 7.8.2.1 of ISO/IEC 17025:2017, unless the laboratory has valid reasons for omitting it?",
+   "source": "ISO/IEC 17025:2017, clause 7.8.2.1 (items f, j and o)"
+  },
+  {
+   "stem": "A laboratory that maintains a management system in accordance with which standard, and can support consistent fulfilment of Clauses 4 to 7, also fulfils at least the intent of clauses 8.2 to 8.9 of ISO/IEC 17025:2017 (Option B)?",
+   "source": "ISO/IEC 17025:2017, clause 8.1.3 and Annex B"
+  },
+  {
+   "stem": "After the laboratory has implemented the action needed to eliminate the cause of a nonconformity, what does clause 8.7.1 of ISO/IEC 17025:2017 require next?",
+   "source": "ISO/IEC 17025:2017, clause 8.7.1 (steps a to f)"
+  },
+  {
+   "stem": "Which of the following is NOT something that the audit programme must take into consideration under clause 8.8.2 of ISO/IEC 17025:2017?",
+   "source": "ISO/IEC 17025:2017, clause 8.8.2(a)"
+  },
+  {
+   "stem": "Which of the following is NOT required of the laboratory information management system(s) under clause 7.11.3 of ISO/IEC 17025:2017?",
+   "source": "ISO/IEC 17025:2017, clauses 7.11.3 and 7.11.4"
+  },
+  {
+   "stem": "According to clause 7.9.6 of ISO/IEC 17025:2017, who must make, or review and approve, the outcomes communicated to a complainant?",
+   "source": "ISO/IEC 17025:2017, clause 7.9.6"
+  },
+  {
+   "stem": "In ISO 5725 terminology, what does trueness describe?",
+   "source": "Wikipedia, Accuracy and precision (ISO 5725 definitions of trueness and accuracy)"
+  },
+  {
+   "stem": "A 10.000 g reference weight is weighed five times on a balance and the readings are 10.52, 10.51, 10.53, 10.52 and 10.51 g. How is the balance performing?",
+   "source": "Wikipedia, Accuracy and precision (a measurement system can be accurate but not precise, precise but not accurate)"
+  },
+  {
+   "stem": "Two independent standard uncertainty components of a result are 3 mg/L and 4 mg/L. What is the combined standard uncertainty when they are combined in quadrature?",
+   "source": "Wikipedia, Measurement uncertainty (law of propagation of uncertainty: components combined in quadrature)"
+  },
+  {
+   "stem": "In the evaluation of measurement uncertainty, what is a Type A evaluation?",
+   "source": "Wikipedia, Measurement uncertainty (Type A and Type B evaluation)"
+  },
+  {
+   "stem": "How is the limit of quantification (LOQ) of an analytical method defined?",
+   "source": "Wikipedia, Detection limit (limit of quantification)"
+  },
+  {
+   "stem": "On a Shewhart control chart, the upper and lower control limits are typically drawn at how many standard deviations from the centre line?",
+   "source": "Wikipedia, Control chart (limits typically at 3 standard deviations; warning limits at 2)"
+  },
+  {
+   "stem": "The standard deviation of nine independent measurements of the same sample is 0.6 mg/L. What is the standard deviation of their mean (the standard error)?",
+   "source": "Wikipedia, Accuracy and precision (precision of an average = standard deviation / square root of n)"
+  },
+  {
+   "stem": "A 10.00 mL pipette is checked by weighing the pure water it delivers at 20 degrees C, where water has a density of 0.9982 g/mL. What mass should a correctly working pipette deliver?",
+   "source": "Gravimetric pipette check; CRC Handbook / Wikipedia, Properties of water (density 0.9982 g/cm3 at 20 degrees C)"
+  },
+  {
+   "stem": "In which year did the International Laboratory Accreditation Cooperation (ILAC) become a formal cooperation with a charter to establish a network of mutual recognition agreements among accreditation bodies?",
+   "source": "Wikipedia, International Laboratory Accreditation Cooperation (conference in 1977; formal cooperation 1996)"
+  },
+  {
+   "stem": "In which year was Good Laboratory Practice first introduced, in New Zealand and Denmark?",
+   "source": "Wikipedia, Good laboratory practice (timeline: 1972 New Zealand and Denmark; 1976 FDA proposal; 1983 EPA rules)"
+  },
+  {
+   "stem": "A cheese sample sealed in a chamber reaches equilibrium with air at an equilibrium relative humidity of 94%. What is the water activity of the cheese?",
+   "source": "Wikipedia, Water activity (aw and equilibrium relative humidity)"
+  },
+  {
+   "stem": "Which of the following food-poisoning bacteria can grow at the lowest water activity?",
+   "source": "Wikipedia, Water activity (minimum aw for growth of microorganisms)"
+  },
+  {
+   "stem": "How does a laboratory information management system (LIMS) traditionally differ from a laboratory information system (LIS)?",
+   "source": "Wikipedia, Laboratory information management system (LIMS and LIS)"
+  },
+  {
+   "stem": "Which statement about good manufacturing practice (GMP) is NOT correct?",
+   "source": "Wikipedia, Good manufacturing practice (principles; GMP standards are not prescriptive instructions)"
+  },
+  {
+   "stem": "In the US classification, at which biosafety level are agents of moderate potential hazard, such as pathogenic Salmonella, handled?",
+   "source": "Wikipedia, Biosafety level (BSL-2: moderate hazard agents, examples include Salmonella); CDC BMBL"
+  },
+  {
+   "stem": "Which agent is the leading cause of foodborne illness in the United States and is frequently spread by infected food workers who handle ready-to-eat foods?",
+   "source": "Wikipedia, Foodborne illness (norovirus: leading cause in the United States; infected food workers)"
+  },
+  {
+   "stem": "In which kind of food does Clostridium botulinum most characteristically grow and produce its paralytic toxin?",
+   "source": "Wikipedia, Foodborne illness (Clostridium botulinum: improperly canned low-acid foods)"
+  },
+  {
+   "stem": "In a HACCP plan, what is a critical limit?",
+   "source": "Wikipedia, Hazard analysis and critical control points (principles: CCP, critical limit, corrective action, verification)"
+  },
+  {
+   "stem": "Who signs a certificate of analysis?",
+   "source": "Wikipedia, Certificate of analysis (definition and signature); ISO/IEC 17025:2017, clause 7.8.2.1(o)"
+  },
+  {
+   "stem": "What must the system for identifying test items ensure, according to clause 7.4.2 of ISO/IEC 17025:2017?",
+   "source": "ISO/IEC 17025:2017, clause 7.4.2"
+  },
+  {
+   "stem": "According to RTB's Basic TVET School Leadership and Management Procedure Manual, when a School Manager delegates a task to a team member, who keeps the responsibility for its outcome?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, School Manager communicates and delegates roles and responsibilities"
+  },
+  {
+   "stem": "Under Article 7 of Law No 010/2021 of 16/02/2021, education stakeholders assume their responsibilities in developing the quality of education in accordance with what?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education, Article 7 (Official Gazette Special of 18/02/2021)"
+  },
+  {
+   "stem": "Which responsibility belongs to the Deputy School Manager in charge of Discipline, according to RTB's Basic TVET School Leadership and Management Procedure Manual?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, Deputy School Manager in charge of Discipline and in charge of Studies"
+  },
+  {
+   "stem": "Which of the following is NOT among the roles of the Learners' Council listed in RTB's Basic TVET School Leadership and Management Procedure Manual?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section E Subsidiary management organs (Learners' Council)"
+  },
+  {
+   "stem": "Which body requested the development of Rwanda's Vision 2050?",
+   "source": "Rwanda Vision 2050 (abridged version), section 3 Development of Vision 2050"
+  },
+  {
+   "stem": "How does Article 32 of Ministerial Order No 001/MINEDUC/2021 say that school management and teaching staff shall be characterised?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021, Article 32 (Official Gazette Special of 20/10/2021)"
+  },
+  {
+   "stem": "According to the abridged Vision 2050, the poverty rate fell from 78% after 1994 to what percentage in 2017?",
+   "source": "Rwanda Vision 2050 (abridged version), pillar High Quality and Standards of Life for Rwandans"
+  },
+  {
+   "stem": "Under Article 11 of Prime Minister's Order No 033/03 of 12/11/2024, how are the results of the recruitment examination published?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 11 (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "According to the RTB Client Service Charter, which RTB department develops and regularly updates TVET curricula and instructional materials and ensures their implementation?",
+   "source": "RTB Client Service Charter, services provided by RTB (curriculum development)"
+  },
+  {
+   "stem": "The Charter lists, among the rights of one group of stakeholders, access to information from RTB on TVET performance in Rwanda and on the support needed to achieve the intended goals. Which group is this?",
+   "source": "RTB Client Service Charter, Stakeholders' rights (b) Development partners"
+  },
+  {
+   "stem": "Which of the following is a right of the media as a stakeholder, according to the RTB Client Service Charter?",
+   "source": "RTB Client Service Charter, Stakeholders' rights (c) Media"
+  },
+  {
+   "stem": "How does the Charter say that RTB will monitor the performance of the services it lists?",
+   "source": "RTB Client Service Charter, Monitoring and Evaluation"
+  },
+  {
+   "stem": "Which of the following is NOT among the matters that the review of the RTB Client Service Charter takes into consideration?",
+   "source": "RTB Client Service Charter, Review and Maintenance of the Charter"
+  },
+  {
+   "stem": "According to clause 6.4.4 of ISO/IEC 17025:2017, when must the laboratory verify that equipment conforms to specified requirements?",
+   "source": "ISO/IEC 17025:2017, clause 6.4.4"
+  },
+  {
+   "stem": "How must equipment that requires calibration, or has a defined period of validity, be identified under clause 6.4.8?",
+   "source": "ISO/IEC 17025:2017, clause 6.4.8"
+  },
+  {
+   "stem": "What must the laboratory do with equipment that has been overloaded or mishandled, or that gives questionable results, according to clause 6.4.9?",
+   "source": "ISO/IEC 17025:2017, clause 6.4.9"
+  },
+  {
+   "stem": "Which of the following is NOT listed among the equipment records required by clause 6.4.13?",
+   "source": "ISO/IEC 17025:2017, clause 6.4.13"
+  },
+  {
+   "stem": "When must measuring equipment be calibrated, according to clause 6.4.6?",
+   "source": "ISO/IEC 17025:2017, clause 6.4.6"
+  }
+ ],
+ "manufacturing-technology-teacher-a0-rtb-mock-exam-2": [
+  {
+   "stem": "In face milling, where does the cutting action take place primarily on the milling cutter?",
+   "source": "Wikipedia, Milling (machining): face milling cuts primarily at the end corners of the milling cutter"
+  },
+  {
+   "stem": "Which kind of work is peripheral (slab) milling particularly well suited to?",
+   "source": "Wikipedia, Milling (machining): peripheral milling is well suited to deep slots, threads and gear teeth"
+  },
+  {
+   "stem": "Which description fits a knee-type milling machine?",
+   "source": "Wikipedia, Milling (machining): knee mill and bed mill definitions"
+  },
+  {
+   "stem": "What is meant by gang milling on a horizontal milling machine?",
+   "source": "Wikipedia, Milling (machining): gang milling uses two or more cutters on the same arbor"
+  },
+  {
+   "stem": "A centre lathe has a centre height of 175 mm above the bed. What is its swing over the bed?",
+   "source": "Wikipedia, Lathe (size of a lathe: swing is the centre height above the bed multiplied by two)"
+  },
+  {
+   "stem": "Which statement about the tailstock of a centre lathe is NOT correct?",
+   "source": "Wikipedia, Lathe (tailstock: non-rotating barrel holding a centre or drill bits)"
+  },
+  {
+   "stem": "What is the included angle of a standard soft dead centre used when work is turned between lathe centres?",
+   "source": "Wikipedia, Lathe (soft dead centre: the included angle is 60 degrees)"
+  },
+  {
+   "stem": "Using the rule tap drill size = major diameter minus pitch, which drill should be used before tapping an M10 x 1.5 thread?",
+   "source": "Wikipedia, Tap and die (tap drill size: metric rule TD = MD - pitch, M10 x 1.5 gives 8.5 mm)"
+  },
+  {
+   "stem": "Which type of tap is designed to cut threads right down to the bottom of a blind hole?",
+   "source": "Wikipedia, Tap and die (bottoming, plug, taper and spiral-point taps)"
+  },
+  {
+   "stem": "In the AISI machinability rating system, which steel was arbitrarily assigned a machinability rating of 100 per cent?",
+   "source": "Wikipedia, Machinability (AISI machinability rating, B1112 steel assigned 100%)"
+  },
+  {
+   "stem": "A reference steel rated 100 per cent gives a 60-minute tool life at 100 surface feet per minute. At what cutting speed would a metal with a 70 per cent machinability rating give the same 60-minute tool life with the same tooling?",
+   "source": "Wikipedia, Machinability and Speeds and feeds (rating as ratio of 60-minute-life speeds; worked example)"
+  },
+  {
+   "stem": "Using T = L / (f x N), how long does one turning pass take over a cut length of 150 mm at a feed of 0.25 mm per revolution and a spindle speed of 300 rev/min?",
+   "source": "Groover, Fundamentals of Modern Manufacturing (machining time for turning, Tm = L / (f N))"
+  },
+  {
+   "stem": "Which oxy-acetylene flame adjustment is the one most generally used when welding or cutting steel?",
+   "source": "Wikipedia, Oxy-fuel welding and cutting (flame types: the neutral flame is most generally used)"
+  },
+  {
+   "stem": "An excess of which gas in the mixture produces the reducing (carburising) oxy-acetylene flame?",
+   "source": "Wikipedia, Oxy-fuel welding and cutting (an excess of acetylene creates a reducing or carbonizing flame)"
+  },
+  {
+   "stem": "How does oxy-fuel cutting actually sever a plate of mild steel?",
+   "source": "Wikipedia, Oxy-fuel welding and cutting (cutting: preheat to kindling temperature, then oxygen jet)"
+  },
+  {
+   "stem": "Why can ordinary oxy-acetylene cutting not be used on stainless steel?",
+   "source": "Wikipedia, Oxy-fuel welding and cutting (metals that can be cut: stainless steels cannot be cut)"
+  },
+  {
+   "stem": "Which pair of hose threads is used on standard oxy-fuel equipment so that the two gas hoses cannot easily be connected the wrong way round?",
+   "source": "Wikipedia, Oxy-fuel welding and cutting (the fuel gas hose has a left-handed thread)"
+  },
+  {
+   "stem": "Why is an acetylene cylinder packed with porous material and filled partly with acetone?",
+   "source": "Wikipedia, Oxy-fuel welding and cutting (acetylene cylinder: porous material, acetone; acetylene unstable above about 1 atm)"
+  },
+  {
+   "stem": "Which of the following is NOT true of resistance seam welding?",
+   "source": "Wikipedia, Electric resistance welding (seam welding: disc electrodes, progressive weld, intermittent and continuous modes)"
+  },
+  {
+   "stem": "Projection welding differs from ordinary spot welding because the weld location is set by what?",
+   "source": "Wikipedia, Electric resistance welding (projection welding: projections concentrate heat; used for studs and nuts)"
+  },
+  {
+   "stem": "Which of the following was NOT one of the \"J\" programs of Training Within Industry (TWI)?",
+   "source": "Wikipedia, Training Within Industry (the J programs: Job Instruction, Job Methods, Job Relations)"
+  },
+  {
+   "stem": "Which type of assessment compares a learner's performance with his or her own earlier performance in the same domain?",
+   "source": "Wikipedia, Educational assessment (ipsative assessment)"
+  },
+  {
+   "stem": "In the ADDIE model of instructional design, how are formative and summative evaluation used?",
+   "source": "Wikipedia, ADDIE model (evaluation: formative in every stage, summative on finished programs)"
+  },
+  {
+   "stem": "Where was the framework that later became known as ADDIE first developed, and for what purpose?",
+   "source": "Wikipedia, ADDIE model (origin: Florida State University, 1975, interservice military training)"
+  },
+  {
+   "stem": "Which credo did the Training Within Industry (TWI) Job Instruction course emphasise?",
+   "source": "Wikipedia, Training Within Industry (credo of the Job Instruction course)"
+  },
+  {
+   "stem": "The TWI programmes were based on Charles Allen's four-point method of instruction. In which order do its steps run?",
+   "source": "Wikipedia, Training Within Industry (Allen's four-point method: Preparation, Presentation, Application, Testing)"
+  },
+  {
+   "stem": "Which statement correctly distinguishes assessment for learning from assessment of learning?",
+   "source": "Wikipedia, Educational assessment (assessment for learning and assessment of learning)"
+  },
+  {
+   "stem": "Which topic is a section of Chapter 4, \"Competence Based Training Planning\", of RTB's TVET Teacher's Pedagogical Training Material?",
+   "source": "RTB e-learning, TVET Teacher's Pedagogical Training Material, Chapter 4 (4.1 to 4.4)"
+  },
+  {
+   "stem": "Which feature typically characterises performance-based assessment?",
+   "source": "Wikipedia, Educational assessment (performance-based assessment)"
+  },
+  {
+   "stem": "Which of the following is NOT a section of Chapter 1, \"Introduction to Teaching and Learning Process\", of RTB's TVET Teacher's Pedagogical Training Material?",
+   "source": "RTB e-learning, TVET Teacher's Pedagogical Training Material, Chapter 1 (1.1 to 1.4) and Chapter 6 (6.2)"
+  },
+  {
+   "stem": "Which type of assessment judges a learner's result relative to the other students who took the same assessment?",
+   "source": "Wikipedia, Educational assessment (norm-referenced and criterion-referenced assessment)"
+  },
+  {
+   "stem": "Which of the following is NOT a section of the \"CBT session implementation\" part of Chapter 5 of RTB's TVET Teacher's Pedagogical Training Material?",
+   "source": "RTB e-learning, TVET Teacher's Pedagogical Training Material, Chapter 5 (5.2.1 to 5.2.5)"
+  },
+  {
+   "stem": "Under Article 13 of Prime Minister's Order No 033/03 of 12/11/2024, which licence must a teacher hold in order to be selected as a headteacher or deputy headteacher?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Article 13(b) (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "Which of the following is NOT among the things that, under Article 18 of Ministerial Order No 001/MINEDUC/2021, the leadership of a TVET school shall have?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021, Article 18 (Official Gazette Special of 20/10/2021)"
+  },
+  {
+   "stem": "Under Article 20 of Ministerial Order No 001/MINEDUC/2021, what does classroom level assessment aim at?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021, Article 20 (Official Gazette Special of 20/10/2021)"
+  },
+  {
+   "stem": "Besides the mid-term review envisaged in 2035, how often does Vision 2050 plan regular reviews?",
+   "source": "Rwanda Vision 2050 (abridged version), section 3 Development of Vision 2050"
+  },
+  {
+   "stem": "Before introducing an improvement in the school, which two bodies does RTB's Basic TVET School Leadership and Management Procedure Manual recommend that the School Manager consult?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, School Manager (establishes and improves school structures and systems)"
+  },
+  {
+   "stem": "Article 5 of Law No 010/2021 of 16/02/2021 says that the Government, through the Ministry in charge of education, particularly emphasises which two tasks?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education, Article 5 (Official Gazette Special of 18/02/2021)"
+  },
+  {
+   "stem": "Which of the following is NOT a level at which RTB's 2026-2027 training chronograms set aside periods for comprehensive assessment?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 2 (v)"
+  },
+  {
+   "stem": "The abridged Vision 2050 expects the share of the working-age population to grow from about 61% in 2017 to what share in 2050?",
+   "source": "Rwanda Vision 2050 (abridged version), Human Development pillar (demographic dividend)"
+  },
+  {
+   "stem": "NST2 aims to raise net enrolment in pre-primary education from 35% in 2023 to what percentage by 2029?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, Pillar 2 Social Transformation, Education, Goal 18"
+  },
+  {
+   "stem": "What does Goal 20 of the education sector of NST2 seek to do?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, Education, Goals 18 to 21"
+  },
+  {
+   "stem": "Which of the following is NOT listed among the strategic interventions under Outcome 1 of PA-28, \"Enhanced access to quality education in Basic TVET (from 43% to 60%)\"?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, PA-28, Outcome 1"
+  },
+  {
+   "stem": "Which of the following is NOT listed as a lead institution for PA-29, \"Enhance ICT integration in education at all levels of General Basic Education and TVET\"?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, PA-29 (lead institutions)"
+  },
+  {
+   "stem": "Which intervention is listed under Outcome 2 of PA-28, \"Enhanced quality of higher learning education\"?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, PA-28, Outcome 2"
+  },
+  {
+   "stem": "Pure argon gives inadequate penetration when welding steel by GMAW, so it is typically mixed with carbon dioxide. Which range of argon to carbon dioxide ratios does the reference note give?",
+   "source": "Wikipedia, Gas metal arc welding (shielding gases: argon-CO2 mixtures 75/25 to 90/10)"
+  },
+  {
+   "stem": "What is the effect of using pure carbon dioxide as the shielding gas for GMAW of steel?",
+   "source": "Wikipedia, Gas metal arc welding (shielding gases: pure CO2 allows deep penetration but encourages oxide formation)"
+  },
+  {
+   "stem": "Which statement about short-circuit metal transfer in GMAW is correct?",
+   "source": "Wikipedia, Gas metal arc welding (short-circuiting transfer)"
+  },
+  {
+   "stem": "According to the reference note, spray-arc metal transfer in GMAW is generally used on workpieces thicker than about what, and in which positions?",
+   "source": "Wikipedia, Gas metal arc welding (spray transfer: thicker than about 6.4 mm, flat and horizontal positions)"
+  },
+  {
+   "stem": "Which power source and electrode polarity are most commonly used for GMAW?",
+   "source": "Wikipedia, Gas metal arc welding (power supply: constant voltage DC; electrode generally positive)"
+  }
  ]
 }
