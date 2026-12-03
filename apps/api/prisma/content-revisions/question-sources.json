@@ -55936,5 +55936,409 @@
    "stem": "Where are the longitudinal dimensions of an intermittent fillet weld, such as the number of welds, the weld length and the spacing, written in relation to the weld symbol?",
    "source": "TWI Job Knowledge, Weld symbols: dimension placement (Fig. 11)"
   }
+ ],
+ "multimedia-production-teacher-a0-rtb-mock-exam-3": [
+  {
+   "stem": "Which statement correctly distinguishes a zoom shot from a dolly shot?",
+   "source": "Cinematic techniques (Wikipedia), https://en.wikipedia.org/wiki/Cinematic_techniques, zoom and dolly"
+  },
+  {
+   "stem": "A trainee fixes the camera on a tripod head and swings it up from a speaker's shoes to the speaker's face without moving the tripod. Which camera movement is this?",
+   "source": "Cinematic techniques (Wikipedia), https://en.wikipedia.org/wiki/Cinematic_techniques, pan and tilt"
+  },
+  {
+   "stem": "Which technique changes the focal distance during a shot so that the viewer's attention passes from a sharp foreground subject to a background subject that gradually comes into focus?",
+   "source": "Cinematic techniques (Wikipedia), https://en.wikipedia.org/wiki/Cinematic_techniques, rack focus and deep focus"
+  },
+  {
+   "stem": "A camera records at 25 frames per second with a 180-degree shutter angle. What is the exposure time of each frame?",
+   "source": "Shutter angle (Wikipedia), https://en.wikipedia.org/wiki/Shutter_angle, formula shutter angle/360 = exposure time/frame interval"
+  },
+  {
+   "stem": "A cinematographer closes the shutter angle to a value well below 180 degrees while the frame rate stays the same. Which visible change should be expected?",
+   "source": "Shutter angle (Wikipedia), effect of a tight shutter angle on motion blur"
+  },
+  {
+   "stem": "Which statement about the key-to-fill lighting ratio is NOT correct?",
+   "source": "Low-key lighting (Wikipedia), https://en.wikipedia.org/wiki/Low-key_lighting, lighting ratio"
+  },
+  {
+   "stem": "Which microphone polar pattern is described as the most common unidirectional pattern, combining omnidirectional and figure-8 responses in equal parts?",
+   "source": "Microphone (Wikipedia), https://en.wikipedia.org/wiki/Microphone, polar patterns"
+  },
+  {
+   "stem": "A presenter speaks only a few centimetres from a directional microphone, and the recorded voice sounds boomy. Which effect explains this?",
+   "source": "Microphone (Wikipedia), proximity effect"
+  },
+  {
+   "stem": "A subject walks across the frame from left to right. Following the lead-room guideline of composition, where should the extra space be left?",
+   "source": "Rule of thirds (Wikipedia), https://en.wikipedia.org/wiki/Rule_of_thirds, lead room"
+  },
+  {
+   "stem": "Which statement about powering microphones for a video shoot is NOT correct?",
+   "source": "Microphone (Wikipedia), condenser microphones require a power source"
+  },
+  {
+   "stem": "Which finding is associated with the Kuleshov experiments on film editing?",
+   "source": "Kuleshov effect (Wikipedia), https://en.wikipedia.org/wiki/Kuleshov_effect"
+  },
+  {
+   "stem": "In continuity editing, what is a match on action?",
+   "source": "Continuity editing (Wikipedia), https://en.wikipedia.org/wiki/Continuity_editing, match on action"
+  },
+  {
+   "stem": "What does the 30-degree rule of continuity editing say?",
+   "source": "Continuity editing (Wikipedia), 30-degree rule"
+  },
+  {
+   "stem": "Which editing technique cuts back and forth between shots of spatially unrelated places, for example to show two events that happen at the same time?",
+   "source": "Continuity editing (Wikipedia), cross-cutting"
+  },
+  {
+   "stem": "In Y'CbCr video with 4:2:2 chroma subsampling, how does the chroma resolution compare with the luma resolution?",
+   "source": "Chroma subsampling (Wikipedia), https://en.wikipedia.org/wiki/Chroma_subsampling, J:a:b notation"
+  },
+  {
+   "stem": "Compared with the same uncompressed picture in 4:4:4, how much data does 4:2:0 chroma subsampling need before any compression is applied?",
+   "source": "Chroma subsampling (Wikipedia), sum of the factors divided by 12"
+  },
+  {
+   "stem": "Which pairing of a digital television system with the region where it is used is NOT correct?",
+   "source": "Broadcast television systems (Wikipedia), https://en.wikipedia.org/wiki/Broadcast_television_systems, digital systems"
+  },
+  {
+   "stem": "How many frames per second does a PAL 625-line television system carry?",
+   "source": "Broadcast television systems (Wikipedia), analog colour systems"
+  },
+  {
+   "stem": "How many pixels does one frame of DCI 4K video, measured 4096 x 2160, contain?",
+   "source": "Pixel arithmetic; resolution table in the RTB ICT research pack FL-MM 16"
+  },
+  {
+   "stem": "Which of the following is NOT one of the six teaching methods of the cognitive apprenticeship model of Collins, Brown and Newman?",
+   "source": "Cognitive apprenticeship (Wikipedia), https://en.wikipedia.org/wiki/Cognitive_apprenticeship"
+  },
+  {
+   "stem": "Trainees explain why they chose a close-up for the key moment of a scene and then compare their reasoning with that of an experienced director. Which two methods of cognitive apprenticeship does this combine?",
+   "source": "Cognitive apprenticeship (Wikipedia), articulation and reflection"
+  },
+  {
+   "stem": "Which description of the teacher's role in project-based learning is given in the literature?",
+   "source": "Project-based learning (Wikipedia), https://en.wikipedia.org/wiki/Project-based_learning, teacher role"
+  },
+  {
+   "stem": "Which of the following is NOT listed as a feature of comprehensive project-based learning?",
+   "source": "Project-based learning (Wikipedia), features of comprehensive PBL"
+  },
+  {
+   "stem": "How does authentic assessment differ from traditional assessment in the way a course is designed?",
+   "source": "Authentic assessment (Wikipedia), https://en.wikipedia.org/wiki/Authentic_assessment, Mueller on traditional versus authentic assessment"
+  },
+  {
+   "stem": "A trainer lets trainees grade each other's short films with a rubric. Which practice best reduces the risk of unreliable marks?",
+   "source": "Peer assessment (Wikipedia), https://en.wikipedia.org/wiki/Peer_assessment, risks and recommendations"
+  },
+  {
+   "stem": "According to Lave and Wenger (1991), how do newcomers to a community of practice, such as a film crew, learn?",
+   "source": "Situated learning (Wikipedia), https://en.wikipedia.org/wiki/Situated_learning, Lave and Wenger 1991"
+  },
+  {
+   "stem": "A trainee's belief that she can edit a documentary rises after she finishes a first small edit successfully on her own. Which source of self-efficacy in Bandura's theory does this illustrate?",
+   "source": "Self-efficacy (Wikipedia), https://en.wikipedia.org/wiki/Self-efficacy, Bandura 1977"
+  },
+  {
+   "stem": "In a flipped classroom, what is done during the lesson itself?",
+   "source": "Flipped classroom (Wikipedia), https://en.wikipedia.org/wiki/Flipped_classroom"
+  },
+  {
+   "stem": "A trainee wants to remix a short clip released under the CC BY-SA licence and publish the remix. What must the trainee do?",
+   "source": "Creative Commons, About the licenses, https://creativecommons.org/share-your-work/cclicenses/"
+  },
+  {
+   "stem": "A trainee downloads a photograph licensed CC BY-ND. Which use is NOT allowed under this licence?",
+   "source": "Creative Commons, About the licenses, CC BY-ND and NoDerivatives definition"
+  },
+  {
+   "stem": "In Tim Brown's (2008) model of design thinking, which of the three spaces covers observing how people and things work in the real world and recording the findings in a brief with constraints, benchmarks and objectives?",
+   "source": "Design thinking (Wikipedia), https://en.wikipedia.org/wiki/Design_thinking, Brown 2008 three spaces"
+  },
+  {
+   "stem": "Which approach to assessment do project-based learning sources stress while a project is running?",
+   "source": "Project-based learning (Wikipedia), assessment (Andrew Miller, Buck Institute)"
+  },
+  {
+   "stem": "Under Article 317 of Law No 055/2024 on the protection of intellectual property, who owns the economic rights in an audio-visual work unless a contract provides otherwise?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 317(1)"
+  },
+  {
+   "stem": "Under Article 340(1) of Law No 055/2024, for how long are the rights granted to performances protected?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 340(1)"
+  },
+  {
+   "stem": "Under Article 289(2) of Law No 055/2024, the author's exclusive right of distribution does NOT apply to which copies?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 289(2)"
+  },
+  {
+   "stem": "The Rwanda Qualifications Framework (Ministerial Order No 003/MINEDUC/2021) has three sub-frameworks. How many qualification types do they have in total?",
+   "source": "Ministerial Order No 003/MINEDUC/2021 determining the Rwanda Qualifications Framework, Official Gazette Special of 20/10/2021, annex, section 6, Qualifications Levels and Sub-Frameworks"
+  },
+  {
+   "stem": "In the TVET sub-framework of the Rwanda Qualifications Framework, at which level is the BTech placed?",
+   "source": "Ministerial Order No 003/MINEDUC/2021 determining the Rwanda Qualifications Framework, Official Gazette Special of 20/10/2021, annex, section 6.2 TVET Sub-Framework and Table 3"
+  },
+  {
+   "stem": "Under Article 56 of Law No 010/2021, at what age does a child start primary school?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education, Official Gazette Special of 18/02/2021, Art 56"
+  },
+  {
+   "stem": "Which of the following is NOT listed as a technical-skills co-curricular activity for Multimedia Production in RTB's TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027?",
+   "source": "RTB, TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027 (August 2026), appendix 3.2 Technical skills, trade 16"
+  },
+  {
+   "stem": "According to RTB's TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, on which two documents is the school timetable developed?",
+   "source": "RTB, TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 4.1 School timetable"
+  },
+  {
+   "stem": "At the outcome level of the monitoring and evaluation mechanism of RTB's RPL Operational Manual, which of the following is measured?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, Section Four, M&E mechanism"
+  },
+  {
+   "stem": "What minimum experience does the manual require of an RPL facilitator?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, section 2.2.7 RPL facilitators"
+  },
+  {
+   "stem": "An individual candidate who applies without a trade union must present which document as proof of two years of experience?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, section 2.2.4 Application documents, individual applicant"
+  },
+  {
+   "stem": "Which of the following is NOT a responsibility of trade unions in the implementation of RPL, according to the manual?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, section 2.3 Roles and responsibilities, (c) RTB and (d) trade unions"
+  },
+  {
+   "stem": "Which national strategy does the manual say recognises the role of public-private partnership in RPL, aiming at market relevance of TVET through joint certification processes?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, section 1.3 RPL alignment with existing policies and strategies"
+  },
+  {
+   "stem": "According to Recommendation ITU-R BT.709-6, what are the numbers of samples per active line and of active lines per picture in the HDTV common image format, and what is the pixel aspect ratio?",
+   "source": "Recommendation ITU-R BT.709-6 (06/2015), https://www.itu.int/rec/R-REC-BT.709, section 2 Picture characteristics, items 2.1-2.5"
+  },
+  {
+   "stem": "Which expression does Recommendation ITU-R BT.709-6 give for deriving the luminance signal E'Y from the non-linear primary signals?",
+   "source": "Recommendation ITU-R BT.709-6 (06/2015), https://www.itu.int/rec/R-REC-BT.709, section 3 Signal format, item 3.2"
+  },
+  {
+   "stem": "In 8-bit coding, which quantization levels does the Recommendation assign to the black level and to the nominal peak of the luma (Y) signal?",
+   "source": "Recommendation ITU-R BT.709-6 (06/2015), https://www.itu.int/rec/R-REC-BT.709, section 4 Digital representation, item 4.6"
+  },
+  {
+   "stem": "Which set of picture rates does the common image format of the Recommendation specify?",
+   "source": "Recommendation ITU-R BT.709-6 (06/2015), https://www.itu.int/rec/R-REC-BT.709, HDTV system with square pixel common image format, introduction"
+  },
+  {
+   "stem": "What does the Recommendation give as the assumed chromaticity for equal primary signals, that is, the reference white?",
+   "source": "Recommendation ITU-R BT.709-6 (06/2015), https://www.itu.int/rec/R-REC-BT.709, section 1 Opto-electronic conversion, item 1.4"
+  }
+ ],
+ "multimedia-production-teacher-a1-rtb-mock-exam-3": [
+  {
+   "stem": "A trainee shortens a clip on the timeline with a ripple edit. What happens to the clips that follow it on the same track?",
+   "source": "Adobe Premiere Pro Help, Trimming clips (ripple, roll, slip and slide edits), https://helpx.adobe.com/premiere-pro/using/trimming-clips1.html, ripple edit"
+  },
+  {
+   "stem": "What does a roll edit do?",
+   "source": "Adobe Premiere Pro Help, Trimming clips (ripple, roll, slip and slide edits), https://helpx.adobe.com/premiere-pro/using/trimming-clips1.html, roll edit"
+  },
+  {
+   "stem": "A trainee wants a different part of the source footage to play inside a clip, without changing the clip's position or its duration on the timeline. Which trim operation does this?",
+   "source": "Adobe Premiere Pro Help, Trimming clips (ripple, roll, slip and slide edits), https://helpx.adobe.com/premiere-pro/using/trimming-clips1.html, slip edit"
+  },
+  {
+   "stem": "Which trim operation involves three clips, in which the middle clip moves earlier or later on the timeline while the two neighbouring clips are trimmed to fit?",
+   "source": "Adobe Premiere Pro Help, Trimming clips (ripple, roll, slip and slide edits), https://helpx.adobe.com/premiere-pro/using/trimming-clips1.html, slide edit"
+  },
+  {
+   "stem": "A school laptop stutters when it plays 4K footage on the timeline. Which workflow lets the trainees edit smoothly and still deliver full-quality results?",
+   "source": "Non-linear editing (Wikipedia), https://en.wikipedia.org/wiki/Non-linear_editing, offline editing on low-resolution copies"
+  },
+  {
+   "stem": "Which transition is traditionally used to suggest that time has passed between two shots in an ongoing scene?",
+   "source": "Film transition (Wikipedia), https://en.wikipedia.org/wiki/Film_transition, dissolve"
+  },
+  {
+   "stem": "Which transition gradually shifts the picture to a solid colour, usually black, and typically closes a film or an act?",
+   "source": "Film transition (Wikipedia), fade"
+  },
+  {
+   "stem": "A trainee wants a title to fade in by animating its opacity with keyframes. What is the minimum number of keyframes needed?",
+   "source": "Key frame (Wikipedia), https://en.wikipedia.org/wiki/Key_frame"
+  },
+  {
+   "stem": "A 4:3 clip is placed on a 16:9 timeline without being scaled up. Which black bars appear, and what is this called?",
+   "source": "Aspect ratio (image) (Wikipedia), https://en.wikipedia.org/wiki/Aspect_ratio_(image), letterboxing and pillarboxing"
+  },
+  {
+   "stem": "In EBU R 95 the graphics safe area keeps a 5% margin at the left and right edges of the picture. In a frame that is 1920 pixels wide, how wide in pixels is the graphics safe area?",
+   "source": "EBU R 95 Safe areas for 16:9 television production, Version 1.1 (June 2017), note 5: action safe 3.5%, graphics safe 5%"
+  },
+  {
+   "stem": "While grading, a trainee wants to see whether the brightest parts of the picture are overexposed. Which tool plots the signal level, which corresponds to brightness, against time across the picture?",
+   "source": "Waveform monitor (Wikipedia), https://en.wikipedia.org/wiki/Waveform_monitor"
+  },
+  {
+   "stem": "On a vectorscope display, what do the angle and the distance from the centre represent?",
+   "source": "Vectorscope (Wikipedia), https://en.wikipedia.org/wiki/Vectorscope"
+  },
+  {
+   "stem": "A colourist selects only a range of hue, saturation and brightness values, for example the blues of the sky, and changes them while leaving the rest of the picture alone. What is this called?",
+   "source": "Color grading (Wikipedia), https://en.wikipedia.org/wiki/Color_grading, primary and secondary grading"
+  },
+  {
+   "stem": "What is a 3D LUT (lookup table) used for in colour grading?",
+   "source": "3D lookup table (Wikipedia), https://en.wikipedia.org/wiki/3D_lookup_table"
+  },
+  {
+   "stem": "In a documentary mix, the background music is automatically lowered whenever the narrator speaks. What is this technique called?",
+   "source": "Dynamic range compression (Wikipedia), https://en.wikipedia.org/wiki/Dynamic_range_compression, ducking"
+  },
+  {
+   "stem": "A compressor is set to a 4:1 ratio. The input signal is 8 dB above the threshold. By how many decibels is the output above the threshold?",
+   "source": "Dynamic range compression (Wikipedia), threshold and ratio"
+  },
+  {
+   "stem": "What happens to a digital audio sample that would exceed the maximum level that the format can represent?",
+   "source": "Clipping (audio) (Wikipedia), https://en.wikipedia.org/wiki/Clipping_(audio)"
+  },
+  {
+   "stem": "What does the 3-2-1 backup rule recommend for the footage of a school production?",
+   "source": "Backup (Wikipedia), https://en.wikipedia.org/wiki/Backup, 3-2-1 rule"
+  },
+  {
+   "stem": "Which backup method saves only the data that has changed since the last full backup, so that a restore needs at most the last full backup and the last backup of this type?",
+   "source": "Backup (Wikipedia), differential and incremental backup"
+  },
+  {
+   "stem": "Who first formally proposed mastery learning in 1968, in which students must reach a set level of competence in prerequisite material before moving on?",
+   "source": "Mastery learning (Wikipedia), https://en.wikipedia.org/wiki/Mastery_learning"
+  },
+  {
+   "stem": "In mastery learning, what happens to a trainee who does not show mastery in the formative assessment?",
+   "source": "Mastery learning (Wikipedia), formative assessment, correctives and enrichment"
+  },
+  {
+   "stem": "At the end of each lesson a trainer asks the trainees to write down from memory the steps of an editing workflow, without notes, and then gives feedback. According to research on the testing effect, what does this practice do?",
+   "source": "Testing effect (Wikipedia), https://en.wikipedia.org/wiki/Testing_effect"
+  },
+  {
+   "stem": "What does the expertise reversal effect state?",
+   "source": "Worked-example effect (Wikipedia), expertise reversal effect"
+  },
+  {
+   "stem": "A trainer gives a fully worked editing exercise, then a second exercise with the last steps left out, then a third with only the first steps shown. What is this approach called?",
+   "source": "Worked-example effect (Wikipedia), faded examples"
+  },
+  {
+   "stem": "How did the Job Instruction method of Training Within Industry (TWI) teach a job?",
+   "source": "Training Within Industry (Wikipedia), https://en.wikipedia.org/wiki/Training_Within_Industry, Job Instruction"
+  },
+  {
+   "stem": "Which credo guided instruction in the Training Within Industry programme?",
+   "source": "Training Within Industry (Wikipedia), guiding credo"
+  },
+  {
+   "stem": "A teacher wants trainees to retain the steps of an editing workflow for a long time. According to research on the spacing effect, which practice schedule works better?",
+   "source": "Spacing effect (Wikipedia), https://en.wikipedia.org/wiki/Spacing_effect"
+  },
+  {
+   "stem": "Who first identified the spacing effect, in his 1885 book Uber das Gedachtnis?",
+   "source": "Spacing effect (Wikipedia), Ebbinghaus 1885"
+  },
+  {
+   "stem": "Which of the following is NOT one of the criteria of deliberate practice as defined by Anders Ericsson?",
+   "source": "Practice (learning method) (Wikipedia), https://en.wikipedia.org/wiki/Practice_(learning_method), deliberate practice"
+  },
+  {
+   "stem": "Why is simply repeating a skill many times not enough to improve performance, according to the literature on deliberate practice?",
+   "source": "Practice (learning method) (Wikipedia), deliberate practice versus repetition"
+  },
+  {
+   "stem": "A trainee submits a showreel made from a classmate's footage and presents it as his own work. Which statement about plagiarism and copyright is correct?",
+   "source": "Plagiarism (Wikipedia), https://en.wikipedia.org/wiki/Plagiarism"
+  },
+  {
+   "stem": "In research on cognitive load, what is a completion problem?",
+   "source": "Worked-example effect (Wikipedia), completion problems (Paas)"
+  },
+  {
+   "stem": "Article 298(1) of Law No 055/2024 permits some acts relating to an image of a work of architecture permanently located in a place open to the public, without the author's consent and without royalties. Which act is NOT among them?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 298(1)"
+  },
+  {
+   "stem": "Under Article 318(1) of Law No 055/2024, who is the owner of the economic rights on a photographic work?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 318"
+  },
+  {
+   "stem": "Under Article 342 of Law No 055/2024, for how long is a broadcast protected?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 342(1)"
+  },
+  {
+   "stem": "How many qualification types does the Basic TVET part (levels 1 to 5) of the TVET sub-framework of the Rwanda Qualifications Framework have?",
+   "source": "Ministerial Order No 003/MINEDUC/2021 determining the Rwanda Qualifications Framework, Official Gazette Special of 20/10/2021, annex, section 6.2 TVET Sub-Framework"
+  },
+  {
+   "stem": "Under the Rwanda Qualifications Framework, what happens when a learner does not achieve the learning outcomes of a unit?",
+   "source": "Ministerial Order No 003/MINEDUC/2021 determining the Rwanda Qualifications Framework, Official Gazette Special of 20/10/2021, annex, section 5.2 Credit Value"
+  },
+  {
+   "stem": "Which of the following is NOT one of the purposes for which credits are used in the Rwanda Qualifications Framework?",
+   "source": "Ministerial Order No 003/MINEDUC/2021 determining the Rwanda Qualifications Framework, Official Gazette Special of 20/10/2021, annex, section 5.2 Credit Value"
+  },
+  {
+   "stem": "Under Article 10 of Law No 010/2021, which of the following is a Government-subsidised education institution?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education, Arts 9 and 10"
+  },
+  {
+   "stem": "Under Article 306 of Law No 055/2024, for how long are moral rights in a work protected?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 306"
+  },
+  {
+   "stem": "Which of the following is NOT named in the manual as one of the key TVET governing institutions?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 2.1 Who are the key stakeholders in TVET"
+  },
+  {
+   "stem": "Which of the following is part of the mandate of NESA, according to the manual?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 2.1 Who are the key stakeholders in TVET, B. NESA"
+  },
+  {
+   "stem": "In relation to TVET, which of the following is a power of NESA according to the manual?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 2.1 Who are the key stakeholders in TVET, B. NESA, powers in relation to TVET"
+  },
+  {
+   "stem": "Which of the following is a responsibility of Districts according to the manual?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 2.1 Who are the key stakeholders in TVET, D. Districts"
+  },
+  {
+   "stem": "Which of the following is NOT listed among the core functions of the Ministry of Education in the manual?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 2.1 Who are the key stakeholders in TVET, A. Ministry of Education, core functions; B. NESA"
+  },
+  {
+   "stem": "To which Target Level does EBU R 128 recommend that the Programme Loudness Level be normalised?",
+   "source": "EBU R 128 Loudness normalisation and permitted maximum level of audio signals (version 5.0, November 2023), https://tech.ebu.ch/docs/r/r128.pdf, recommendation (h)"
+  },
+  {
+   "stem": "Where attaining the Target Level is not practically achievable, for example in live programmes, which tolerance does R 128 permit?",
+   "source": "EBU R 128 Loudness normalisation and permitted maximum level of audio signals (version 5.0, November 2023), https://tech.ebu.ch/docs/r/r128.pdf, recommendations (h) and (i)"
+  },
+  {
+   "stem": "Which Maximum True Peak Level may a programme not exceed during production (linear audio) according to R 128?",
+   "source": "EBU R 128 Loudness normalisation and permitted maximum level of audio signals (version 5.0, November 2023), https://tech.ebu.ch/docs/r/r128.pdf, recommendation (m)"
+  },
+  {
+   "stem": "How does R 128 define Loudness Range (LRA)?",
+   "source": "EBU R 128 Loudness normalisation and permitted maximum level of audio signals (version 5.0, November 2023), https://tech.ebu.ch/docs/r/r128.pdf, Definitions"
+  },
+  {
+   "stem": "Which ITU-R Recommendation defines the algorithms to measure programme loudness, introducing the units LU and LUFS used in R 128?",
+   "source": "EBU R 128 Loudness normalisation and permitted maximum level of audio signals (version 5.0, November 2023), https://tech.ebu.ch/docs/r/r128.pdf, considering (e) and reference [3]"
+  }
  ]
 }
