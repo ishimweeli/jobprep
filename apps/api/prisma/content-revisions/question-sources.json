@@ -46038,5 +46038,409 @@
    "stem": "What does the factsheet advise for towels and linen used on clients?",
    "source": "NSW Health, Hairdressers and barbers factsheet (equipment: towels and linen)"
   }
+ ],
+ "senior-civil-engineer-minema-mock-exam-3": [
+  {
+   "stem": "In the European cement standard EN 197-1, which cement type designation denotes blast furnace cement?",
+   "source": "https://en.wikipedia.org/wiki/Portland_cement (EN 197-1 classes table)"
+  },
+  {
+   "stem": "In the EN 197-1 strength class 42.5, the figure 42.5 represents:",
+   "source": "EN 197-1 (strength classes); EN 196-1 (methods of testing cement, determination of strength)"
+  },
+  {
+   "stem": "In an EN 197-1 designation such as CEM I 42.5 R, the letter R indicates:",
+   "source": "EN 197-1 (strength classes with N and R early-strength sub-classes)"
+  },
+  {
+   "stem": "According to EN 196-1, the standard mortar prisms used to test the strength of cement have which dimensions?",
+   "source": "EN 196-1:2016, Methods of testing cement, Part 1: Determination of strength"
+  },
+  {
+   "stem": "Under EN 206, fresh concrete with a measured slump of 120 mm falls in which consistence class?",
+   "source": "EN 206 (consistence classes by slump, test method EN 12350-2)"
+  },
+  {
+   "stem": "Before crushing, test cubes are cured in water at what temperature according to EN 12390-2?",
+   "source": "BS EN 12390-2:2019 Testing hardened concrete, making and curing specimens for strength tests"
+  },
+  {
+   "stem": "A concrete strength class C25/30 in EN 206 means a characteristic 28-day strength of:",
+   "source": "EN 206 (compressive strength classes, C25/30)"
+  },
+  {
+   "stem": "In British and European concrete standards (BS 8110, EN 206), characteristic strength is the strength below which not more than what proportion of test results is expected to fall?",
+   "source": "EN 206 (definition of characteristic strength); BS 8110-1"
+  },
+  {
+   "stem": "Under ASTM C150, which type of Portland cement is intended for high sulfate resistance?",
+   "source": "https://en.wikipedia.org/wiki/Portland_cement (ASTM C150 types)"
+  },
+  {
+   "stem": "Which admixture is generally avoided in reinforced concrete because the chloride it contains can promote corrosion of the steel?",
+   "source": "https://en.wikipedia.org/wiki/Concrete (admixtures); EN 206 chloride content limits"
+  },
+  {
+   "stem": "Which of the following is NOT a recognised method of curing concrete?",
+   "source": "https://en.wikipedia.org/wiki/Concrete (curing methods); EN 13670 execution of concrete structures"
+  },
+  {
+   "stem": "Bleeding in freshly placed concrete is best described as:",
+   "source": "Standard concrete technology definition; https://en.wikipedia.org/wiki/Concrete"
+  },
+  {
+   "stem": "In EN 12620 (aggregates for concrete), fine aggregate is aggregate with an upper sieve size D of not more than:",
+   "source": "EN 12620:2002+A1:2008, Aggregates for concrete, definitions (fine aggregate)"
+  },
+  {
+   "stem": "The fineness modulus of a sand is obtained by:",
+   "source": "IS 2386 (Part 1) / ASTM C125 definition of fineness modulus; standard aggregate technology"
+  },
+  {
+   "stem": "In the aggregate crushing value test of BS 812-110, the result is the percentage of fines produced that pass which sieve after the 400 kN load?",
+   "source": "BS 812-110:1990 Testing aggregates, aggregate crushing value (ACV)"
+  },
+  {
+   "stem": "In the Los Angeles abrasion test of ASTM C131, the drum containing the aggregate sample and steel spheres is rotated for how many revolutions?",
+   "source": "ASTM C131 / https://en.wikipedia.org/wiki/Los_Angeles_abrasion_test"
+  },
+  {
+   "stem": "In the colorimetric test for organic impurities in sand, a solution that is darker than the standard reference colour indicates that the sand:",
+   "source": "ASTM C40 / IS 2386 (Part 2) organic impurities test"
+  },
+  {
+   "stem": "Which of the following statements about the bulking of sand is NOT true?",
+   "source": "IS 2386 (Part 3) bulking of fine aggregate; standard aggregate technology"
+  },
+  {
+   "stem": "Using the standard formula d²/162 (kg per metre, d in mm) based on a steel density of 7850 kg/m³, what is the mass of a 12 mm diameter bar 20 m long?",
+   "source": "Standard bar weight formula d²/162 (BS 4449 / BS 8666 mass per metre tables)"
+  },
+  {
+   "stem": "In the reinforcing steel designation B500B of BS 4449, the figure 500 refers to:",
+   "source": "BS 4449:2005+A3:2016 Steel for the reinforcement of concrete; https://en.wikipedia.org/wiki/Rebar"
+  },
+  {
+   "stem": "Which instrument is used on a finished concrete member to locate reinforcing bars and estimate the concrete cover without breaking out the concrete?",
+   "source": "BS 1881-204 (electromagnetic cover meters); BS EN 12504 series"
+  },
+  {
+   "stem": "Which of the following is NOT a test carried out on fresh concrete?",
+   "source": "EN 12350 series (testing fresh concrete); EN 12504-2"
+  },
+  {
+   "stem": "Which law of 28/06/2013 is the legal basis on which the Rwanda Standards Board approves Rwanda national standards?",
+   "source": "https://www.rsb.gov.rw/standards/about-nsd"
+  },
+  {
+   "stem": "Under Article 4 of Ministerial Instructions N° 21/2013 of 03/07/2013 declaring compulsory Rwandan standards, which of the following is NOT accepted as proof of compliance?",
+   "source": "Official Gazette n° 31 of 05/08/2013, Ministerial Instructions N° 21/2013, art. 4 (rsb.gov.rw Laws publications)"
+  },
+  {
+   "stem": "Under Ministerial Instructions N° 21/2013 of 03/07/2013, a company that imports or manufactures products covered by compulsory standards must:",
+   "source": "Official Gazette n° 31 of 05/08/2013, Ministerial Instructions N° 21/2013, art. 5"
+  },
+  {
+   "stem": "In the 2013 RSB booklet of compulsory standards, which standard is listed for aggregates from natural sources for use in concrete?",
+   "source": "RSB, Compulsory (mandatory) standards booklet 2013, section 2.8 Construction materials (rsb.gov.rw/fileadmin/user_upload/footer_files/Compulsory-mandatory_stds_booklet.pdf)"
+  },
+  {
+   "stem": "In the same 2013 RSB booklet, which standard is listed as the code of practice for the design of concrete structures?",
+   "source": "RSB, Compulsory (mandatory) standards booklet 2013, sections 2.7 and 2.8"
+  },
+  {
+   "stem": "Under Article 79 of Law n° 66/2018 regulating labour in Rwanda, an employer must give appropriate protective equipment and instructions on its use to every person entering a hazardous area, and must also:",
+   "source": "Law n° 66/2018 of 30/08/2018 regulating labour, art. 79 (Official Gazette Special of 06/09/2018)"
+  },
+  {
+   "stem": "Under the World Bank Environmental and Social Framework, which standard addresses Resource Efficiency and Pollution Prevention and Management?",
+   "source": "https://www.worldbank.org/en/projects-operations/environmental-and-social-framework/brief/environmental-and-social-standards"
+  },
+  {
+   "stem": "Which water is generally accepted for mixing concrete without special testing?",
+   "source": "EN 1008 Mixing water for concrete; RSB cement blocks summary lists potable water as raw material"
+  },
+  {
+   "stem": "On a construction site, a hold point in an inspection and test plan is:",
+   "source": "Standard quality-assurance practice (ISO 9000 series inspection and test plans)"
+  },
+  {
+   "stem": "A non-conformance report issued by the supervising engineer is NOT used to:",
+   "source": "Standard QA/QC practice (ISO 9001 clause on control of nonconforming outputs)"
+  },
+  {
+   "stem": "When reinforcing steel is delivered to site, which manufacturer document states the grade and test results for the batch supplied?",
+   "source": "EN 10204 inspection documents (type 3.1) as used with BS 4449 / ISO 6935 reinforcing steel"
+  },
+  {
+   "stem": "Which of the following is NOT a check made before a concrete pour is approved?",
+   "source": "EN 13670 execution of concrete structures; standard pre-pour checklist"
+  },
+  {
+   "stem": "Bagged cement delivered to site contains hard lumps that cannot be crushed between the fingers. The supervisor should:",
+   "source": "Standard site cement acceptance practice; BS 5328 / EN 197-1 storage guidance"
+  },
+  {
+   "stem": "Which of the following is NOT normally part of a material submittal that the contractor must present for approval before ordering main materials?",
+   "source": "Standard works-supervision practice; Ministerial Order N° 001/23/10/TC art. 137 (approval of materials)"
+  },
+  {
+   "stem": "If the 28-day cube results for a pour fail the acceptance criteria in the specification, the supervising engineer should first:",
+   "source": "EN 206 conformity and identity testing; BS EN 13791 assessment of in-situ compressive strength"
+  },
+  {
+   "stem": "On arrival of ready-mixed concrete, the supervisor checks the delivery ticket primarily for:",
+   "source": "EN 206 delivery ticket requirements; standard site practice"
+  },
+  {
+   "stem": "Rwanda’s second National Strategy for Transformation (NST2) covers which period?",
+   "source": "Government of Rwanda, National Strategy for Transformation 2 (NST2) 2024-2029; WRITE_BRIEF known traps"
+  },
+  {
+   "stem": "What is the name of Rwanda’s government e-procurement system?",
+   "source": "Ministerial Order N° 001/23/10/TC arts 2-3 (e-procurement); https://www.umucyo.gov.rw"
+  },
+  {
+   "stem": "In the RSB summary of the standard on cement blocks and bricks (RS 568:2012), a block is a masonry unit whose nominal length lies between:",
+   "source": "RSB, Summaries of Construction Standards (rsb.gov.rw/fileadmin/user_upload/footer_files/CONSTRUCTION_STANDARDS_ENGLISH-KINYARWANDA.pdf), item I, clause 2.2"
+  },
+  {
+   "stem": "In the same summary, a solid block is a block whose solid material is not less than what percentage of the total volume calculated from the overall dimensions?",
+   "source": "RSB, Summaries of Construction Standards (rsb.gov.rw/fileadmin/user_upload/footer_files/CONSTRUCTION_STANDARDS_ENGLISH-KINYARWANDA.pdf), item I, clauses 2.3 and 2.4"
+  },
+  {
+   "stem": "Which of the following is NOT listed in the summary as a raw material for cement blocks and bricks?",
+   "source": "RSB, Summaries of Construction Standards (rsb.gov.rw/fileadmin/user_upload/footer_files/CONSTRUCTION_STANDARDS_ENGLISH-KINYARWANDA.pdf), item I, clause 3"
+  },
+  {
+   "stem": "Hollow blocks used as load-bearing units (Grade A) must, according to the summary, have a minimum density of:",
+   "source": "RSB, Summaries of Construction Standards (rsb.gov.rw/fileadmin/user_upload/footer_files/CONSTRUCTION_STANDARDS_ENGLISH-KINYARWANDA.pdf), item I, clause 5.1"
+  },
+  {
+   "stem": "The summary requires curing of blocks and bricks to start 24 hours after demoulding and to continue in normal weather for at least:",
+   "source": "RSB, Summaries of Construction Standards (rsb.gov.rw/fileadmin/user_upload/footer_files/CONSTRUCTION_STANDARDS_ENGLISH-KINYARWANDA.pdf), item I, clause 7"
+  },
+  {
+   "stem": "In RS EAS 54:1999 on burnt building bricks, the aggregate thickness of solid material in a perforated brick, measured horizontally, must not be less than what fraction of the overall width of the brick?",
+   "source": "RSB, Summaries of Construction Standards (rsb.gov.rw/fileadmin/user_upload/footer_files/CONSTRUCTION_STANDARDS_ENGLISH-KINYARWANDA.pdf), item III, clause 2"
+  },
+  {
+   "stem": "Which of the following is NOT a variety of burnt building brick named in the summary of RS EAS 54:1999?",
+   "source": "RSB, Summaries of Construction Standards (rsb.gov.rw/fileadmin/user_upload/footer_files/CONSTRUCTION_STANDARDS_ENGLISH-KINYARWANDA.pdf), item III, clause 3"
+  },
+  {
+   "stem": "According to the summary, engineering bricks have a compressive strength exceeding:",
+   "source": "RSB, Summaries of Construction Standards (rsb.gov.rw/fileadmin/user_upload/footer_files/CONSTRUCTION_STANDARDS_ENGLISH-KINYARWANDA.pdf), item III, clause 3"
+  },
+  {
+   "stem": "When two bricks are struck together, or struck with a steel trowel or hammer, a brick conforming to the standard should:",
+   "source": "RSB, Summaries of Construction Standards (rsb.gov.rw/fileadmin/user_upload/footer_files/CONSTRUCTION_STANDARDS_ENGLISH-KINYARWANDA.pdf), item III, clause 4"
+  },
+  {
+   "stem": "Bricks are deemed dimensionally conforming when the overall measurement of how many bricks placed side by side falls within the limits in the table?",
+   "source": "RSB, Summaries of Construction Standards (rsb.gov.rw/fileadmin/user_upload/footer_files/CONSTRUCTION_STANDARDS_ENGLISH-KINYARWANDA.pdf), item III, clause 4"
+  }
+ ],
+ "senior-civil-engineer-minema-mock-exam-4": [
+  {
+   "stem": "Under the ISO 216 A-series of paper sizes, what are the dimensions of an A1 sheet?",
+   "source": "ISO 216:2007 Writing paper and certain classes of printed matter, trimmed sizes, A and B series"
+  },
+  {
+   "stem": "On a drawing at scale 1:50, a wall that is 4.8 m long on site is drawn with what length?",
+   "source": "Standard drawing-scale arithmetic (ISO 5455 scales for technical drawings)"
+  },
+  {
+   "stem": "A boundary measures 34 mm on a site plan drawn at 1:2500. Its length on the ground is:",
+   "source": "Standard drawing-scale arithmetic (ISO 5455)"
+  },
+  {
+   "stem": "Which of the following statements on line conventions in technical drawings (ISO 128) is NOT correct?",
+   "source": "ISO 128-20 Technical drawings, general principles of presentation, basic conventions for lines"
+  },
+  {
+   "stem": "If a figured dimension on a drawing differs from the dimension scaled from the same drawing, the usual rule is that:",
+   "source": "Standard construction drawing practice (BS 1192 / ISO 128 principles); contract documents order of precedence"
+  },
+  {
+   "stem": "Which of the following statements about contour lines is NOT correct?",
+   "source": "Standard topographic mapping rules (surveying texts; https://en.wikipedia.org/wiki/Contour_line)"
+  },
+  {
+   "stem": "A road rises 3.6 m over a horizontal distance of 120 m. Its gradient expressed as a percentage is:",
+   "source": "Standard gradient calculation (rise over run)"
+  },
+  {
+   "stem": "A drawing that shows an imaginary vertical cut through a building to reveal its internal construction is called a:",
+   "source": "ISO 128-30/-40 (views and sections); standard building drawing practice"
+  },
+  {
+   "stem": "A drawing is reduced by photocopying from A1 to A3. Which indication of scale on the sheet remains correct after reduction?",
+   "source": "Standard drawing-office practice (BS 1192 / ISO 5455 note on graphic scales)"
+  },
+  {
+   "stem": "To set out a right angle at a building corner using only a tape, which of the following tape lengths would NOT form a right-angled triangle?",
+   "source": "Pythagoras’ theorem applied to tape setting-out (surveying texts)"
+  },
+  {
+   "stem": "The main purpose of profile (batter) boards erected beyond the corners of a building before excavation is to:",
+   "source": "Standard setting-out practice (building surveying texts)"
+  },
+  {
+   "stem": "A rectangular building 12 m by 5 m is set out. When its corners are square, each diagonal measures:",
+   "source": "Pythagoras’ theorem; standard diagonal check for setting out"
+  },
+  {
+   "stem": "A traverse line has a forward whole-circle bearing of 235°. Its back bearing is:",
+   "source": "Standard surveying rule for back bearings"
+  },
+  {
+   "stem": "The sum of the interior angles of a closed five-sided traverse should be:",
+   "source": "Standard geometry for closed traverse angular check"
+  },
+  {
+   "stem": "In Bowditch (compass) adjustment of a closed traverse, the misclosure in each coordinate is distributed:",
+   "source": "Standard surveying texts (Bowditch / compass rule)"
+  },
+  {
+   "stem": "In a level book, the sum of all backsights is 7.846 m and the sum of all foresights is 5.212 m. If the first reduced level is 100.000 m, the last reduced level should be:",
+   "source": "Standard level-book arithmetic check; https://en.wikipedia.org/wiki/Levelling"
+  },
+  {
+   "stem": "The two-peg test carried out on a level checks whether:",
+   "source": "Standard levelling field test (surveying texts)"
+  },
+  {
+   "stem": "A total station measures:",
+   "source": "https://en.wikipedia.org/wiki/Total_station"
+  },
+  {
+   "stem": "When a steel tape is used suspended between supports without being supported along its length, the correction for sag is:",
+   "source": "Standard tape corrections (surveying texts)"
+  },
+  {
+   "stem": "Which RICS publication, intended for detailed measurement of building works, succeeded SMM7?",
+   "source": "https://www.rics.org/uk/upholding-professional-standards/sector-standards/construction/rics-nrm-new-rules-of-measurement/"
+  },
+  {
+   "stem": "The Civil Engineering Standard Method of Measurement (CESMM) is published by:",
+   "source": "Institution of Civil Engineers, CESMM4; https://www.rics.org (NRM publications)"
+  },
+  {
+   "stem": "The usual sequence of operations in preparing quantities for a bill of quantities is:",
+   "source": "Standard quantity-surveying practice (Seeley, Building Quantities Explained)"
+  },
+  {
+   "stem": "When taking off dimensions for a bill of quantities, the usual order in which dimensions are written is:",
+   "source": "Standard quantity-surveying practice (Seeley, Building Quantities Explained)"
+  },
+  {
+   "stem": "Which of the following pairs of an item and its usual unit of measurement is NOT correct?",
+   "source": "CESMM4 / NRM2 units of measurement (standard practice)"
+  },
+  {
+   "stem": "Simpson’s rule for computing an irregular area from equally spaced offsets requires:",
+   "source": "Standard surveying and quantity texts (Simpson’s rule)"
+  },
+  {
+   "stem": "Two cross-sections 20 m apart have areas of 12.0 m² and 18.0 m². Using the average end area method, the volume of earthwork between them is:",
+   "source": "Standard average end area formula (highway and earthwork quantity texts)"
+  },
+  {
+   "stem": "The measured value of work done to date is FRW 80,000,000 and 5% retention applies. FRW 50,000,000 has already been certified net of retention. Assuming no other deductions, the amount due in the new interim certificate is:",
+   "source": "Standard interim payment valuation procedure (cumulative valuation less retention less previous certificates)"
+  },
+  {
+   "stem": "Which of the following is NOT a normal basis for interim payment in a lump-sum contract?",
+   "source": "MINECOFIN, Standard Bidding Document for Procurement of Large Works (February 2014), footnote: in lump sum contracts the BoQ is replaced by an Activity Schedule"
+  },
+  {
+   "stem": "The International Construction Measurement Standards (ICMS), whose first edition was published in 2017, are intended to:",
+   "source": "https://www.rics.org/uk/upholding-professional-standards/sector-standards/construction/icms-international-construction-measurement-standards/"
+  },
+  {
+   "stem": "As-built drawings are:",
+   "source": "MINECOFIN, Standard Bidding Document for Procurement of Large Works (February 2014), General Conditions (as-built documents); standard handover practice"
+  },
+  {
+   "stem": "Why should work that will be covered up, such as foundation excavation, reinforcement or buried pipes, be inspected and measured before it is covered?",
+   "source": "Standard works supervision practice; FIDIC-based General Conditions on examination and measurement"
+  },
+  {
+   "stem": "Records of labour, plant and materials used on daywork should be:",
+   "source": "Standard works contract administration practice (daywork sheets)"
+  },
+  {
+   "stem": "In progress monitoring, an S-curve shows:",
+   "source": "Standard project monitoring practice (PMBOK Guide, schedule and cost control)"
+  },
+  {
+   "stem": "Which of the following is NOT normally included in a site inspection report?",
+   "source": "Standard site supervision practice (job advert duty: prepare technical and site inspection reports)"
+  },
+  {
+   "stem": "A contractor’s application claims 420 m³ of excavation, but joint measurement on site confirms 380 m³. The engineer should certify:",
+   "source": "Standard certification practice; FIDIC-based General Conditions clause 12 (measurement agreed or determined by the Engineer)"
+  },
+  {
+   "stem": "Which of the following is NOT a proper basis for executing extra work on a works contract?",
+   "source": "Standard contract administration practice; Ministerial Order N° 001/23/10/TC art. 123 (contract amendments require approvals)"
+  },
+  {
+   "stem": "A works contract has a sum of FRW 400,000,000. The measured value of work completed to date is FRW 120,000,000. The value-based physical progress is:",
+   "source": "Standard progress measurement (value of work done over contract sum)"
+  },
+  {
+   "stem": "Temporary bench marks established on a construction site should be:",
+   "source": "Standard site surveying practice (levelling texts)"
+  },
+  {
+   "stem": "The acronym SEIRHC, the project implemented by MINEMA under which a District Civil Engineer is recruited, stands for:",
+   "source": "https://www.worldbank.org (Socio-Economic Inclusion of Refugees and Host Communities in Rwanda, Phase II press release 25 June 2025); MINEMA project pages"
+  },
+  {
+   "stem": "In World Bank-financed projects such as SEIRHC, what does the acronym GRM stand for?",
+   "source": "World Bank ESRS for SEIRHC Phase II (P181483), grievance redress mechanism; ESS10 Stakeholder Engagement and Information Disclosure"
+  },
+  {
+   "stem": "Which of the following is NOT among the sections into which the Notes for Preparing a Bill of Quantities say the bill should generally be divided?",
+   "source": "MINECOFIN, Standard Bidding Document for Procurement of Large Works (February 2014), Section VI, Notes for Preparing a Bill of Quantities, Content"
+  },
+  {
+   "stem": "According to the Notes, quantities in a Bill of Quantities should be computed:",
+   "source": "MINECOFIN, Standard Bidding Document for Procurement of Large Works (February 2014), Section VI, Notes for Preparing a Bill of Quantities, Quantities"
+  },
+  {
+   "stem": "According to the Notes, a Day work Schedule should be included in the bill if:",
+   "source": "MINECOFIN, Standard Bidding Document for Procurement of Large Works (February 2014), Section VI, Notes for Preparing a Bill of Quantities, Day work Schedule"
+  },
+  {
+   "stem": "In the sample preamble, where an amount in figures differs from the amount in words, which governs?",
+   "source": "MINECOFIN, Standard Bidding Document for Procurement of Large Works (February 2014), Section VI, Sample Bill of Quantities, A. Preamble, clause 9(a)"
+  },
+  {
+   "stem": "In the sample preamble, rock is material that cannot be extracted by ripping with a tractor of at least what size, fitted with a single rear-mounted heavy-duty ripper?",
+   "source": "MINECOFIN, Standard Bidding Document for Procurement of Large Works (February 2014), Section VI, Sample Bill of Quantities, A. Preamble, clause 10"
+  },
+  {
+   "stem": "Under Clause 12.1 of the General Conditions in the 2014 MINECOFIN standard bidding document for large works, if the Contractor does not give notice of inaccuracies within how many days after being requested to examine the measurement records, the records are accepted as accurate?",
+   "source": "FIDIC 1999-based General Conditions in MINECOFIN, Standard Bidding Document for Procurement of Large Works (February 2014), Clause 12 Measurement and Evaluation, 12.1"
+  },
+  {
+   "stem": "Under Clause 12.1 of the General Conditions in the 2014 MINECOFIN standard bidding document for large works, if the Contractor fails to attend or send a representative when the Engineer measures part of the Works, the measurement made by or on behalf of the Engineer is:",
+   "source": "FIDIC 1999-based General Conditions in MINECOFIN, Standard Bidding Document for Procurement of Large Works (February 2014), Clause 12 Measurement and Evaluation, 12.1"
+  },
+  {
+   "stem": "Under Clause 12.2 of the General Conditions in the 2014 MINECOFIN standard bidding document for large works, unless the Contract states otherwise and notwithstanding local practice, measurement is made of:",
+   "source": "FIDIC 1999-based General Conditions in MINECOFIN, Standard Bidding Document for Procurement of Large Works (February 2014), Clause 12 Measurement and Evaluation, 12.2"
+  },
+  {
+   "stem": "Under Clause 12.3 of the General Conditions in the 2014 MINECOFIN standard bidding document for large works, one of the conditions for a new rate to be appropriate is that the measured quantity of the item changes by more than what percentage of the quantity in the Bill of Quantities?",
+   "source": "FIDIC 1999-based General Conditions in MINECOFIN, Standard Bidding Document for Procurement of Large Works (February 2014), Clause 12 Measurement and Evaluation, 12.3(a)(i)"
+  },
+  {
+   "stem": "Under Clause 12.3 of the General Conditions in the 2014 MINECOFIN standard bidding document for large works, until an appropriate new rate or price is agreed or determined, what must the Engineer determine for the purposes of Interim Payment Certificates?",
+   "source": "FIDIC 1999-based General Conditions in MINECOFIN, Standard Bidding Document for Procurement of Large Works (February 2014), Clause 12 Measurement and Evaluation, 12.3"
+  }
  ]
 }
