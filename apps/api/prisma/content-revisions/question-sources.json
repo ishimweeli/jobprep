@@ -43008,5 +43008,409 @@
    "stem": "Under Article 82, to which bodies does an employer declare an occupational accident, disease or death?",
    "source": "Law 66/2018 of 30/08/2018 regulating labour in Rwanda, Article 82"
   }
+ ],
+ "laboratory-technician-a0-rtb-mock-exam-1": [
+  {
+   "stem": "10 g of a food sample is blended with 90 mL of sterile diluent. Expressed as a decimal dilution, what is the dilution of the resulting suspension?",
+   "source": "FDA Bacteriological Analytical Manual, Chapter 3 Aerobic Plate Count (decimal dilutions of the food homogenate)"
+  },
+  {
+   "stem": "In a pour-plate count, 1 mL of the 10^-4 dilution (relative to the original food) gives 120 colonies. What is the count in CFU per gram of food?",
+   "source": "FDA BAM Chapter 3 Aerobic Plate Count (calculation of results); ISO 7218 (general rules for microbiological examinations)"
+  },
+  {
+   "stem": "From what does the most probable number (MPN) method estimate the concentration of microorganisms in a sample?",
+   "source": "Wikipedia, Most probable number (serial dilutions tested for presence or absence); APHA Compendium of Methods for the Microbiological Examination of Foods"
+  },
+  {
+   "stem": "In membrane filtration of a 100 mL drinking-water sample to count coliform bacteria (for example, ISO 9308-1), which pore size is normally used?",
+   "source": "Standard Methods for the Examination of Water and Wastewater, Part 9222 (membrane filter technique); ISO 9308-1"
+  },
+  {
+   "stem": "In the FDA Bacteriological Analytical Manual method for Salmonella, a 25 g analytical unit of food is placed in what volume of pre-enrichment broth?",
+   "source": "FDA BAM Chapter 5 Salmonella (analytical unit 25 g, 225 mL broth)"
+  },
+  {
+   "stem": "On triple sugar iron (TSI) agar, which reaction is typical of a Salmonella culture?",
+   "source": "FDA BAM Chapter 5 Salmonella (biochemical screening on TSI and LIA slants)"
+  },
+  {
+   "stem": "Which of the following is NOT a selective enrichment broth for Salmonella?",
+   "source": "FDA BAM Chapter 5 Salmonella (pre-enrichment versus selective enrichment); ISO 6579-1"
+  },
+  {
+   "stem": "Which medium is used for the selective isolation and enumeration of Staphylococcus aureus from foods?",
+   "source": "FDA BAM Chapter 12 Staphylococcus aureus; ISO 6888-1"
+  },
+  {
+   "stem": "Which main clause of ISO/IEC 17025:2017 sets requirements for personnel, facilities, equipment and metrological traceability?",
+   "source": "ISO/IEC 17025:2017; Wikipedia, ISO/IEC 17025 (clauses 4-8)"
+  },
+  {
+   "stem": "Which statement best describes the OECD Principles of Good Laboratory Practice (GLP)?",
+   "source": "OECD Principles of Good Laboratory Practice (1997); Wikipedia, Good laboratory practice"
+  },
+  {
+   "stem": "Which statement correctly describes accreditation of a laboratory to ISO/IEC 17025?",
+   "source": "Wikipedia, ISO/IEC 17025 (accreditation versus certification); ISO/IEC 17011"
+  },
+  {
+   "stem": "In a testing laboratory, what does metrological traceability of a measurement result mean?",
+   "source": "ISO/IEC 17025:2017 clause 6.5; Wikipedia, Calibration (traceability)"
+  },
+  {
+   "stem": "In CAPA, which action eliminates the cause of a detected nonconformity so that it does not happen again?",
+   "source": "Wikipedia, Corrective and preventive action; ISO 9000:2015 definitions of correction and corrective action"
+  },
+  {
+   "stem": "In a proficiency testing round, a laboratory obtains a z-score of 2.5. How is this interpreted under the ISO 13528 convention?",
+   "source": "ISO 13528:2022 Statistical methods for use in proficiency testing; ISO/IEC 17043"
+  },
+  {
+   "stem": "Which body has accredited the laboratories of the Rwanda Standards Board's National Quality Testing Laboratories Division since 2018?",
+   "source": "Rwanda Standards Board, National Quality Testing Laboratories Division, rsb.gov.rw/root/testing/about-nqtl"
+  },
+  {
+   "stem": "Under ISO/IEC 17025:2017, what must a laboratory do before it first uses a standard method, such as a published ISO method?",
+   "source": "ISO/IEC 17025:2017 clause 7.2 (selection, verification and validation of methods)"
+  },
+  {
+   "stem": "Which of the following is NOT a section title of a GHS-format safety data sheet?",
+   "source": "Wikipedia, Safety data sheet (16-section format); UN GHS (Rev. 10) Annex 4"
+  },
+  {
+   "stem": "On a GHS label, which signal word indicates the more severe category of hazard?",
+   "source": "UN GHS (Rev. 10), Chapter 1.4 hazard communication; Wikipedia, Globally Harmonized System"
+  },
+  {
+   "stem": "Which hazard does the GHS pictogram of a flame over a circle indicate?",
+   "source": "UN GHS (Rev. 10), Chapter 1.4 pictograms (GHS03 oxidising)"
+  },
+  {
+   "stem": "Which temperature and pressure pair is the standard steam sterilisation cycle of a gravity-displacement autoclave?",
+   "source": "Wikipedia, Autoclave (121 °C and 100 kPa gauge, about 15 psi); WHO Laboratory Biosafety Manual, 4th ed., decontamination monograph"
+  },
+  {
+   "stem": "Spores of which organism are used as the standard biological indicator for checking steam sterilisation in an autoclave?",
+   "source": "Wikipedia, Autoclave (biological indicator: Geobacillus stearothermophilus spores); ISO 11138-3"
+  },
+  {
+   "stem": "Which class of biological safety cabinet draws air in through the front opening and passes HEPA-filtered air down over the work, protecting the operator, the product and the environment?",
+   "source": "Wikipedia, Biosafety cabinet (Class II); NSF/ANSI 49; EN 12469"
+  },
+  {
+   "stem": "Which of the following is NOT acceptable practice for the disposal of chemical laboratory waste?",
+   "source": "National Research Council, Prudent Practices in the Laboratory (2011), chapter 8 Management of waste"
+  },
+  {
+   "stem": "After a chemical splash into the eyes, how long must the eyes be flushed at an eyewash station, according to ANSI/ISEA Z358.1?",
+   "source": "ANSI/ISEA Z358.1 (emergency eyewash and shower equipment); OSHA 29 CFR 1910.151(c)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the seven principles of HACCP?",
+   "source": "Wikipedia, Hazard analysis and critical control points (seven principles); Codex Alimentarius CXC 1-1969"
+  },
+  {
+   "stem": "Which statement about ISO 22000:2018 is NOT correct?",
+   "source": "Wikipedia, ISO 22000 (Annex SL structure, two PDCA cycles, interactive communication); ISO 22000:2018 scope"
+  },
+  {
+   "stem": "In ISO 22000, what are prerequisite programmes (PRPs)?",
+   "source": "Wikipedia, ISO 22000 (PRPs as the foundation of HACCP); ISO/TS 22002-1"
+  },
+  {
+   "stem": "The five original ALCOA principles of data integrity read: Attributable, Legible, ____, Original, Accurate. Which term fills the gap?",
+   "source": "US FDA, Data Integrity and Compliance With Drug CGMP: Questions and Answers (2018); WHO TRS 996 Annex 5"
+  },
+  {
+   "stem": "Which of the following is NOT something that the audit trail of a laboratory information management system (LIMS) records?",
+   "source": "US FDA, Data Integrity and Compliance With Drug CGMP (2018), definition of audit trail; ISO/IEC 17025:2017 clause 7.11"
+  },
+  {
+   "stem": "Which equipment qualification step shows that an instrument performs consistently over time under routine conditions of use?",
+   "source": "Wikipedia, Validation (drug manufacture) (IQ, OQ, PQ definitions); EU GMP Annex 15"
+  },
+  {
+   "stem": "A certified reference material (CRM) is a reference material that is accompanied by what?",
+   "source": "ISO Guide 30:2015 (definition of certified reference material); ISO 17034"
+  },
+  {
+   "stem": "Which of the following is NOT one of the four steps of microbiological risk assessment?",
+   "source": "Codex Alimentarius CAC/GL 30-1999, Principles and Guidelines for the Conduct of Microbiological Risk Assessment"
+  },
+  {
+   "stem": "Which of the following posts is among the employees of TVET schools from level one to level five under Article 3 of Prime Minister's Order No 033/03 of 12/11/2024?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Official Gazette Special of 14/11/2024, Article 3"
+  },
+  {
+   "stem": "How long is the probationary period of a newly appointed employee of a TVET school who is not a teacher, such as a laboratory technician, under Prime Minister's Order No 033/03?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Official Gazette Special of 14/11/2024, Article 22(1)"
+  },
+  {
+   "stem": "A laboratory technician in a TVET school negligently damages an incubator valued at FRW 150,000, and the negligence is proved. Which sanction applies under Prime Minister's Order No 033/03?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Official Gazette Special of 14/11/2024, Articles 63(d), 64, 66(1) and 67(1)"
+  },
+  {
+   "stem": "Under Presidential Order No 123/01 of 15/10/2020, what must a member of the RTB Board of Directors do if he or she has a direct or indirect interest in an issue on the agenda?",
+   "source": "Presidential Order No 123/01 of 15/10/2020 establishing RTB, Official Gazette No 32 bis of 19/10/2020, Article 19"
+  },
+  {
+   "stem": "Which of the following is one of the additional responsibilities of the RTB Board of Directors under Article 10 of Presidential Order No 123/01?",
+   "source": "Presidential Order No 123/01 of 15/10/2020, Official Gazette No 32 bis of 19/10/2020, Article 10(1)"
+  },
+  {
+   "stem": "According to RTB's Basic TVET School Leadership and Management Procedure Manual, which institution has the power to grant accreditation to TVET schools?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section on the National Examination and School Inspection Authority"
+  },
+  {
+   "stem": "Vision 2050 aims for Rwanda to become an upper-middle-income country by 2035. What GDP per capita is set as the target for 2035?",
+   "source": "Rwanda Vision 2050 (abridged version), development targets: upper-middle-income by 2035, high-income by 2050"
+  },
+  {
+   "stem": "According to RTB's Basic TVET School Leadership and Management Procedure Manual, which committee is responsible for all tenders in public and government-aided TVET schools?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section on procurement"
+  },
+  {
+   "stem": "A competent authority asks an employee in writing for explanations about an alleged disciplinary fault. Within how long must the employee provide written explanations, counted from receipt of the letter?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Official Gazette Special of 14/11/2024, Article 55(1)"
+  },
+  {
+   "stem": "If an employee admits a disciplinary fault in writing, what does the competent authority do?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Official Gazette Special of 14/11/2024, Article 55(3)"
+  },
+  {
+   "stem": "An employee is suspended for up to three months so that a fault of the second category can be investigated. If the suspension period ends without any decision on the case, what happens to the employee?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Official Gazette Special of 14/11/2024, Article 56(4)"
+  },
+  {
+   "stem": "An employee of a school commits a fault of the second category. Who imposes the sanction?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Official Gazette Special of 14/11/2024, Article 57(1)-(2)"
+  },
+  {
+   "stem": "Which of the following is NOT a principle governing disciplinary proceedings for an employee under Article 68?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Official Gazette Special of 14/11/2024, Article 68(b), (d), (f), (g)"
+  },
+  {
+   "stem": "Which list gives the three sets of risk control measures of the WHO Laboratory Biosafety Manual, 4th edition, in order of increasing stringency?",
+   "source": "WHO Laboratory Biosafety Manual, 4th edition (2020), core document, sections 3, 4 and 5"
+  },
+  {
+   "stem": "The fourth edition says the actual risk of a laboratory scenario depends not only on the biological agent handled. On what else does it depend?",
+   "source": "WHO Laboratory Biosafety Manual, 4th edition (2020), introduction (the risk group-biosafety level misconception)"
+  },
+  {
+   "stem": "In the risk assessment framework of the manual, which step comes immediately after 'Evaluate the risks'?",
+   "source": "WHO Laboratory Biosafety Manual, 4th edition (2020), Section 2 Risk assessment (2.1 to 2.5)"
+  },
+  {
+   "stem": "According to the manual's glossary, when does a hazard become a 'risk'?",
+   "source": "WHO Laboratory Biosafety Manual, 4th edition (2020), glossary (hazard, risk)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the subsections of Section 3, Core requirements, of the manual?",
+   "source": "WHO Laboratory Biosafety Manual, 4th edition (2020), table of contents (Sections 3 and 6)"
+  }
+ ],
+ "manufacturing-technology-teacher-a0-rtb-mock-exam-1": [
+  {
+   "stem": "On the engineering stress-strain curve of a ductile metal tested in tension, at which point does necking begin?",
+   "source": "Wikipedia, Ultimate tensile strength (necking begins at UTS); Callister, Materials Science and Engineering, ch. 6"
+  },
+  {
+   "stem": "For a metal with no distinct yield point, the yield strength is commonly taken as the stress that leaves what permanent strain after unloading (offset method)?",
+   "source": "Wikipedia, Ultimate tensile strength and Yield (engineering); ISO 6892-1 (proof strength, plastic extension)"
+  },
+  {
+   "stem": "Which value is the approximate modulus of elasticity (Young's modulus) of structural steel?",
+   "source": "Wikipedia, Young's modulus (typical values, steel about 200 GPa); Callister, Materials Science and Engineering, Table 6.1"
+  },
+  {
+   "stem": "Which heat treatment heats steel to roughly 40 °C above its upper critical temperature, holds it, and then cools it in still air?",
+   "source": "Wikipedia, Heat treating (Normalizing)"
+  },
+  {
+   "stem": "Which of the following quenching media cools hot steel fastest?",
+   "source": "Wikipedia, Heat treating (Hardening: order of quenching media from fastest to slowest)"
+  },
+  {
+   "stem": "What is the effect of raising the tempering temperature of a quenched steel, while staying below its lower critical temperature?",
+   "source": "Wikipedia, Heat treating (Tempering: higher temperatures add ductility at some loss of yield strength)"
+  },
+  {
+   "stem": "Which of the following is NOT a property measured directly in a standard tensile test of a metal?",
+   "source": "Wikipedia, Tensile testing and Charpy impact test; ISO 6892-1 and ISO 148-1"
+  },
+  {
+   "stem": "What is the purpose of carburising a low-carbon steel gear?",
+   "source": "Wikipedia, Heat treating (Case hardening) and Case-hardening"
+  },
+  {
+   "stem": "A 50 mm diameter bar is turned at a cutting speed of 31.4 m/min. Using V = πDN/1000 with π = 3.14 (D in mm, V in m/min), what spindle speed N is needed?",
+   "source": "Wikipedia, Speeds and feeds (metric spindle speed formula RPM = 1000 x speed / (pi x diameter))"
+  },
+  {
+   "stem": "A four-tooth milling cutter runs at 500 rev/min with a chip load of 0.05 mm per tooth. Using FR = RPM x T x CL, what is the table feed rate?",
+   "source": "Wikipedia, Speeds and feeds (feed rate FR = RPM x T x CL)"
+  },
+  {
+   "stem": "Which lathe work-holding device has four independently adjustable jaws and is therefore suited to square or irregular workpieces?",
+   "source": "Wikipedia, Lathe (work-holding: three-jaw and four-jaw chucks); Chuck (engineering)"
+  },
+  {
+   "stem": "A socket-head cap screw must sit below the surface of a plate. Which hole feature provides the flat-bottomed cylindrical recess for its head?",
+   "source": "Wikipedia, Counterbore and Countersink; Drilling"
+  },
+  {
+   "stem": "Which of the following is NOT a function of cutting fluid in machining?",
+   "source": "Wikipedia, Cutting fluid and Drilling (cutting fluid cools, lengthens tool life, improves finish, ejects chips)"
+  },
+  {
+   "stem": "What is the main purpose of the clearance (relief) angle ground on the flank of a single-point cutting tool?",
+   "source": "Wikipedia, Cutting tool (machining), Tool geometry; Kalpakjian and Schmid, Manufacturing Engineering and Technology"
+  },
+  {
+   "stem": "Which list names the five basic types of weld joint?",
+   "source": "Wikipedia, Welding (Weld joints: five basic types)"
+  },
+  {
+   "stem": "Which electrode does the gas tungsten arc welding (GTAW or TIG) process use?",
+   "source": "Wikipedia, Welding (GTAW uses a non-consumable tungsten electrode with a separate filler); Gas tungsten arc welding"
+  },
+  {
+   "stem": "Which of the following is NOT an arc welding process?",
+   "source": "Wikipedia, Welding (arc welding and resistance welding processes)"
+  },
+  {
+   "stem": "Which weld defect is caused by gas bubbles trapped in the weld metal as it solidifies?",
+   "source": "Wikipedia, Welding (defects: cracks, distortion, gas inclusions (porosity), non-metallic inclusions, lack of fusion, undercutting, lamellar tearing)"
+  },
+  {
+   "stem": "In welding, what is the heat-affected zone (HAZ)?",
+   "source": "Wikipedia, Welding (Heat-affected zone) and Heat-affected zone"
+  },
+  {
+   "stem": "What is 'arc eye' in welding?",
+   "source": "Wikipedia, Welding (Safety: arc eye, ultraviolet light inflames the cornea) and Shielded metal arc welding"
+  },
+  {
+   "stem": "In Gagné's nine events of instruction, which event comes first in a lesson?",
+   "source": "Gagné, The Conditions of Learning (1965); Wikipedia, Robert M. Gagné (nine events of instruction)"
+  },
+  {
+   "stem": "Which of the following is NOT a level of the affective domain in Bloom's taxonomy as developed by Krathwohl?",
+   "source": "Krathwohl, Bloom and Masia, Taxonomy of Educational Objectives, Handbook II: Affective Domain (1964); Wikipedia, Bloom's taxonomy"
+  },
+  {
+   "stem": "In Simpson's (1972) psychomotor domain, which level comes immediately after 'guided response'?",
+   "source": "Simpson, The Classification of Educational Objectives in the Psychomotor Domain (1972); Wikipedia, Bloom's taxonomy"
+  },
+  {
+   "stem": "Why is competence-based assessment described as criterion-referenced?",
+   "source": "RTB TVET Teacher's Pedagogical Training Material, Chapter 6 (competence-based assessment); TVET CBT/A Implementation Framework (2023)"
+  },
+  {
+   "stem": "In competence-based assessment, what is the usual next step for a trainee judged 'Not Yet Competent' in a unit?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), outcome 'NYC = Not Yet Competent'; RTB advert 261100042 (reassess where need be)"
+  },
+  {
+   "stem": "In RTB's TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, how many periods a week are reserved for the delivery of curriculum modules?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 4.2 Timetabling and Weekly Allocation Summary"
+  },
+  {
+   "stem": "In the hierarchy of controls for workplace hazards, which control is the most effective?",
+   "source": "NIOSH, Hierarchy of Controls (cdc.gov/niosh/hierarchy-of-controls)"
+  },
+  {
+   "stem": "What is the purpose of applying lock-out/tag-out to a milling machine before maintenance?",
+   "source": "Wikipedia, Lockout-tagout; OSHA 29 CFR 1910.147 (control of hazardous energy)"
+  },
+  {
+   "stem": "In ISO 7010 safety sign conventions, which colour and shape indicate a mandatory action such as 'wear eye protection'?",
+   "source": "Wikipedia, ISO 7010 (sign colours and shapes); ISO 3864-1"
+  },
+  {
+   "stem": "Which of the following is NOT one of the five S terms of the 5S workplace-organisation method?",
+   "source": "Wikipedia, 5S (methodology): Seiri, Seiton, Seiso, Seiketsu, Shitsuke"
+  },
+  {
+   "stem": "According to the Revised Special Needs and Inclusive Education Policy (MINEDUC, 2018), by which organisation was the Child-Friendly School concept introduced in Rwanda in 2005?",
+   "source": "Revised Special Needs and Inclusive Education Policy, MINEDUC, October 2018, glossary (Child-Friendly School)"
+  },
+  {
+   "stem": "Which of the following should NOT be worn when operating a drilling machine or a lathe, because it can be caught by the rotating spindle or work?",
+   "source": "HSE (UK), Safe use of lathes and drilling machines; Wikipedia, Lathe (safety)"
+  },
+  {
+   "stem": "Under Prime Minister's Order No 033/03 of 12/11/2024, which of the following is NOT true of a teacher who is transferred?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Official Gazette Special of 14/11/2024, Article 44(1)-(2)"
+  },
+  {
+   "stem": "Under Prime Minister's Order No 033/03, how long before the date of the recruitment examination must a shortlisted candidate be informed of its date, time and venue through the electronic recruitment system?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Official Gazette Special of 14/11/2024, Article 9(1)"
+  },
+  {
+   "stem": "Under Presidential Order No 123/01 of 15/10/2020, what is the position if the supervising authority of RTB does not give its views on a resolution of the Board within fifteen days of receiving it?",
+   "source": "Presidential Order No 123/01 of 15/10/2020 establishing RTB, Official Gazette No 32 bis of 19/10/2020, Article 17"
+  },
+  {
+   "stem": "In the TVET sub-framework of the Rwanda Qualifications Framework (Ministerial Order No 003/MINEDUC/2021), at which level does the Master of Technology (MTech) sit?",
+   "source": "Ministerial Order No 003/MINEDUC/2021 of 20/10/2021 determining the Rwanda Qualifications Framework, Official Gazette Special of 20/10/2021, TVET Sub-Framework Table 3"
+  },
+  {
+   "stem": "The Education Sector Strategic Plan 2024-2029 aims to raise the number of TVET schools with standard workshops from 522 in 2023/24 to how many by 2028/29?",
+   "source": "Education Sector Strategic Plan 2024-2029 (abridged), results framework indicator 'number of schools with standard workshops'"
+  },
+  {
+   "stem": "According to RTB's Client Service Charter, which RTB office ensures that industry liaison services are delivered and supports students' access to industrial attachment and industry-based training?",
+   "source": "Rwanda TVET Board Client Service Charter, service 2 (Workplace Learning and Short Training)"
+  },
+  {
+   "stem": "Which of the following is NOT among the facilities that Article 13 of Ministerial Order No 001/MINEDUC/2021 requires a TVET school to have?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021 determining standards in education, Official Gazette Special of 20/10/2021, Article 13"
+  },
+  {
+   "stem": "Under Article 17 of Ministerial Order No 001/MINEDUC/2021, what must a TVET school or training centre have in adequate and sufficient quantity?",
+   "source": "Ministerial Order No 001/MINEDUC/2021 of 20/10/2021, Official Gazette Special of 20/10/2021, Article 17"
+  },
+  {
+   "stem": "After the Ministry in charge of education sends your placement letter through the electronic system, which authority gives you a provisional appointment letter, and within what period?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Official Gazette Special of 14/11/2024, Article 21(2)"
+  },
+  {
+   "stem": "During your probationary period, the headteacher evaluates your performance with regard to which aspects?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Official Gazette Special of 14/11/2024, Article 22(1)"
+  },
+  {
+   "stem": "Who informs, in writing, an employee who starts the probationary period of his or her duties and obligations?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Official Gazette Special of 14/11/2024, Article 23(1)"
+  },
+  {
+   "stem": "The experienced teachers who assist a teacher on probation have to submit what to the headteacher?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Official Gazette Special of 14/11/2024, Article 24(2)"
+  },
+  {
+   "stem": "When the assessment at the end of probation shows that a teacher is competent, what does the headteacher do?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Official Gazette Special of 14/11/2024, Article 25(2)"
+  },
+  {
+   "stem": "In the AWS classification of a covered electrode such as E7018, what do the first two digits '70' indicate?",
+   "source": "Wikipedia, Shielded metal arc welding (AWS electrode classification); AWS A5.1 Specification for carbon steel electrodes for SMAW"
+  },
+  {
+   "stem": "Which statement correctly describes an E6010 electrode?",
+   "source": "Wikipedia, Shielded metal arc welding (E6010: fast-freeze, all-position, DCEP, deep penetration); AWS A5.1"
+  },
+  {
+   "stem": "Why is the power source for shielded metal arc welding designed as a constant-current machine?",
+   "source": "Wikipedia, Shielded metal arc welding (power supply: constant current output)"
+  },
+  {
+   "stem": "Which of the following is NOT a function of the flux coating on a covered electrode?",
+   "source": "Wikipedia, Shielded metal arc welding (flux functions: shielding gas, deoxidisers, slag, arc stability, alloying elements)"
+  },
+  {
+   "stem": "Why must low-hydrogen (basic, calcium fluoride) electrodes be kept in dry conditions?",
+   "source": "Wikipedia, Shielded metal arc welding (calcium fluoride electrodes are hygroscopic; hydrogen embrittlement and cracking)"
+  }
  ]
 }
