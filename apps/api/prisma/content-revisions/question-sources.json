@@ -49270,5 +49270,409 @@
    "stem": "Which kind of compression does the PNG specification use for image data?",
    "source": "W3C Recommendation, Portable Network Graphics (PNG) Specification (Third Edition), 24 June 2025, https://www.w3.org/TR/png-3/, compression method"
   }
+ ],
+ "electronic-and-telecommunication-teacher-a0-rtb-mock-exam-2": [
+  {
+   "stem": "A Zener diode used as a voltage reference is normally operated in which condition?",
+   "source": "Zener diode (Wikipedia), operation: controlled reverse breakdown used for voltage references and shunt regulators"
+  },
+  {
+   "stem": "A 5.1 V Zener diode is supplied from a 9 V source through a series resistor, and 15 mA must flow through the Zener when there is no load. The series resistor should be about:",
+   "source": "Zener diode (Wikipedia), series resistor sets the current; Ohm's law"
+  },
+  {
+   "stem": "A 6.8 V Zener diode carries 20 mA in breakdown. The power that it dissipates is:",
+   "source": "Zener diode (Wikipedia): the dissipation I x V must stay below the maximum power rating"
+  },
+  {
+   "stem": "A full-wave rectifier fed from 50 Hz mains supplies 0.2 A to a load. Using Vpp = I / (2fC), where f is the 50 Hz line frequency, which reservoir capacitor limits the peak-to-peak ripple to 0.5 V?",
+   "source": "Ripple (electrical) (Wikipedia): full-wave rectifier with reservoir capacitor, Vpp = I/(2fC)"
+  },
+  {
+   "stem": "A bridge rectifier is fed from a transformer secondary of 12 V RMS. Taking 0.7 V across each conducting diode, the peak voltage across the filter capacitor is about:",
+   "source": "Rectifier (Wikipedia), bridge rectifier: two diodes in the conduction path; RMS and peak relation of a sine wave"
+  },
+  {
+   "stem": "Which of the following is NOT a property of a Schottky diode?",
+   "source": "Schottky diode (Wikipedia): forward voltage 150-450 mV against 600-700 mV; metal-semiconductor junction"
+  },
+  {
+   "stem": "An LM317 adjustable regulator has 240 Ω between its output and adjust terminals (R1) and 720 Ω between the adjust terminal and ground (R2). Neglecting the adjust-pin current, the output voltage is about:",
+   "source": "LM317 (Wikipedia): Vout = 1.25 V x (1 + R2/R1) plus a small adjust-current term; Texas Instruments LM317 datasheet"
+  },
+  {
+   "stem": "A bridge rectifier is supplied from a 24 V RMS secondary. Ignoring diode drops, each diode must withstand a peak reverse voltage of at least about:",
+   "source": "Rectifier (Wikipedia), bridge rectifier; peak of a sine wave = RMS x sqrt 2 (standard rectifier design)"
+  },
+  {
+   "stem": "In the specification of a voltage regulator, what does line regulation describe?",
+   "source": "Voltage regulator (Wikipedia), line regulation and load regulation; STMicroelectronics L78 datasheet (line and load regulation rows)"
+  },
+  {
+   "stem": "A voltage doubler built from two diodes and two capacitors is fed with a sine wave of 10 V RMS. Neglecting diode drops and load, its DC output is close to:",
+   "source": "Voltage doubler (Wikipedia): output approximately twice the peak input voltage"
+  },
+  {
+   "stem": "Why does the gate of an enhancement-mode MOSFET draw almost no steady current?",
+   "source": "MOSFET (Wikipedia): insulated gate, oxide layer; contrast with JFET gate junction"
+  },
+  {
+   "stem": "An NPN transistor must be switched hard on from a 5 V logic output. The base needs 2 mA and VBE is 0.7 V. The base resistor should be about:",
+   "source": "Bipolar junction transistor (Wikipedia), saturation and switching; Ohm's law"
+  },
+  {
+   "stem": "In a voltage-divider biased NPN stage, VCC = 12 V, R1 = 47 kΩ (to VCC), R2 = 10 kΩ (to ground) and the emitter resistor RE = 1 kΩ. Neglecting base current and taking VBE = 0.7 V, the emitter current is about:",
+   "source": "Bipolar junction transistor (Wikipedia), biasing; standard voltage-divider bias analysis"
+  },
+  {
+   "stem": "Which of the following is NOT a purpose or property of a voltage follower (unity-gain buffer) built with an op-amp?",
+   "source": "Operational amplifier (Wikipedia), voltage follower / buffer; Voltage follower (Wikipedia)"
+  },
+  {
+   "stem": "An inverting summing amplifier has Rf = 20 kΩ, R1 = 10 kΩ and R2 = 20 kΩ. With V1 = +1.5 V applied through R1 and V2 = +2 V through R2, the ideal output voltage is:",
+   "source": "Operational amplifier (Wikipedia), summing amplifier configuration"
+  },
+  {
+   "stem": "An ideal op-amp with ±12 V supplies is used as a comparator with no feedback. Its inverting input is held at 3.0 V and its non-inverting input receives 2.4 V. The output is close to:",
+   "source": "Operational amplifier (Wikipedia): without feedback the open-loop gain makes the op-amp act as a comparator"
+  },
+  {
+   "stem": "Which of the following is NOT a feature of a Schmitt trigger comparator?",
+   "source": "Schmitt trigger (Wikipedia): positive feedback, hysteresis"
+  },
+  {
+   "stem": "A first-order active low-pass filter uses R = 10 kΩ and C = 0.1 µF in its input network. The cut-off frequency f = 1/(2πRC) is about:",
+   "source": "Low-pass filter (Wikipedia), RC cut-off frequency f = 1/(2 pi RC); active filter (Wikipedia)"
+  },
+  {
+   "stem": "An op-amp has a gain-bandwidth product of 1 MHz. Used as a non-inverting amplifier with a closed-loop gain of 20, its bandwidth is about:",
+   "source": "Operational amplifier (Wikipedia), gain-bandwidth product and finite bandwidth"
+  },
+  {
+   "stem": "An ideal inverting integrator has R = 100 kΩ and C = 1 µF. A constant +2 V is applied to its input at t = 0, with the capacitor discharged. Until the op-amp saturates, the output ramps at:",
+   "source": "Operational amplifier applications (Wikipedia), inverting integrator: Vout = -(1/RC) integral of Vin dt"
+  },
+  {
+   "stem": "In the design-thinking process described by the Stanford d.school, which stage comes immediately after \"Define\"?",
+   "source": "Design thinking (Wikipedia): Stanford d.school five stages"
+  },
+  {
+   "stem": "In a flipped classroom approach to an electronics module, what do trainees normally do before the workshop session?",
+   "source": "Flipped classroom (Wikipedia)"
+  },
+  {
+   "stem": "Jerome Bruner's \"spiral curriculum\" means that:",
+   "source": "Spiral approach / Jerome Bruner, The Process of Education (1960); Spiral curriculum (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following is NOT a teaching advantage of letting trainees test a circuit in simulation software before they build it on a breadboard?",
+   "source": "Competence-based assessment practice in RTB TVET Teacher's Pedagogical Training Material (practical evidence); Electronic circuit simulation (Wikipedia)"
+  },
+  {
+   "stem": "Why should the oscilloscopes and multimeters of a workshop be calibrated at regular intervals?",
+   "source": "Calibration (Wikipedia): comparison with a standard of known accuracy; RTB duty to maintain the trade's machines and equipment (advert)"
+  },
+  {
+   "stem": "How does coaching trainees for a skills competition differ from mentoring them?",
+   "source": "Mentorship and Coaching (Wikipedia); advert duty: organise coaching programmes for students"
+  },
+  {
+   "stem": "What is the main purpose of preparing a marking guide with the mark allocation before a written test is marked?",
+   "source": "Marking scheme / assessment reliability (Wikipedia, Reliability (statistics)); RTB TVET Teacher's Pedagogical Training Material, Chapter 6 on assessment"
+  },
+  {
+   "stem": "Which of the following is NOT a feature of a good distractor (wrong option) in a multiple-choice test item?",
+   "source": "Multiple choice (Wikipedia), item writing: distractors"
+  },
+  {
+   "stem": "Jacob Kounin used the term \"withitness\" for a teacher who:",
+   "source": "J. Kounin, Discipline and Group Management in Classrooms (1970); Classroom management (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following is NOT good practice for protecting an end-of-module test paper before the day of the test?",
+   "source": "RTB TVET Teacher's Pedagogical Training Material, Chapter 6 (assessment planning and implementation); Test (assessment) (Wikipedia), test security"
+  },
+  {
+   "stem": "In an end-of-module multiple-choice test taken by 40 trainees, 30 trainees answered one item correctly. The difficulty index of that item (the proportion who answered correctly) is:",
+   "source": "Item analysis (Wikipedia): item difficulty = proportion of examinees who answered correctly"
+  },
+  {
+   "stem": "A module mark is made of 60% practical assessment and 40% written assessment. A trainee scores 70% in the practical part and 55% in the written part. The module mark is:",
+   "source": "Weighted arithmetic mean (Wikipedia); advert duty: mark assessments and submit class marks"
+  },
+  {
+   "stem": "Which of the following is NOT a member of the five-member internal disciplinary committee of a secondary school under Article 50 of Prime Minister's Order No 033/03 of 12/11/2024?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Art 50 (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "Under Article 76 of Prime Minister's Order No 033/03, what must teachers in service who do not hold a degree in education do before they sit the test for the teaching licence?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Art 76(2) (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "Under Article 75 of the Order, on what basis does the Ministry in charge of education place teachers already in service at a grade of a category?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Art 75(1) (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "Under Article 75(2) of the Order, within what period from the day the Order entered into force must the placement of teachers in service at grades be carried out?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Art 75(2) (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "Under Article 33 of the Order, where is the name of a teacher placed in the special category (Honorary Teacher) published?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Art 33 (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "Under Ministerial Order No 003/MINEDUC/2021, within how many working days is an application for authentication of a certificate or degree issued in Rwanda considered, counted from the date the application file is received?",
+   "source": "Ministerial Order No 003/MINEDUC/2021 of 20/10/2021 determining the Rwanda Qualifications Framework, Art 13 (Official Gazette Special of 20/10/2021)"
+  },
+  {
+   "stem": "Under Article 15 of Law No 010/2021 of 16/02/2021 determining the organisation of education, by whom is a public education institution managed?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education, Art 15 (Official Gazette Special of 18/02/2021)"
+  },
+  {
+   "stem": "Under Article 19 of Presidential Order No 123/01 of 15/10/2020, when many or all members of the RTB Board of Directors have an interest in the items to be considered so that a decision becomes impossible, those items are submitted to the supervising authority of RTB, which must decide on them within how many days?",
+   "source": "Presidential Order No 123/01 of 15/10/2020 establishing RTB, Art 19 (Official Gazette No 32 bis of 19/10/2020)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the principles that the manual lists for the management of physical resources?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 B, principles of physical resource management"
+  },
+  {
+   "stem": "In the manual's procedure for improving the management of physical resources, the School Manager analyses the present status of resources. Which question does the manual say this analysis should ask?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 B, analysis of the present status of resources"
+  },
+  {
+   "stem": "According to the manual, which of the following belongs to the academic section of the main school building?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 B, academic and administrative sections"
+  },
+  {
+   "stem": "Among the examples of physical resource improvement projects, which one does the manual place under projects concerning equipment?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 B, improvement programme projects (a)-(d)"
+  },
+  {
+   "stem": "Which of the following is NOT among the physical items that the manual says the School Manager looks after?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 B, duties of the School Manager over physical equipment"
+  },
+  {
+   "stem": "In the 8-pin package of the LM741, which pins are the offset null pins?",
+   "source": "Texas Instruments LM741 datasheet SNOSC25D (Oct 2015), section 5 Pin Configuration and Functions"
+  },
+  {
+   "stem": "On the 8-pin package of the LM741, which pin connects to the negative supply (V-)?",
+   "source": "Texas Instruments LM741 datasheet SNOSC25D (Oct 2015), section 5 Pin Configuration and Functions"
+  },
+  {
+   "stem": "What absolute maximum supply voltage does the datasheet give for the LM741 and LM741A?",
+   "source": "Texas Instruments LM741 datasheet SNOSC25D (Oct 2015), section 6.1 Absolute Maximum Ratings"
+  },
+  {
+   "stem": "According to the datasheet, how does the LM741C differ from the LM741 and the LM741A?",
+   "source": "Texas Instruments LM741 datasheet SNOSC25D (Oct 2015), section 3 Description"
+  },
+  {
+   "stem": "What does the datasheet say about pin 8 of the LM741?",
+   "source": "Texas Instruments LM741 datasheet SNOSC25D (Oct 2015), section 5 Pin Configuration and Functions"
+  }
+ ],
+ "electronic-and-telecommunication-teacher-a1-rtb-mock-exam-2": [
+  {
+   "stem": "A small ceramic disc capacitor is marked \"104\". Its value is:",
+   "source": "Capacitor (Wikipedia), capacitor markings: three-digit code in picofarads"
+  },
+  {
+   "stem": "Two 10 µF capacitors are connected in series. The total capacitance is:",
+   "source": "Capacitor (Wikipedia), capacitors in series: 1/C = 1/C1 + 1/C2"
+  },
+  {
+   "stem": "An ideal step-down transformer has a turns ratio of 10:1 (primary to secondary). The secondary supplies 2 A to a load. The primary current is:",
+   "source": "Transformer (Wikipedia), ideal transformer: Vp/Vs = Np/Ns = Is/Ip"
+  },
+  {
+   "stem": "On a relay with changeover contacts, which contact is joined to the common (COM) terminal while the coil is not energised?",
+   "source": "Relay (Wikipedia), contact forms: normally open, normally closed, changeover"
+  },
+  {
+   "stem": "Why is a diode fitted across the coil of a relay that is driven by a transistor?",
+   "source": "Flyback diode (Wikipedia); Relay (Wikipedia), arc suppression and back EMF"
+  },
+  {
+   "stem": "A switch that has one common terminal and can connect it to either of two other terminals is called:",
+   "source": "Switch (Wikipedia), contact terminology: pole and throw"
+  },
+  {
+   "stem": "A soldered joint is dull, grey and lumpy, and the solder has not flowed smoothly onto the pad and the lead. This usually shows:",
+   "source": "Soldering (Wikipedia), joint quality; cold solder joint (Wikipedia)"
+  },
+  {
+   "stem": "Which tool is used to suck molten solder away from a joint when a component has to be removed?",
+   "source": "Desoldering (Wikipedia), desoldering pump"
+  },
+  {
+   "stem": "Which statement about a standard solderless breadboard is NOT correct?",
+   "source": "Breadboard (Wikipedia), terminal strips and the central gap"
+  },
+  {
+   "stem": "A new through-hole LED has one lead longer than the other. The longer lead is normally:",
+   "source": "Light-emitting diode (Wikipedia), LED polarity and packaging"
+  },
+  {
+   "stem": "According to the STMicroelectronics L78 datasheet, a 7805-type fixed regulator needs its input to exceed its output by a dropout voltage of typically about:",
+   "source": "STMicroelectronics L78 datasheet DS0422 Rev 38 (Feb 2025), electrical characteristics of L7805C: dropout voltage"
+  },
+  {
+   "stem": "According to the STMicroelectronics L78 datasheet, the L78 series of fixed positive regulators can supply an output current of up to:",
+   "source": "STMicroelectronics L78 datasheet DS0422 Rev 38 (Feb 2025), Features"
+  },
+  {
+   "stem": "A 7805 regulator is supplied with 9 V and delivers 5 V at 0.5 A. The power that it dissipates as heat is about:",
+   "source": "Linear regulator (Wikipedia), power dissipation = (Vin - Vout) x I; 78xx (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following is NOT usually true of a switch-mode power supply compared with a linear regulator of the same output power?",
+   "source": "Switched-mode power supply (Wikipedia), advantages and disadvantages"
+  },
+  {
+   "stem": "In frequency modulation (FM), which property of the carrier changes in step with the message signal?",
+   "source": "Frequency modulation (Wikipedia); Amplitude modulation (Wikipedia)"
+  },
+  {
+   "stem": "A speech signal whose highest frequency is 4 kHz amplitude-modulates a carrier. The bandwidth of the standard double-sideband AM signal is about:",
+   "source": "Amplitude modulation (Wikipedia): RF bandwidth = 2 x highest modulating frequency"
+  },
+  {
+   "stem": "In time-division multiplexing (TDM), how do several signals share one transmission channel?",
+   "source": "Time-division multiplexing (Wikipedia); Multiplexing (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following is NOT an advantage of digital transmission over analogue transmission?",
+   "source": "Digital signal (Wikipedia); Analog signal (Wikipedia), noise and regeneration"
+  },
+  {
+   "stem": "Why are the two conductors of a twisted-pair cable twisted together?",
+   "source": "Twisted pair (Wikipedia), twisting and noise cancellation"
+  },
+  {
+   "stem": "In digital telephony a voice channel is sampled 8,000 times a second with 8 bits in each sample. The bit rate of the channel is:",
+   "source": "Pulse-code modulation (Wikipedia): telephony 8 kHz sampling and 8-bit samples give 64 kbit/s"
+  },
+  {
+   "stem": "In a workshop, what is the main purpose of a job sheet (operation sheet) given to trainees?",
+   "source": "Instruction sheet / job sheet in vocational training (Wikipedia, Technical and vocational education and training); RTB TVET Teacher's Pedagogical Training Material, Chapter 5 on CBT delivery"
+  },
+  {
+   "stem": "In the 5S method of workplace organisation, which action is the first S?",
+   "source": "5S (methodology) (Wikipedia): sort, set in order, shine, standardise, sustain"
+  },
+  {
+   "stem": "What is a shadow board in a workshop?",
+   "source": "Shadow board / 5S tool control (Wikipedia, 5S (methodology) and Kaizen); advert duty: maintain the trade's machines and equipment"
+  },
+  {
+   "stem": "A school signs a memorandum of understanding with a company for the industrial attachment of trainees. What does such a document mainly set out?",
+   "source": "Memorandum of understanding (Wikipedia); RTB Career Guidance and Counselling Manual (Jan 2024), Part 3 on links with companies"
+  },
+  {
+   "stem": "A trainer divides trainees into groups of four for an amplifier practical. Which arrangement best ensures that every trainee handles the equipment?",
+   "source": "Cooperative learning (Wikipedia), assigned roles and individual accountability"
+  },
+  {
+   "stem": "A trainer wants trainees to see the inside of a relay without breaking a working one. Which teaching aid helps most?",
+   "source": "Cutaway drawing and sectioned models (Wikipedia); realia in teaching (Wikipedia, Realia (education))"
+  },
+  {
+   "stem": "Mary Budd Rowe found that the quality of trainees' answers improves when a teacher waits at least about how long after asking a question?",
+   "source": "M. B. Rowe (1986), Wait time: slowing down may be a way of speeding up, Journal of Teacher Education 37(1)"
+  },
+  {
+   "stem": "A trainer marks a trainee's fourth practical task higher than it deserves because the trainee's first three tasks were excellent. This marking error is called:",
+   "source": "Halo effect (Wikipedia), marking and assessment bias"
+  },
+  {
+   "stem": "Why should all trainees in a practical assessment get the same task, tools and time?",
+   "source": "RTB TVET Teacher's Pedagogical Training Material, Chapter 6 (assessment planning and implementation); Standardized test (Wikipedia), standard conditions"
+  },
+  {
+   "stem": "In the jigsaw cooperative learning technique, what does each member of a group do?",
+   "source": "Jigsaw (teaching technique) (Wikipedia), Elliot Aronson"
+  },
+  {
+   "stem": "A trainee obtains 12 out of 20 in test 1, 27 out of 30 in test 2 and 21 out of 50 in test 3. The overall percentage is:",
+   "source": "Percentage (Wikipedia); advert duty: submit class marks and feedback to the supervisor"
+  },
+  {
+   "stem": "In a class of 32 trainees, 24 were judged competent in a unit. What percentage of the class is not yet competent?",
+   "source": "Percentage (Wikipedia); advert duty: file documentation and report on at-risk students"
+  },
+  {
+   "stem": "Under Article 14 of Prime Minister's Order No 033/03 of 12/11/2024, how does a candidate who is not satisfied with the results of the recruitment process lodge an appeal?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Art 14 (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "Under Article 31 of the Order, who places a teacher in the special category?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024, Art 31 (Official Gazette Special of 14/11/2024)"
+  },
+  {
+   "stem": "What is the vision of the National Comprehensive School Feeding Policy of MINEDUC (November 2019)?",
+   "source": "National Comprehensive School Feeding Policy (MINEDUC, November 2019), section 3.1 Vision"
+  },
+  {
+   "stem": "Which of the following was NOT reported as a benefit of school feeding by the MINEDUC monitoring and evaluation exercise cited in the School Feeding Policy?",
+   "source": "National Comprehensive School Feeding Policy (MINEDUC, November 2019), section 1.1 benefits reported by the joint M&E exercise"
+  },
+  {
+   "stem": "In RTB's Career Guidance and Counselling Manual (January 2024), the second interview of the personalised follow-up must take place no more than how long after the intake interview?",
+   "source": "RTB Career Guidance and Counselling Manual (Jan 2024), section 2.3 personalised interview and protocol"
+  },
+  {
+   "stem": "According to RTB's Basic TVET School Leadership and Management Procedure Manual, community engagement can involve partnerships for which of the following?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.4 B, community engagement"
+  },
+  {
+   "stem": "According to the manual, partnerships between a TVET school and higher education institutions can involve:",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.4 B, partnerships with higher education institutions"
+  },
+  {
+   "stem": "Which of the following is NOT a human resource strategy listed in RTB's Basic TVET School Leadership and Management Procedure Manual?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 3.3 A, school human resource management strategies"
+  },
+  {
+   "stem": "Which of the following is NOT named in the Charter's definition of a client of RTB?",
+   "source": "Rwanda TVET Board Client Service Charter, Definition of terms: a client"
+  },
+  {
+   "stem": "Which of the following is NOT one of the rights of clients listed in the Charter?",
+   "source": "Rwanda TVET Board Client Service Charter, Rights of clients"
+  },
+  {
+   "stem": "According to the Charter, which RTB office gives technical assistance and guidance to production units in TVET institutions and to incubation centres?",
+   "source": "Rwanda TVET Board Client Service Charter, Services provided by RTB: 3. Production and Incubation"
+  },
+  {
+   "stem": "Which of the following is NOT among the matters that the review of the Charter takes into consideration?",
+   "source": "Rwanda TVET Board Client Service Charter, Review and maintenance of the Charter"
+  },
+  {
+   "stem": "What does the Charter promise about the information that RTB obtains from its clients?",
+   "source": "Rwanda TVET Board Client Service Charter, Promises to clients: 5. Confidentiality"
+  },
+  {
+   "stem": "According to the datasheet, what marks the cathode end of a 1N4001 to 1N4007 diode?",
+   "source": "Vishay General Semiconductor 1N4001-1N4007 datasheet, document 88503 (rev 29-Apr-2020), Mechanical data: polarity"
+  },
+  {
+   "stem": "What maximum repetitive peak reverse voltage (VRRM) does the datasheet give for the 1N4004?",
+   "source": "Vishay General Semiconductor 1N4001-1N4007 datasheet, document 88503, Maximum ratings: VRRM"
+  },
+  {
+   "stem": "What maximum average forward rectified current does the datasheet give for the series?",
+   "source": "Vishay General Semiconductor 1N4001-1N4007 datasheet, document 88503, Maximum ratings: IF(AV)"
+  },
+  {
+   "stem": "What peak forward surge current does the datasheet allow for an 8.3 ms single half sine-wave superimposed on rated load?",
+   "source": "Vishay General Semiconductor 1N4001-1N4007 datasheet, document 88503, Maximum ratings: IFSM"
+  },
+  {
+   "stem": "What operating junction and storage temperature range does the datasheet give for the series?",
+   "source": "Vishay General Semiconductor 1N4001-1N4007 datasheet, document 88503, Maximum ratings: TJ, TSTG"
+  }
  ]
 }
