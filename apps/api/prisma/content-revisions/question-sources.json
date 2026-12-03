@@ -49674,5 +49674,409 @@
    "stem": "What operating junction and storage temperature range does the datasheet give for the series?",
    "source": "Vishay General Semiconductor 1N4001-1N4007 datasheet, document 88503, Maximum ratings: TJ, TSTG"
   }
+ ],
+ "mathematics-and-physics-teacher-a0-rtb-mock-exam-2": [
+  {
+   "stem": "A sector of a circle has radius 12 cm and a central angle of 75°. What is the length of its arc?",
+   "source": "Standard result s = rθ; REB Mathematics S4-S6 (2015), S4 unit 1 fundamentals of trigonometry; https://en.wikipedia.org/wiki/Circular_sector"
+  },
+  {
+   "stem": "In triangle ABC, angle A = 30°, angle B = 45° and the side opposite angle A is a = 10 cm. What is the length b of the side opposite angle B?",
+   "source": "Sine rule a/sin A = b/sin B; https://en.wikipedia.org/wiki/Law_of_sines"
+  },
+  {
+   "stem": "Two sides of a triangle measure 7 cm and 10 cm, and the angle between them is 30°. What is the area of the triangle?",
+   "source": "Area = ½ ab sin C; https://en.wikipedia.org/wiki/Triangle#Using_trigonometry"
+  },
+  {
+   "stem": "Which values of x in the interval 0° ≤ x ≤ 180° satisfy the equation 2 sin x = √3?",
+   "source": "General solution sin x = sin α; REB Mathematics S5 unit 1 trigonometric functions and equations"
+  },
+  {
+   "stem": "What is the perpendicular distance from the point (2, −1) to the straight line 3x + 4y − 10 = 0?",
+   "source": "Distance from (x0, y0) to ax + by + c = 0 is |ax0 + by0 + c|/√(a² + b²); https://en.wikipedia.org/wiki/Distance_from_a_point_to_a_line"
+  },
+  {
+   "stem": "Which equation represents the circle with centre (1, −1) that passes through the point (3, 2)?",
+   "source": "Standard form (x − a)² + (y − b)² = r²; REB Mathematics S4 unit 13 points, straight lines and circles in 2D"
+  },
+  {
+   "stem": "What are the coordinates of the focus of the parabola y² = 8x?",
+   "source": "Parabola y² = 4ax; REB Mathematics S6 unit 8 conics; https://en.wikipedia.org/wiki/Parabola"
+  },
+  {
+   "stem": "Which pair of lines are the asymptotes of the hyperbola x²/9 − y²/16 = 1?",
+   "source": "Hyperbola x²/a² − y²/b² = 1; REB Mathematics S6 unit 8 conics; https://en.wikipedia.org/wiki/Hyperbola"
+  },
+  {
+   "stem": "What is the exact value of cos 75°?",
+   "source": "cos(A + B) = cos A cos B − sin A sin B; https://en.wikipedia.org/wiki/List_of_trigonometric_identities"
+  },
+  {
+   "stem": "Which of the following equations does NOT represent a real circle?",
+   "source": "General circle equation, r² = g² + f² − c; REB Mathematics S4 unit 13"
+  },
+  {
+   "stem": "Taking the specific latent heat of fusion of ice as 3.34 × 10⁵ J/kg, how much energy is needed to melt 0.50 kg of ice at 0 °C into water at 0 °C?",
+   "source": "Q = mL; https://en.wikipedia.org/wiki/Latent_heat; REB Physics S4 unit applications of thermodynamics laws"
+  },
+  {
+   "stem": "A fixed mass of gas at a pressure of 100 kPa occupies 2.0 L. It is compressed slowly at constant temperature until its volume is 0.50 L. What is its final pressure?",
+   "source": "Boyle's law pV = constant; https://en.wikipedia.org/wiki/Boyle%27s_law"
+  },
+  {
+   "stem": "A metal rod 2.00 m long has a linear expansion coefficient of 1.2 × 10⁻⁵ K⁻¹. By how much does it lengthen when its temperature rises by 50 K?",
+   "source": "ΔL = αLΔT; https://en.wikipedia.org/wiki/Thermal_expansion#Linear_expansion"
+  },
+  {
+   "stem": "Light travelling inside glass of refractive index 1.50 strikes a glass-to-air boundary. What is the critical angle for total internal reflection?",
+   "source": "sin C = n2/n1; https://en.wikipedia.org/wiki/Total_internal_reflection#Critical_angle"
+  },
+  {
+   "stem": "In a double-slit experiment, light of wavelength 600 nm passes through slits 0.50 mm apart onto a screen 2.0 m away. What is the spacing of the bright fringes?",
+   "source": "x = λD/d; https://en.wikipedia.org/wiki/Double-slit_experiment; REB Physics S5 unit interference of light waves"
+  },
+  {
+   "stem": "A trainee claps and hears the echo from a cliff 1.5 s later. Taking the speed of sound in air as 340 m/s, how far away is the cliff?",
+   "source": "Echo distance d = vt/2; REB Physics S6 unit sound waves"
+  },
+  {
+   "stem": "A pipe 0.85 m long is closed at one end and open at the other. Taking the speed of sound as 340 m/s, what is the frequency of its fundamental note?",
+   "source": "f = v/4L for a closed pipe; https://en.wikipedia.org/wiki/Acoustic_resonance"
+  },
+  {
+   "stem": "Which statement about sound waves in air is NOT correct?",
+   "source": "https://en.wikipedia.org/wiki/Sound#Longitudinal_and_transverse_waves; REB Physics S5 unit propagation of mechanical waves"
+  },
+  {
+   "stem": "A 0.50 kg stone on a string is whirled in a horizontal circle of radius 0.80 m at a constant speed of 4.0 m/s. What is the tension in the string?",
+   "source": "F = mv²/r; REB Physics S4 projectile and uniform circular motion"
+  },
+  {
+   "stem": "A trainee writes sin(A + B) = sin A + sin B. Which response by the trainer is most likely to correct this misconception?",
+   "source": "Constructivist teaching of mathematics (cognitive conflict); RTB TVET pedagogical training material, Ch.5 CBT delivery; https://en.wikipedia.org/wiki/Constructivism_(philosophy_of_education)"
+  },
+  {
+   "stem": "According to Bruner, in which order are the three modes of representation usually used when a new mathematical idea is taught?",
+   "source": "Bruner, Toward a Theory of Instruction (1966); https://en.wikipedia.org/wiki/Jerome_Bruner#Representation"
+  },
+  {
+   "stem": "Why should a trainer ask trainees to estimate the answer to a calculation before using a calculator?",
+   "source": "https://en.wikipedia.org/wiki/Estimation#Mathematics_education; RTB TVET pedagogical training material, Ch.5"
+  },
+  {
+   "stem": "A vernier caliper reads +0.02 mm when its jaws are closed (a positive zero error). A trainee reads 12.46 mm when measuring a cylinder. What corrected value should be recorded?",
+   "source": "https://en.wikipedia.org/wiki/Vernier_scale#Zero_error; REB Physics measurement and practical skills"
+  },
+  {
+   "stem": "In a pendulum practical, trainees time 20 complete oscillations and repeat the timing three times. What is the main reason for the repeated timings?",
+   "source": "https://en.wikipedia.org/wiki/Observational_error#Systematic_versus_random_error; REB Physics measurement and practical skills"
+  },
+  {
+   "stem": "In an end-of-module test, 12 of the 40 trainees answered item 7 correctly. What is the facility index (difficulty index) of this item?",
+   "source": "University of Washington Office of Educational Assessment, item analysis, https://www.washington.edu/assessment/scanning-scoring/scoring/item-analysis/"
+  },
+  {
+   "stem": "At the end of a lesson on solving triangles, a trainer asks each trainee to write on a slip one thing learned and one thing still unclear. What is the main purpose?",
+   "source": "https://en.wikipedia.org/wiki/Formative_assessment; RTB TVET pedagogical training material, Ch.6 competence-based assessment"
+  },
+  {
+   "stem": "A trainer plans a practical in which trainees use mains-powered apparatus and heated water. What should the trainer do first?",
+   "source": "https://en.wikipedia.org/wiki/Risk_assessment; RTB Basic TVET School Leadership and Management Procedure Manual (safety rules)"
+  },
+  {
+   "stem": "Which of the following is NOT an appropriate step when tracking and reporting on an at-risk trainee?",
+   "source": "Advert 261100038 duty: file documentation, track and report on at-risk students; RTB Career Guidance and Counselling Manual (Jan 2024)"
+  },
+  {
+   "stem": "A school has little apparatus for a physics practical on electric circuits. Which use of an interactive computer simulation is most appropriate?",
+   "source": "https://phet.colorado.edu/en/about; RTB TVET pedagogical training material, Ch.5 CBT delivery (facilitation approaches)"
+  },
+  {
+   "stem": "In competence-based assessment, a trainee's result is judged mainly against which of the following?",
+   "source": "RTB RPL Operational Manual (Jan 2024), glossary: competency-based assessment; https://en.wikipedia.org/wiki/Criterion-referenced_test"
+  },
+  {
+   "stem": "Before a practical on density, a trainer wants to check that a digital balance is working correctly. Which check is best?",
+   "source": "https://en.wikipedia.org/wiki/Calibration; advert 261100038 duty: maintain the trade's machines and equipment"
+  },
+  {
+   "stem": "After asking an oral question in a mathematics class, a trainer waits a few seconds before inviting an answer. This practice is recommended mainly because it:",
+   "source": "Rowe, M. B. (1986) Wait time: slowing down may be a way of speeding up, Journal of Teacher Education 37(1), 43-50"
+  },
+  {
+   "stem": "Article 47 of Law No 010/2021 says that the general assessment of knowledge and skills in a general, technical and vocational basic education institution includes assessments carried out at several levels. Which of the following levels is NOT among them?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Art 47"
+  },
+  {
+   "stem": "Under Article 48 of Law No 010/2021, a learner in a general or technical and vocational basic education institution is promoted after passing the general assessment of knowledge and skills. For learners of which cycle is there an exception?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Art 48"
+  },
+  {
+   "stem": "Under Article 59 of Law No 010/2021, at what minimum age does a learner begin secondary education?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Art 59"
+  },
+  {
+   "stem": "RTB's TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027 give an example of modules whose split between theoretical learning (TL) and practical learning (PL) differs from the general provision. What split do they give for languages, mathematics and sciences?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027 (Aug 2026), section 2, p.3-4"
+  },
+  {
+   "stem": "In the same Chronogram guidelines, one learning period is equivalent to how many minutes?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 2 and 4.2"
+  },
+  {
+   "stem": "In RTB's TVET trainers job announcement of June 2022, which pair of competences is listed for the Mathematics and Physics trainer?",
+   "source": "RTB TVET Trainers Job Announcement, June 2022, row 46 (https://www.rtb.gov.rw/fileadmin/user_upload/RTB/Publications/TVET_TRAINERS_JOB_ANNOUNCEMENT_JUNE_2022.pdf)"
+  },
+  {
+   "stem": "Under Article 8 of Ministerial Order No 003/MINEDUC/2021 of 20/10/2021 determining the Rwanda Qualifications Framework, the application file for equivalence of a secondary education certificate issued abroad must contain notarised copies of school reports covering at least:",
+   "source": "Ministerial Order No 003/MINEDUC/2021 of 20/10/2021 (Official Gazette Special of 20/10/2021), Art 8"
+  },
+  {
+   "stem": "According to RTB's Client Service Charter, which RTB unit takes a leading role in the digitisation of TVET curricula, modules and training materials to facilitate online training?",
+   "source": "Rwanda TVET Board Client Service Charter, services provided by RTB: Digital Technologies (https://www.rtb.gov.rw/fileadmin/user_upload/RTB/Publications/RWANDA_TVET_BOARD_CLIENT_SERVICE_CHARTER.pdf)"
+  },
+  {
+   "stem": "Under Article 2 of the Order, in which annex are the content and the teaching hours of the curriculum of technical and vocational education and training from level one to level five set out?",
+   "source": "Ministerial Order No 002/MINEDUC/2021 of 20/10/2021 establishing curriculum in general, professional and technical and vocational basic education (Official Gazette Special of 20/10/2021), Art 2"
+  },
+  {
+   "stem": "Article 5 lists the combinations that a learner may choose in general upper secondary education. Which of the following is NOT one of them?",
+   "source": "Ministerial Order No 002/MINEDUC/2021 of 20/10/2021 establishing curriculum in general, professional and technical and vocational basic education (Official Gazette Special of 20/10/2021), Art 5(a)"
+  },
+  {
+   "stem": "In professional education, Article 5(b) provides teacher training with four options. Which of the following is NOT one of those four options?",
+   "source": "Ministerial Order No 002/MINEDUC/2021 of 20/10/2021 establishing curriculum in general, professional and technical and vocational basic education (Official Gazette Special of 20/10/2021), Art 5(b)(1)"
+  },
+  {
+   "stem": "Article 6 provides that an Instruction of the Minister of Education may modify teaching hours and subjects of technical and vocational education and training, and may also, if deemed necessary:",
+   "source": "Ministerial Order No 002/MINEDUC/2021 of 20/10/2021 establishing curriculum in general, professional and technical and vocational basic education (Official Gazette Special of 20/10/2021), Art 6 (last paragraph)"
+  },
+  {
+   "stem": "Under Article 8, what happens to learners who are studying combinations or trades that are not provided for in the Order?",
+   "source": "Ministerial Order No 002/MINEDUC/2021 of 20/10/2021 establishing curriculum in general, professional and technical and vocational basic education (Official Gazette Special of 20/10/2021), Art 8"
+  },
+  {
+   "stem": "Which expression does section 4.21 give for sin 3z?",
+   "source": "NIST Digital Library of Mathematical Functions, https://dlmf.nist.gov/4.21 (eq. 4.21.30)"
+  },
+  {
+   "stem": "Section 4.21 gives cos 4z = 8 cos⁴ z − 8 cos² z + 1. Using it, what is cos 4z when cos z = 1/2 (that is, z = 60°)?",
+   "source": "NIST Digital Library of Mathematical Functions, https://dlmf.nist.gov/4.21 (eq. 4.21.33)"
+  },
+  {
+   "stem": "For real A and B, section 4.21 writes A cos u + B sin u as √(A² + B²) cos(u − φ) for a suitable phase φ. What is the maximum value of 6 cos u + 8 sin u?",
+   "source": "NIST Digital Library of Mathematical Functions, https://dlmf.nist.gov/4.21 (eq. 4.21.1_5)"
+  },
+  {
+   "stem": "Section 4.21 gives sin u + sin v = 2 sin((u + v)/2) cos((u − v)/2). Using it, sin 50° + sin 10° is equal to:",
+   "source": "NIST Digital Library of Mathematical Functions, https://dlmf.nist.gov/4.21 (eq. 4.21.6)"
+  },
+  {
+   "stem": "Section 4.21 gives tan 2z = 2 tan z/(1 − tan² z). If tan z = 1/3, what is tan 2z?",
+   "source": "NIST Digital Library of Mathematical Functions, https://dlmf.nist.gov/4.21 (eq. 4.21.29)"
+  }
+ ],
+ "biology-and-chemistry-teacher-a0-rtb-mock-exam-2": [
+  {
+   "stem": "Which of the following Group 1 metals reacts most vigorously with cold water?",
+   "source": "REB A-level Chemistry S4-S6 (2015), S4 trends of Group 1; https://en.wikipedia.org/wiki/Alkali_metal#Reactivity"
+  },
+  {
+   "stem": "Which statement about the Group 17 elements (the halogens) is NOT correct?",
+   "source": "REB A-level Chemistry S4-S6 (2015), S4 trends of Group 17; https://en.wikipedia.org/wiki/Halogen#Chemistry"
+  },
+  {
+   "stem": "Which of the following molecules contains polar bonds but is itself non-polar?",
+   "source": "REB A-level Chemistry S4-S6 (2015), S4 covalent bond and molecular shapes; https://en.wikipedia.org/wiki/Molecular_geometry"
+  },
+  {
+   "stem": "In which of the following substances do hydrogen bonds form between the molecules of the pure liquid?",
+   "source": "https://en.wikipedia.org/wiki/Hydrogen_bond; REB A-level Chemistry S4-S6 (2015), S4 physical properties"
+  },
+  {
+   "stem": "In the reaction 2Mg + O₂ → 2MgO, what mass of magnesium oxide forms when 4.8 g of magnesium burns completely in excess oxygen? (A_r: Mg = 24, O = 16)",
+   "source": "REB A-level Chemistry S4-S6 (2015), mole concept and stoichiometry; https://en.wikipedia.org/wiki/Stoichiometry"
+  },
+  {
+   "stem": "A hydrocarbon contains 80% carbon and 20% hydrogen by mass. What is its empirical formula? (A_r: C = 12, H = 1)",
+   "source": "https://en.wikipedia.org/wiki/Empirical_formula; REB A-level Chemistry S4-S6 (2015)"
+  },
+  {
+   "stem": "A volume of 25.0 cm³ of a 2.00 mol/dm³ solution is diluted with water to a final volume of 100 cm³. What is the concentration of the diluted solution?",
+   "source": "c1V1 = c2V2; https://en.wikipedia.org/wiki/Dilution_(equation)"
+  },
+  {
+   "stem": "The reaction A → B has ΔH = +50 kJ/mol and the reaction B → C has ΔH = −120 kJ/mol. By Hess's law, what is ΔH for the reaction A → C?",
+   "source": "https://en.wikipedia.org/wiki/Hess%27s_law; REB A-level Chemistry S4-S6 (2015), S5 unit 14 enthalpy changes"
+  },
+  {
+   "stem": "Which of the following is the correct expression for Kc for the equilibrium N₂(g) + 3H₂(g) ⇌ 2NH₃(g)?",
+   "source": "https://en.wikipedia.org/wiki/Equilibrium_constant; REB A-level Chemistry S4-S6 (2015), S6 quantitative equilibrium"
+  },
+  {
+   "stem": "The rate equation for a reaction is rate = k[A]²[B]. By what factor does the rate change when [A] is doubled and [B] is halved at constant temperature?",
+   "source": "https://en.wikipedia.org/wiki/Rate_equation; REB A-level Chemistry S4-S6 (2015), S6 rate laws"
+  },
+  {
+   "stem": "A first-order reaction has a rate constant k = 0.0231 min⁻¹. What is its half-life? (ln 2 = 0.693)",
+   "source": "https://en.wikipedia.org/wiki/Rate_equation#First-order_reactions; REB A-level Chemistry S4-S6 (2015), S6 rate laws"
+  },
+  {
+   "stem": "Why is the first ionisation energy of oxygen lower than that of nitrogen?",
+   "source": "REB A-level Chemistry S4-S6 (2015), S4 variation in physical properties of elements; https://en.wikipedia.org/wiki/Ionization_energies_of_the_elements_(data_page)"
+  },
+  {
+   "stem": "Which organelle modifies proteins received from the rough endoplasmic reticulum and packages them into vesicles for secretion?",
+   "source": "REB Biology S4-S6 (2024), S4 cell structure and specialisation; https://en.wikipedia.org/wiki/Golgi_apparatus"
+  },
+  {
+   "stem": "Which type of ribosome is found inside chloroplasts?",
+   "source": "https://en.wikipedia.org/wiki/Ribosome; REB Biology S4-S6 (2024), S4 cell structure"
+  },
+  {
+   "stem": "A clear solution turns purple (violet) when biuret reagent is added. Which biological molecule does it contain?",
+   "source": "https://en.wikipedia.org/wiki/Biuret_test; REB Biology S4-S6 (2024), S4 testing for biological molecules"
+  },
+  {
+   "stem": "Which polysaccharide is made of β-glucose units joined by 1,4 linkages and forms the main structural component of plant cell walls?",
+   "source": "https://en.wikipedia.org/wiki/Cellulose; REB Biology S4-S6 (2024), S4 carbohydrates and lipids"
+  },
+  {
+   "stem": "Which bond joins a fatty acid to glycerol when a triglyceride is formed?",
+   "source": "https://en.wikipedia.org/wiki/Triglyceride; REB Biology S4-S6 (2024), S4 carbohydrates and lipids"
+  },
+  {
+   "stem": "What happens to an enzyme that is heated well above its optimum temperature?",
+   "source": "https://en.wikipedia.org/wiki/Denaturation_(biochemistry); REB Biology S4-S6 (2024), S4 enzymes"
+  },
+  {
+   "stem": "Which scientist proposed the induced-fit model of enzyme action in 1958?",
+   "source": "Koshland D. E. (1958) PNAS 44(2):98-104; https://en.wikipedia.org/wiki/Induced_fit"
+  },
+  {
+   "stem": "An animal red blood cell is placed in pure water. What is the most likely result?",
+   "source": "https://en.wikipedia.org/wiki/Tonicity#Hypotonic_solutions; REB Biology S4-S6 (2024), S5 transport across the cell membrane"
+  },
+  {
+   "stem": "Trainees investigate the effect of temperature on the activity of catalase in liver tissue by measuring the volume of oxygen released in two minutes. Which statement correctly describes the variables?",
+   "source": "https://en.wikipedia.org/wiki/Dependent_and_independent_variables; REB Biology S4-S6 (2024), S4 enzymes (practical investigations)"
+  },
+  {
+   "stem": "A trainee splashes dilute acid into an eye during a practical. What should the trainer do immediately?",
+   "source": "https://en.wikipedia.org/wiki/Eyewash; https://en.wikipedia.org/wiki/First_aid#Chemical_burns"
+  },
+  {
+   "stem": "Which pair of reagents should NOT be stored together in a school store?",
+   "source": "https://en.wikipedia.org/wiki/Chemical_storage; https://en.wikipedia.org/wiki/Nitric_acid#Safety"
+  },
+  {
+   "stem": "How should the liquid level of a colourless solution in a burette be read?",
+   "source": "https://en.wikipedia.org/wiki/Burette; https://en.wikipedia.org/wiki/Parallax#Measurement_error"
+  },
+  {
+   "stem": "Four titration results of 24.10, 24.15, 24.10 and 24.20 cm³ are obtained when the true value is 25.00 cm³. How are these results best described?",
+   "source": "https://en.wikipedia.org/wiki/Accuracy_and_precision"
+  },
+  {
+   "stem": "Many trainees believe that a plant gets most of its mass from the soil. Which activity best challenges this idea?",
+   "source": "https://en.wikipedia.org/wiki/Jan_Baptist_van_Helmont#Experiment_on_plant_growth; RTB TVET pedagogical training material, Ch.5 CBT delivery"
+  },
+  {
+   "stem": "In the 5E instructional model for teaching science, which phase comes immediately after \"Explore\"?",
+   "source": "BSCS 5E instructional model; https://en.wikipedia.org/wiki/Learning_cycle"
+  },
+  {
+   "stem": "A trainer plans a practical on enzyme activity for 40 trainees working in ten groups of four. What should be done first in planning the consumables?",
+   "source": "Advert 261100039 duty: plan, requisition and verify tools, equipment and consumables prior to session delivery; RTB Basic TVET School Leadership and Management Procedure Manual (tools list)"
+  },
+  {
+   "stem": "Which of the following is NOT a correct way of caring for a light microscope?",
+   "source": "https://en.wikipedia.org/wiki/Optical_microscope#Care_and_maintenance; https://www.microscopyu.com/"
+  },
+  {
+   "stem": "Which of the following is NOT an acceptable way of dealing with broken glassware in a laboratory?",
+   "source": "https://en.wikipedia.org/wiki/Laboratory_safety#Glassware; https://en.wikipedia.org/wiki/Sharps_waste"
+  },
+  {
+   "stem": "Before giving a technology demonstration of a chemical reaction to a large class, which preparation is most important?",
+   "source": "Advert 261100039 duty: plan and facilitate technology demonstrations; RTB TVET pedagogical training material, Ch.5 CBT delivery (class management, session delivery)"
+  },
+  {
+   "stem": "What is the main use of a concept map when teaching biological molecules?",
+   "source": "Novak, J. D. concept mapping; https://en.wikipedia.org/wiki/Concept_map"
+  },
+  {
+   "stem": "Article 11 of Law No 010/2021 describes a private education institution as one established by a number of founders. Which of the following is NOT listed among them?",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Art 11"
+  },
+  {
+   "stem": "Under Article 60 of Law No 010/2021, a secondary school of general or technical and vocational education that intends to open a new combination must:",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Art 60"
+  },
+  {
+   "stem": "Under Article 49 of Law No 010/2021, a learner who completes a cycle in an institution applying an international or foreign curriculum may be admitted to an institution applying the official curriculum upon approval by:",
+   "source": "Law No 010/2021 of 16/02/2021 determining the organisation of education (Official Gazette Special of 18/02/2021), Art 49"
+  },
+  {
+   "stem": "RTB's TVET Chronogram guidelines 2026-2027 count the school-based and industrial attachment programme at 300 periods for all levels. How are the 300 periods divided?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027 (Aug 2026), section 2(vi), p.4"
+  },
+  {
+   "stem": "According to the same guidelines, how many periods of teachers' Continuous Professional Development (CPD) are in the weekly timetable, and on which day are they held?",
+   "source": "RTB TVET Chronogram, School Timetable and Co-Curricular Activities Guidelines 2026-2027, section 4.2, p.9-10"
+  },
+  {
+   "stem": "In RTB's TVET trainers job announcement of June 2022, which pair of competences is listed for the Chemistry and Biology trainer?",
+   "source": "RTB TVET Trainers Job Announcement, June 2022, row 47 (https://www.rtb.gov.rw/fileadmin/user_upload/RTB/Publications/TVET_TRAINERS_JOB_ANNOUNCEMENT_JUNE_2022.pdf)"
+  },
+  {
+   "stem": "Under Article 12 of Ministerial Order No 003/MINEDUC/2021 of 20/10/2021 determining the Rwanda Qualifications Framework, the application file for authentication of a certificate or degree issued in Rwanda contains, among other documents:",
+   "source": "Ministerial Order No 003/MINEDUC/2021 of 20/10/2021 (Official Gazette Special of 20/10/2021), Art 12"
+  },
+  {
+   "stem": "According to RTB's Client Service Charter, which RTB office provides technical assistance and guidance to production units in TVET institutions and to incubation centres?",
+   "source": "Rwanda TVET Board Client Service Charter, services provided by RTB: 3. Production and Incubation (https://www.rtb.gov.rw/fileadmin/user_upload/RTB/Publications/RWANDA_TVET_BOARD_CLIENT_SERVICE_CHARTER.pdf)"
+  },
+  {
+   "stem": "Under Article 74(2), what happens to the authority that fails to respond in writing within the set period to an employee's application for reconsideration?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Art 74(2)"
+  },
+  {
+   "stem": "When the public organ in charge of appeals related to the management of public servants receives an employee's concern of not getting a response, it requests the authority in writing to respond to the employee within:",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Art 74(3)"
+  },
+  {
+   "stem": "Under Article 74(4), an employee who is not satisfied with the decision taken after reconsideration may appeal in writing to which body, and within what period from receiving the response?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Art 74(4)"
+  },
+  {
+   "stem": "Under Article 74(6), an employee who has used the earlier stages may appeal at last instance to the public organ in charge of appeals related to the management of public servants. Within what period does that organ respond in writing?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Art 74(6)"
+  },
+  {
+   "stem": "Under Article 76(2), what must teachers currently in service in basic education institutions who do not have a degree in education do before sitting for the teaching licence test?",
+   "source": "Prime Minister's Order No 033/03 of 12/11/2024 establishing the special Statute governing employees of basic education institutions (Official Gazette Special of 14/11/2024), Art 76(2)"
+  },
+  {
+   "stem": "In the Michaelis-Menten model, what does the Michaelis constant Km represent?",
+   "source": "Michaelis-Menten kinetics, https://en.wikipedia.org/wiki/Michaelis%E2%80%93Menten_kinetics"
+  },
+  {
+   "stem": "An enzyme has Vmax = 120 µmol dm⁻³ s⁻¹ and Km = 2.0 mmol dm⁻³. Using the Michaelis-Menten equation, what is the initial rate when the substrate concentration is 6.0 mmol dm⁻³?",
+   "source": "Michaelis-Menten kinetics, https://en.wikipedia.org/wiki/Michaelis%E2%80%93Menten_kinetics (equation v = Vmax a/(Km + a))"
+  },
+  {
+   "stem": "An enzyme has a turnover number kcat of 50 s⁻¹ and the total enzyme concentration is 2.0 µmol dm⁻³. What is the limiting rate Vmax?",
+   "source": "Michaelis-Menten kinetics, https://en.wikipedia.org/wiki/Michaelis%E2%80%93Menten_kinetics (Vmax = kcat e0)"
+  },
+  {
+   "stem": "How does the reaction rate behave when the substrate concentration is much lower than Km?",
+   "source": "Michaelis-Menten kinetics, https://en.wikipedia.org/wiki/Michaelis%E2%80%93Menten_kinetics (low and high substrate regimes)"
+  },
+  {
+   "stem": "Michaelis and Menten proposed their mathematical model of enzyme kinetics in 1913. Which enzyme did they study?",
+   "source": "Michaelis-Menten kinetics, https://en.wikipedia.org/wiki/Michaelis%E2%80%93Menten_kinetics (history section)"
+  }
  ]
 }
