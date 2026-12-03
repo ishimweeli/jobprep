@@ -54724,5 +54724,409 @@
    "stem": "A transaction at the Repeatable Read level fails with the error \"could not serialize access due to concurrent update\". What does the documentation say the application should do?",
    "source": "PostgreSQL 17 documentation, section 13.2.2 Repeatable Read Isolation Level"
   }
+ ],
+ "it-technician-rtb-mock-exam-3": [
+  {
+   "stem": "Which type of malware hides itself and other malicious software by modifying the operating system, so that files and processes cannot be seen with the normal tools?",
+   "source": "Rootkit (Wikipedia)"
+  },
+  {
+   "stem": "How does a Trojan horse differ from a computer virus?",
+   "source": "Trojan horse (computing) (Wikipedia)"
+  },
+  {
+   "stem": "A small program secretly records every key typed on a school computer and sends the record to an attacker. How is this program best described?",
+   "source": "Keystroke logging and Spyware (Wikipedia)"
+  },
+  {
+   "stem": "What is the difference between a vulnerability scan and a penetration test?",
+   "source": "Vulnerability scanner and Penetration test (Wikipedia)"
+  },
+  {
+   "stem": "How does signature-based detection work in an antivirus program?",
+   "source": "Antivirus software (Wikipedia), signature-based detection"
+  },
+  {
+   "stem": "What is a zero-day vulnerability?",
+   "source": "Zero-day vulnerability (Wikipedia)"
+  },
+  {
+   "stem": "How does a stateful firewall differ from a stateless packet filter?",
+   "source": "Firewall (computing) (Wikipedia), stateful firewall"
+  },
+  {
+   "stem": "What is the purpose of a DMZ (demilitarised zone) in a network?",
+   "source": "DMZ (computing) (Wikipedia)"
+  },
+  {
+   "stem": "What is the main difference between an intrusion detection system (IDS) and an intrusion prevention system (IPS)?",
+   "source": "Intrusion detection system and Intrusion prevention system (Wikipedia)"
+  },
+  {
+   "stem": "What is the name of phishing that is carried out by SMS text message?",
+   "source": "Phishing (Wikipedia), SMS phishing"
+  },
+  {
+   "stem": "How does a distributed denial-of-service (DDoS) attack differ from a simple denial-of-service attack?",
+   "source": "Denial-of-service attack (Wikipedia)"
+  },
+  {
+   "stem": "In authentication, which of the following is an example of an \"inherence\" factor, something that the user is?",
+   "source": "Authentication (Wikipedia), factors"
+  },
+  {
+   "stem": "Why are passwords normally stored as salted hashes rather than as encrypted text?",
+   "source": "Salt (cryptography) and Cryptographic hash function (Wikipedia); OWASP Password Storage Cheat Sheet"
+  },
+  {
+   "stem": "Which statement about asymmetric (public-key) encryption is correct?",
+   "source": "Public-key cryptography (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following is a symmetric encryption algorithm?",
+   "source": "Advanced Encryption Standard (Wikipedia); FIPS 197"
+  },
+  {
+   "stem": "Which protocol has replaced the older SSL as the basis for the encryption of HTTPS connections?",
+   "source": "Transport Layer Security (Wikipedia); HTTPS (Wikipedia)"
+  },
+  {
+   "stem": "A school server is backed up with a full backup every Sunday and an incremental backup every night. The disk fails on Thursday morning. Which backup sets must be restored, and in what order?",
+   "source": "Backup (Wikipedia), incremental backup"
+  },
+  {
+   "stem": "What does the recovery point objective (RPO) of a backup plan specify?",
+   "source": "Disaster recovery (Wikipedia), recovery point objective"
+  },
+  {
+   "stem": "In physical security, what is tailgating (also called piggybacking)?",
+   "source": "Piggybacking (security) (Wikipedia)"
+  },
+  {
+   "stem": "In role-based access control (RBAC), to what are permissions assigned?",
+   "source": "Role-based access control (Wikipedia)"
+  },
+  {
+   "stem": "In WPA2-Enterprise Wi-Fi, which kind of server does the access point rely on to authenticate the users?",
+   "source": "Wi-Fi Protected Access (Wikipedia), WPA2-Enterprise; IEEE 802.1X (Wikipedia)"
+  },
+  {
+   "stem": "What does the false acceptance rate (FAR) of a biometric system measure?",
+   "source": "Biometrics (Wikipedia), performance: false acceptance rate"
+  },
+  {
+   "stem": "What is a periodic physical stock-take of the laboratory equipment, compared with the asset register, meant to reveal?",
+   "source": "Asset management and Stocktaking (Wikipedia); RTB Basic TVET School Leadership and Management Procedure Manual, supervision of physical resources (inventory)"
+  },
+  {
+   "stem": "What is the main function of an uninterruptible power supply (UPS) in a school server room?",
+   "source": "Uninterruptible power supply (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following is a safe way to remove dust from the fans and heat sinks of a desktop computer?",
+   "source": "Computer cooling and preventive maintenance (Wikipedia); standard IT support practice"
+  },
+  {
+   "stem": "In a help-desk ticket system, how is the priority of an incident normally set?",
+   "source": "Incident management (ITIL) (Wikipedia), priority = impact and urgency"
+  },
+  {
+   "stem": "Why does a technician keep a configuration record of the school network, with the IP plan and the settings of the devices?",
+   "source": "Configuration management (Wikipedia); IT documentation practice"
+  },
+  {
+   "stem": "Why should unshielded data cables be kept apart from mains power cables in a computer laboratory?",
+   "source": "Electromagnetic interference and Structured cabling (Wikipedia)"
+  },
+  {
+   "stem": "Which type of software licence allows a school to install a program on any number of its computers at one site for a fixed fee?",
+   "source": "Software license (Wikipedia), site license"
+  },
+  {
+   "stem": "A technician suspects that a computer of the laboratory is infected with a worm. What should be done first?",
+   "source": "Computer security incident management (Wikipedia), containment; standard IT support practice"
+  },
+  {
+   "stem": "What is the main benefit of keeping a software inventory of every computer in the laboratory?",
+   "source": "Software asset management (Wikipedia)"
+  },
+  {
+   "stem": "Why should a technician periodically restore a sample of files from the backup media?",
+   "source": "Backup (Wikipedia), verification and test restores"
+  },
+  {
+   "stem": "Under Article 9 of Law No 058/2021, whose consent must a data controller obtain before processing the personal data of a child under sixteen years of age?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Article 9"
+  },
+  {
+   "stem": "Under Article 19 of Law No 058/2021, the data subject may ask the controller to stop processing personal data that causes or is likely to cause what?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Article 19"
+  },
+  {
+   "stem": "Under Article 21 of Law No 058/2021, to what kind of decision does the data subject have the right not to be subject?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Article 21"
+  },
+  {
+   "stem": "Which of the following is a power of the supervisory authority under Article 28 of Law No 058/2021?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Article 28"
+  },
+  {
+   "stem": "According to the TVET Policy of April 2008, who are responsible for making sure that training institutions are well equipped and that trainers are able to integrate ICT in TVET delivery?",
+   "source": "TVET Policy in Rwanda, Ministry of Education, April 2008 (historical document, replaced in practice by the 2015 policy), section 12, Cross-cutting issues"
+  },
+  {
+   "stem": "According to the TVET Policy of April 2008, efforts shall be made to orient girls towards which modern field, rather than conventional \"female options\"?",
+   "source": "TVET Policy in Rwanda, Ministry of Education, April 2008 (historical document, replaced in practice by the 2015 policy), section 12, Cross-cutting issues"
+  },
+  {
+   "stem": "In the example action plan of RTB's Basic TVET Manual (Annex 2) for the output \"Established computer centre\", which of the following is NOT listed among the activities?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 4, Annex 2: Action Plan Template (with examples), output OP1.1"
+  },
+  {
+   "stem": "According to section 5.3.4 (ICT in Education) of the Revised Special Needs and Inclusive Education Policy (2018), what will the departments concerned provide to schools?",
+   "source": "MINEDUC, Revised Special Needs and Inclusive Education Policy (October 2018), section 5.3.4 ICT in Education"
+  },
+  {
+   "stem": "Which outcome of the Education Sector Strategic Plan 2024-2029 deals with ICT?",
+   "source": "Education Sector Strategic Plan (ESSP) 2024-2029, abridged version, MINEDUC, October 2024, Strategic framework, Outcome 1 (ICT)"
+  },
+  {
+   "stem": "The ESSP states that only what share of secondary schools had at least two SMART classrooms, falling short of the NST1 target?",
+   "source": "Education Sector Strategic Plan (ESSP) 2024-2029, abridged version, MINEDUC, October 2024, challenges in quality of education"
+  },
+  {
+   "stem": "Which of the following is named in the ESSP as ICT infrastructure to be provided to schools under the ICT outcome?",
+   "source": "Education Sector Strategic Plan (ESSP) 2024-2029, abridged version, MINEDUC, October 2024, Outcome 1: Increased use of ICT in Teaching and Learning, intervention A"
+  },
+  {
+   "stem": "Under the ICT outcome, the ESSP plans to develop accessible and interactive digital content and to train teachers in the use of what?",
+   "source": "Education Sector Strategic Plan (ESSP) 2024-2029, abridged version, MINEDUC, October 2024, Outcome 1, interventions"
+  },
+  {
+   "stem": "According to the ESSP summary, ICT will improve the quality of TVET and higher education through expanded access to which of the following?",
+   "source": "Education Sector Strategic Plan (ESSP) 2024-2029, abridged version, MINEDUC, October 2024, summary, TVET and Higher Education"
+  },
+  {
+   "stem": "Which of the following is NOT a ground of lawful processing of personal data under Article 46 of Law No 058/2021?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Article 46"
+  },
+  {
+   "stem": "Under Article 46 of Law No 058/2021, on what condition may personal data be processed for research purposes?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Article 46, item 8"
+  },
+  {
+   "stem": "Which of the following is NOT one of the conditions listed in Article 48 for sharing or transferring personal data to a third party outside Rwanda?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Article 48"
+  },
+  {
+   "stem": "What does Article 49 of Law No 058/2021 require of a controller who shares or transfers personal data to a third party outside Rwanda?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Article 49"
+  },
+  {
+   "stem": "Under Article 65 of Law No 058/2021, in what case is a controller or processor exempt from liability for the damage suffered by a person?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy (Official Gazette Special of 15/10/2021), Article 65"
+  }
+ ],
+ "computer-systems-and-architecture-teacher-a0-rtb-mock-exam-3": [
+  {
+   "stem": "How is a PCI Express (PCIe) link organised?",
+   "source": "PCI Express (Wikipedia), Lane / Topology sections"
+  },
+  {
+   "stem": "How do the command queues of AHCI over SATA and of NVMe differ?",
+   "source": "NVM Express (Wikipedia), Comparison with AHCI (SATA-IO whitepaper table)"
+  },
+  {
+   "stem": "Which USB device class does a USB flash drive normally use when it is connected to a computer?",
+   "source": "USB (Wikipedia), Device classes / Host controller"
+  },
+  {
+   "stem": "What is the maximum number of devices that can be connected to a single USB host controller?",
+   "source": "USB (Wikipedia), Device classes / Host controller"
+  },
+  {
+   "stem": "What is the main disadvantage of polling as a way of handling a slow input/output device?",
+   "source": "Input/output and Polling (computer science) (Wikipedia); Tanenbaum, Structured Computer Organization, input/output chapter"
+  },
+  {
+   "stem": "What is the role of an interrupt controller, such as the PIC or the APIC, in a personal computer?",
+   "source": "Programmable interrupt controller and Interrupt request (Wikipedia)"
+  },
+  {
+   "stem": "What is the purpose of bus arbitration?",
+   "source": "Bus contention and Arbiter (Wikipedia); Tanenbaum, Structured Computer Organization, bus arbitration"
+  },
+  {
+   "stem": "Why have serial links such as SATA and PCI Express largely replaced parallel buses such as PATA and PCI?",
+   "source": "PCI Express (Wikipedia), Lane / Topology sections (serial versus parallel)"
+  },
+  {
+   "stem": "Which of the following signals is carried on the control bus of a microprocessor system?",
+   "source": "Control bus and System bus (Wikipedia)"
+  },
+  {
+   "stem": "In the older PC chipset design, which components did the northbridge connect to the processor?",
+   "source": "Northbridge (computing) and Southbridge (computing) (Wikipedia)"
+  },
+  {
+   "stem": "Which RAID level uses block-level striping with one dedicated parity disk?",
+   "source": "Standard RAID levels (Wikipedia), RAID 4"
+  },
+  {
+   "stem": "Six 4 TB disks are combined in a RAID 6 array. What usable capacity does the array provide?",
+   "source": "Standard RAID levels (Wikipedia), RAID 6"
+  },
+  {
+   "stem": "What is the purpose of a hot spare disk in a RAID array?",
+   "source": "Standard RAID levels and Hot spare (Wikipedia)"
+  },
+  {
+   "stem": "What does the TRIM command allow an operating system to tell a solid-state drive?",
+   "source": "Trim (computing) (Wikipedia)"
+  },
+  {
+   "stem": "What is the largest single file that a FAT32 volume can hold?",
+   "source": "File Allocation Table (Wikipedia), FAT32"
+  },
+  {
+   "stem": "What does journaling in a file system such as NTFS or ext4 protect against?",
+   "source": "Journaling file system (Wikipedia)"
+  },
+  {
+   "stem": "Which set lists the main positive DC voltages supplied by an ATX power supply unit?",
+   "source": "ATX and Power supply unit (computer) (Wikipedia)"
+  },
+  {
+   "stem": "What does the Power Good (PWR_OK) signal of an ATX power supply tell the motherboard?",
+   "source": "ATX (Wikipedia), power good signal"
+  },
+  {
+   "stem": "Which motherboard form factor measures 170 mm by 170 mm?",
+   "source": "Mini-ITX and Motherboard form factors (Wikipedia)"
+  },
+  {
+   "stem": "Why is it normally pointless to defragment a solid-state drive?",
+   "source": "Defragmentation and Solid-state drive (Wikipedia)"
+  },
+  {
+   "stem": "In the Dreyfus model of skill acquisition, which stage comes immediately after the \"advanced beginner\" stage?",
+   "source": "Dreyfus model of skill acquisition (Wikipedia)"
+  },
+  {
+   "stem": "In Miller's pyramid of competence, which level is shown when a trainee performs a task in a practical test, rather than only describing how it would be done?",
+   "source": "Miller's pyramid (Wikipedia), Miller 1990"
+  },
+  {
+   "stem": "Which of the following is NOT one of the five first principles of instruction proposed by M. David Merrill?",
+   "source": "M. David Merrill, First principles of instruction (Wikipedia)"
+  },
+  {
+   "stem": "In the cognitive apprenticeship model, which teaching method asks learners to put into words their knowledge, reasoning and problem-solving strategies?",
+   "source": "Cognitive apprenticeship (Wikipedia)"
+  },
+  {
+   "stem": "Which assessment of a Computer Systems and Architecture trainee is the best example of authentic assessment?",
+   "source": "Authentic assessment (Wikipedia, Educational assessment)"
+  },
+  {
+   "stem": "What does a table of specifications (test blueprint) show?",
+   "source": "Test (assessment) and Content validity (Wikipedia); standard educational measurement practice"
+  },
+  {
+   "stem": "In backward design (Understanding by Design), what is planned immediately after the desired results of a module have been identified?",
+   "source": "Backward design (Wikipedia); Wiggins and McTighe, Understanding by Design (1998)"
+  },
+  {
+   "stem": "A trainer compares what a group of trainees can already do with what the occupational standard requires, in order to decide what has to be taught. What is this process called?",
+   "source": "Training needs analysis (Wikipedia); RTB Basic TVET School Leadership and Management Procedure Manual (training-needs assessment among the duties of the Deputy in charge of Studies)"
+  },
+  {
+   "stem": "Two assessors independently score the same practical task of a trainee and award very different marks. Which quality of the assessment is weak?",
+   "source": "Inter-rater reliability and Reliability (statistics) (Wikipedia)"
+  },
+  {
+   "stem": "In the five-step method of risk assessment, which step comes immediately after identifying the hazards?",
+   "source": "UK HSE, Risk assessment: a brief guide to controlling risks in the workplace (INDG163), five steps"
+  },
+  {
+   "stem": "Compared with traditional tin-lead solder, how does lead-free solder generally behave when a trainee solders a circuit board?",
+   "source": "Solder (Wikipedia), lead-free solder"
+  },
+  {
+   "stem": "According to standard workstation ergonomics, where should the top of a computer monitor be placed?",
+   "source": "Human factors and ergonomics (Wikipedia); CCOHS computer workstation ergonomics"
+  },
+  {
+   "stem": "Which of the following is NOT one of the five priority areas of intervention listed in the TVET Policy of April 2008?",
+   "source": "TVET Policy in Rwanda, Ministry of Education, April 2008 (historical document, replaced in practice by the 2015 policy), section 7, Summary of Sector Strategies"
+  },
+  {
+   "stem": "According to the TVET Policy of April 2008, which measure will ensure that students who move between general education and TVET are not at a disadvantage in the new stream?",
+   "source": "TVET Policy in Rwanda, Ministry of Education, April 2008 (historical document, replaced in practice by the 2015 policy), section 9, Horizontal and vertical mobility"
+  },
+  {
+   "stem": "Which instrument does the TVET Policy of April 2008 say should be agreed upon so that the private sector, as the main consumer of TVET products, can take part in financing TVET?",
+   "source": "TVET Policy in Rwanda, Ministry of Education, April 2008 (historical document, replaced in practice by the 2015 policy), section 10, Funding options"
+  },
+  {
+   "stem": "Which of the following is a power that RTB's Basic TVET Manual attributes to NESA in relation to TVET schools?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 2.1 B, National Examination and School Inspection Authority"
+  },
+  {
+   "stem": "In relation to TVET, to which students does NESA award a certificate, according to RTB's Basic TVET Manual?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual, section 2.1 B, National Examination and School Inspection Authority; NESA website, About NESA"
+  },
+  {
+   "stem": "Which of the following is a responsibility of an RPL facilitator, according to RTB's RPL Operational Manual?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, sections 2.2.7 (ii), 2.2.6 and 2.2.8 (iii)"
+  },
+  {
+   "stem": "According to RTB's RPL Operational Manual, to whom does a beneficiary who has lost an RPL certificate make a request for a duplicate?",
+   "source": "RTB Recognition of Prior Learning (RPL) Operational Manual, January 2024, section 2.2.9, RPL Certification"
+  },
+  {
+   "stem": "Which of the following is a right of Government institutions and Ministries as stakeholders, according to RTB's Client Service Charter?",
+   "source": "RTB Client Service Charter, Stakeholders' rights (a) Government Institutions"
+  },
+  {
+   "stem": "According to the introduction of the RTB Brochure (Edition 1, 2021), RTB was established in line with the Government's policy to enrol what share of upper secondary students in TVET trades?",
+   "source": "RTB Brochure Edition 1 (2021), section 1, Introduction"
+  },
+  {
+   "stem": "In the structure shown in the RTB Brochure, which of the following posts belongs to the Digital Technologies Division?",
+   "source": "RTB Brochure Edition 1 (2021), section 3, RTB Structure"
+  },
+  {
+   "stem": "Among its key urgent activities, how many smart classrooms per TVET school did RTB aim to establish by 2024?",
+   "source": "RTB Brochure Edition 1 (2021), section 5, key urgent activities, no. 15"
+  },
+  {
+   "stem": "In the list of key urgent activities, what did RTB aim for 75% of all TVET trainers to achieve in ICT by 2024?",
+   "source": "RTB Brochure Edition 1 (2021), section 5, key urgent activities, no. 40"
+  },
+  {
+   "stem": "What target did the Brochure set for the number of TVET trainers who should have a laptop?",
+   "source": "RTB Brochure Edition 1 (2021), section 5, key urgent activities, no. 17"
+  },
+  {
+   "stem": "What usable data throughput does SATA revision 3.0, with its native signalling rate of 6 Gbit/s, deliver?",
+   "source": "Serial ATA (Wikipedia), SATA revision 3.0"
+  },
+  {
+   "stem": "Which SATA revision introduced Native Command Queuing (NCQ)?",
+   "source": "Serial ATA (Wikipedia), SATA revision 2.0"
+  },
+  {
+   "stem": "Which statement about the standard external SATA (eSATA) connector, not the combined eSATAp variant, is correct?",
+   "source": "Serial ATA (Wikipedia), eSATA"
+  },
+  {
+   "stem": "How many pins does the standard SATA power connector have?",
+   "source": "Serial ATA (Wikipedia), SATA power connectors"
+  },
+  {
+   "stem": "Which smaller and more flexible form factor has superseded mSATA for solid-state drives?",
+   "source": "Serial ATA (Wikipedia), M.2 (NGFF)"
+  }
  ]
 }
