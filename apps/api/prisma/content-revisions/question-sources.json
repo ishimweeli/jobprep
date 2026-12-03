@@ -48058,5 +48058,409 @@
    "stem": "A pipeline has five stages of one clock cycle each and executes 8 independent instructions without any stall. How many clock cycles are needed from the first fetch to the last write-back?",
    "source": "Classic RISC pipeline (Wikipedia), one instruction completes per cycle once the pipeline is full"
   }
+ ],
+ "senior-civil-engineer-minema-mock-exam-7": [
+  {
+   "stem": "The Rwanda Housing Authority (RHA), a public institution overseen by the Ministry of Infrastructure, was established by which law?",
+   "source": "RHA overview page (legal basis, vision, responsibilities a-y): https://www.rha.gov.rw/about-rha/overview"
+  },
+  {
+   "stem": "Which of the following is NOT among the responsibilities listed for the Rwanda Housing Authority (RHA)?",
+   "source": "RHA overview page (legal basis, vision, responsibilities a-y): https://www.rha.gov.rw/about-rha/overview"
+  },
+  {
+   "stem": "Which public-asset function is among the responsibilities of the Rwanda Housing Authority (RHA)?",
+   "source": "RHA overview page (legal basis, vision, responsibilities a-y): https://www.rha.gov.rw/about-rha/overview"
+  },
+  {
+   "stem": "Under article 48 of Law n° 023/2025 governing the professions of architecture, engineering and quantity surveying, a person who lends his or her licence to practise the profession commits an offence and is liable on conviction to:",
+   "source": "Law n° 023/2025 of 01/09/2025 governing the professions of architecture, engineering and quantity surveying, Official Gazette n° Special of 03/09/2025, art. 48"
+  },
+  {
+   "stem": "According to the Rwanda Standards Board (RSB) website, the National Standards Division (NSD) is one of how many technical divisions of RSB?",
+   "source": "RSB National Standards Division page: https://www.rsb.gov.rw/standards/about-nsd"
+  },
+  {
+   "stem": "According to the RSB website, which of the following is NOT one of the units of the National Standards Division (NSD)?",
+   "source": "RSB National Standards Division page: https://www.rsb.gov.rw/standards/about-nsd"
+  },
+  {
+   "stem": "As of May 2022, which field accounted for about 60% of the Rwanda national standards approved by RSB?",
+   "source": "RSB National Standards Division page: https://www.rsb.gov.rw/standards/about-nsd"
+  },
+  {
+   "stem": "Which new professional body does article 3 of Law n° 023/2025 establish, with legal personality and administrative and financial autonomy?",
+   "source": "Law n° 023/2025 of 01/09/2025 governing the professions of architecture, engineering and quantity surveying, Official Gazette n° Special of 03/09/2025, art. 3"
+  },
+  {
+   "stem": "Law n° 023/2025 of 01/09/2025 governing the professions of architecture, engineering and quantity surveying repealed all provisions, except one article, of which earlier law?",
+   "source": "Law n° 023/2025 of 01/09/2025 governing the professions of architecture, engineering and quantity surveying, Official Gazette n° Special of 03/09/2025, art. 53"
+  },
+  {
+   "stem": "Under article 40 of Law n° 023/2025, the requirements and procedures for issuing a licence to practise the profession, its validity period, renewal and revocation are determined by:",
+   "source": "Law n° 023/2025 of 01/09/2025 governing the professions of architecture, engineering and quantity surveying, Official Gazette n° Special of 03/09/2025, art. 40"
+  },
+  {
+   "stem": "Ministerial Order N° 03/CAB.M/019 of 15/04/2019, to which the Green Building Minimum Compliance System is annexed, determines which of the following?",
+   "source": "World Bank Building Green country page for Rwanda (Building Energy Code in force: Ministerial Order determining urban planning and building regulations, N° 03/CAB.M/019 of 15/04/2019); GGGI, \"Rwanda Cabinet approves Green Building Minimum Compliance System\": https://gggi.org/rwanda-cabinet-approves-green-building-minimum-compliance-system/"
+  },
+  {
+   "stem": "The Green Building Minimum Compliance System approved in Rwanda in 2019 defines how many green building indicators applicable to the Rwandan context?",
+   "source": "GGGI, \"Rwanda Cabinet approves Green Building Minimum Compliance System\": https://gggi.org/rwanda-cabinet-approves-green-building-minimum-compliance-system/ (\"a total of 29 green building indicators\"); New Times, \"Govt moves to update building code for greener cities\""
+  },
+  {
+   "stem": "Which law governs the District, including its organisation and functioning, as a decentralised entity in Rwanda?",
+   "source": "Law n° 065/2021 of 09/10/2021 governing the District, Official Gazette n° Special of 09/10/2021, art. 68 (RwandaLII source PDF)"
+  },
+  {
+   "stem": "Since which fiscal year has the National Institute of Statistics of Rwanda (NISR) been mandated to conduct the evaluation of Imihigo?",
+   "source": "NISR, Imihigo Evaluation Report 2024/2025 (2026), https://statistics.gov.rw/sites/default/files/documents/2026-03/Imihigo%202024~2025.pdf"
+  },
+  {
+   "stem": "Which of the following is NOT one of the seven joint sectors through which central and local institutions plan joint Imihigo in the 2024/2025 evaluation?",
+   "source": "NISR, Imihigo Evaluation Report 2024/2025 (2026), https://statistics.gov.rw/sites/default/files/documents/2026-03/Imihigo%202024~2025.pdf"
+  },
+  {
+   "stem": "What was the average Imihigo performance score of the 27 districts (excluding the City of Kigali) in the NISR 2024/2025 evaluation?",
+   "source": "NISR, Imihigo Evaluation Report 2024/2025 (2026), https://statistics.gov.rw/sites/default/files/documents/2026-03/Imihigo%202024~2025.pdf"
+  },
+  {
+   "stem": "In the 2024/2025 Imihigo evaluation methodology, the implementation of the annual action plan contributes what share of the final evaluation score?",
+   "source": "NISR, Imihigo Evaluation Report 2024/2025 (2026), https://statistics.gov.rw/sites/default/files/documents/2026-03/Imihigo%202024~2025.pdf"
+  },
+  {
+   "stem": "To assess sustainability, NISR sampled infrastructure projects from the Imihigo of which year and examined their condition, maintenance, quality and usability?",
+   "source": "NISR, Imihigo Evaluation Report 2024/2025 (2026), https://statistics.gov.rw/sites/default/files/documents/2026-03/Imihigo%202024~2025.pdf"
+  },
+  {
+   "stem": "Besides their sector strategic plans, the individual Imihigo indicators of districts are formulated to reflect which district-level document?",
+   "source": "NISR, Imihigo Evaluation Report 2024/2025 (2026), https://statistics.gov.rw/sites/default/files/documents/2026-03/Imihigo%202024~2025.pdf"
+  },
+  {
+   "stem": "Under the Prime Minister's Instructions n° 003/03 of 03/07/2015, JADF activities at Sector level are overseen by:",
+   "source": "Prime Minister's Instructions n° 003/03 of 03/07/2015 establishing JADF, Official Gazette n° 29bis of 20/07/2015, art. 14"
+  },
+  {
+   "stem": "Resolutions adopted by the District JADF General Assembly are submitted to which organ for information, consideration and decision making?",
+   "source": "Prime Minister's Instructions n° 003/03 of 03/07/2015 establishing JADF, Official Gazette n° 29bis of 20/07/2015, art. 17"
+  },
+  {
+   "stem": "Which of the following is NOT listed among the stakeholders composing JADF under the Prime Minister's Instructions n° 003/03 of 03/07/2015?",
+   "source": "Prime Minister's Instructions n° 003/03 of 03/07/2015 establishing JADF, Official Gazette n° 29bis of 20/07/2015, art. 6"
+  },
+  {
+   "stem": "Under article 11 of Law n° 042/2023 governing land and waterways transport, the length of a national road is calculated from the Kigali central roundabout, whose coordinates include an altitude of:",
+   "source": "Law n° 042/2023 of 02/08/2023 governing land and waterways transport, Official Gazette n° Special Ter of 03/08/2023, art. 11"
+  },
+  {
+   "stem": "Under article 10 of Law n° 042/2023, the names of roads and their classification into categories are determined by:",
+   "source": "Law n° 042/2023 of 02/08/2023 governing land and waterways transport, Official Gazette n° Special Ter of 03/08/2023, art. 10"
+  },
+  {
+   "stem": "Under article 12 of Law n° 042/2023, what responsibility does a District have for a national road that crosses its territory?",
+   "source": "Law n° 042/2023 of 02/08/2023 governing land and waterways transport, Official Gazette n° Special Ter of 03/08/2023, art. 12"
+  },
+  {
+   "stem": "Under article 17 of Law n° 042/2023, road tolling may be applied only to:",
+   "source": "Law n° 042/2023 of 02/08/2023 governing land and waterways transport, Official Gazette n° Special Ter of 03/08/2023, art. 17"
+  },
+  {
+   "stem": "Which of the following is NOT one of the categories of roads listed in article 4 of Law n° 042/2023?",
+   "source": "Law n° 042/2023 of 02/08/2023 governing land and waterways transport, Official Gazette n° Special Ter of 03/08/2023, art. 4"
+  },
+  {
+   "stem": "Under article 14 of Law n° 042/2023, the construction, management, rehabilitation and maintenance of a specific road, together with the related budget, are governed by:",
+   "source": "Law n° 042/2023 of 02/08/2023 governing land and waterways transport, Official Gazette n° Special Ter of 03/08/2023, art. 14"
+  },
+  {
+   "stem": "Under article 28 of Law n° 042/2023, a person responsible for constructing the water drainage systems during road construction is held liable for:",
+   "source": "Law n° 042/2023 of 02/08/2023 governing land and waterways transport, Official Gazette n° Special Ter of 03/08/2023, art. 28"
+  },
+  {
+   "stem": "Under article 22 of Law n° 042/2023, the roadway of a one-way local road must be at least what width, excluding the space for road facilities?",
+   "source": "Law n° 042/2023 of 02/08/2023 governing land and waterways transport, Official Gazette n° Special Ter of 03/08/2023, art. 22"
+  },
+  {
+   "stem": "Under article 25 of Law n° 042/2023, the road reserve of a local road is demarcated by two parallel lines at what distance on each side of the median line?",
+   "source": "Law n° 042/2023 of 02/08/2023 governing land and waterways transport, Official Gazette n° Special Ter of 03/08/2023, art. 25"
+  },
+  {
+   "stem": "Under article 106 of Ministerial Order n° 001/23/10/TC, after signing a works contract that includes a study, the contractor conducts a study review within a period not exceeding:",
+   "source": "Ministerial Order n° 001/23/10/TC of 10/10/2023 establishing regulations governing public procurement, Official Gazette Special of 10/10/2023, art. 106(1)"
+  },
+  {
+   "stem": "Where the contractor specifies changes to be made to the study before implementation, within how many days must the procuring entity take a decision on them under article 106?",
+   "source": "Ministerial Order n° 001/23/10/TC of 10/10/2023 establishing regulations governing public procurement, Official Gazette Special of 10/10/2023, art. 106(2)"
+  },
+  {
+   "stem": "Under article 106, in case of disagreement over the changes to the study, the verification of the review is carried out by:",
+   "source": "Ministerial Order n° 001/23/10/TC of 10/10/2023 establishing regulations governing public procurement, Official Gazette Special of 10/10/2023, art. 106(3)"
+  },
+  {
+   "stem": "Under article 106, if the study review shows that the works are not feasible, or the contract value increases and the procuring entity cannot find additional budget, the contract is:",
+   "source": "Ministerial Order n° 001/23/10/TC of 10/10/2023 establishing regulations governing public procurement, Official Gazette Special of 10/10/2023, art. 106(4)"
+  },
+  {
+   "stem": "Which of the following is NOT a form of performance security listed in article 110 of Ministerial Order n° 001/23/10/TC?",
+   "source": "Ministerial Order n° 001/23/10/TC of 10/10/2023 establishing regulations governing public procurement, Official Gazette Special of 10/10/2023, art. 110(1)"
+  },
+  {
+   "stem": "If the contract is not fully or well executed, what does article 110 of the Order provide about the performance security?",
+   "source": "Ministerial Order n° 001/23/10/TC of 10/10/2023 establishing regulations governing public procurement, Official Gazette Special of 10/10/2023, art. 110(2)"
+  },
+  {
+   "stem": "Under article 111, when the performance security is issued by a bank in a foreign country, the bidder must also submit the issuer's proof of:",
+   "source": "Ministerial Order n° 001/23/10/TC of 10/10/2023 establishing regulations governing public procurement, Official Gazette Special of 10/10/2023, arts. 111 and 113"
+  },
+  {
+   "stem": "Under article 114, the professional indemnity insurance type of security applies only to:",
+   "source": "Ministerial Order n° 001/23/10/TC of 10/10/2023 establishing regulations governing public procurement, Official Gazette Special of 10/10/2023, art. 114"
+  },
+  {
+   "stem": "If the successful bidder refuses to sign the contract or fails to provide a performance security, article 115 provides that the procuring entity:",
+   "source": "Ministerial Order n° 001/23/10/TC of 10/10/2023 establishing regulations governing public procurement, Official Gazette Special of 10/10/2023, art. 115(1)"
+  },
+  {
+   "stem": "At District level, the JADF comprises which organ, in addition to the General Assembly and the Executive Committee?",
+   "source": "Prime Minister's Instructions n° 003/03 of 03/07/2015 establishing JADF, Official Gazette n° 29bis of 20/07/2015, art. 7"
+  },
+  {
+   "stem": "How often are the ordinary meetings of the JADF General Assembly at District level convened?",
+   "source": "Prime Minister's Instructions n° 003/03 of 03/07/2015 establishing JADF, Official Gazette n° 29bis of 20/07/2015, art. 15"
+  },
+  {
+   "stem": "The JADF General Assembly legitimately convenes when at least what share of the JADF members is present?",
+   "source": "Prime Minister's Instructions n° 003/03 of 03/07/2015 establishing JADF, Official Gazette n° 29bis of 20/07/2015, art. 16"
+  },
+  {
+   "stem": "For how long are the members of the JADF Executive Committee elected by the General Assembly?",
+   "source": "Prime Minister's Instructions n° 003/03 of 03/07/2015 establishing JADF, Official Gazette n° 29bis of 20/07/2015, art. 10"
+  },
+  {
+   "stem": "To which institution does the JADF Chairperson at District level submit quarterly reports of JADF activities?",
+   "source": "Prime Minister's Instructions n° 003/03 of 03/07/2015 establishing JADF, Official Gazette n° 29bis of 20/07/2015, arts. 21 and 23"
+  },
+  {
+   "stem": "In the 2024/2025 evaluation of districts, the performance of each district on human security issues, assessed under the leadership of MINALOC, is weighted at what share of the final score?",
+   "source": "NISR, Imihigo Evaluation Report 2024/2025 (2026), https://statistics.gov.rw/sites/default/files/documents/2026-03/Imihigo%202024~2025.pdf"
+  },
+  {
+   "stem": "Citizen participation and satisfaction in the Imihigo contribute what share of the evaluation score?",
+   "source": "NISR, Imihigo Evaluation Report 2024/2025 (2026), https://statistics.gov.rw/sites/default/files/documents/2026-03/Imihigo%202024~2025.pdf"
+  },
+  {
+   "stem": "Output Imihigo, such as the construction of classrooms, hospitals and markets, are scored 100% if completed on time as planned. How are they scored if they are not completed?",
+   "source": "NISR, Imihigo Evaluation Report 2024/2025 (2026), https://statistics.gov.rw/sites/default/files/documents/2026-03/Imihigo%202024~2025.pdf"
+  },
+  {
+   "stem": "For districts, joint Imihigo are weighted at what share in the evaluation scoring?",
+   "source": "NISR, Imihigo Evaluation Report 2024/2025 (2026), https://statistics.gov.rw/sites/default/files/documents/2026-03/Imihigo%202024~2025.pdf"
+  },
+  {
+   "stem": "During the field visits of the final evaluation, how are infrastructure-related Imihigo such as roads and classrooms verified?",
+   "source": "NISR, Imihigo Evaluation Report 2024/2025 (2026), https://statistics.gov.rw/sites/default/files/documents/2026-03/Imihigo%202024~2025.pdf"
+  }
+ ],
+ "senior-civil-engineer-minema-mock-exam-8": [
+  {
+   "stem": "Article 80 of Law n° 66/2018 regulating labour in Rwanda requires an employer to take the necessary measures for first aid, fire-fighting and:",
+   "source": "Law n° 66/2018 of 30/08/2018 regulating labour in Rwanda, Official Gazette Special of 06/09/2018 (not amended on this article by Law n° 027/2023 of 18/05/2023), art. 80"
+  },
+  {
+   "stem": "Article 113 of Law n° 66/2018 makes the Labour Inspectorate responsible for monitoring compliance with the labour law, its implementing orders and:",
+   "source": "Law n° 66/2018 of 30/08/2018 regulating labour in Rwanda, Official Gazette Special of 06/09/2018 (not amended on this article by Law n° 027/2023 of 18/05/2023), art. 113"
+  },
+  {
+   "stem": "Which of the following is among the main obligations of an employer listed in article 39 of Law n° 66/2018?",
+   "source": "Law n° 66/2018 of 30/08/2018 regulating labour in Rwanda, Official Gazette Special of 06/09/2018 (not amended on this article by Law n° 027/2023 of 18/05/2023), art. 39"
+  },
+  {
+   "stem": "Which of the following is NOT listed among the rights of an employee in article 40 of Law n° 66/2018?",
+   "source": "Law n° 66/2018 of 30/08/2018 regulating labour in Rwanda, Official Gazette Special of 06/09/2018 (not amended on this article by Law n° 027/2023 of 18/05/2023), art. 40"
+  },
+  {
+   "stem": "Under article 41 of Law n° 66/2018, one of the main obligations of an employee is to abstain from:",
+   "source": "Law n° 66/2018 of 30/08/2018 regulating labour in Rwanda, Official Gazette Special of 06/09/2018 (not amended on this article by Law n° 027/2023 of 18/05/2023), art. 41"
+  },
+  {
+   "stem": "Under article 5 of Law n° 66/2018, a child aged between 13 and 15 years is allowed to perform only:",
+   "source": "Law n° 66/2018 of 30/08/2018 regulating labour in Rwanda, Official Gazette Special of 06/09/2018 (not amended on this article by Law n° 027/2023 of 18/05/2023), art. 5"
+  },
+  {
+   "stem": "Which of the following is among the forms of work prohibited for a child below the age of eighteen by article 6 of Law n° 66/2018?",
+   "source": "Law n° 66/2018 of 30/08/2018 regulating labour in Rwanda, Official Gazette Special of 06/09/2018 (not amended on this article by Law n° 027/2023 of 18/05/2023), art. 6"
+  },
+  {
+   "stem": "Under article 7 of Law n° 66/2018, which of the following work is NOT considered forced labour?",
+   "source": "Law n° 66/2018 of 30/08/2018 regulating labour in Rwanda, Official Gazette Special of 06/09/2018 (not amended on this article by Law n° 027/2023 of 18/05/2023), art. 7"
+  },
+  {
+   "stem": "Article 8 of Law n° 66/2018 prohibits dismissing an employee for having reported or testified on sexual harassment committed by:",
+   "source": "Law n° 66/2018 of 30/08/2018 regulating labour in Rwanda, Official Gazette Special of 06/09/2018 (not amended on this article by Law n° 027/2023 of 18/05/2023), art. 8"
+  },
+  {
+   "stem": "In the order of priority for preventive and protective measures in the World Bank Group General EHS Guidelines (2007), which measure comes immediately after eliminating the hazard?",
+   "source": "World Bank Group, General EHS Guidelines, section 2.0 Occupational Health and Safety (30 April 2007): https://www.ifc.org/content/dam/ifc/doc/2000/2007-general-ehs-guidelines-occupational-health-and-safety-en.pdf, Applicability and Approach"
+  },
+  {
+   "stem": "In the summary of recommended personal protective equipment in the World Bank Group General EHS Guidelines (2007), head protection (plastic helmets with top and side impact protection) is recommended against which hazards?",
+   "source": "World Bank Group, General EHS Guidelines, section 2.0 Occupational Health and Safety (30 April 2007): https://www.ifc.org/content/dam/ifc/doc/2000/2007-general-ehs-guidelines-occupational-health-and-safety-en.pdf, Table 2.7.1"
+  },
+  {
+   "stem": "Under the World Bank Group General EHS Guidelines (2007), fall prevention and protection measures should be implemented whenever a worker is exposed to the hazard of falling more than:",
+   "source": "World Bank Group, General EHS Guidelines, section 2.0 Occupational Health and Safety (30 April 2007): https://www.ifc.org/content/dam/ifc/doc/2000/2007-general-ehs-guidelines-occupational-health-and-safety-en.pdf, section 2.3 Working at Heights"
+  },
+  {
+   "stem": "The World Bank Group General EHS Guidelines (2007) state that no employee should be exposed to a noise level greater than which value for more than 8 hours per day without hearing protection?",
+   "source": "World Bank Group, General EHS Guidelines, section 2.0 Occupational Health and Safety (30 April 2007): https://www.ifc.org/content/dam/ifc/doc/2000/2007-general-ehs-guidelines-occupational-health-and-safety-en.pdf, section 2.3 Noise"
+  },
+  {
+   "stem": "Where limiting exposure time is used instead of hearing protection, the World Bank Group General EHS Guidelines (2007) say that for every increase of how many dB(A) in the sound level the allowed exposure period should be reduced by 50 percent?",
+   "source": "World Bank Group, General EHS Guidelines, section 2.0 Occupational Health and Safety (30 April 2007): https://www.ifc.org/content/dam/ifc/doc/2000/2007-general-ehs-guidelines-occupational-health-and-safety-en.pdf, section 2.3 Noise"
+  },
+  {
+   "stem": "Before entry into a permit-required confined space, the World Bank Group General EHS Guidelines (2007) say the atmosphere should be tested to assure that the oxygen content is between:",
+   "source": "World Bank Group, General EHS Guidelines, section 2.0 Occupational Health and Safety (30 April 2007): https://www.ifc.org/content/dam/ifc/doc/2000/2007-general-ehs-guidelines-occupational-health-and-safety-en.pdf, section 2.8 Confined Space"
+  },
+  {
+   "stem": "In the World Bank Group General EHS Guidelines (2007), a lone and isolated worker is one who is out of verbal and line-of-sight communication with others for continuous periods exceeding:",
+   "source": "World Bank Group, General EHS Guidelines, section 2.0 Occupational Health and Safety (30 April 2007): https://www.ifc.org/content/dam/ifc/doc/2000/2007-general-ehs-guidelines-occupational-health-and-safety-en.pdf, section 2.8 Lone and Isolated Workers"
+  },
+  {
+   "stem": "Before any excavation work, the World Bank Group General EHS Guidelines (2007) recommend:",
+   "source": "World Bank Group, General EHS Guidelines, section 2.0 Occupational Health and Safety (30 April 2007): https://www.ifc.org/content/dam/ifc/doc/2000/2007-general-ehs-guidelines-occupational-health-and-safety-en.pdf, section 2.3 Electrical"
+  },
+  {
+   "stem": "Under the World Bank Group General EHS Guidelines (2007), the minimum \"No Approach\" distance around high voltage power lines of 750 volts or more but not more than 150,000 volts is:",
+   "source": "World Bank Group, General EHS Guidelines, section 2.0 Occupational Health and Safety (30 April 2007): https://www.ifc.org/content/dam/ifc/doc/2000/2007-general-ehs-guidelines-occupational-health-and-safety-en.pdf, Table 2.3.2"
+  },
+  {
+   "stem": "In the World Bank Group General EHS Guidelines (2007), the investigation of reported occupational accidents, dangerous occurrences and near misses should establish what happened, determine the cause and:",
+   "source": "World Bank Group, General EHS Guidelines, section 2.0 Occupational Health and Safety (30 April 2007): https://www.ifc.org/content/dam/ifc/doc/2000/2007-general-ehs-guidelines-occupational-health-and-safety-en.pdf, section 2.9 Monitoring"
+  },
+  {
+   "stem": "In the occupational accident reporting classification of the World Bank Group General EHS Guidelines (2007), non-fatal injuries are sub-divided by the duration of incapacity to work into:",
+   "source": "World Bank Group, General EHS Guidelines, section 2.0 Occupational Health and Safety (30 April 2007): https://www.ifc.org/content/dam/ifc/doc/2000/2007-general-ehs-guidelines-occupational-health-and-safety-en.pdf, Table 2.9.1"
+  },
+  {
+   "stem": "In the mitigation hierarchy adopted by ESS1 of the World Bank Environmental and Social Framework, which step is applied once risks and impacts have been minimised or reduced?",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS1 objectives"
+  },
+  {
+   "stem": "Which of the following is NOT among the ways in which the Borrower must manage contractors under Annex 3 of ESS1?",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS1 Annex 3"
+  },
+  {
+   "stem": "Under ESS1, the Environmental and Social Commitment Plan (ESCP) forms part of:",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS1 Annex 2, para 1"
+  },
+  {
+   "stem": "Where hazardous waste is managed by third parties, ESS3 requires the Borrower to use licensed contractors and, for transportation and disposal, to obtain:",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS3 para 18"
+  },
+  {
+   "stem": "ESS3 requires the Borrower to control the release of pollutants using the performance levels specified in national law or in the EHS Guidelines, whichever is:",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS3 para 11"
+  },
+  {
+   "stem": "For structural elements in high-risk locations whose failure may threaten the safety of communities, ESS4 requires a review during design, construction, operation and decommissioning by:",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS4 para 8"
+  },
+  {
+   "stem": "ESS4 provides that, where appropriate, the Borrower undertakes a road safety assessment for:",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS4 para 11"
+  },
+  {
+   "stem": "Under ESS4, the Borrower prepares an Emergency Response Plan (ERP) on the basis of the results of:",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS4 paras 19-21"
+  },
+  {
+   "stem": "Which of the following project activities brings a project within the requirements of ESS8 on cultural heritage?",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS8 para 5"
+  },
+  {
+   "stem": "Under ESS10, a draft of the Stakeholder Engagement Plan (SEP) is disclosed as early as possible and before:",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS10 para 13"
+  },
+  {
+   "stem": "ESS10 provides that the grievance mechanism for project-affected parties will also allow:",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS10 para 27"
+  },
+  {
+   "stem": "According to the World Bank Environmental and Social Review Summary for Phase II of the SEIRHC project, the Labor Management Procedures (LMP) are to be submitted and cleared before:",
+   "source": "World Bank, Environmental and Social Review Summary, SEIRHC Phase II (P181483), 27 Sep 2024: https://documents1.worldbank.org/curated/en/099092724093020083/txt/P181483-84101f23-4795-4b99-a2c7-f1bb53e96c07.txt"
+  },
+  {
+   "stem": "According to the same review summary, Single Project Implementation Units with experienced safeguard specialists, appointed during Phase I, exist at which institutions?",
+   "source": "World Bank, Environmental and Social Review Summary, SEIRHC Phase II (P181483), 27 Sep 2024: https://documents1.worldbank.org/curated/en/099092724093020083/txt/P181483-84101f23-4795-4b99-a2c7-f1bb53e96c07.txt"
+  },
+  {
+   "stem": "According to the review summary, the Environmental and Social Management Framework (ESMF) for Phase II will include a solid and hazardous waste management plan, incident reporting procedures and:",
+   "source": "World Bank, Environmental and Social Review Summary, SEIRHC Phase II (P181483), 27 Sep 2024: https://documents1.worldbank.org/curated/en/099092724093020083/txt/P181483-84101f23-4795-4b99-a2c7-f1bb53e96c07.txt"
+  },
+  {
+   "stem": "According to the review summary, the ESCP will commit the Government to include which of the following in bid documents and contracts for contractors?",
+   "source": "World Bank, Environmental and Social Review Summary, SEIRHC Phase II (P181483), 27 Sep 2024: https://documents1.worldbank.org/curated/en/099092724093020083/txt/P181483-84101f23-4795-4b99-a2c7-f1bb53e96c07.txt"
+  },
+  {
+   "stem": "The review summary identifies women and children as particularly vulnerable to sexual exploitation and abuse and sexual harassment (SEA/SH) from:",
+   "source": "World Bank, Environmental and Social Review Summary, SEIRHC Phase II (P181483), 27 Sep 2024: https://documents1.worldbank.org/curated/en/099092724093020083/txt/P181483-84101f23-4795-4b99-a2c7-f1bb53e96c07.txt"
+  },
+  {
+   "stem": "In the Phase II Resettlement Framework (RF, November 2025) of the SEIRHC project, the cut-off date for eligibility is:",
+   "source": "MINEMA, Resettlement Framework (RF), Socio-economic Inclusion of Refugees and Host Communities Project Phase 2, November 2025, definitions and section 2.7.2"
+  },
+  {
+   "stem": "According to the Phase II Resettlement Framework, squatters and encroachers who occupied the project area before the cut-off date are provided, for the land they occupy, with:",
+   "source": "MINEMA, Resettlement Framework (RF), Socio-economic Inclusion of Refugees and Host Communities Project Phase 2, November 2025, section 2.7.1"
+  },
+  {
+   "stem": "According to the Phase II Resettlement Framework, GBV cases reported through the project are:",
+   "source": "MINEMA, Resettlement Framework (RF), Socio-economic Inclusion of Refugees and Host Communities Project Phase 2, November 2025, section 4.4.1"
+  },
+  {
+   "stem": "According to the Phase II Resettlement Framework, the women and youth representatives on the Grievance Redress Committee report potential GBV cases in the project area to:",
+   "source": "MINEMA, Resettlement Framework (RF), Socio-economic Inclusion of Refugees and Host Communities Project Phase 2, November 2025, Table 6 (roles of GRC members)"
+  },
+  {
+   "stem": "Under ESS2, people employed or engaged through third parties, such as contractors or subcontractors, to perform work related to the core functions of the project are called:",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS2 para 3(b)"
+  },
+  {
+   "stem": "ESS2 requires the labor management procedures to specify a minimum age for employment or engagement in connection with the project. What age applies unless national law specifies a higher age?",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS2 para 17"
+  },
+  {
+   "stem": "Under ESS2, a child over the minimum age and under 18 may be employed or engaged in connection with the project only under specific conditions. Which of the following is one of them?",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS2 para 18"
+  },
+  {
+   "stem": "Under ESS2, project workers who remove themselves from a work situation presenting an imminent and serious danger to their life or health are not required to return to work until:",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS2 para 27"
+  },
+  {
+   "stem": "For community workers, such as labour provided by the community as a contribution to a project, ESS2 requires the Borrower to ascertain whether the labor is provided:",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS2 paras 34-35"
+  },
+  {
+   "stem": "When land acquisition or restrictions on land use cannot be avoided, ESS5 requires the Borrower to offer affected persons compensation at:",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS5 para 12 and footnote 6"
+  },
+  {
+   "stem": "Under ESS5, the Borrower will take possession of acquired land and related assets only after:",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS5 para 15"
+  },
+  {
+   "stem": "Information on the cut-off date is disseminated throughout the project area, including posted warnings that persons settling in the area after that date may be subject to:",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS5 para 20"
+  },
+  {
+   "stem": "Where the nature or magnitude of land acquisition is unknown during project preparation, ESS5 requires a resettlement framework. No physical or economic displacement will occur until:",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS5 para 25"
+  },
+  {
+   "stem": "In implementing land acquisition and resettlement, which practice does ESS5 say the Borrower will not resort to?",
+   "source": "World Bank, Environmental and Social Framework (2017 publication of the 2016 framework): https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf, ESS5 objectives, paras 16, 28 and 31"
+  }
  ]
 }
