@@ -57552,5 +57552,409 @@
    "stem": "Article 9 asks parents, teachers, guardians and caregivers to ensure that children adopt which habit when they use digital devices?",
    "source": "Ministerial Instructions No 001/MINICT/2024 of 22/01/2024 on child online protection (Official Gazette Special of 23/01/2024), Article 9(c)"
   }
+ ],
+ "logistician-rtb-mock-exam-3": [
+  {
+   "stem": "A school store buys 100 units at FRW 50, then 125 units at FRW 55, then 75 units at FRW 59. In total 210 units are issued. Using the FIFO method, what is the value of the stock still held?",
+   "source": "FIFO and LIFO accounting (Wikipedia), worked example with 100 @ 50, 125 @ 55, 75 @ 59 and a sale of 210 units; arithmetic recomputed"
+  },
+  {
+   "stem": "During a cycle count, 240 items were counted and the physical quantity agreed with the stock card for 228 of them. What is the stock record accuracy of this count?",
+   "source": "Inventory record accuracy (standard stores and inventory control texts: items agreeing with the record / items counted); arithmetic recomputed"
+  },
+  {
+   "stem": "A school store sets its reorder level at 500 units and its reorder quantity at 800 units. Its minimum usage is 30 units a day and its minimum lead time is 5 days. Using maximum stock level = reorder level + reorder quantity - (minimum usage x minimum lead time), what is the maximum stock level?",
+   "source": "Stock level formulae (reorder level, minimum, maximum), standard stores and inventory control texts; arithmetic recomputed"
+  },
+  {
+   "stem": "A store has a reorder level of 540 units, an average usage of 30 units a day and an average lead time of 10 days. Using minimum stock level = reorder level - (average usage x average lead time), what is the minimum stock level?",
+   "source": "Stock level formulae (minimum stock level), standard stores and inventory control texts; arithmetic recomputed"
+  },
+  {
+   "stem": "A school store uses 3,600 units of an item a year, each order costs FRW 50 to place, and holding one unit for a year costs FRW 4. Using Q = square root of (2DK / h), how many orders a year are placed if the store always orders the economic order quantity?",
+   "source": "Economic order quantity (Wikipedia, Economic order quantity): Q* = sqrt(2DK/h), orders per year = D/Q; arithmetic recomputed"
+  },
+  {
+   "stem": "Which statement about the basic economic order quantity (EOQ) model is NOT correct?",
+   "source": "Economic order quantity (Wikipedia, Economic order quantity): Q* does not depend on the unit price; ordering cost equals holding cost at the optimum"
+  },
+  {
+   "stem": "In an ABC analysis, item P is used at 2,000 units a year at FRW 1,250 each, and item Q at 50,000 units a year at FRW 20 each. Which statement is correct?",
+   "source": "ABC analysis (Wikipedia, ABC analysis): annual usage value = annual requirement x unit cost; arithmetic recomputed"
+  },
+  {
+   "stem": "A store uses on average 50 units a day and at most 70 units a day. The lead time is 6 days. Using safety stock = (maximum usage - average usage) x lead time, what safety stock should it hold?",
+   "source": "Safety stock (Wikipedia, Safety stock) and standard stores control texts: (maximum usage - average usage) x lead time; arithmetic recomputed"
+  },
+  {
+   "stem": "Which of the following is NOT a component of the holding (carrying) cost of stock?",
+   "source": "Inventory theory (Wikipedia, Economic order quantity and Inventory): holding cost versus ordering cost"
+  },
+  {
+   "stem": "In a blind stock count, which of the following is NOT done by the counters?",
+   "source": "Standard stock-taking practice (blind count); CIPS and stores management texts"
+  },
+  {
+   "stem": "Under the Incoterms 2020 rule FOB (Free On Board), the risk of loss of or damage to the goods passes from the seller to the buyer when the goods are:",
+   "source": "ICC Incoterms 2020; Wikipedia, Incoterms (FOB)"
+  },
+  {
+   "stem": "Which Incoterms 2020 rule places the greatest obligation on the seller, who delivers the goods at the named place of destination cleared for import and with the import duties paid?",
+   "source": "ICC Incoterms 2020; Wikipedia, Incoterms (DDP and DAP)"
+  },
+  {
+   "stem": "Which transport document is issued by the carrier as a receipt for goods shipped and as evidence of the contract of carriage, and may serve as a document of title?",
+   "source": "Wikipedia, Bill of lading; standard international trade documents"
+  },
+  {
+   "stem": "The standard EUR (EPAL) pallet used to move and store goods in warehouses has which footprint?",
+   "source": "Wikipedia, EUR-pallet (dimensions 800 mm x 1,200 mm)"
+  },
+  {
+   "stem": "In warehousing and transport, what is meant by cross-docking?",
+   "source": "Wikipedia, Cross-docking"
+  },
+  {
+   "stem": "Which rule on the location of items in a store is sound?",
+   "source": "Warehouse layout and safe storage practice (stores management texts)"
+  },
+  {
+   "stem": "Which method is correct when a storekeeper lifts a heavy box by hand from the floor?",
+   "source": "Standard manual handling guidance (occupational safety and health practice)"
+  },
+  {
+   "stem": "In logistics, the term reverse logistics refers to:",
+   "source": "Wikipedia, Reverse logistics"
+  },
+  {
+   "stem": "In lean thinking, which of the following is NOT one of the seven wastes?",
+   "source": "Wikipedia, Lean manufacturing (seven wastes)"
+  },
+  {
+   "stem": "A supplier delivers 90 reams of paper, but the delivery note that it brought shows 100 reams. What should the receiving team do?",
+   "source": "Standard goods receiving procedure; MIFOTRA advert 261100045 (check the conformity of items delivered with the receiving committee; goods received note after verification)"
+  },
+  {
+   "stem": "Among cartons of floor tiles delivered to the workshop, six are found broken at inspection. What should the receiving team do?",
+   "source": "Standard goods receiving procedure; MIFOTRA advert 261100045 (check conformity of items delivered, goods received note)"
+  },
+  {
+   "stem": "A trainer asks to take a school laptop home during the holidays to prepare lessons. Which action by the logistician is correct?",
+   "source": "Standard asset management practice; MIFOTRA advert 261100045 (keep the school asset register and update it regularly)"
+  },
+  {
+   "stem": "At the end of the month a driver returns a fuel voucher that he did not use. What should the logistician do?",
+   "source": "Standard fleet and fuel control practice; MIFOTRA advert 261100045 (keep fuel vouchers and release vouchers from authorised competent authorities to drivers)"
+  },
+  {
+   "stem": "While checking a vehicle logbook, the logistician finds that the odometer reading at the start of a trip is 120 km higher than the reading at the end of the previous trip. What should be done?",
+   "source": "Standard vehicle logbook control; MIFOTRA advert 261100045 (verify regularly the school's vehicle logbook)"
+  },
+  {
+   "stem": "A development partner donates ten sewing machines to a TVET school. What should the logistician do after the machines have been received and counted by the receiving team?",
+   "source": "Standard asset management practice; MIFOTRA advert 261100045 (keep the school asset register and update it regularly)"
+  },
+  {
+   "stem": "Which action is NOT appropriate when the stock card balance of an item falls to the reorder level?",
+   "source": "Standard re-ordering practice; MIFOTRA advert 261100045 (request the re-ordering of stock items in time to avoid any shortage in inventory)"
+  },
+  {
+   "stem": "In the monthly report on a consumable, the opening balance is 120 units, the receipts are 340 units and the issues are 295 units. What is the closing balance?",
+   "source": "Stock reconciliation (opening + receipts - issues = closing); MIFOTRA advert 261100045 (monthly, quarterly and annual reports of stocks and assets)"
+  },
+  {
+   "stem": "Which arrangement in a school store breaches the principle of separation of duties?",
+   "source": "Standard internal control principle (separation of duties) in stores management"
+  },
+  {
+   "stem": "A trade teacher asks for 40 litres of solvent, but the approved requisition shows 20 litres. What should the logistician do?",
+   "source": "Standard stores issue procedure; MIFOTRA advert 261100045 (ensure that consumables are readily available and used for daily practical activities)"
+  },
+  {
+   "stem": "Safety goggles are received for the first time and no code exists for them in the school codification system. What should the logistician do?",
+   "source": "Standard codification practice; MIFOTRA advert 261100045 (ensure the codification and record of school materials)"
+  },
+  {
+   "stem": "Under Article 74 of Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management, a periodic physical verification of non-current assets against the associated registers must be done at least:",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 74(2)(e)"
+  },
+  {
+   "stem": "Under Article 74 of the Order, custodial responsibility for each non-current asset is assigned to:",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 74(2)(d)"
+  },
+  {
+   "stem": "For the purposes of Ministerial Order No 010/26/10/TC, which of the following is NOT a non-financial asset?",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 73(1)"
+  },
+  {
+   "stem": "Under Article 77 of the Order, when a public entity acquires an asset through public procurement, the asset is procured for a particular financial year in accordance with:",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 77(2)"
+  },
+  {
+   "stem": "When public property is transferred from one public entity to another under Article 78 of the Order, what do the two Chief Budget Managers sign off if the transfer takes place?",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 78(3) and (5)"
+  },
+  {
+   "stem": "Under Article 80 of the Order, who provides public entities with guidelines on the categories of public property to be depreciated, the useful life and the depreciation method?",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 80(2)"
+  },
+  {
+   "stem": "Under Article 83 of the Order, the insurance policy for movable non-current assets must at least cover the risk of loss against:",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 83(3)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the classes into which Article 75(2) of Ministerial Order No 010/26/10/TC of 29/10/2026 divides the non-current assets of Government?",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 75(2)(a)-(p)"
+  },
+  {
+   "stem": "Under Article 82 of the Order, when movable public property of a Central Government entity must be written off, from whom does the Chief Budget Manager seek authorisation?",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 82(6)"
+  },
+  {
+   "stem": "Under Article 15 of Law No 031/2022, which organs, without prejudice to applicable laws, approve the public procurement plan and its revisions and follow up their implementation?",
+   "source": "Law No 031/2022 of 21/11/2022 governing public procurement (Official Gazette Special of 22/11/2022), Article 15"
+  },
+  {
+   "stem": "Under the roles and responsibilities in section 7.2 of the National Comprehensive School Feeding Policy, which institution chairs the National Steering Committee for School Feeding?",
+   "source": "National Comprehensive School Feeding Policy, MINEDUC, November 2019, section 7.2 (MINEDUC responsibilities)"
+  },
+  {
+   "stem": "Which ministry has the responsibility of strengthening the supply chain of milk, from production and processing to quality control and distribution, for the scale-up of the \"one cup of milk per child\" component?",
+   "source": "National Comprehensive School Feeding Policy, MINEDUC, November 2019, section 7.2 (MINAGRI responsibilities)"
+  },
+  {
+   "stem": "Which ministry is responsible for enhancing the provision of flexi biogas and other clean cooking systems in schools, to reduce the use of firewood?",
+   "source": "National Comprehensive School Feeding Policy, MINEDUC, November 2019, section 7.2 (MININFRA responsibilities)"
+  },
+  {
+   "stem": "Which ministry has the responsibility of including the school feeding contribution in the minimum package of support for orphans and vulnerable children (OVCs)?",
+   "source": "National Comprehensive School Feeding Policy, MINEDUC, November 2019, section 7.2 (MIGEPROF responsibilities)"
+  },
+  {
+   "stem": "Section 7.3 says that monitoring and evaluation of the school feeding programme shall focus on certain matters. Which of the following is NOT one of them?",
+   "source": "National Comprehensive School Feeding Policy, MINEDUC, November 2019, section 7.3 (Monitoring and Evaluation)"
+  },
+  {
+   "stem": "Under Article 76 of the Order, what is done with inventory items whose value, or whose cost of maintaining a full inventory management system, is prohibitive?",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 76(4)"
+  },
+  {
+   "stem": "According to Article 79 of the Order, under what condition may a public property be disposed of before the end of its depreciable life?",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 79(f)"
+  },
+  {
+   "stem": "Under Article 82 of the Order, an asset is regarded as impaired if:",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 82(3)"
+  },
+  {
+   "stem": "Under Article 84 of the Order, when an employee must pay for losses or damages caused by his or her act or omission, the Chief Budget Manager communicates the amount in writing and requests payment within:",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 84(1) and (2)"
+  },
+  {
+   "stem": "To whom does a public servant who discovers or suspects a loss of public property report it immediately, under Article 85 of the Order?",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 85(1)"
+  }
+ ],
+ "secretary-a2-rtb-mock-exam-3": [
+  {
+   "stem": "A secretary signs a letter on behalf of the headteacher, with the headteacher's authority, while he is away. Which abbreviation is written before her signature?",
+   "source": "Standard business correspondence conventions (p.p. / per pro); secretarial practice textbooks"
+  },
+  {
+   "stem": "In a formal business letter, where is the subject heading normally placed?",
+   "source": "Standard business letter layout (subject line); secretarial practice textbooks"
+  },
+  {
+   "stem": "In a formal report, which section normally comes immediately before the recommendations?",
+   "source": "Standard formal report structure (business communication textbooks)"
+  },
+  {
+   "stem": "In the communication process, which term describes anything that distorts or interrupts a message, such as a faulty telephone line or unclear handwriting?",
+   "source": "Communication process model (Shannon and Weaver; business communication textbooks)"
+  },
+  {
+   "stem": "Which of the following words is spelt correctly in British English?",
+   "source": "Standard English spelling (Oxford English Dictionary)"
+  },
+  {
+   "stem": "The files of all the learners in Level 3 are kept in one cabinet. Which sentence shows this correctly?",
+   "source": "Standard English punctuation (possessive apostrophe with plural nouns)"
+  },
+  {
+   "stem": "Which of the following is NOT a good way for the school secretary to open an external telephone call?",
+   "source": "Standard telephone etiquette (secretarial practice); RTB Client Service Charter, staff identify themselves and are polite and helpful"
+  },
+  {
+   "stem": "Which of the following wordy phrases can be replaced by the single word \"because\" without changing the meaning?",
+   "source": "Plain English writing guidance (business communication)"
+  },
+  {
+   "stem": "Which of the following is an example of horizontal (lateral) communication in a school?",
+   "source": "Direction of communication in organisations (business communication textbooks)"
+  },
+  {
+   "stem": "A letter is addressed to a company but is intended for its procurement manager. Which line directs it to that officer?",
+   "source": "Standard business letter layout (attention line); secretarial practice textbooks"
+  },
+  {
+   "stem": "A meeting held once a year for all the members of an organisation, to receive the annual reports and to elect officers, is called:",
+   "source": "Standard meeting procedure (types of meetings); secretarial practice textbooks"
+  },
+  {
+   "stem": "At a formal meeting, a motion that has been proposed can normally be discussed only after it has been:",
+   "source": "Standard meeting procedure (motions, proposer and seconder)"
+  },
+  {
+   "stem": "A member who raises a point of order during a meeting wants to:",
+   "source": "Standard meeting procedure (point of order)"
+  },
+  {
+   "stem": "When the votes for and against a motion are equal and the rules of the meeting allow it, the chairperson may use:",
+   "source": "Standard meeting procedure (casting vote)"
+  },
+  {
+   "stem": "Which style of minutes records only the decisions taken and the actions to be done, without the discussion that led to them?",
+   "source": "Standard secretarial practice (styles of minutes)"
+  },
+  {
+   "stem": "At the time fixed for a meeting, the quorum is not present. What is the correct position?",
+   "source": "Standard meeting procedure (quorum)"
+  },
+  {
+   "stem": "The secretary must check a file before answering the question of an external caller on the telephone. What should she do before she places the caller on hold?",
+   "source": "Standard telephone etiquette (secretarial practice); RTB Client Service Charter, staff are polite and helpful"
+  },
+  {
+   "stem": "A representative of a supplier asks the secretary for the personal telephone number of a teacher. Which of the following is NOT an appropriate response?",
+   "source": "Standard office confidentiality practice; RTB Client Service Charter (confidentiality of information); MIFOTRA advert 261100064 (receive school clients and visitors)"
+  },
+  {
+   "stem": "A client who uses a wheelchair arrives at the school office, and the usual entrance has steps. What is the best action by the secretary?",
+   "source": "Standard customer service practice (clients with disabilities); RTB Client Service Charter (equality when dealing with clients); MIFOTRA advert 261100064"
+  },
+  {
+   "stem": "A parent makes an oral complaint about the way a learner's report was handled. Which of the following is NOT an appropriate action by the secretary?",
+   "source": "Standard complaint handling practice; RTB Client Service Charter (clients may report poor service and appeal decisions)"
+  },
+  {
+   "stem": "Which file format is the most suitable for e-mailing a final letter so that its layout stays the same on every device and cannot be altered easily?",
+   "source": "Standard office document formats (PDF for final documents)"
+  },
+  {
+   "stem": "An e-mail with a learner's examination results is sent by mistake to the wrong parent. Which of the following is NOT an appropriate action by the secretary?",
+   "source": "Standard office e-mail and information security practice; Law No 058/2021 (personal data breach to be reported)"
+  },
+  {
+   "stem": "What does optical character recognition (OCR) do when a paper letter is scanned?",
+   "source": "Wikipedia, Optical character recognition"
+  },
+  {
+   "stem": "In document control, which detail on a policy document shows staff whether they hold the current edition?",
+   "source": "Standard document control practice (version control, document register)"
+  },
+  {
+   "stem": "Why is a printed copy of an electronic policy normally treated as an uncontrolled copy?",
+   "source": "Standard document control practice (controlled and uncontrolled copies)"
+  },
+  {
+   "stem": "Which of the following is NOT a correct practice when a confidential file is shared through a cloud drive?",
+   "source": "Standard information security practice (least privilege, access control in cloud storage)"
+  },
+  {
+   "stem": "Which measure best protects the school e-mail account from being taken over even if its password has leaked?",
+   "source": "Wikipedia, Multi-factor authentication; standard information security practice"
+  },
+  {
+   "stem": "In a spreadsheet, a secretary wants to count how many learner names have been typed into cells A2 to A41. Which function should she use?",
+   "source": "Microsoft Excel documentation, COUNTA function"
+  },
+  {
+   "stem": "Which photocopier setting halves the number of sheets used for a long document?",
+   "source": "Standard office equipment practice (duplex printing)"
+  },
+  {
+   "stem": "What should an out-of-office automatic reply tell the people who send an e-mail to a secretary on leave?",
+   "source": "Standard office e-mail etiquette (out-of-office replies)"
+  },
+  {
+   "stem": "Under Article 20 of Law No 031/2022 of 21/11/2022 governing public procurement, which of the following must not be disclosed by a procuring entity or its employees during or after the procurement proceedings?",
+   "source": "Law No 031/2022 of 21/11/2022 governing public procurement (Official Gazette Special of 22/11/2022), Article 20"
+  },
+  {
+   "stem": "Under Article 19 of Law No 031/2022, when a pre-tender meeting or a site visit is necessary, what is done with the substance of the discussions and clarifications?",
+   "source": "Law No 031/2022 of 21/11/2022 governing public procurement (Official Gazette Special of 22/11/2022), Article 19 (pre-tender meeting or site visit paragraph)"
+  },
+  {
+   "stem": "Article 20 of Law No 031/2022 forbids certain persons to disclose confidential procurement information. Which of the following is NOT named in the Article?",
+   "source": "Law No 031/2022 of 21/11/2022 governing public procurement (Official Gazette Special of 22/11/2022), Article 20"
+  },
+  {
+   "stem": "Under Article 19 of Law No 031/2022, when the e-procurement system is not working, how is communication between the procuring entity and a bidder done?",
+   "source": "Law No 031/2022 of 21/11/2022 governing public procurement (Official Gazette Special of 22/11/2022), Article 19"
+  },
+  {
+   "stem": "Under Article 8 of the Ministerial Instructions relating to the authorisation to change the type of an education institution, a government-subsidised institution that becomes a private institution reimburses the expenses of the Government on properties invested in it. What else must it do?",
+   "source": "Ministerial Instructions No 001/INSTR/MINEDUC/23 of 11/07/2023 relating to the authorisation to change the type of an education institution (Official Gazette Special of 12/07/2023), Article 8(a) and (b)"
+  },
+  {
+   "stem": "Under the Ministerial Instructions relating to the authorisation to change the type of an education institution, through whom does an institution send its application letter to the Ministry in charge of education?",
+   "source": "Ministerial Instructions No 001/INSTR/MINEDUC/23 of 11/07/2023 relating to the authorisation to change the type of an education institution (Official Gazette Special of 12/07/2023), Article 5"
+  },
+  {
+   "stem": "Under Article 6 of the Ministerial Instructions relating to the authorisation to change the type of an education institution, in which month is the request submitted to the Ministry in charge of education?",
+   "source": "Ministerial Instructions No 001/INSTR/MINEDUC/23 of 11/07/2023 relating to the authorisation to change the type of an education institution (Official Gazette Special of 12/07/2023), Article 6"
+  },
+  {
+   "stem": "Under Article 7 of the Ministerial Instructions, what must the Ministry in charge of education provide when an education institution is not authorised to change its type?",
+   "source": "Ministerial Instructions No 001/INSTR/MINEDUC/23 of 11/07/2023 relating to the authorisation to change the type of an education institution (Official Gazette Special of 12/07/2023), Article 7(2) and (4)"
+  },
+  {
+   "stem": "Under Article 3 of the Ministerial Instructions, a government-subsidised education institution that wishes to become a private one provides a document approved by the Mayor of the District or of the City of Kigali. Which of the following must that document describe?",
+   "source": "Ministerial Instructions No 001/INSTR/MINEDUC/23 of 11/07/2023 relating to the authorisation to change the type of an education institution (Official Gazette Special of 12/07/2023), Article 3"
+  },
+  {
+   "stem": "Which document is required from a private education institution that applies to become a public institution under Article 4, but not from one that applies to become government-subsidised under Article 2 of the Ministerial Instructions?",
+   "source": "Ministerial Instructions No 001/INSTR/MINEDUC/23 of 11/07/2023 relating to the authorisation to change the type of an education institution (Official Gazette Special of 12/07/2023), Articles 2 and 4"
+  },
+  {
+   "stem": "Which NST2 priority area is about strengthening local government institutional, organisational and human resource capacities for the implementation of citizen-centred service delivery?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, Pillar 3 Transformational Governance, 3.1.1 (Goal 30), PA-42"
+  },
+  {
+   "stem": "Which of the following is a strategic intervention listed under PA-42 of NST2?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, Pillar 3 Transformational Governance, PA-42 and PA-43 strategic interventions"
+  },
+  {
+   "stem": "What is Outcome 2 of NST2 priority area PA-43?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, Pillar 3 Transformational Governance, PA-43 Outcome 2"
+  },
+  {
+   "stem": "Which institution is NOT listed among the lead institutions for the NST2 intervention that reinforces collaboration and coordination frameworks such as Clusters, the Joint Action Development Forum, Sector Working Groups and Citizen Assemblies?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, Pillar 3 Transformational Governance, PA-43 (lead institutions)"
+  },
+  {
+   "stem": "According to section 5.2 of NST2, how will service delivery in the public and private sectors be reinforced?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, section 5.2 Enhanced service delivery, implementation and inclusive citizen participation"
+  },
+  {
+   "stem": "Under Article 95 of the Order, in what form are the accounting and financial records of a public entity kept?",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 95(2)"
+  },
+  {
+   "stem": "Who ensures that accounting and financial records, with their supporting attachments, are securely kept, protected from unauthorised access, damage or destruction, and easy to retrieve?",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 95(3)"
+  },
+  {
+   "stem": "For at least how long must a public entity keep its accounting and financial records with their supporting attachments, counted from the beginning of the financial year in which the transaction was completed, unless the law prescribes otherwise?",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 95(4)"
+  },
+  {
+   "stem": "According to Article 95, where is the detailed guidance on the documentation and records to be retained, and on the period of retention, found?",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 95(5)"
+  },
+  {
+   "stem": "Under Article 95, electronic documents and records of a public entity are electronically archived and stored, and are accessible to whom?",
+   "source": "Ministerial Order No 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (Official Gazette Special of 30/10/2026), Article 95(5)"
+  }
  ]
 }
