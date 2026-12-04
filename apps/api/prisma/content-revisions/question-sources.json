@@ -64622,5 +64622,611 @@
    "stem": "Which statement about version numbers that start with 0, such as 0.9.2, is NOT correct according to SemVer 2.0.0?",
    "source": "Semantic Versioning 2.0.0, item 4"
   }
+ ],
+ "kinyarwanda-and-french-teacher-a0-rtb-mock-exam-4": [
+  {
+   "stem": "In standard French, which sound do the letters 'gn' represent in 'montagne' (mountain) and 'agneau' (lamb)?",
+   "source": "Standard French grammar and phonetics (Bescherelle; Grevisse, Le bon usage; Wikipedia, French phonology), consonants"
+  },
+  {
+   "stem": "How are the letters 'oi' pronounced in the French words 'roi' (king) and 'moi' (me)?",
+   "source": "Standard French grammar and phonetics (Bescherelle; Grevisse, Le bon usage; Wikipedia, French phonology), vowels and glides"
+  },
+  {
+   "stem": "Which statement about the unstable e (e caduc, written e without an accent) in French is correct?",
+   "source": "Standard French grammar and phonetics (Bescherelle; Grevisse, Le bon usage; Wikipedia, French phonology), e caduc"
+  },
+  {
+   "stem": "Which sentence is spelled correctly? (Meaning: Perhaps he is ill.)",
+   "source": "Standard French grammar (Grevisse, Le bon usage), orthographe: peut-être et peut être"
+  },
+  {
+   "stem": "What does the acute accent show on the letter e in 'été' (summer)?",
+   "source": "Standard French grammar and phonetics (Bescherelle; Grevisse, Le bon usage; Wikipedia, French phonology), accents"
+  },
+  {
+   "stem": "What does the circumflex accent in 'forêt' (forest) often reflect in the history of the word?",
+   "source": "Standard French grammar and phonetics (Bescherelle; Grevisse, Le bon usage; Wikipedia, French phonology), historical spelling"
+  },
+  {
+   "stem": "Which main clause requires the subjunctive in the subordinate clause that follows 'que' in standard French?",
+   "source": "Standard French grammar and phonetics (Bescherelle; Grevisse, Le bon usage; Wikipedia, French phonology), emploi du subjonctif"
+  },
+  {
+   "stem": "How is the past subjunctive (subjonctif passé) formed in standard French?",
+   "source": "Standard French grammar and phonetics (Bescherelle; Grevisse, Le bon usage; Wikipedia, French phonology), subjonctif passé"
+  },
+  {
+   "stem": "Which is the adverb of manner formed from the adjective 'prudent' (careful) in standard French?",
+   "source": "Grevisse, Le bon usage (adverbes en -emment et -amment); Académie française, Questions de langue"
+  },
+  {
+   "stem": "A text that states a thesis and supports it with arguments and examples in order to convince the reader belongs to which text type?",
+   "source": "Standard French grammar and phonetics (Bescherelle; Grevisse, Le bon usage; Wikipedia, French phonology), typologie textuelle"
+  },
+  {
+   "stem": "Which sentence is spelled correctly? (Meaning: Where do you live, in Kigali or in Huye?)",
+   "source": "Standard French grammar and phonetics (Bescherelle; Grevisse, Le bon usage; Wikipedia, French phonology), homophones grammaticaux"
+  },
+  {
+   "stem": "Which statement about capital letters in standard French is correct?",
+   "source": "Standard French grammar and phonetics (Bescherelle; Grevisse, Le bon usage; Wikipedia, French phonology), emploi des majuscules"
+  },
+  {
+   "stem": "How many main tenses (ibihe bikuru) of the conjugated verb does the REB Senior 2 Kinyarwanda Student Book distinguish, and what are they?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 1.8 (Itondaguranshinga)"
+  },
+  {
+   "stem": "Which pair names the two subdivisions of the past tense group in the book?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 1.8"
+  },
+  {
+   "stem": "In the book, which present subdivision is used to tell events of the past as though they were happening now, as in a story?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 1.8"
+  },
+  {
+   "stem": "Which statement about the two subdivisions of the future in the book is correct?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 1.8"
+  },
+  {
+   "stem": "In the book's section on the umuvugo (poem), what is an 'umukarago'?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 7.5 (Umuvugo)"
+  },
+  {
+   "stem": "When the beats (utubangutso) of a line of an umuvugo are counted, how does the book count a long syllable?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 7.5"
+  },
+  {
+   "stem": "According to the book, how are two successive vowels counted when the first ends a word and the second begins the next word in the same line of an umuvugo?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 7.5"
+  },
+  {
+   "stem": "How many beats does each line of the sample poem used in the book to show the counting of beats have?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 7.5"
+  },
+  {
+   "stem": "Which of the following does the book give as one of the devices that embellish an umuvugo (iminozanganzo)?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 7.5"
+  },
+  {
+   "stem": "In the book's explanation of the proverb 'Usuzugura agafu kakakujyana ku mugezi' (He who despises a little flour will be taken by it to the river), to what kind of person would the proverb be addressed?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 5.4 (Imigani migufi)"
+  },
+  {
+   "stem": "In teaching beginners to read French, what is the starting point of the 'méthode syllabique'?",
+   "source": "Standard didactics of reading in French (méthode syllabique and méthode globale)"
+  },
+  {
+   "stem": "In the genre-based teaching-learning cycle for writing, which sequence is usual?",
+   "source": "Rothery, Callaghan and Martin, genre-based teaching-learning cycle (Sydney School)"
+  },
+  {
+   "stem": "Which set of components does the well-known analytic profile of Jacobs and others (1981) use to score writing?",
+   "source": "Jacobs, Zinkgraf, Wormuth, Hartfiel and Hughey, Testing ESL Composition (1981)"
+  },
+  {
+   "stem": "A learner says 'Elle a allé au marché.' The teacher asks 'Which auxiliary do we use with the verb aller?' without giving the correct form. Which type of corrective feedback in the classification of Lyster and Ranta (1997) is this?",
+   "source": "Lyster and Ranta (1997), Corrective feedback and learner uptake"
+  },
+  {
+   "stem": "In Littlewood's account of communicative language teaching (1981), what do 'pre-communicative activities' do?",
+   "source": "Littlewood, Communicative Language Teaching (1981)"
+  },
+  {
+   "stem": "In a synthetic phonics approach to reading, how do learners work out a new word?",
+   "source": "Early reading instruction: synthetic phonics (Rose Review, 2006; National Reading Panel, 2000)"
+  },
+  {
+   "stem": "In a 'dictée préparée' (prepared dictation), what do learners do before the teacher dictates the text?",
+   "source": "French school practice: dictée préparée and dictée non préparée"
+  },
+  {
+   "stem": "What do learners do in a sentence-combining exercise?",
+   "source": "Sentence combining in writing instruction (Hunt, 1965; Mellon, 1969; Strong, 1986)"
+  },
+  {
+   "stem": "What does 'contrastive rhetoric', a field associated with Robert Kaplan (1966), study?",
+   "source": "Kaplan (1966), Cultural thought patterns in inter-cultural education"
+  },
+  {
+   "stem": "In item analysis of a multiple-choice French test, what does it show when a distractor is chosen by no candidate at all?",
+   "source": "Item analysis and distractor analysis in language testing (Hughes, Testing for Language Teachers)"
+  },
+  {
+   "stem": "Which three components make up Dörnyei's L2 Motivational Self System?",
+   "source": "Dörnyei (2005), The Psychology of the Language Learner; Dörnyei (2009), The L2 Motivational Self System"
+  },
+  {
+   "stem": "In grammar teaching, what are 'consciousness-raising' activities (Rutherford and Sharwood Smith)?",
+   "source": "Rutherford and Sharwood Smith (1985), Consciousness-raising and universal grammar"
+  },
+  {
+   "stem": "Which statement correctly compares noun classification in Kinyarwanda and French?",
+   "source": "Wikipedia, Kinyarwanda (noun classes); REB Senior 2 Kinyarwanda Student Book; Wikipedia, French grammar (gender)"
+  },
+  {
+   "stem": "In the Course in General Linguistics of Ferdinand de Saussure, what does 'langue' name, as opposed to 'parole'?",
+   "source": "Saussure, Cours de linguistique générale (1916), langue and parole"
+  },
+  {
+   "stem": "In second-language research, what does 'willingness to communicate' (MacIntyre and others, 1998) refer to?",
+   "source": "MacIntyre, Clément, Dörnyei and Noels (1998), Conceptualizing willingness to communicate in a L2"
+  },
+  {
+   "stem": "Under the ICT Strategic Plan for RTB, which authoring tools does RTB plan to train teachers and content developers on, so that they can create digital content (learning objects)?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, action 2.2.2"
+  },
+  {
+   "stem": "With which system does Strategic Objective 1.5 of the ICT Strategic Plan connect RTB's eLearning platform through a single sign-on?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, strategic objective 1.5"
+  },
+  {
+   "stem": "The ICT Strategic Plan for Rwanda TVET Board that sets out RTB's eLearning goals carries which date and version?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, cover page"
+  },
+  {
+   "stem": "According to the Plan, with which unit does the Digital Technologies Division work to turn the developed curricula and instructional materials into digital content that is easily accessible online?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, section 6 (Digital Technologies Division)"
+  },
+  {
+   "stem": "Which of the following is NOT among the strategic gaps listed in section 7 of the Plan?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, section 7 (Strategic Gaps)"
+  },
+  {
+   "stem": "Which of the following is listed among the 'Future Needs' in section 8 of the Plan?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, section 8 (Future Needs)"
+  },
+  {
+   "stem": "Which anti-plagiarism solutions does action 1.1.8 of the Plan give as examples to be identified with their costs?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, action 1.1.8"
+  },
+  {
+   "stem": "Which technical integration is described as 'partly completed' under Strategic Objective 1.1?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, action 1.1.2"
+  },
+  {
+   "stem": "Which grammar points does the programme list for context 7?",
+   "source": "REB, Programme de français au second cycle, combinaisons non littéraires (2nd edition, Kigali 2022), Senior 6, context 7, grammaire"
+  },
+  {
+   "stem": "Which point does the programme list under 'Phonétique et orthographe' in context 7?",
+   "source": "REB, Programme de français au second cycle, combinaisons non littéraires (2nd edition, Kigali 2022), Senior 6, context 7, phonétique et orthographe"
+  },
+  {
+   "stem": "Which written-expression tasks does the programme set for context 7?",
+   "source": "REB, Programme de français au second cycle, combinaisons non littéraires (2nd edition, Kigali 2022), Senior 6, context 7, expression écrite"
+  },
+  {
+   "stem": "With which other areas does the programme link context 7?",
+   "source": "REB, Programme de français au second cycle, combinaisons non littéraires (2nd edition, Kigali 2022), Senior 6, context 7, liens avec d'autres domaines"
+  },
+  {
+   "stem": "Which oral expression task does the programme set for context 7?",
+   "source": "REB, Programme de français au second cycle, combinaisons non littéraires (2nd edition, Kigali 2022), Senior 6, context 7, contenu: expression orale"
+  }
+ ],
+ "kinyarwanda-and-kiswahili-teacher-a0-rtb-mock-exam-4": [
+  {
+   "stem": "According to the list of the homes of animals in the REB Senior 2 Kinyarwanda Student Book (section 1.4, ikeshamvugo), where do hyenas (impyisi) go home to?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 1.4"
+  },
+  {
+   "stem": "In the book's list of collective terms (section 1.4), which word names a herd of cattle?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 1.4"
+  },
+  {
+   "stem": "In the book's list of animal cries (section 1.4), which verb is used for the croaking of the frog (igikeri)?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 1.4"
+  },
+  {
+   "stem": "In the table of the indefinite pronoun (ikinyazina ndafutura) in the book, which pair gives the short form and the long form for class 1, as in 'another person'?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 6.6 (Ikinyazina ndafutura)"
+  },
+  {
+   "stem": "According to the book, what has replaced the custom of 'kwambikana umwishywa' in the weddings of today?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 5.5 (Ubukwe bwa Kinyarwanda)"
+  },
+  {
+   "stem": "In the book's section on inshoberamahanga, the sentence 'Kanaka agenda atera isekuru' is explained. What does the expression 'gutera isekuru' mean figuratively?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 7.2 (Inshoberamahanga)"
+  },
+  {
+   "stem": "In the book, how is the phrase 'another hill' written when the long indefinite pronoun follows the noun it qualifies?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 6.6"
+  },
+  {
+   "stem": "According to the book's account of the traditional Kinyarwanda wedding, which ceremony came first?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 5.5"
+  },
+  {
+   "stem": "In the book's account of the traditional wedding, who was the 'umuranga'?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 5.5"
+  },
+  {
+   "stem": "In the speech on gender equality in section 3.1 of the book, which proverb is quoted to stress that educating a woman benefits the whole nation?",
+   "source": "REB Ikinyarwanda Senior 2 Student Book (2020), section 3.1"
+  },
+  {
+   "stem": "To which noun class do the Kiswahili liquid nouns 'maji' (water) and 'mafuta' (oil) belong, as their agreement shows?",
+   "source": "Wikipedia, Swahili grammar (noun classes, class 6); Elon, Swahili grammar: mass and liquid ma- nouns"
+  },
+  {
+   "stem": "In the Kiswahili sentence 'Alikata mkate kwa kisu' (He cut the bread with a knife), what does 'kwa' express?",
+   "source": "Wikipedia, Swahili grammar and Swahili language; standard Kiswahili grammar (TUKI/BAKITA, Kamusi ya Kiswahili sanifu), prepositions"
+  },
+  {
+   "stem": "What is the plural of the Kiswahili noun 'ulimi' (tongue)?",
+   "source": "Wikipedia, Swahili grammar (noun classes 11 and 10); Kamusi ya Kiswahili sanifu, ulimi"
+  },
+  {
+   "stem": "In the Kiswahili verb 'kujipenda' (to love oneself), which element expresses the reflexive meaning?",
+   "source": "Wikipedia, Swahili grammar and Swahili language; standard Kiswahili grammar (TUKI/BAKITA, Kamusi ya Kiswahili sanifu), reflexive"
+  },
+  {
+   "stem": "How is the number 'eleven' expressed in Kiswahili?",
+   "source": "Wikipedia, Swahili grammar and Swahili language; standard Kiswahili grammar (TUKI/BAKITA, Kamusi ya Kiswahili sanifu), numerals"
+  },
+  {
+   "stem": "In the Kiswahili word 'nyumba' (house), which sound do the letters 'ny' represent?",
+   "source": "Wikipedia, Swahili language (phonology and orthography: the digraphs ch, sh, ng' and ny)"
+  },
+  {
+   "stem": "How many syllables does the Kiswahili word 'mtoto' (child) have, and why?",
+   "source": "Wikipedia, Swahili grammar and Swahili language; standard Kiswahili grammar (TUKI/BAKITA, Kamusi ya Kiswahili sanifu), syllable structure"
+  },
+  {
+   "stem": "In Kiswahili time-telling, to which time does 'saa mbili asubuhi' correspond?",
+   "source": "Wikipedia, Swahili grammar and Swahili language; standard Kiswahili grammar (TUKI/BAKITA, Kamusi ya Kiswahili sanifu), telling the time"
+  },
+  {
+   "stem": "Which description of the stanza of the utenzi (tendi), the form of the Kiswahili narrative poem, is correct?",
+   "source": "Wikipedia, Utenzi (metre and rhyme of the utenzi)"
+  },
+  {
+   "stem": "Which two meanings does the Kiswahili noun 'mwezi' have?",
+   "source": "Kamusi ya Kiswahili sanifu, mwezi"
+  },
+  {
+   "stem": "Which of the following Kiswahili novels was written by Mohamed Suleiman Mohamed?",
+   "source": "Library catalogues (Oxford University Press, Nairobi, 1976); Mkuki na Nyota; Wikipedia, Swahili literature"
+  },
+  {
+   "stem": "The name 'Swahili' comes from an Arabic word. What does that word mean?",
+   "source": "Wikipedia, Swahili language (etymology)"
+  },
+  {
+   "stem": "In the Language Experience Approach to teaching reading, where does the reading text come from?",
+   "source": "Language Experience Approach (Stauffer; Allen), reading instruction"
+  },
+  {
+   "stem": "What is 'positive transfer' (positive cross-linguistic influence) in second-language learning?",
+   "source": "Odlin (1989), Language Transfer; Wikipedia, Second-language acquisition"
+  },
+  {
+   "stem": "What is 'foreigner talk' in studies of second-language acquisition?",
+   "source": "Ferguson (1975), Toward a characterization of English foreigner talk"
+  },
+  {
+   "stem": "In the teaching of early reading, what is phonemic awareness?",
+   "source": "Early literacy instruction (National Reading Panel, 2000)"
+  },
+  {
+   "stem": "What does the intra-rater reliability of a marker of Kiswahili compositions show?",
+   "source": "Language testing: rater reliability (Hughes, Testing for Language Teachers; Weigle, Assessing Writing)"
+  },
+  {
+   "stem": "What do learners do in the pronunciation technique called 'shadowing'?",
+   "source": "Shadowing technique in pronunciation teaching (Murphy and Baker)"
+  },
+  {
+   "stem": "In Fleming's VARK model of learning preferences, what do the four letters stand for?",
+   "source": "Fleming and Mills (1992), Not another inventory, rather a catalyst for reflection (VARK)"
+  },
+  {
+   "stem": "Which Kiswahili greeting do younger people use to show respect to an older person, and what is the traditional reply?",
+   "source": "Kiswahili greetings and register (Wikipedia, Swahili language; Kamusi ya Kiswahili sanifu)"
+  },
+  {
+   "stem": "In early grade reading assessments such as EGRA, what does the measure of 'oral reading fluency' record?",
+   "source": "Early Grade Reading Assessment (RTI International), oral reading fluency subtask"
+  },
+  {
+   "stem": "What is a 'backchannel' response in conversation?",
+   "source": "Yngve (1970), On getting a word in edgewise (back-channel responses)"
+  },
+  {
+   "stem": "According to Schumann's acculturation model, which factor mainly affects how well a learner acquires a second language in the community of its speakers?",
+   "source": "Schumann (1978), The acculturation model for second-language acquisition"
+  },
+  {
+   "stem": "Which three dimensions are commonly used in research on tasks to describe second-language performance, in the CAF framework?",
+   "source": "Skehan (1998), A Cognitive Approach to Language Learning (complexity, accuracy, fluency)"
+  },
+  {
+   "stem": "In reading comprehension, what is a schema?",
+   "source": "Bartlett (1932); Anderson, schema theory of reading"
+  },
+  {
+   "stem": "Which linguist proposed that children are born with an innate language acquisition device?",
+   "source": "Chomsky, innate language acquisition device (Wikipedia, Second-language acquisition)"
+  },
+  {
+   "stem": "How do global errors differ from local errors, in the classification of Burt and Kiparsky (1972)?",
+   "source": "Burt and Kiparsky (1972), The Gooficon: global and local errors"
+  },
+  {
+   "stem": "According to Strategic Objective 2.3 of the ICT Strategic Plan, what is to be done to every online course before it is published?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, action 2.3.2"
+  },
+  {
+   "stem": "What does the section of the ICT Strategic Plan on engagement and capacity building say about the completion of a training session?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, Policy Implementation Guidelines, section on engagement and capacity building of school, students and staff"
+  },
+  {
+   "stem": "Which technology does action 1.2.2 of the ICT Strategic Plan propose to research and acquire in order to support eLearning users?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, action 1.2.2"
+  },
+  {
+   "stem": "Which action is listed first under Strategic Objective 3.1, on the eLearning policy?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, strategic objective 3.1"
+  },
+  {
+   "stem": "Which of the following is NOT among the emerging technologies that Strategic Objective 3.3 asks RTB to track with experts from industry and development partners?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, action 3.3.1"
+  },
+  {
+   "stem": "With which institutions does action 4.1.2 say RTB will work on the national broadband projects that aim to upgrade broadband for education?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, action 4.1.2"
+  },
+  {
+   "stem": "Which local providers does action 4.1.1 name among those with which RTB should explore opportunities for internet connectivity?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, action 4.1.1"
+  },
+  {
+   "stem": "What does action 4.4.5 propose to promote amongst local internet service providers?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, action 4.4.5"
+  },
+  {
+   "stem": "How many periods does the syllabus allot to the Senior 6 topic 'Hotuba na ufupisho' (speeches and summaries)?",
+   "source": "REB, Muhtasari wa somo la Kiswahili, language combination (LFK), Kigali, August 2022, section 5.4 (Kidato cha sita), topic Hotuba na ufupisho"
+  },
+  {
+   "stem": "Which grammar content is taught with the Senior 6 topic on the explanation of the genres of written literature (Ufafanuzi wa tanzu za fasihi andishi)?",
+   "source": "REB, Muhtasari wa somo la Kiswahili, language combination (LFK), Kigali, August 2022, section 5.4 (Kidato cha sita), topic Ufafanuzi wa tanzu za fasihi andishi"
+  },
+  {
+   "stem": "Which pair of Rwandan dramas does the syllabus give as examples when learners defend the impact of drama on the well-being of Rwandan society?",
+   "source": "REB, Muhtasari wa somo la Kiswahili, language combination (LFK), Kigali, August 2022, section 5.4 (Kidato cha sita), utanzu wa tamthilia"
+  },
+  {
+   "stem": "Which resource does the syllabus list among the materials for the Senior 6 topic on speeches and summaries?",
+   "source": "REB, Muhtasari wa somo la Kiswahili, language combination (LFK), Kigali, August 2022, section 5.4 (Kidato cha sita), zana/vifaa, hotuba na ufupisho"
+  },
+  {
+   "stem": "To which other subjects does the syllabus say the Senior 6 topic on speeches and summaries is related?",
+   "source": "REB, Muhtasari wa somo la Kiswahili, language combination (LFK), Kigali, August 2022, section 5.4 (Kidato cha sita), uhusiano wa mada na masomo mengine"
+  }
+ ],
+ "french-and-kiswahili-teacher-a0-rtb-mock-exam-4": [
+  {
+   "stem": "In traditional French grammar, which of the following is an impersonal mood (mode impersonnel) of the verb?",
+   "source": "Standard French grammar and literary history (Bescherelle; Grevisse, Le bon usage; Lagarde et Michard), modes personnels et impersonnels"
+  },
+  {
+   "stem": "In a literary text a sentence reads 'Quand il eut fini, il partit.' (When he had finished, he left). Which tense is 'eut fini'?",
+   "source": "Standard French grammar and literary history (Bescherelle; Grevisse, Le bon usage; Lagarde et Michard), passé antérieur"
+  },
+  {
+   "stem": "In the present indicative, which of the following verbs has a 'vous' form that ends in -tes?",
+   "source": "Standard French grammar and literary history (Bescherelle; Grevisse, Le bon usage; Lagarde et Michard), présent de l'indicatif des verbes irréguliers"
+  },
+  {
+   "stem": "Which is the correct futur simple of 'envoyer' (to send) with 'je'?",
+   "source": "Standard French grammar and literary history (Bescherelle; Grevisse, Le bon usage; Lagarde et Michard), futur simple, verbes en -oyer"
+  },
+  {
+   "stem": "In French versification, what is a 'rime embrassée'?",
+   "source": "Standard French grammar and literary history (Bescherelle; Grevisse, Le bon usage; Lagarde et Michard), versification: les rimes"
+  },
+  {
+   "stem": "How is a French sonnet built?",
+   "source": "Standard French grammar and literary history (Bescherelle; Grevisse, Le bon usage; Lagarde et Michard), versification: le sonnet"
+  },
+  {
+   "stem": "Which philosopher wrote the 'Discours de la méthode' (1637), in which the thought 'je pense, donc je suis' appears?",
+   "source": "Standard French grammar and literary history (Bescherelle; Grevisse, Le bon usage; Lagarde et Michard), littérature du XVIIe siècle: Descartes"
+  },
+  {
+   "stem": "Which work by Montesquieu (1748) is best known for its discussion of the separation of powers?",
+   "source": "Standard French grammar and literary history (Bescherelle; Grevisse, Le bon usage; Lagarde et Michard), littérature du XVIIIe siècle: Montesquieu"
+  },
+  {
+   "stem": "Which seventeenth-century writer left the 'Pensées', published after his death in 1670 as an unfinished defence of the Christian faith?",
+   "source": "Standard French grammar and literary history (Bescherelle; Grevisse, Le bon usage; Lagarde et Michard), littérature du XVIIe siècle: Pascal"
+  },
+  {
+   "stem": "Which group of sixteenth-century poets, with Ronsard and Du Bellay among them, aimed to enrich the French language and poetry by imitating the Ancients?",
+   "source": "Standard French grammar and literary history (Bescherelle; Grevisse, Le bon usage; Lagarde et Michard), littérature du XVIe siècle: la Pléiade"
+  },
+  {
+   "stem": "What did the Ordonnance de Villers-Cotterêts (1539), issued by King François I, require?",
+   "source": "Standard French grammar and literary history (Bescherelle; Grevisse, Le bon usage; Lagarde et Michard), histoire de la langue française"
+  },
+  {
+   "stem": "In the Kiswahili question 'Kwa nini umechelewa?' (Why are you late?), what does 'kwa nini' ask about?",
+   "source": "Wikipedia, Swahili grammar and Swahili language; standard Kiswahili grammar (TUKI/BAKITA, Kamusi ya Kiswahili sanifu), question words"
+  },
+  {
+   "stem": "In Kiswahili, which set gives the correct forms of the noun built on the stem -swahili for the language, for one person and for several people?",
+   "source": "Wikipedia, Swahili language (names Kiswahili, Mswahili, Waswahili); Wikipedia, Swahili grammar (noun classes)"
+  },
+  {
+   "stem": "How is a negative command addressed to one person, 'Don't read!', formed in Kiswahili?",
+   "source": "Wikipedia, Swahili grammar and Swahili language; standard Kiswahili grammar (TUKI/BAKITA, Kamusi ya Kiswahili sanifu), negative subjunctive and imperative"
+  },
+  {
+   "stem": "Which noun is the diminutive of 'mtoto' (child) and means 'baby, infant'?",
+   "source": "Wikipedia, Swahili grammar and Swahili language; standard Kiswahili grammar (TUKI/BAKITA, Kamusi ya Kiswahili sanifu), diminutives with ki-"
+  },
+  {
+   "stem": "In which city is the secretariat of the East African Kiswahili Commission (EAKC), an institution of the East African Community, based?",
+   "source": "East African Community, East African Kiswahili Commission (kiswahili.eac.int; EAC press releases on the EAKC offices in Stone Town, Zanzibar)"
+  },
+  {
+   "stem": "Kiswahili is a working language of which of the following organisations?",
+   "source": "African Union, Assembly/AU/Dec.832(XXXV), February 2022 (AfricanLII); Wikipedia, Swahili language (status)"
+  },
+  {
+   "stem": "Kiswahili is one of the four national languages of which country?",
+   "source": "Wikipedia, Swahili language (national language of the Democratic Republic of the Congo)"
+  },
+  {
+   "stem": "Which of the following Kiswahili words is a loanword from Portuguese?",
+   "source": "Wiktionary, entries gereza, baiskeli, dakika and kamusi; Wikipedia, Swahili language (loanwords from Portuguese, English and Arabic)"
+  },
+  {
+   "stem": "Why is Monday called 'Jumatatu' in Kiswahili, a word that contains the numeral 'tatu' (three)?",
+   "source": "Wikipedia, Swahili grammar and Swahili language; standard Kiswahili grammar (TUKI/BAKITA, Kamusi ya Kiswahili sanifu), days of the week"
+  },
+  {
+   "stem": "Which Kiswahili noun meaning 'writer' is derived from the verb 'kuandika' (to write)?",
+   "source": "Wikipedia, Swahili grammar and Swahili language; standard Kiswahili grammar (TUKI/BAKITA, Kamusi ya Kiswahili sanifu), agent nouns"
+  },
+  {
+   "stem": "Which form means 'we do not read' (negative present) in Kiswahili?",
+   "source": "Wikipedia, Swahili grammar and Swahili language; standard Kiswahili grammar (TUKI/BAKITA, Kamusi ya Kiswahili sanifu), negation"
+  },
+  {
+   "stem": "The méthode structuro-globale audiovisuelle (SGAV), developed in the 1950s and 1960s for teaching French as a foreign language, presented the language mainly through what?",
+   "source": "History of French as a foreign language: SGAV (Guberina, Rivenc; Voix et images de France)"
+  },
+  {
+   "stem": "The verbo-tonal method of pronunciation correction, developed by Petar Guberina, gives priority to what?",
+   "source": "Guberina, la méthode verbo-tonale de correction phonétique"
+  },
+  {
+   "stem": "What is 'Un niveau-seuil' (1976), a landmark text in the teaching of French?",
+   "source": "Coste, Courtillon, Ferenczi, Martins-Baltar, Papo and Roulet (1976), Un niveau-seuil"
+  },
+  {
+   "stem": "How does task-based assessment differ from a discrete-point test?",
+   "source": "Brown, Hudson and Norris, task-based language assessment"
+  },
+  {
+   "stem": "What is the main difference between a checklist and a rubric for assessing a learner's oral presentation in French?",
+   "source": "Classroom assessment tools: checklists and rubrics"
+  },
+  {
+   "stem": "A syllabus that is organised around settings such as 'at the post office' and 'at the hotel', and that selects the language for each setting, is called which type of syllabus?",
+   "source": "Types of language syllabus (Richards and Rodgers; Nunan, Syllabus Design)"
+  },
+  {
+   "stem": "What is an item bank in language testing?",
+   "source": "Language testing: item banking (Bachman, Fundamental Considerations in Language Testing)"
+  },
+  {
+   "stem": "What does miscue analysis of a learner's oral reading examine?",
+   "source": "Goodman (1969), miscue analysis of oral reading"
+  },
+  {
+   "stem": "In the whole language approach to teaching reading, how are children expected to learn to read?",
+   "source": "Goodman (1986), What's Whole in Whole Language"
+  },
+  {
+   "stem": "In Rasch measurement, how are the difficulty of test items and the ability of candidates reported?",
+   "source": "Bond and Fox (2015), Applying the Rasch Model; McNamara, Measuring Second Language Performance"
+  },
+  {
+   "stem": "In Michael Long's terms, what is 'focus on form' in language teaching?",
+   "source": "Long (1991), Focus on form: a design feature in language teaching methodology"
+  },
+  {
+   "stem": "Which aspect of test validity concerns the social consequences of using a test and of the interpretations made from its scores?",
+   "source": "Messick (1989), Validity, in Educational Measurement"
+  },
+  {
+   "stem": "In Halliday's description of register, which three variables are named?",
+   "source": "Halliday and Hasan (1985), Language, Context and Text: register variables"
+  },
+  {
+   "stem": "In the politeness theory of Brown and Levinson, what is a 'face-threatening act'?",
+   "source": "Brown and Levinson (1987), Politeness: Some Universals in Language Usage"
+  },
+  {
+   "stem": "Which of the following French expressions is deictic, that is, its reference depends on the speaker and on the situation of speaking?",
+   "source": "Levinson (1983), Pragmatics, chapter on deixis"
+  },
+  {
+   "stem": "According to the implementation guidelines of the ICT Strategic Plan on eLearning systems, which type of solutions should be given priority when systems are selected?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, Policy Implementation Guidelines, section on developing eLearning systems"
+  },
+  {
+   "stem": "Where do the guidelines of the ICT Strategic Plan say that Wi-Fi access should be deployed in schools?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, Policy Implementation Guidelines, section on connectivity and digital devices"
+  },
+  {
+   "stem": "Which of the following does the Plan list among the guidelines for ensuring the sustainability of its policy goals?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, Policy Implementation Guidelines, section on sustainability of the policy goals"
+  },
+  {
+   "stem": "Under Strategic Objective 5.1, who is designated in each school to coordinate the departmental eLearning champions?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, action 5.1.1"
+  },
+  {
+   "stem": "Which mechanism does action 5.4.2 propose in order to recognise teachers?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, action 5.4.2"
+  },
+  {
+   "stem": "Which of the following is NOT named among the assistive items under Strategic Objective 6.1?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, strategic objective 6.1 and action 6.1.3"
+  },
+  {
+   "stem": "Which course design does action 6.2.1 require so that content is accessible to people with disabilities?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, action 6.2.1"
+  },
+  {
+   "stem": "Which of the following is listed among the actions under Strategic Objective 7.4, on the commercialisation of eLearning content?",
+   "source": "RTB, ICT Strategic Plan for Rwanda TVET Board, Version 1, December 2022, action 7.4.1"
+  },
+  {
+   "stem": "Which tenses does the programme list for the conjugation of verbs in context 5?",
+   "source": "REB, Programme de français au tronc commun (Kigali 2022), 2nd year, context 5: Faits divers, grammaire"
+  },
+  {
+   "stem": "Which ways of asking a question does the programme list for context 5?",
+   "source": "REB, Programme de français au tronc commun (Kigali 2022), 2nd year, context 5: Faits divers, grammaire"
+  },
+  {
+   "stem": "Which phonetic point does the programme list for context 5?",
+   "source": "REB, Programme de français au tronc commun (Kigali 2022), 2nd year, context 5: Faits divers, phonétique"
+  },
+  {
+   "stem": "Which oral and written expression activity does the programme set for context 5?",
+   "source": "REB, Programme de français au tronc commun (Kigali 2022), 2nd year, context 5: Faits divers, expression orale et écrite"
+  },
+  {
+   "stem": "Which of the following words does the programme list among the vocabulary of context 5?",
+   "source": "REB, Programme de français au tronc commun (Kigali 2022), 2nd year, context 5: Faits divers, exploitation lexicale"
+  }
  ]
 }
