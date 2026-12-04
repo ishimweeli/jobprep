@@ -64218,5 +64218,409 @@
    "stem": "What does the NHS page say about washing laundry when someone has head lice?",
    "source": "NHS, Head lice and nits (https://www.nhs.uk/conditions/head-lice-and-nits/), treatment basics"
   }
+ ],
+ "ict-teacher-a0-rtb-mock-exam-5": [
+  {
+   "stem": "A flood of requests from thousands of compromised devices makes a school e-learning portal unreachable for trainees, although no data is read or changed. Which security property is attacked?",
+   "source": "NIST CSRC Glossary: availability (44 U.S.C. 3542; FIPS 199)"
+  },
+  {
+   "stem": "According to NIST SP 800-63B-4 (Digital Identity Guidelines: Authentication and Authenticator Management), which of the following must verifiers and credential service providers NOT do for passwords?",
+   "source": "NIST SP 800-63B-4, Digital Identity Guidelines: Authentication and Authenticator Management (2025), section 3.1.1.2 (pages.nist.gov/800-63-4/sp800-63b.html)"
+  },
+  {
+   "stem": "What does the zero trust approach described in NIST SP 800-207 assume about devices and user accounts on a network?",
+   "source": "NIST SP 800-207, Zero Trust Architecture (August 2020), abstract and section 1 (csrc.nist.gov/pubs/sp/800/207/final)"
+  },
+  {
+   "stem": "A vulnerability scanner reports a flaw with a CVSS base score of 9.8. Which qualitative severity rating does the CVSS specification give to this score?",
+   "source": "FIRST, Common Vulnerability Scoring System, Specification Document, qualitative severity rating scale (first.org/cvss/specification-document); the same ranges apply in version 3.1"
+  },
+  {
+   "stem": "What does the Python 3 expression [x * x for x in range(1, 8) if x % 2 == 1] return?",
+   "source": "Python 3 documentation, The Python Tutorial, section 5.1.3 List Comprehensions"
+  },
+  {
+   "stem": "A technician uses SHA-256 to check that a downloaded installer was not damaged or altered on the way. Which statement about SHA-256 is correct?",
+   "source": "NIST FIPS 180-4, Secure Hash Standard (SHS)"
+  },
+  {
+   "stem": "In public-key cryptography, which keys are used to create and to verify a digital signature?",
+   "source": "NIST FIPS 186-5, Digital Signature Standard (DSS)"
+  },
+  {
+   "stem": "Attackers take username and password pairs stolen in a data breach at one website and try them automatically on the login pages of other websites. What is this attack called?",
+   "source": "OWASP Community, Credential stuffing (community.owasp.org/attacks/Credential_stuffing)"
+  },
+  {
+   "stem": "An e-mail addressed by name to the school accountant mentions the real head teacher and a real supplier, and urgently asks for a change of bank account details. What is this kind of attack called?",
+   "source": "NIST CSRC Glossary: phishing (spear phishing is the targeted form)"
+  },
+  {
+   "stem": "A trainee says that a website must be safe because the browser shows a padlock beside the https address. What does the padlock actually show?",
+   "source": "RFC 8446 (TLS 1.3), section 1; MDN Web Docs, Transport Layer Security"
+  },
+  {
+   "stem": "In standard SQL, which condition selects the rows of a TRAINEE table whose name starts with the letter K?",
+   "source": "PostgreSQL documentation, section 9.7.1 LIKE"
+  },
+  {
+   "stem": "A trainer runs UPDATE results SET mark = 0; with no WHERE clause on a table that holds 250 rows. What happens in standard SQL?",
+   "source": "PostgreSQL documentation, UPDATE statement"
+  },
+  {
+   "stem": "Each trade has many trainees, and each trainee belongs to exactly one trade. Where should the foreign key be placed in a relational design?",
+   "source": "Foreign key and Entity-relationship model (Wikipedia); PostgreSQL documentation, section 5.4.5 Foreign Keys"
+  },
+  {
+   "stem": "What is the difference between DELETE FROM trainee; and DROP TABLE trainee; in SQL?",
+   "source": "PostgreSQL documentation, DELETE and DROP TABLE"
+  },
+  {
+   "stem": "What does the Python 3 statement print(17 // 5, 17 % 5) display?",
+   "source": "Python 3 documentation, The Python Tutorial, section 3.1.1 Numbers"
+  },
+  {
+   "stem": "How many times does the body of the loop for n in range(2, 11, 3): run in Python 3?",
+   "source": "Python 3 documentation, Built-in Types: Ranges"
+  },
+  {
+   "stem": "What does the Python expression 'Rwanda'[1:4] return?",
+   "source": "Python 3 documentation, The Python Tutorial, section 3.1.2 Text (strings)"
+  },
+  {
+   "stem": "A trainee runs t = (1, 2, 3) and then t[0] = 10 in Python 3. What happens?",
+   "source": "Python 3 documentation, The Python Tutorial, section Tuples and Sequences; The Python Language Reference, Data model (tuples are immutable sequences)"
+  },
+  {
+   "stem": "A trainee saves a piano performance as a standard MIDI file. What does the file contain?",
+   "source": "MIDI Manufacturers Association, MIDI 1.0 specification (1983); MIDI (Wikipedia): MIDI itself contains no sound"
+  },
+  {
+   "stem": "Which statement about the SVG image format is correct?",
+   "source": "W3C, Scalable Vector Graphics (SVG) 2, Introduction (w3.org/TR/SVG2/intro.html)"
+  },
+  {
+   "stem": "In the ISTE Standards for Educators, an educator who uses assessment data to guide instruction and to help students reach their learning goals is meeting which standard?",
+   "source": "ISTE Standards for Educators (iste.org/standards/educators)"
+  },
+  {
+   "stem": "A laboratory has 12 computers for 36 trainees. The trainer splits the class into three groups that change station every 30 minutes: a computer station for online practice, a teacher-led station and a paper-based task station. Which blended-learning model is this?",
+   "source": "Christensen Institute, Classifying K-12 Blended Learning (Staker and Horn, 2012)"
+  },
+  {
+   "stem": "Trainees change system settings during an operating-system administration practical. The next group must start from the same clean state on virtual-machine workstations. What is the most efficient way to prepare them?",
+   "source": "Oracle VirtualBox User Manual, Snapshots"
+  },
+  {
+   "stem": "An expert programmer who teaches finds that trainees struggle with a topic that seems obvious to the trainer, who cannot see why it is hard. What is this tendency called in research on teaching?",
+   "source": "Nathan, M. J., Koedinger, K. R. and Alibali, M. W. (2001) Expert blind spot: when content knowledge eclipses pedagogical content knowledge; Nathan, M. J. and Petrosino, A. (2003) Expert blind spot among preservice teachers, American Educational Research Journal 40(4)"
+  },
+  {
+   "stem": "Which feature best distinguishes an e-portfolio used to assess practical competence from a plain folder of files?",
+   "source": "Barrett, H. (2007) Researching electronic portfolios and learner engagement, Journal of Adolescent and Adult Literacy 50(6)"
+  },
+  {
+   "stem": "Dunlosky and colleagues (2013) rated ten learning techniques for their usefulness. Which of the following received a LOW utility rating?",
+   "source": "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J. and Willingham, D. T. (2013) Improving students' learning with effective learning techniques, Psychological Science in the Public Interest 14(1)"
+  },
+  {
+   "stem": "A trainer gives Linux practice exercises in which different kinds of commands, for files, users and networks, are mixed within the same session instead of practising one kind at a time. What is this arrangement called, and what does research suggest about it?",
+   "source": "Rohrer, D. and Taylor, K. (2007) The shuffling of mathematics problems improves learning, Instructional Science 35(6), 481-498"
+  },
+  {
+   "stem": "In a lesson on security testing, the trainer uses the four-phase penetration testing methodology of NIST SP 800-115. Which phase is the one in which previously identified vulnerabilities are verified by attempting to exploit them?",
+   "source": "NIST SP 800-115, Technical Guide to Information Security Testing and Assessment (2008), section 5.2.1 Penetration Testing Phases"
+  },
+  {
+   "stem": "Which action best keeps an ICT module aligned with current industry practice, as the duty to keep training relevant requires?",
+   "source": "MIFOTRA advert 261100043 (RTB), duties on keeping training relevant and engaging industry partners; MINEDUC, TVET Policy in Rwanda (2008), demand-led competence-based training"
+  },
+  {
+   "stem": "Which of the following is NOT an appropriate condition for a port-scanning practical in a network security lesson?",
+   "source": "NIST SP 800-115, Technical Guide to Information Security Testing and Assessment, section 2 (rules of engagement and authorisation)"
+  },
+  {
+   "stem": "A trainer wants trainees to build troubleshooting skill on computer hardware. Which practical design is most effective?",
+   "source": "CompTIA A+ troubleshooting methodology (document findings); competence-based training practice of graded authentic tasks"
+  },
+  {
+   "stem": "The school has limited bandwidth, and 30 laboratory computers need the same operating-system updates before a practical. Which approach saves the most internet bandwidth?",
+   "source": "Microsoft Learn, Windows Server Update Services (WSUS) overview"
+  },
+  {
+   "stem": "Under Article 28 of Law No 60/2018 on prevention and punishment of cyber crimes, what penalty applies to a person who intentionally sells or unlawfully uses malware to cause damage to a computer system?",
+   "source": "Law No 60/2018 of 22/08/2018 on prevention and punishment of cyber crimes (Official Gazette Special of 25/09/2018), Article 28"
+  },
+  {
+   "stem": "Which act is the offence of cyber-stalking under Article 35 of Law No 60/2018 on prevention and punishment of cyber crimes?",
+   "source": "Law No 60/2018 of 22/08/2018 on prevention and punishment of cyber crimes (Official Gazette Special of 25/09/2018), Article 35"
+  },
+  {
+   "stem": "Under Article 37 of Law No 60/2018, what penalty is provided for spamming, such as intentionally sending unsolicited messages repeatedly to a large number of persons without authorisation from a competent organ?",
+   "source": "Law No 60/2018 of 22/08/2018, Article 37 (Official Gazette Special of 25/09/2018)"
+  },
+  {
+   "stem": "Under Article 5 of Ministerial Instructions No 001/MINICT/2024 of 22/01/2024 on child online protection, which obligation is placed on internet service providers?",
+   "source": "Ministerial Instructions No 001/MINICT/2024 of 22/01/2024 on child online protection (Official Gazette Special of 23/01/2024), Article 5(b)"
+  },
+  {
+   "stem": "Which of the following is NOT a duty of a cybercafe or public Wi-Fi access provider under Article 6 of Ministerial Instructions No 001/MINICT/2024 on child online protection?",
+   "source": "Ministerial Instructions No 001/MINICT/2024 of 22/01/2024 (Official Gazette Special of 23/01/2024), Articles 5(e) and 6"
+  },
+  {
+   "stem": "Which of the following programmes is NOT listed under the family \"ICT and Multimedia\" in the RTB flyer \"TVET programs with amazing opportunities\"?",
+   "source": "Rwanda TVET Board, flyer \"TVET programs with amazing opportunities\" (list of available TVET programmes)"
+  },
+  {
+   "stem": "In the education-system diagram of the RTB flyer \"TVET programs with amazing opportunities\", which qualification follows the Bachelor of Technology (B-Tech) in the polytechnic pathway?",
+   "source": "Rwanda TVET Board, flyer \"TVET programs with amazing opportunities\", Rwanda education system diagram"
+  },
+  {
+   "stem": "According to the ICT Sector Strategic Plan 2024-2029, how many citizens had the Digital Ambassadors Program trained in basic digital skills as of 2023?",
+   "source": "Ministry of ICT and Innovation, ICT Sector Strategic Plan 2024-2029, section on digital skills (Digital Ambassadors Program)"
+  },
+  {
+   "stem": "According to the executive summary of the 2022 strategy, digital exclusion is caused by barriers that fall into which two broad categories?",
+   "source": "Ministry of ICT and Innovation, The Rwanda National Digital Inclusion Strategy (2022), Executive Summary"
+  },
+  {
+   "stem": "Primary data collected in six rural districts identified which three barriers as the top ones to the adoption and use of digital solutions?",
+   "source": "The Rwanda National Digital Inclusion Strategy (2022), Executive Summary"
+  },
+  {
+   "stem": "Which of the following is NOT one of the six priorities that the strategy says it seeks to prioritise?",
+   "source": "The Rwanda National Digital Inclusion Strategy (2022), Executive Summary (priorities)"
+  },
+  {
+   "stem": "According to the executive summary of the 2022 strategy, what is the objective of the National Digital Inclusion Council?",
+   "source": "The Rwanda National Digital Inclusion Strategy (2022), Executive Summary"
+  },
+  {
+   "stem": "Which groups does the strategy name as traditionally excluded from the digital transformation journey unless deliberate interventions are put in place?",
+   "source": "The Rwanda National Digital Inclusion Strategy (2022), Executive Summary"
+  },
+  {
+   "stem": "Which essential characteristic lets a consumer provision capabilities such as server time and network storage as needed, automatically, without requiring human interaction with each service provider?",
+   "source": "NIST SP 800-145, The NIST Definition of Cloud Computing (September 2011), section 2, Essential Characteristics"
+  },
+  {
+   "stem": "In the NIST definition of cloud computing, what does resource pooling mean?",
+   "source": "NIST SP 800-145 (September 2011), section 2, Essential Characteristics"
+  },
+  {
+   "stem": "In the Infrastructure as a Service model defined in the document, what does the consumer control?",
+   "source": "NIST SP 800-145 (September 2011), section 2, Service Models"
+  },
+  {
+   "stem": "Which of the following is NOT one of the four deployment models defined in the document?",
+   "source": "NIST SP 800-145 (September 2011), section 2, Deployment Models"
+  },
+  {
+   "stem": "Which statement about the public cloud deployment model is correct according to the document?",
+   "source": "NIST SP 800-145 (September 2011), section 2, Deployment Models"
+  }
+ ],
+ "software-development-teacher-a0-rtb-mock-exam-5": [
+  {
+   "stem": "A client calls a protected API endpoint with an expired access token. According to RFC 9110, which status code tells the client that the request lacks valid authentication credentials?",
+   "source": "RFC 9110 HTTP Semantics (June 2022), sections 15.5.2 and 15.5.4"
+  },
+  {
+   "stem": "A trainee record has ten fields, and only the phone number must change. Which HTTP method, defined in RFC 5789, is designed to apply such a partial modification to a resource?",
+   "source": "RFC 5789 PATCH Method for HTTP (March 2010), sections 1 and 2; RFC 9110, section 9.3.4"
+  },
+  {
+   "stem": "An API allows each client 100 requests per minute. Which status code does RFC 6585 define for a client that sends too many requests in a given time, and which header may tell the client when to try again?",
+   "source": "RFC 6585 Additional HTTP Status Codes (April 2012), section 4"
+  },
+  {
+   "stem": "A browser holds a cached copy of a stylesheet that the server labelled with an ETag. Which request header lets the browser ask for the file only if it has changed, and which status code does the server return if it has not?",
+   "source": "MDN Web Docs, HTTP conditional requests; RFC 9110 sections 13.1.2 and 15.4.5"
+  },
+  {
+   "stem": "Which of the following is NOT one of the architectural constraints of REST described in chapter 5 of Roy Fielding's doctoral dissertation?",
+   "source": "Fielding, R. (2000) Architectural Styles and the Design of Network-based Software Architectures, chapter 5, sections 5.1.2 to 5.1.6"
+  },
+  {
+   "stem": "A session cookie must not be readable by JavaScript running in the page, to limit the damage that cross-site scripting can do. Which Set-Cookie attribute achieves this?",
+   "source": "MDN Web Docs, Set-Cookie header (HttpOnly, Secure, SameSite, Max-Age)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the ten categories of the OWASP Top 10:2025?",
+   "source": "OWASP Top 10:2025 (top10.owasp.org/2025), list of categories A01 to A10"
+  },
+  {
+   "stem": "According to the OWASP Password Storage Cheat Sheet, which algorithm is the first choice for hashing newly stored passwords?",
+   "source": "OWASP Password Storage Cheat Sheet (cheatsheetseries.owasp.org), section Password Hashing Algorithms"
+  },
+  {
+   "stem": "A single-page application served from https://app.example.org sends a PUT request with a JSON body to an API at https://api.example.org. Before it sends that request, the browser sends a preflight request. Which method does the preflight use?",
+   "source": "MDN Web Docs, Cross-Origin Resource Sharing (CORS), preflighted requests"
+  },
+  {
+   "stem": "Which statement about a signed JSON Web Token (JWT) in compact serialisation is NOT correct?",
+   "source": "RFC 7519 JSON Web Token (May 2015); RFC 7515 JSON Web Signature, section 3.1"
+  },
+  {
+   "stem": "A developer has just committed by mistake and wants to undo that commit but keep all of its changes staged, ready to commit again. Which command does this, according to Pro Git?",
+   "source": "Pro Git, Git Tools: Reset Demystified (git-scm.com/book/en/v2/Git-Tools-Reset-Demystified)"
+  },
+  {
+   "stem": "A file named config.local was committed last week. It is now added to .gitignore, but Git still reports changes to it. Why?",
+   "source": "Pro Git, Git Basics: Recording Changes to the Repository (Ignoring Files); gitignore documentation"
+  },
+  {
+   "stem": "The branch main points to commit C3. The branch feature has two further commits, C4 and C5, made on top of C3, and main has no new commits. What does git merge feature do when it is run on main?",
+   "source": "Pro Git, Git Branching: Basic Branching and Merging"
+  },
+  {
+   "stem": "Which statement about rebasing is NOT correct, according to Pro Git?",
+   "source": "Pro Git, Git Branching: Rebasing, The Perils of Rebasing"
+  },
+  {
+   "stem": "A form accepts an age from 18 to 60 inclusive. Which set of test values applies boundary value analysis, using each boundary value and its nearest neighbour in the adjacent invalid partition?",
+   "source": "ISTQB Certified Tester Foundation Level Syllabus, black-box techniques: boundary value analysis"
+  },
+  {
+   "stem": "A program sets discount = 0, then runs the statement \"if total > 100: discount = 10\" with no else part, and finally prints discount. One test with total = 150 is run. Which statement is correct?",
+   "source": "ISTQB Certified Tester Foundation Level Syllabus, white-box techniques: statement coverage and branch coverage"
+  },
+  {
+   "stem": "A regression was introduced in one of 64 candidate commits. Using git bisect, which performs a binary search, what is the largest number of test steps needed to find the first bad commit?",
+   "source": "Pro Git, Git Tools: Debugging with Git (Binary search with git bisect)"
+  },
+  {
+   "stem": "A sorted list holds 3, 8, 12, 15, 21, 27, 34, 40 at positions 0 to 7. A binary search for 27 starts with low = 0 and high = 7 and each time compares the target with the item at mid = (low + high) // 2. How many items are compared with 27 before it is found?",
+   "source": "Binary search algorithm (Wikipedia); Python documentation, bisect module"
+  },
+  {
+   "stem": "A bubble sort pass compares each pair of neighbouring items from left to right and swaps them when the left item is larger. What is the list [5, 1, 4, 2, 8] after the first complete pass?",
+   "source": "Bubble sort (Wikipedia), step-by-step example"
+  },
+  {
+   "stem": "The values 50, 30, 70, 20, 40 and 60 are inserted in this order into an empty binary search tree. Which sequence does a post-order traversal (left subtree, right subtree, then the node) produce?",
+   "source": "Tree traversal (Wikipedia), depth-first order; binary search tree insertion"
+  },
+  {
+   "stem": "A trainee writes b = a in Python and then believes that b will automatically follow every later change made to a, as a spreadsheet cell formula would. How does research on novice programmers describe this belief?",
+   "source": "Sorva, J. (2013) Notional machines and introductory programming education, ACM Transactions on Computing Education 13(2) (review of the literature on programming misconceptions); Doukakis, D. et al. (2007) on misconceptions arising from prior mathematical knowledge"
+  },
+  {
+   "stem": "A class project is run with Scrum. In the Scrum Guide (2020), what is the Definition of Done?",
+   "source": "Schwaber, K. and Sutherland, J. (2020) The Scrum Guide, section Commitment: Definition of Done"
+  },
+  {
+   "stem": "Trainees must practise finding SQL injection flaws. Which of the following is NOT an appropriate setup for this practice?",
+   "source": "OWASP Juice Shop project page (owasp.org/www-project-juice-shop)"
+  },
+  {
+   "stem": "A trainer uses PEP 8 as the style standard for marking Python assignments. Which requirement does PEP 8 state?",
+   "source": "PEP 8 Style Guide for Python Code (peps.python.org/pep-0008), Indentation and Maximum Line Length"
+  },
+  {
+   "stem": "Which of the following is NOT part of the commit message convention described in Pro Git?",
+   "source": "Pro Git, Distributed Git: Contributing to a Project (Commit Guidelines)"
+  },
+  {
+   "stem": "A trainer opens a lesson on Scrum by reading the Agile Manifesto to the class. Which of the following is one of its four stated values?",
+   "source": "Beck, K. et al. (2001) Manifesto for Agile Software Development (agilemanifesto.org)"
+  },
+  {
+   "stem": "A trainer sets up the class repository so that every push is built and tested automatically. Which description of continuous integration follows Martin Fowler?",
+   "source": "Fowler, M. (2006) Continuous Integration (martinfowler.com/articles/continuousIntegration.html)"
+  },
+  {
+   "stem": "A trainee has committed an API key to the class repository. Which of the following is NOT good practice for the trainer to teach?",
+   "source": "GitHub Docs, Removing sensitive data from a repository"
+  },
+  {
+   "stem": "A function has one while loop and two if statements, each with a simple condition, and no other branching. What is its cyclomatic complexity according to McCabe, counted as the number of decision points plus one?",
+   "source": "McCabe, T. J. (1976) A complexity measure, IEEE Transactions on Software Engineering SE-2(4); NIST Special Publication 500-235, Structured Testing"
+  },
+  {
+   "stem": "Which evidence best shows that a trainee can deploy a web application independently, as the module outcome requires?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (observation as a method of assessment); competence-based assessment principles of valid and authentic evidence"
+  },
+  {
+   "stem": "A trainer tells trainees to define the tax rate in one place only, so that every part of the program that needs it refers to that single definition. Which principle is this?",
+   "source": "Hunt, A. and Thomas, D. (1999) The Pragmatic Programmer, Addison-Wesley, The Evils of Duplication (DRY)"
+  },
+  {
+   "stem": "A trainer explains the test pyramid to trainees who are planning the automated tests of a class project. Which advice follows the description of Martin Fowler?",
+   "source": "Fowler, M. (2012) TestPyramid (martinfowler.com/bliki/TestPyramid.html)"
+  },
+  {
+   "stem": "Which of the following is a measure that online content providers and retailers must take under Article 4 of Ministerial Instructions No 001/MINICT/2024 on child online protection?",
+   "source": "Ministerial Instructions No 001/MINICT/2024 of 22/01/2024 on child online protection (Official Gazette Special of 23/01/2024), Article 4(d)"
+  },
+  {
+   "stem": "Which of the following is NOT an obligation of online content providers and retailers under Article 4 of Ministerial Instructions No 001/MINICT/2024?",
+   "source": "Ministerial Instructions No 001/MINICT/2024 (Official Gazette Special of 23/01/2024), Articles 4(a), 4(b), 4(e) and 9(g)"
+  },
+  {
+   "stem": "Under Article 10(1) of the WTO Agreement on Trade-Related Aspects of Intellectual Property Rights (TRIPS), how must computer programs be protected?",
+   "source": "WTO, Agreement on Trade-Related Aspects of Intellectual Property Rights, Part II, Section 1, Article 10(1)"
+  },
+  {
+   "stem": "According to Article 5(2) of the Berne Convention, how do the enjoyment and the exercise of copyright relate to formalities such as registration?",
+   "source": "Berne Convention for the Protection of Literary and Artistic Works (Paris Act, 1971), Article 5(2)"
+  },
+  {
+   "stem": "Which of the following is NOT a requirement of the Open Source Definition of the Open Source Initiative?",
+   "source": "Open Source Initiative, The Open Source Definition (opensource.org/osd), criteria 1, 3, 6 and 7"
+  },
+  {
+   "stem": "Which statement correctly distinguishes the MIT licence from the GNU General Public License (GPL)?",
+   "source": "Open Source Initiative, MIT License; Free Software Foundation, GNU General Public License v3 (gnu.org/licenses/gpl-3.0)"
+  },
+  {
+   "stem": "According to the ICT Sector Strategic Plan 2024-2029, the IT professional workforce grew from 5,000 in 2018 to how many in 2023?",
+   "source": "Ministry of ICT and Innovation, ICT Sector Strategic Plan 2024-2029, section on digital skills development"
+  },
+  {
+   "stem": "The ICT Sector Strategic Plan 2024-2029 describes the Andela Program as nurturing high-calibre software developers. How many has it trained, according to the plan?",
+   "source": "Ministry of ICT and Innovation, ICT Sector Strategic Plan 2024-2029, section on digital skills development"
+  },
+  {
+   "stem": "Which act is an offence under Article 17 of Law No 60/2018?",
+   "source": "Law No 60/2018 of 22/08/2018 on prevention and punishment of cyber crimes (Official Gazette Special of 25/09/2018), Article 17"
+  },
+  {
+   "stem": "A person knowingly commits an act that causes unauthorised modification of data held in a computer or computer system. What penalty does Article 18 provide on conviction?",
+   "source": "Law No 60/2018 of 22/08/2018 (Official Gazette Special of 25/09/2018), Article 18"
+  },
+  {
+   "stem": "Article 19 provides a heavier penalty when the offence relates to State secrets or national security. What is that penalty?",
+   "source": "Law No 60/2018 of 22/08/2018 (Official Gazette Special of 25/09/2018), Article 19, second paragraph"
+  },
+  {
+   "stem": "Which act is an offence under Article 21 of Law No 60/2018?",
+   "source": "Law No 60/2018 of 22/08/2018 (Official Gazette Special of 25/09/2018), Article 21"
+  },
+  {
+   "stem": "Which conduct does the first paragraph of Article 19 of Law No 60/2018 punish?",
+   "source": "Law No 60/2018 of 22/08/2018 (Official Gazette Special of 25/09/2018), Article 19, first paragraph"
+  },
+  {
+   "stem": "The current release of a library is 2.4.1. The next release contains only a backward-compatible bug fix. Which version number does SemVer 2.0.0 require for it?",
+   "source": "Semantic Versioning 2.0.0 (semver.org/spec/v2.0.0.html), item 6"
+  },
+  {
+   "stem": "The current release is 2.4.1. The next release removes a function from the public API, which is a backward-incompatible change. Which version number does SemVer 2.0.0 require for it?",
+   "source": "Semantic Versioning 2.0.0, item 8"
+  },
+  {
+   "stem": "Which list of versions is in increasing order of precedence according to SemVer 2.0.0?",
+   "source": "Semantic Versioning 2.0.0, items 9 and 11"
+  },
+  {
+   "stem": "How does SemVer 2.0.0 treat build metadata, such as the +20130313144700 in 1.0.0+20130313144700, when it determines precedence?",
+   "source": "Semantic Versioning 2.0.0, items 10 and 11"
+  },
+  {
+   "stem": "Which statement about version numbers that start with 0, such as 0.9.2, is NOT correct according to SemVer 2.0.0?",
+   "source": "Semantic Versioning 2.0.0, item 4"
+  }
  ]
 }
