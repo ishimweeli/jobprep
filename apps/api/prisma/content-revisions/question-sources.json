@@ -59976,5 +59976,409 @@
    "stem": "What is the specificity of the selector main :is(h1, .title) span?",
    "source": "MDN Web Docs, Specificity (developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity), The :is(), :not(), :has() and CSS nesting exceptions"
   }
+ ],
+ "it-technician-rtb-mock-exam-4": [
+  {
+   "stem": "Which Windows command line creates a local user account named pupil1 with a given password?",
+   "source": "Microsoft Learn: net user"
+  },
+  {
+   "stem": "Which Windows local security policy setting stops users from re-using their recent passwords when they change them?",
+   "source": "Microsoft Learn: Enforce password history policy setting"
+  },
+  {
+   "stem": "Which built-in local group is meant to give a user the right to sign in through Remote Desktop without administrator rights?",
+   "source": "Microsoft Learn: Active Directory security groups, Remote Desktop Users"
+  },
+  {
+   "stem": "Which file system suits a removable USB drive that must hold files larger than 4 GiB and be usable on both Windows and macOS computers?",
+   "source": "ExFAT (Wikipedia)"
+  },
+  {
+   "stem": "Which built-in Windows tool lets a technician read the system, application and security logs of a computer?",
+   "source": "Microsoft Learn: Event Viewer; Event Viewer (Wikipedia)"
+  },
+  {
+   "stem": "Which package manager is the standard tool for installing software from repositories on Debian and Ubuntu?",
+   "source": "APT (software) and Dpkg (Wikipedia); Debian documentation"
+  },
+  {
+   "stem": "Which statement correctly describes a type 1 hypervisor?",
+   "source": "Hypervisor (Wikipedia), classification"
+  },
+  {
+   "stem": "What is an ISO image file used for when a technician prepares to install an operating system?",
+   "source": "Optical disc image (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following does System Restore NOT normally change when it returns a Windows computer to an earlier restore point?",
+   "source": "System Restore (Wikipedia); Microsoft Support: System Restore"
+  },
+  {
+   "stem": "Which Windows registry hive holds settings that apply to the whole computer, whichever user is signed in?",
+   "source": "Windows Registry (Wikipedia), root keys"
+  },
+  {
+   "stem": "Which command shows the current state of the service named ssh on a Linux system that uses systemd?",
+   "source": "systemd (Wikipedia); systemctl manual page"
+  },
+  {
+   "stem": "Which Windows command scans protected system files and replaces corrupted ones with cached copies?",
+   "source": "Microsoft Support: Use the System File Checker tool"
+  },
+  {
+   "stem": "What is the maximum power that an IEEE 802.3af (PoE) power sourcing port supplies?",
+   "source": "Power over Ethernet (Wikipedia), IEEE 802.3af"
+  },
+  {
+   "stem": "How does an HDMI connection differ from a VGA connection between a computer and a projector?",
+   "source": "HDMI and Video Graphics Array (Wikipedia)"
+  },
+  {
+   "stem": "A laptop battery has swollen and lifts the keyboard. What should the technician do?",
+   "source": "Lithium-ion battery (Wikipedia), safety; manufacturer battery guidance"
+  },
+  {
+   "stem": "In which unit is the brightness of a classroom projector normally specified?",
+   "source": "Video projector (Wikipedia), brightness; Lumen (unit) (Wikipedia)"
+  },
+  {
+   "stem": "Which statement about a network hub is NOT correct?",
+   "source": "Ethernet hub and Network switch (Wikipedia)"
+  },
+  {
+   "stem": "How does a surge protector differ from an uninterruptible power supply (UPS)?",
+   "source": "Surge protector and Uninterruptible power supply (Wikipedia)"
+  },
+  {
+   "stem": "What does the SSID of a wireless network identify?",
+   "source": "Service set (802.11 network) (Wikipedia)"
+  },
+  {
+   "stem": "What is the purpose of a patch panel in a school network cabinet?",
+   "source": "Patch panel (Wikipedia)"
+  },
+  {
+   "stem": "Which tool is used to terminate the wires of a UTP cable on the back of a patch panel or a keystone jack?",
+   "source": "Punch-down tool (Wikipedia); Insulation-displacement connector"
+  },
+  {
+   "stem": "In ITIL terminology, what is a problem?",
+   "source": "ITIL (Wikipedia), incident, problem and change management"
+  },
+  {
+   "stem": "What does a service level agreement (SLA) set out for a school's IT support?",
+   "source": "Service-level agreement (Wikipedia)"
+  },
+  {
+   "stem": "Before a new version of a teaching program is installed on all 40 laboratory computers, what should the technician do first?",
+   "source": "Change management (ITIL) and software deployment practice (Wikipedia: Software deployment)"
+  },
+  {
+   "stem": "Which measure protects the data on a teacher's laptop if the laptop is stolen?",
+   "source": "Disk encryption and BitLocker (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following is NOT normally covered by an acceptable use policy for school ICT?",
+   "source": "Acceptable use policy (Wikipedia)"
+  },
+  {
+   "stem": "Why should a technician label both ends of every cable in the network cabinet?",
+   "source": "Structured cabling and cable management practice (TIA-606 labelling principle; Wikipedia: Structured cabling)"
+  },
+  {
+   "stem": "Why must old monitors, batteries and circuit boards not be thrown into ordinary household waste?",
+   "source": "Electronic waste (Wikipedia), hazardous substances"
+  },
+  {
+   "stem": "In disaster recovery planning, what does the recovery time objective (RTO) state?",
+   "source": "Disaster recovery (Wikipedia), recovery time objective"
+  },
+  {
+   "stem": "How should visitors' phones be connected to the school's wireless network?",
+   "source": "Guest network and network segmentation (Wikipedia: Network segmentation)"
+  },
+  {
+   "stem": "Which of the following is NOT a sensible security step after installing a new wireless router in the laboratory?",
+   "source": "Default password (Wikipedia); router hardening practice"
+  },
+  {
+   "stem": "Files on the school server are encrypted by ransomware. What is the best recovery approach?",
+   "source": "Ransomware (Wikipedia), mitigation and recovery"
+  },
+  {
+   "stem": "Which of the following should NOT be done when a teacher leaves the school?",
+   "source": "Identity management and access control practice (Wikipedia: Identity management)"
+  },
+  {
+   "stem": "Which of the following is NOT a reason why shared user accounts are discouraged?",
+   "source": "Principle of least privilege and accountability in access control (Wikipedia: Access control)"
+  },
+  {
+   "stem": "Which of the following should the technician NOT advise a teacher to do on receiving a suspicious email that asks for a password through a link?",
+   "source": "Phishing (Wikipedia), prevention"
+  },
+  {
+   "stem": "Under promise 7 (Accessibility) of the RTB Client Service Charter, until what time on Friday is RTB accessible physically at its headquarters, excluding public holidays?",
+   "source": "RTB Client Service Charter, Promises to Clients, 7 Accessibility"
+  },
+  {
+   "stem": "Under Article 16 of Ministerial Order No 02/MIFOTRA/23, how often must an employer arrange a medical check-up for an employee exposed to hazards, and who pays?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023 on occupational health and safety (Official Gazette Special of 02/08/2023), Article 16(2)"
+  },
+  {
+   "stem": "According to the achievements table in the ICT Sector Strategic Plan 2024-2029, in which year was the Data Protection and Privacy Office operationalised?",
+   "source": "Ministry of ICT and Innovation, ICT Sector Strategic Plan 2024-2029, section 2.1.2 Cybersecurity, Table 3"
+  },
+  {
+   "stem": "The ICT Sector Strategic Plan 2024-2029 says that the number of skilled cybersecurity experts grew from 30 in 2017 to how many by December 2023?",
+   "source": "Ministry of ICT and Innovation, ICT Sector Strategic Plan 2024-2029, section 2.1.2 Cybersecurity, Table 3"
+  },
+  {
+   "stem": "In the ICT Sector Strategic Plan 2024-2029, what is the end-of-plan target for the share of critical public institutions complying with cybersecurity standards?",
+   "source": "Ministry of ICT and Innovation, ICT Sector Strategic Plan 2024-2029, Outcome 6 Enhanced Cybersecurity infrastructure and systems, results framework"
+  },
+  {
+   "stem": "Under Article 20 of the Law, what penalty applies to a person who, without lawful authority or excuse, causes the degradation, failure, interruption or obstruction of the operation of a computer or computer system?",
+   "source": "Law No 60/2018 of 22/08/2018 on prevention and punishment of cyber crimes (Official Gazette Special of 25/09/2018), Article 20"
+  },
+  {
+   "stem": "Article 22 punishes continuous fraudulent use of another person's data processing system. What penalty applies if the acts result in the deletion, modification, alteration or insertion of recorded or transmitted data?",
+   "source": "Law No 60/2018 of 22/08/2018 on prevention and punishment of cyber crimes (Official Gazette Special of 25/09/2018), Article 22(2)"
+  },
+  {
+   "stem": "Under Article 23, what imprisonment term applies to a person who intentionally prevents or misguides the running of a data processing system that is qualified as critical national information infrastructure?",
+   "source": "Law No 60/2018 of 22/08/2018 on prevention and punishment of cyber crimes (Official Gazette Special of 25/09/2018), Article 23(2)"
+  },
+  {
+   "stem": "Under Article 12, for how long at most may the prosecution authority order the person in control of a computer system to preserve it for an investigation, before any extension?",
+   "source": "Law No 60/2018 of 22/08/2018 on prevention and punishment of cyber crimes (Official Gazette Special of 25/09/2018), Article 12"
+  },
+  {
+   "stem": "Which of the following is NOT an act that constitutes an offence under Article 26 (unauthorised reception or giving of access to a computer program or data)?",
+   "source": "Law No 60/2018 of 22/08/2018 on prevention and punishment of cyber crimes (Official Gazette Special of 25/09/2018), Article 26"
+  },
+  {
+   "stem": "How many fields does each record of the /etc/passwd file contain, and what separates them?",
+   "source": "passwd (Wikipedia), Password file"
+  },
+  {
+   "stem": "In a modern /etc/passwd record, what does the letter x in the password field mean?",
+   "source": "passwd (Wikipedia), Password file"
+  },
+  {
+   "stem": "Which file-permission arrangement is typical for the /etc/passwd file?",
+   "source": "passwd (Wikipedia), Password file"
+  },
+  {
+   "stem": "Which element of a passwd record names the program that is started every time the user signs in?",
+   "source": "passwd (Wikipedia), Password file"
+  },
+  {
+   "stem": "Why was the shadow password file introduced?",
+   "source": "passwd (Wikipedia), Shadow file"
+  }
+ ],
+ "computer-systems-and-architecture-teacher-a0-rtb-mock-exam-4": [
+  {
+   "stem": "On a desktop motherboard with an LGA processor socket, where are the contact pins that touch the processor found?",
+   "source": "Land grid array and Pin grid array (Wikipedia)"
+  },
+  {
+   "stem": "Which motherboard form factor measures up to 244 mm by 244 mm?",
+   "source": "MicroATX and Motherboard form factors (Wikipedia)"
+  },
+  {
+   "stem": "Two identical memory modules are installed in the slots that the motherboard manual marks for dual-channel operation. What does this change?",
+   "source": "Multi-channel memory architecture (Wikipedia)"
+  },
+  {
+   "stem": "Which step helps most to avoid bent pins or a damaged socket when a processor is fitted?",
+   "source": "Central processing unit and CPU socket (Wikipedia); standard PC assembly practice"
+  },
+  {
+   "stem": "A 4-pin fan connector has one more wire than a 3-pin connector. What is the extra wire used for?",
+   "source": "Computer fan control (Wikipedia); 4-wire PWM fan specification"
+  },
+  {
+   "stem": "Which of the following pairings of an ATX power connector and its use is NOT correct?",
+   "source": "Power supply unit (computer), connectors (Wikipedia)"
+  },
+  {
+   "stem": "What are the standoffs fitted between a motherboard and a computer case for?",
+   "source": "Computer case and Motherboard (Wikipedia), mounting"
+  },
+  {
+   "stem": "A refurbished desktop asks for a setup password that nobody knows. Which action normally clears the BIOS settings and that password?",
+   "source": "Nonvolatile BIOS memory (Wikipedia), clearing CMOS"
+  },
+  {
+   "stem": "A technician wants to fit a newer processor with the same socket type into an older refurbished board. What must be done first?",
+   "source": "BIOS and CPU socket (Wikipedia); motherboard manufacturers' processor support lists"
+  },
+  {
+   "stem": "Which of the following is NOT a reliable way to prepare a used solid-state drive for resale?",
+   "source": "Data erasure and Wear leveling (Wikipedia); NIST SP 800-88 media sanitization principles"
+  },
+  {
+   "stem": "Why is a memory test program such as MemTest86 started from bootable media instead of from inside the installed operating system?",
+   "source": "Memtest86 (Wikipedia)"
+  },
+  {
+   "stem": "Which of the following is NOT a sign of a failed electrolytic capacitor on a motherboard?",
+   "source": "Capacitor plague (Wikipedia)"
+  },
+  {
+   "stem": "A 9 V battery is connected across a 100 ohm resistor and a 200 ohm resistor in series. What current flows in the circuit?",
+   "source": "Ohm's law and series circuits (standard electronics theory; Ohm's law, Wikipedia)"
+  },
+  {
+   "stem": "The +12 V rail of a power supply is rated at 25 A. What is the maximum power that this rail can deliver?",
+   "source": "Electric power (Wikipedia), P = V x I"
+  },
+  {
+   "stem": "A 12 V supply feeds a 10 kilohm resistor in series with a 20 kilohm resistor. What is the voltage across the 20 kilohm resistor?",
+   "source": "Voltage divider (Wikipedia); Ohm's law"
+  },
+  {
+   "stem": "A technician removes a fuse from a power supply and touches the probes of a multimeter in continuity mode to its two ends. The meter gives a steady beep. What does this show?",
+   "source": "Continuity test (Wikipedia): 'A working fuse, for example, should have continuity'; multimeter continuity mode"
+  },
+  {
+   "stem": "Why must a circuit be switched off before the resistance of a component in it is measured with a multimeter?",
+   "source": "Ohmmeter and Multimeter (Wikipedia)"
+  },
+  {
+   "stem": "How can a technician switch on a disconnected ATX power supply to check that its fan and rails work, without a motherboard?",
+   "source": "ATX, power supply connector pinout (Wikipedia)"
+  },
+  {
+   "stem": "The ATX specification (version 2.2) requires the positive +12 V, +5 V and +3.3 V outputs of a power supply to stay within what tolerance of their nominal values?",
+   "source": "Power supply unit (computer) and ATX (Wikipedia), voltage tolerances in the ATX12V design guide"
+  },
+  {
+   "stem": "A computer shows no video but its fans spin, and the memory is suspected. Which diagnostic approach is the most efficient?",
+   "source": "Troubleshooting (Wikipedia), substitution and half-splitting methods"
+  },
+  {
+   "stem": "A sealed 12 V lead-acid battery in a small UPS is rated 7 Ah. About how much energy does it store?",
+   "source": "Ampere hour and Watt hour (Wikipedia)"
+  },
+  {
+   "stem": "Why should a trainee wear safety glasses when clipping the leads of components after soldering them to a board?",
+   "source": "Soldering safety guidance: UC San Diego lead soldering safety ('hold leads so when cutting, they do not fly away'); Yale EHS and Tennessee Tech soldering safety guidelines"
+  },
+  {
+   "stem": "Which fault is a miniature circuit breaker (MCB) on a workshop distribution board mainly designed to disconnect?",
+   "source": "Circuit breaker (Wikipedia); IEC 60898-1 miniature circuit breakers"
+  },
+  {
+   "stem": "Why should a trainee remove metal rings and bracelets before working on a computer power supply or other powered equipment?",
+   "source": "Cornell University EHS electrical safety guidance (remove all jewelry before working with electricity); amateur radio safety module A4 and equipment manuals on removing jewellery"
+  },
+  {
+   "stem": "The ICT Sector Strategic Plan 2024-2029 says that the adoption of electronic signatures (PKI) in public institutions rose from 72.45% in 2017 to what share by December 2023?",
+   "source": "ICT Sector Strategic Plan 2024-2029 (MINICT), section 2.1.2 Cybersecurity, Table 3, digital authentication column"
+  },
+  {
+   "stem": "According to the ICT Sector Strategic Plan 2024-2029, what share of 4,660 websites and web applications is hosted locally in Rwanda?",
+   "source": "ICT Sector Strategic Plan 2024-2029 (MINICT), section 2.1.1 b. Hosting services and Data centers"
+  },
+  {
+   "stem": "Why should a technician unplug a desktop computer from the mains, and not only shut it down, before opening the case to replace a part?",
+   "source": "ATX (Wikipedia), +5 VSB standby supply"
+  },
+  {
+   "stem": "Why should a trainer not plug one power strip into another to supply a row of computers in the workshop?",
+   "source": "Office of Congressional Workplace Rights fast facts on power strips and daisy chains; Harvard EHS daisy chaining fact sheet"
+  },
+  {
+   "stem": "After the fire alarm sounds and the workshop is evacuated, why is a roll call held at the assembly point?",
+   "source": "London Fire Brigade fire evacuation plan template; University fire evacuation guidance (assembly point and roll call)"
+  },
+  {
+   "stem": "Why must trainees wash their hands after soldering and before they eat or drink?",
+   "source": "HSE offshore soldering guidance OCE4 and HSE lead guidance: wash hands before eating and drinking; Harvard EHS soldering safety"
+  },
+  {
+   "stem": "Which of the following is NOT one of the five levels of Maslow's hierarchy of needs?",
+   "source": "Maslow's hierarchy of needs (Wikipedia)"
+  },
+  {
+   "stem": "According to the ICT Sector Strategic Plan 2024-2029, how many active mobile subscribers did Rwanda have by September 2023, up from 9.6 million in December 2018?",
+   "source": "ICT Sector Strategic Plan 2024-2029 (MINICT), section 2.1.1 digital infrastructure, page 14"
+  },
+  {
+   "stem": "An employee finds that the workplace lacks safety and decides to leave it. What does Article 7 of Ministerial Order No 02/MIFOTRA/23 say about the employer?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023 on occupational health and safety (Official Gazette Special of 02/08/2023), Article 7"
+  },
+  {
+   "stem": "In a pair troubleshooting practical, one trainee handles the tools while the other reads the procedure and checks each step, and they then swap roles. What is the main benefit of swapping?",
+   "source": "Pair programming (Wikipedia), driver and navigator roles"
+  },
+  {
+   "stem": "What does Article 5 of Ministerial Order No 02/MIFOTRA/23 require of a self-employed person?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023 on occupational health and safety (Official Gazette Special of 02/08/2023), Article 5"
+  },
+  {
+   "stem": "What does RTB commit to under the promise of Responsiveness in its Client Service Charter?",
+   "source": "RTB Client Service Charter, Promises to Clients, 3 Responsiveness"
+  },
+  {
+   "stem": "Which of the following is NOT named in the RTB Client Service Charter as a means of disseminating information to clients?",
+   "source": "RTB Client Service Charter, Promises to Clients, 8 Dissemination of Information"
+  },
+  {
+   "stem": "Which of the following actions is listed under Priority 24 (smart cities and efficient services) of the ICT Sector Strategic Plan 2024-2029?",
+   "source": "Ministry of ICT and Innovation, ICT Sector Strategic Plan 2024-2029, section 3.3, Priority 24"
+  },
+  {
+   "stem": "Under Article 25 of Law No 60/2018 on cyber crimes (unlawful possession or supply of a computer, system or data for an unlawful purpose), what penalty is provided?",
+   "source": "Law No 60/2018 of 22/08/2018 on prevention and punishment of cyber crimes (Official Gazette Special of 25/09/2018), Article 25"
+  },
+  {
+   "stem": "In a State organ with 30 or more employees, who chairs the occupational health and safety committee under Article 18 of Ministerial Order No 02/MIFOTRA/23?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023 on occupational health and safety (Official Gazette Special of 02/08/2023), Article 18"
+  },
+  {
+   "stem": "Which of the following is NOT an obligation of an employee under Article 4 of the Order?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023 on occupational health and safety (Official Gazette Special of 02/08/2023), Article 4"
+  },
+  {
+   "stem": "Article 8 forbids tampering with anything related to a workplace accident without the authorisation of a competent person. Which of the following is NOT an exception it allows?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023 on occupational health and safety (Official Gazette Special of 02/08/2023), Article 8"
+  },
+  {
+   "stem": "What does Article 10 require every workplace to have for persons with disabilities?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023 on occupational health and safety (Official Gazette Special of 02/08/2023), Article 10"
+  },
+  {
+   "stem": "Under Article 11 on the appropriate use of machinery, where must the engine shutdown control device be located?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023 on occupational health and safety (Official Gazette Special of 02/08/2023), Article 11(c)"
+  },
+  {
+   "stem": "What must an employer establish, under Article 14, in relation to obsolete chemical wastes and empty containers of chemical products?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023 on occupational health and safety (Official Gazette Special of 02/08/2023), Article 14(3)"
+  },
+  {
+   "stem": "How many pins does a DDR3 SO-DIMM, the memory module format for laptops, have?",
+   "source": "DDR SDRAM (Wikipedia), Comparison of DDR SDRAM generations"
+  },
+  {
+   "stem": "DDR SDRAM has a prefetch buffer depth of 2 bits. What is the prefetch depth of DDR2 SDRAM?",
+   "source": "DDR SDRAM (Wikipedia), Generations"
+  },
+  {
+   "stem": "How many pins does a DDR2 SDRAM desktop DIMM have?",
+   "source": "DDR SDRAM (Wikipedia), Specification and comparison table"
+  },
+  {
+   "stem": "What is the standard operating voltage of DDR4 SDRAM, according to the comparison of generations?",
+   "source": "DDR SDRAM (Wikipedia), Comparison of DDR SDRAM generations"
+  },
+  {
+   "stem": "In which year did Samsung release the first commercial DDR SDRAM chip, of 64 Mbit?",
+   "source": "DDR SDRAM (Wikipedia), History"
+  }
  ]
 }
