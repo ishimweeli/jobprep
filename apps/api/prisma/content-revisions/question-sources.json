@@ -65632,5 +65632,409 @@
    "stem": "Which file system family does the UEFI specification define for use on the EFI system partition?",
    "source": "UEFI (Wikipedia), https://en.wikipedia.org/wiki/UEFI, EFI system partition"
   }
+ ],
+ "public-work-teacher-a0-rtb-mock-exam-5": [
+  {
+   "stem": "A soil sample has a porosity of 0.40. Using e = n / (1 - n), what is its void ratio?",
+   "source": "Wikipedia, Soil mechanics (Mass-volume relations); Wikipedia, Void ratio"
+  },
+  {
+   "stem": "A soil has a bulk (wet) density of 1,900 kg/m³ and a water content of 12 per cent, water content being the mass of water divided by the mass of solids. What is its dry density?",
+   "source": "Wikipedia, Soil mechanics (Mass-volume relations: dry density and water content)"
+  },
+  {
+   "stem": "A sand has a maximum void ratio of 0.90, a minimum void ratio of 0.50 and an in-situ void ratio of 0.62. Using Dr = (emax - e) / (emax - emin) x 100 per cent, what is its relative density?",
+   "source": "Wikipedia, Soil mechanics (Relative density, ASTM D4254)"
+  },
+  {
+   "stem": "In the Unified Soil Classification System, a fine-grained soil that plots above the A-line on the plasticity chart and has a liquid limit above 50 per cent is given which group symbol?",
+   "source": "Wikipedia, Soil mechanics (Classification of silts and clays)"
+  },
+  {
+   "stem": "Under the Unified Soil Classification System, a dual group symbol such as SW-SM may be used when a soil has what share of fines passing the No. 200 sieve?",
+   "source": "Wikipedia, Unified Soil Classification System; Wikipedia, Soil mechanics (Classification of sands and gravels)"
+  },
+  {
+   "stem": "Which description fits a gap-graded soil?",
+   "source": "Wikipedia, Soil mechanics (Grain size distribution)"
+  },
+  {
+   "stem": "How does the hydrometer test find the grain-size distribution of the finer fractions of a soil?",
+   "source": "Wikipedia, Soil mechanics (Hydrometer analysis)"
+  },
+  {
+   "stem": "A clay deposit once carried a thick layer of overburden that has since been eroded away, so that its present vertical effective stress is below the maximum it has experienced. What is such a soil called?",
+   "source": "Wikipedia, Soil mechanics (Consolidation: transient flow of water)"
+  },
+  {
+   "stem": "Which statement about undrained shear of a saturated soil is NOT correct?",
+   "source": "Wikipedia, Soil mechanics (Drained and undrained shear)"
+  },
+  {
+   "stem": "In Terzaghi’s bearing capacity equation for general shear failure under a square foundation of width B, which factors multiply the cohesion term and the self-weight term (the term with unit weight, B and N-gamma)?",
+   "source": "Wikipedia, Bearing capacity (Terzaghi’s Bearing Capacity Theory)"
+  },
+  {
+   "stem": "A smooth vertical wall 4 m high retains a dry cohesionless horizontal backfill of unit weight 18 kN/m³ and friction angle 30 degrees. Using Rankine active pressure, what is the active thrust per metre length of wall?",
+   "source": "Wikipedia, Lateral earth pressure (Rankine coefficients; force on a wall)"
+  },
+  {
+   "stem": "For a normally consolidated sand with an effective friction angle of 30 degrees, what at-rest coefficient K0 does Jaky’s formula K0 = 1 - sin(phi) give?",
+   "source": "Wikipedia, Lateral earth pressure (Jaky’s at-rest formula)"
+  },
+  {
+   "stem": "A simply supported beam of span 8 m carries a single concentrated load of 20 kN at midspan; self-weight is ignored. What is the maximum bending moment?",
+   "source": "Wikipedia, Shear and moment diagram; Bending moment (simply supported beam with concentrated load at mid-span)"
+  },
+  {
+   "stem": "A simply supported beam of span 6 m carries a uniformly distributed load of 12 kN/m over its full length. What is the maximum shear force, found at each support?",
+   "source": "Wikipedia, Shear and moment diagram (relationship between load, shear and moment)"
+  },
+  {
+   "stem": "A cantilever 3 m long carries a uniformly distributed load of 5 kN/m over its full length. What is the bending moment at the fixed end?",
+   "source": "Wikipedia, Bending moment (cantilever fixed at one end)"
+  },
+  {
+   "stem": "Which statement about shear force and bending moment in a beam is NOT correct?",
+   "source": "Wikipedia, Shear and moment diagram (dM/dx = Q); Bending moment"
+  },
+  {
+   "stem": "A rectangular beam section is 200 mm wide and 400 mm deep and carries a bending moment of 32 kN·m. Taking its section modulus as Z = bd²/6, what is the maximum bending stress?",
+   "source": "Wikipedia, Section modulus; Bending moment (Euler-Bernoulli beam theory)"
+  },
+  {
+   "stem": "Which expression gives the maximum midspan deflection of a simply supported beam of span L carrying a uniformly distributed load w per unit length, with flexural rigidity EI?",
+   "source": "Wikipedia, Deflection (engineering); Euler-Bernoulli beam theory (beam deflection formulas)"
+  },
+  {
+   "stem": "A steel bar 2.0 m long with a cross-sectional area of 400 mm² carries an axial tensile load of 50 kN. Taking E = 200 GPa and using delta = PL/(AE), what is its elongation?",
+   "source": "Wikipedia, Hooke’s law; Young’s modulus (axial deformation delta = PL/AE)"
+  },
+  {
+   "stem": "What is the main structural job of stirrups (shear links) in the reinforcement cage of a reinforced concrete beam?",
+   "source": "Wikipedia, Rebar (Stirrups: reinforcing steel links and shear links)"
+  },
+  {
+   "stem": "In the European steel designation S355K2W under EN 10025, what does the letter W show?",
+   "source": "Wikipedia, Structural steel (Steel grades, EN 10025)"
+  },
+  {
+   "stem": "In fire engineering, hot-rolled structural steel is often said to reach its critical temperature at about 550 °C. Roughly what fraction of its room-temperature yield strength does the steel retain at that temperature?",
+   "source": "Steel Construction Institute, steelconstruction.info, Design using structural fire standards; EN 1993-1-2 reduction factors"
+  },
+  {
+   "stem": "Why do limit state design codes give a smaller load factor to dead load than to wind or live loads?",
+   "source": "Wikipedia, Limit state design (Factor development); Structural load (Load combinations)"
+  },
+  {
+   "stem": "In Eurocode 2 (EN 1992-1-1), limiting the span/effective-depth ratio and providing at least the minimum permitted percentage of reinforcement are ways of meeting which design requirement?",
+   "source": "Wikipedia, Eurocode 2: Design of concrete structures (Serviceability limit state)"
+  },
+  {
+   "stem": "ISO 45001, published in March 2018 as the international standard for occupational health and safety management systems, replaces which earlier specification over a three-year migration period?",
+   "source": "Wikipedia, ISO 45001 (introduction; Certification)"
+  },
+  {
+   "stem": "According to Wikipedia’s article on ISO 45001, which pair of ISO standards does it follow the High Level Structure (Annex SL) of, to make integration with other management systems easier?",
+   "source": "Wikipedia, ISO 45001"
+  },
+  {
+   "stem": "Compared with OHSAS 18001, which element of ISO 45001 (clause 5.1) places stronger emphasis on top management actively engaging and taking accountability for the effectiveness of the management system?",
+   "source": "Wikipedia, ISO 45001 (ISO 45001 changes compared to OHSAS 18001)"
+  },
+  {
+   "stem": "Under the ANSI/ISEA Z89.1-2014 classification of industrial head protection, what distinguishes a Type II hard hat from a Type I hard hat?",
+   "source": "Wikipedia, Hard hat (Standards: ANSI Type I and Type II)"
+  },
+  {
+   "stem": "A hard hat marked Class G (General) under ANSI/ISEA Z89.1-2014 gives dielectric protection up to what voltage?",
+   "source": "Wikipedia, Hard hat (Standards: electrical classes E, G and C)"
+  },
+  {
+   "stem": "According to Wikipedia’s article on peer mentoring, how do Goodlad and Sinclair define peer tutoring?",
+   "source": "Wikipedia, Peer mentoring (Peer tutoring)"
+  },
+  {
+   "stem": "According to Wikipedia’s article on competency-based learning, what does this approach allow different students to do within a course?",
+   "source": "Wikipedia, Competency-based learning"
+  },
+  {
+   "stem": "Which of the following is NOT one of the five elements of a safety culture suggested by James Reason?",
+   "source": "Wikipedia, Safety culture (James Reason)"
+  },
+  {
+   "stem": "According to Wikipedia’s article on on-the-job training, which is an advantage of this form of training for the trainee?",
+   "source": "Wikipedia, On-the-job training (Advantages and disadvantages)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the four generally accepted categories of fall protection?",
+   "source": "Wikipedia, Fall protection (Types of fall protection)"
+  },
+  {
+   "stem": "According to Wikipedia’s article on educational assessment, when is a placement assessment conducted, and for what purpose?",
+   "source": "Wikipedia, Educational assessment (Placement assessment)"
+  },
+  {
+   "stem": "In a job safety analysis, as set out in Wikipedia’s article, what is done immediately after the job to be analysed has been selected?",
+   "source": "Wikipedia, Job safety analysis (Methodology)"
+  },
+  {
+   "stem": "In building information modelling, which two extra dimensions are called 4D and 5D BIM, in addition to width, height and depth?",
+   "source": "Wikipedia, Building information modeling (Dimensions)"
+  },
+  {
+   "stem": "A trainer replaces a solvent-based adhesive in the workshop with a water-based one that is less hazardous. Which level of the hierarchy of hazard controls is this?",
+   "source": "Wikipedia, Hierarchy of hazard controls (Substitution)"
+  },
+  {
+   "stem": "Under Article 24 of Law No 042/2023 of 02/08/2023 governing land and waterways transport, who carries out the demarcation of the road reserve of a local road?",
+   "source": "Law No 042/2023 of 02/08/2023 governing land and waterways transport, Art 24(3) (OG Special Ter of 03/08/2023)"
+  },
+  {
+   "stem": "Under Article 116 of Law No 031/2022 of 21/11/2022 governing public procurement, when the procuring entity completes works by force account or through another person because the successful bidder failed to complete them, who bears the cost of completing the works?",
+   "source": "Law No 031/2022 of 21/11/2022 governing public procurement, Art 116"
+  },
+  {
+   "stem": "In a State organ, apart from the Chairperson, the Secretary and the Legal Advisor, who are permanent members, what is the term of office of the other members of the occupational health and safety committee under Article 19(4)?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023 on occupational health and safety, OG Special of 02/08/2023, Art 19(4)"
+  },
+  {
+   "stem": "Under Article 19(2), within what period must a member of the occupational health and safety committee who loses his or her position be replaced?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023, Art 19(2)"
+  },
+  {
+   "stem": "According to Article 22, when must an employer provide the occupational health and safety committee with training on occupational health and safety?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023, Art 22"
+  },
+  {
+   "stem": "How are decisions taken at a meeting of the occupational health and safety committee under Article 23(3)?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023, Art 23(3)"
+  },
+  {
+   "stem": "Under Article 25, to whom does the occupational health and safety committee submit its quarterly report on the state of occupational health and safety?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023, Art 25"
+  },
+  {
+   "stem": "According to the article, what hammer mass and drop height drive the sampling tube in the standard penetration test?",
+   "source": "Wikipedia, Standard penetration test (Test procedure)"
+  },
+  {
+   "stem": "The tube is driven a total of 45 cm and the blows are counted for each 15 cm interval. Which counts are added together to give the N-value?",
+   "source": "Wikipedia, Standard penetration test (Test procedure)"
+  },
+  {
+   "stem": "Which of the following is NOT a condition under which the article says the test may be stopped?",
+   "source": "Wikipedia, Standard penetration test (Test procedure)"
+  },
+  {
+   "stem": "In the table of relative density against SPT N-value attributed to US Army Corps of Engineers EM 1110-2-2504, which N-value range corresponds to a medium coarse-grained soil?",
+   "source": "Wikipedia, Standard penetration test (Correlation with soil mechanical properties)"
+  },
+  {
+   "stem": "What are the outside and inside diameters of the thick-walled sampling tube used in the test?",
+   "source": "Wikipedia, Standard penetration test (Test procedure)"
+  }
+ ],
+ "public-works-teacher-a1-rtb-mock-exam-5": [
+  {
+   "stem": "In brickwork terminology, what is a \"sailor\"?",
+   "source": "Wikipedia, Brickwork (Orientation)"
+  },
+  {
+   "stem": "Which practice is NOT correct when laying brickwork in a bond?",
+   "source": "Wikipedia, Brickwork (Cut; Bonding; Flemish bond)"
+  },
+  {
+   "stem": "A frog is a depression in the bed of a brick. What share of the total volume of the brick should it never exceed?",
+   "source": "Wikipedia, Brickwork (Terminology: frog)"
+  },
+  {
+   "stem": "How are weep holes usually formed in a cavity wall?",
+   "source": "Wikipedia, Cavity wall (introduction)"
+  },
+  {
+   "stem": "What is the main purpose of flashing in a cavity wall?",
+   "source": "Wikipedia, Cavity wall (Components)"
+  },
+  {
+   "stem": "Which type of brick is designed for use in visible external surfaces?",
+   "source": "Wikipedia, Brickwork (Terminology: face brick and filler brick)"
+  },
+  {
+   "stem": "A wall is described as \"one brick thick\" when its thickness equals which dimension of a brick?",
+   "source": "Wikipedia, Brickwork (Thickness and leaves; CITB)"
+  },
+  {
+   "stem": "How are the bricks arranged in Flemish bond?",
+   "source": "Wikipedia, Brickwork (Flemish bond)"
+  },
+  {
+   "stem": "Concrete is batched 1:2:4 (cement : sand : coarse aggregate) by volume. Taking the dry volume of the materials as 1.54 times the volume of compacted concrete, what volume of cement is needed for 3.5 m³ of concrete?",
+   "source": "Standard nominal-mix volume batching (dry-volume factor 1.54 given in the question); Wikipedia, Concrete"
+  },
+  {
+   "stem": "What is a \"cold joint\" in concrete work?",
+   "source": "Wikipedia, Concrete (Concrete placing; cold joint)"
+  },
+  {
+   "stem": "According to Wikipedia’s article on concrete, which period after placing is critical for hydration and hardening, because abnormally fast drying then increases shrinkage cracking?",
+   "source": "Wikipedia, Concrete (Curing)"
+  },
+  {
+   "stem": "Which admixture is widely used in hot-weather concreting and large pours to slow hydration and reduce the risk of cold joints?",
+   "source": "Wikipedia, Concrete (Admixtures: retarders)"
+  },
+  {
+   "stem": "Why is alcohol, rather than water, usually used in the vial of a spirit level?",
+   "source": "Wikipedia, Spirit level (Design and construction)"
+  },
+  {
+   "stem": "Which hand tool is normally enough for bending small quantities of reinforcing bar on site?",
+   "source": "Wikipedia, Rebar (Fabrication and placement)"
+  },
+  {
+   "stem": "Why do steel fixers place concrete or plastic spacers between the reinforcement and the formwork?",
+   "source": "Wikipedia, Rebar (Fabrication and placement)"
+  },
+  {
+   "stem": "Which of the following is NOT a reason for providing concrete cover over reinforcement?",
+   "source": "Wikipedia, Concrete cover (Purpose of provision of concrete cover)"
+  },
+  {
+   "stem": "According to the Wikipedia article on rebar, how are the bars of a rebar cage normally held together?",
+   "source": "Wikipedia, Rebar (Welding and tying)"
+  },
+  {
+   "stem": "What is often done with the protruding ends of steel rebar to prevent injury?",
+   "source": "Wikipedia, Rebar (Safety)"
+  },
+  {
+   "stem": "What is the purpose of secondary (distribution or thermal) reinforcement in a concrete slab?",
+   "source": "Wikipedia, Rebar (Use in concrete and masonry)"
+  },
+  {
+   "stem": "In reinforced block walling, how is vertical reinforcement placed in the voids of the blocks fixed in position?",
+   "source": "Wikipedia, Rebar (Use in concrete and masonry)"
+  },
+  {
+   "stem": "According to standard formwork stripping practice (for example IS 456, clause 11.3), when striking the formwork of a cast reinforced concrete floor with its beams, which parts are normally removed first?",
+   "source": "IS 456:2000 clause 11.3 (stripping time: vertical formwork to beams, columns and walls 16-24 h; slab soffits later; props last)"
+  },
+  {
+   "stem": "A strip footing is 24 m long, 0.6 m wide and 0.25 m deep. What volume of concrete does it need, ignoring waste?",
+   "source": "Standard quantity take-off of concrete volume (length x width x depth)"
+  },
+  {
+   "stem": "A wall 12 m long and 2.4 m high is built of blocks whose face size, including the mortar joint, is 400 mm by 200 mm. Ignoring openings and waste, how many blocks are needed?",
+   "source": "Standard quantity take-off of blockwork (area divided by face area per block)"
+  },
+  {
+   "stem": "Formwork is needed on all four vertical faces of a square column 0.3 m by 0.3 m and 3.0 m high. What area of formwork touches the concrete?",
+   "source": "Standard quantity take-off of formwork contact area"
+  },
+  {
+   "stem": "In concrete finishing, what is a screed board (or screed tool) used for?",
+   "source": "Wikipedia, Screed (Screed board)"
+  },
+  {
+   "stem": "Why can steel bars and concrete work together in one member without large stresses when the temperature changes?",
+   "source": "Wikipedia, Rebar (Physical characteristics)"
+  },
+  {
+   "stem": "In tube-and-coupler scaffolding, what are the standards?",
+   "source": "Wikipedia, Scaffolding (Basic scaffolding)"
+  },
+  {
+   "stem": "Which scaffold coupler is used to join ledgers or transoms to the standards?",
+   "source": "Wikipedia, Scaffolding (Basic scaffolding: couplers)"
+  },
+  {
+   "stem": "According to Wikipedia’s article on scaffolding, what standard outside diameter do the steel tubes of tube-and-coupler scaffolding have?",
+   "source": "Wikipedia, Scaffolding (Materials)"
+  },
+  {
+   "stem": "Which of the following is NOT correct scaffold practice?",
+   "source": "Wikipedia, Scaffolding (Materials; Foundations; Ties)"
+  },
+  {
+   "stem": "According to Wikipedia’s article on scaffolding, what is the largest share of reveal ties that is recommended among all the ties of a scaffold?",
+   "source": "Wikipedia, Scaffolding (Ties)"
+  },
+  {
+   "stem": "According to Wikipedia’s article on on-the-job training, which disadvantage can this kind of training bring?",
+   "source": "Wikipedia, On-the-job training (Disadvantages)"
+  },
+  {
+   "stem": "According to Wikipedia’s article on vocational education, which expansion of the acronym TVET is used by UNESCO?",
+   "source": "Wikipedia, Vocational education"
+  },
+  {
+   "stem": "According to Wikipedia’s article on apprenticeship, into which two main categories can apprenticeships be divided?",
+   "source": "Wikipedia, Apprenticeship"
+  },
+  {
+   "stem": "In some classes, trainees hold up green, yellow or red cards during a lesson (traffic-light cards). What does a yellow card show?",
+   "source": "Wikipedia, Formative assessment (traffic cards)"
+  },
+  {
+   "stem": "According to Wikipedia’s article on respirators, what must a wearer do each time a respirator is put on?",
+   "source": "Wikipedia, Respirator (Seal check and fit testing)"
+  },
+  {
+   "stem": "In Madeline Hunter’s lesson design, as listed on Wikipedia, which element comes directly after the anticipatory set?",
+   "source": "Wikipedia, Madeline Cheek Hunter"
+  },
+  {
+   "stem": "In the lesson-plan steps described in Wikipedia’s article on lesson plans, what is the purpose of the last step, recapitulation?",
+   "source": "Wikipedia, Lesson plan (steps of a lesson plan)"
+  },
+  {
+   "stem": "Under Article 29 of Law No 042/2023 of 02/08/2023 governing land and waterways transport, what is required before water from households, factories or other facilities is conveyed into a road drainage system?",
+   "source": "Law No 042/2023 of 02/08/2023, OG Special Ter of 03/08/2023, Art 29(3)"
+  },
+  {
+   "stem": "Which of the following is NOT a case in which, under Article 114 of Law No 031/2022 of 21/11/2022 governing public procurement, the successful bidder is regarded as having failed to execute a works contract?",
+   "source": "Law No 031/2022 of 21/11/2022 governing public procurement, Art 114"
+  },
+  {
+   "stem": "Under Article 13, after consulting whom must an employer prepare or revise an emergency plan?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023, Art 13(o)"
+  },
+  {
+   "stem": "What must exit doors or exit routes be fitted with under Article 13 if the institution is used at night or in case of electrical power failure?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023, Art 13(m)"
+  },
+  {
+   "stem": "Under Article 13, which device must be installed near places where combustible or flammable materials are kept, in addition to the smoking prohibition signs?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023, Art 13(e)"
+  },
+  {
+   "stem": "What record must be kept about evacuation drills under Article 13?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023 on occupational health and safety, OG Special of 02/08/2023, Art 13(n)"
+  },
+  {
+   "stem": "Which of the following is NOT required by Article 13?",
+   "source": "Ministerial Order No 02/MIFOTRA/23 of 01/08/2023, Art 13(b), (f), (g)"
+  },
+  {
+   "stem": "In concrete construction, what does the article say supports the shuttering moulds?",
+   "source": "Wikipedia, Formwork (introduction)"
+  },
+  {
+   "stem": "Why is traditional timber formwork still used extensively, according to the article?",
+   "source": "Wikipedia, Formwork (Types: traditional timber formwork)"
+  },
+  {
+   "stem": "Which two advantages does the article give for engineered formwork systems compared with traditional timber formwork?",
+   "source": "Wikipedia, Formwork (Types: engineered formwork system)"
+  },
+  {
+   "stem": "According to the article, what is the main purpose of concrete-form oil?",
+   "source": "Wikipedia, Formwork (Concrete-form oil)"
+  },
+  {
+   "stem": "What do tunnel forms allow, according to the article?",
+   "source": "Wikipedia, Formwork (Tunnel forms)"
+  }
  ]
 }
