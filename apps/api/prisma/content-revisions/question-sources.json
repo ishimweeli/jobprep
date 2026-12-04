@@ -61592,5 +61592,409 @@
    "stem": "In Table 1 of R68-2000, what is the digital code for the positive-peak alignment level of a 24-bit audio system?",
    "source": "EBU Technical Recommendation R68-2000, Alignment level in digital audio production equipment and in digital audio recorders, https://tech.ebu.ch/docs/r/r068.pdf, Table 1"
   }
+ ],
+ "mathematics-and-physics-teacher-a0-rtb-mock-exam-4": [
+  {
+   "stem": "What is the coefficient of x^3 in the expansion of (1 + 2x)^5?",
+   "source": "OpenStax Precalculus 2e (The Binomial Theorem); REB Mathematics S4-S6 (2015)"
+  },
+  {
+   "stem": "In an arithmetic progression the 3rd term is 11 and the 8th term is 31. What is the sum of the first 20 terms?",
+   "source": "OpenStax Precalculus 2e (Arithmetic sequences)"
+  },
+  {
+   "stem": "Which statement gives the solution of log2(x) + log2(x - 2) = 3?",
+   "source": "OpenStax Precalculus 2e (Exponential and logarithmic equations)"
+  },
+  {
+   "stem": "The function f is defined by f(x) = (2x + 3)/(x - 1) for x not equal to 1. What is f^-1(x)?",
+   "source": "OpenStax Precalculus 2e (Inverse functions)"
+  },
+  {
+   "stem": "Given a = (2, -1, 3) and b = (1, 4, -2), which vector is the cross product a x b?",
+   "source": "OpenStax Calculus Volume 3 (The Cross Product)"
+  },
+  {
+   "stem": "For which value of p are the vectors (2, p, 1) and (3, -4, 2) perpendicular?",
+   "source": "OpenStax Calculus Volume 3 (The Dot Product)"
+  },
+  {
+   "stem": "What is the inverse of the matrix with rows (2, 1) and (5, 4)?",
+   "source": "OpenStax Precalculus 2e (Solving systems with inverses)"
+  },
+  {
+   "stem": "What is the determinant of the matrix with rows (2, 1, 0), (1, 3, 1) and (0, 1, 2)?",
+   "source": "OpenStax Precalculus 2e (Solving systems with Cramer's rule: determinants)"
+  },
+  {
+   "stem": "What is (3 + 4i)/(1 - 2i) in the form a + bi?",
+   "source": "OpenStax Precalculus 2e (Complex numbers: division)"
+  },
+  {
+   "stem": "Machine A makes 60% of the bolts in a workshop and machine B makes 40%. Of A's bolts 2% are defective and of B's bolts 5% are defective. A bolt chosen at random is defective. What is the probability that it came from machine B?",
+   "source": "REB Mathematics S4-S6 (2015), S5 conditional probability and Bayes theorem; Bayes' theorem worked example"
+  },
+  {
+   "stem": "The number of defective bolts in a random batch of 10 follows a binomial distribution B(10, 0.3). What is its variance?",
+   "source": "REB Mathematics S4-S6 (2015), S6 random variables; OpenStax Introductory Statistics, binomial distribution"
+  },
+  {
+   "stem": "Which statement about square matrices is NOT correct?",
+   "source": "OpenStax Precalculus 2e and REB Mathematics S4-S6 (2015), matrices and determinants"
+  },
+  {
+   "stem": "A sample contains 80 g of a radioisotope whose half-life is 6.0 days. What mass of the isotope remains after 18 days?",
+   "source": "OpenStax University Physics Volume 3 (Radioactive decay)"
+  },
+  {
+   "stem": "Light of wavelength 400 nm falls on a metal whose work function is 2.30 eV. Taking hc = 1240 eV nm, what is the maximum kinetic energy of the emitted photoelectrons?",
+   "source": "OpenStax University Physics Volume 3 (Photoelectric effect)"
+  },
+  {
+   "stem": "In the Bohr model of hydrogen the energy levels are E_n = -13.6 eV/n^2. What is the energy of the photon emitted when an electron falls from n = 3 to n = 2?",
+   "source": "OpenStax University Physics Volume 3 (The Bohr model of the hydrogen atom)"
+  },
+  {
+   "stem": "A clock moves past an observer at 0.6c. A process lasts 4.0 microseconds in the clock's own frame. How long does the observer measure it to last?",
+   "source": "OpenStax University Physics Volume 3 (Time dilation)"
+  },
+  {
+   "stem": "Water of mass 0.20 kg at 80 C is mixed with water of mass 0.30 kg at 20 C in an insulated container. What is the final temperature?",
+   "source": "OpenStax University Physics Volume 2 (Heat transfer, specific heat and calorimetry)"
+  },
+  {
+   "stem": "A fixed mass of gas in a rigid container has a pressure of 200 kPa at 300 K. What is its pressure at 450 K?",
+   "source": "OpenStax University Physics Volume 2 (Molecular model of an ideal gas: gas laws)"
+  },
+  {
+   "stem": "A copper rod of cross-section 2.0 x 10^-4 m^2 and length 0.50 m has thermal conductivity 400 W m^-1 K^-1. Its ends are held 50 K apart. What is the rate of heat flow along the rod?",
+   "source": "OpenStax University Physics Volume 2 (Conduction)"
+  },
+  {
+   "stem": "A string 1.2 m long is fixed at both ends, and waves travel along it at 240 m/s. What is the frequency of its third harmonic?",
+   "source": "OpenStax University Physics Volume 1 (Standing waves and resonance)"
+  },
+  {
+   "stem": "A ray of light in air strikes a flat glass surface at an angle of incidence of 45 degrees. The refractive index of the glass is 1.50. What is the angle of refraction?",
+   "source": "OpenStax University Physics Volume 3 (The Law of Refraction)"
+  },
+  {
+   "stem": "A diffraction grating has 500 lines per millimetre. Light of wavelength 600 nm falls normally on it. What is the highest order of bright fringe that can be observed?",
+   "source": "OpenStax University Physics Volume 3 (Diffraction gratings)"
+  },
+  {
+   "stem": "Which statement about electromagnetic waves is NOT correct?",
+   "source": "OpenStax University Physics Volume 2 (Electromagnetic waves: the electromagnetic spectrum)"
+  },
+  {
+   "stem": "Richard Skemp (1976) distinguished relational from instrumental understanding of mathematics. How is relational understanding described?",
+   "source": "Skemp, R. R. (1976), Relational understanding and instrumental understanding, Mathematics Teaching 77, pp. 20-26"
+  },
+  {
+   "stem": "The Force Concept Inventory (Hestenes, Wells and Swackhamer, 1992) is a multiple-choice test of Newtonian mechanics. What is distinctive about its wrong options?",
+   "source": "Hestenes, D., Wells, M. and Swackhamer, G. (1992), Force Concept Inventory, The Physics Teacher 30, 141-158"
+  },
+  {
+   "stem": "Many trainees believe that a constant force is needed to keep an object moving at constant velocity. Which demonstration best challenges this belief?",
+   "source": "Physics education research on the force and motion misconception; Hestenes, Wells and Swackhamer (1992)"
+  },
+  {
+   "stem": "A trainee says that 0.35 is greater than 0.5 because 35 is greater than 5. Which response would NOT help to correct this idea?",
+   "source": "Resnick, L. et al. (1989), Conceptual bases of arithmetic errors: the case of decimal fractions, Journal for Research in Mathematics Education 20(1)"
+  },
+  {
+   "stem": "A trainer gives trainees a worked solution to 2(x + 3) = 14 that contains the line 2x + 3 = 14, and asks them to find and correct the error. What is the main purpose of this task?",
+   "source": "Booth, J. L., Lange, K. E., Koedinger, K. R. and Newton, K. J. (2013), Using example problems to improve student learning in algebra, Learning and Instruction 25, 24-34"
+  },
+  {
+   "stem": "A class scores an average of 40% before a unit and 70% after it on the same concept test. What is the normalised gain g = (post - pre)/(100 - pre) used in physics education research (Hake, 1998)?",
+   "source": "Hake, R. R. (1998), Interactive-engagement versus traditional methods, American Journal of Physics 66, 64-74"
+  },
+  {
+   "stem": "A trainer lets trainees drag the sliders for a and b in the graph of y = a sin(bx) in dynamic geometry software. What is the main benefit of this activity?",
+   "source": "GeoGebra dynamic mathematics software, use in the classroom (geogebra.org); NCTM Principles to Actions (2014), Use and connect mathematical representations"
+  },
+  {
+   "stem": "Which of the following is NOT a good reason for a trainer to demonstrate an experiment instead of letting the trainees perform it?",
+   "source": "Science teaching methods: demonstration versus practical work (e.g. ASE and CLEAPSS guidance on school science practicals)"
+  },
+  {
+   "stem": "A school physics store holds a sealed radioactive source used for demonstrations. Which of the following is NOT good practice?",
+   "source": "Basic radiation protection principles of time, distance and shielding (IAEA, Radiation Protection and Safety of Radiation Sources: International Basic Safety Standards)"
+  },
+  {
+   "stem": "Tall and Vinner (1981) used the term \"concept image\" in mathematics education. What does it mean?",
+   "source": "Tall, D. and Vinner, S. (1981), Concept image and concept definition in mathematics, Educational Studies in Mathematics 12, 151-169"
+  },
+  {
+   "stem": "A rectangular slab measures 2.5 m by 1.20 m, and the calculator displays 3 for the area. How should the area be written with the correct number of significant figures?",
+   "source": "Rules for significant figures in measurement (e.g. OpenStax College Physics, Accuracy, precision and significant figures)"
+  },
+  {
+   "stem": "In a free-fall practical, trainees measure the distance s fallen and the time t, and plot s on the y-axis against t^2 on the x-axis. What does the gradient of the straight line represent?",
+   "source": "OpenStax College Physics (Falling objects: s = (1/2) g t^2)"
+  },
+  {
+   "stem": "A trainee measures a length of 25.0 cm with an uncertainty of 0.1 cm. What is the percentage uncertainty in the length?",
+   "source": "Treatment of uncertainties in measurement (e.g. OpenStax College Physics, Accuracy, precision and significant figures)"
+  },
+  {
+   "stem": "The ESSP 2024-2029 raises the percentage of general secondary schools with science laboratories from 11% to what target?",
+   "source": "Education Sector Strategic Plan (ESSP) 2024-2029, abridged version (MINEDUC, October 2024), outcome on basic secondary education"
+  },
+  {
+   "stem": "Many trainees say that a ball thrown straight up has no acceleration at its highest point because it is momentarily at rest. Which statement should the trainer use to correct this idea?",
+   "source": "OpenStax University Physics Volume 1, section 3.5 Free Fall (at the top the velocity is zero but is still changing at 9.8 m/s^2 downward); Hestenes, Wells and Swackhamer (1992), The Physics Teacher 30, 141-158"
+  },
+  {
+   "stem": "In the ESSP 2024-2029 targets for basic secondary education, the number of schools with career guidance and counselling corners is to increase from 1,632 to:",
+   "source": "Education Sector Strategic Plan (ESSP) 2024-2029, abridged version (MINEDUC, October 2024), outcome on basic secondary education"
+  },
+  {
+   "stem": "In the ESSP 2024-2029 outcome on basic secondary education, net enrolment is to increase from 26.2% to:",
+   "source": "Education Sector Strategic Plan (ESSP) 2024-2029, abridged version (MINEDUC, October 2024), outcome on basic secondary education"
+  },
+  {
+   "stem": "Article 3(2) of the Order says that it also applies to learners studying in foreign higher learning institutions with respect to which matters?",
+   "source": "Ministerial Order No 001/MINEDUC/2023 of 04/01/2023 determining benefits for learners (Official Gazette Special of 05/01/2023), Article 3(2)"
+  },
+  {
+   "stem": "Which of the following is NOT among the benefits that the Government provides to a learner under Article 4(1) of the Order?",
+   "source": "Ministerial Order No 001/MINEDUC/2023 of 04/01/2023 determining benefits for learners (Official Gazette Special of 05/01/2023), Article 4(1)"
+  },
+  {
+   "stem": "Under Article 5(1), a learner who follows training to become a professional teacher receives a Government bursary equal to what share of the total cost of study required for that cycle each school year?",
+   "source": "Ministerial Order No 001/MINEDUC/2023 of 04/01/2023 determining benefits for learners (Official Gazette Special of 05/01/2023), Article 5(1)"
+  },
+  {
+   "stem": "Under Article 5(2), a learner who has been granted that bursary must teach for at least how long in public or Government-subsidised schools after completing his or her studies?",
+   "source": "Ministerial Order No 001/MINEDUC/2023 of 04/01/2023 determining benefits for learners (Official Gazette Special of 05/01/2023), Article 5(2)"
+  },
+  {
+   "stem": "How does Article 2(a) of the Order define a \"bursary\"?",
+   "source": "Ministerial Order No 001/MINEDUC/2023 of 04/01/2023 determining benefits for learners (Official Gazette Special of 05/01/2023), Article 2(a)"
+  },
+  {
+   "stem": "Which statement about the normal distribution is NOT correct according to the NIST page?",
+   "source": "NIST/SEMATECH e-Handbook of Statistical Methods, section 1.3.6.6.1 Normal Distribution (itl.nist.gov/div898/handbook/eda/section3/eda3661.htm)"
+  },
+  {
+   "stem": "What values does the NIST page give for the skewness and the kurtosis of the normal distribution?",
+   "source": "NIST/SEMATECH e-Handbook of Statistical Methods, section 1.3.6.6.1 Normal Distribution (itl.nist.gov/div898/handbook/eda/section3/eda3661.htm), common statistics"
+  },
+  {
+   "stem": "The compressive strengths of concrete cubes have a population standard deviation of 12 MPa. Using the statement of the central limit theorem on the page, what is the standard deviation of the sampling distribution of the mean for samples of N = 36 cubes?",
+   "source": "NIST/SEMATECH e-Handbook of Statistical Methods, section 1.3.6.6.1 Normal Distribution (itl.nist.gov/div898/handbook/eda/section3/eda3661.htm), central limit theorem"
+  },
+  {
+   "stem": "A set of cube strengths has a mean of 50 MPa and a standard deviation of 8 MPa. Using the expression given on the page, what is the coefficient of variation?",
+   "source": "NIST/SEMATECH e-Handbook of Statistical Methods, section 1.3.6.6.1 Normal Distribution (itl.nist.gov/div898/handbook/eda/section3/eda3661.htm), common statistics"
+  },
+  {
+   "stem": "The page gives the standard normal density as f(x) = e^(-x^2/2) divided by the square root of 2 pi. What is f(0) to three decimal places?",
+   "source": "NIST/SEMATECH e-Handbook of Statistical Methods, section 1.3.6.6.1 Normal Distribution (itl.nist.gov/div898/handbook/eda/section3/eda3661.htm), probability density function"
+  }
+ ],
+ "biology-and-chemistry-teacher-a0-rtb-mock-exam-4": [
+  {
+   "stem": "What is the pH at 25 C of a 0.0050 mol/dm3 solution of barium hydroxide, Ba(OH)2, treated as fully dissociated?",
+   "source": "OpenStax Chemistry 2e (Relative strengths of acids and bases; pH and pOH)"
+  },
+  {
+   "stem": "A buffer contains ethanoic acid (pKa = 4.76) and sodium ethanoate, with [ethanoate]/[ethanoic acid] = 10. Using pH = pKa + log([base]/[acid]), what is its pH?",
+   "source": "OpenStax Chemistry 2e (Buffers; Henderson-Hasselbalch equation)"
+  },
+  {
+   "stem": "A volume of 25.0 cm3 of 0.100 mol/dm3 sodium hydroxide is exactly neutralised by 20.0 cm3 of dilute sulfuric acid, as in 2NaOH + H2SO4 giving Na2SO4 + 2H2O. What is the concentration of the acid?",
+   "source": "OpenStax Chemistry 2e (Acid-base titrations)"
+  },
+  {
+   "stem": "Ethanoic acid (a weak acid) is titrated with sodium hydroxide solution (a strong base). Which indicator is the most suitable?",
+   "source": "OpenStax Chemistry 2e (Acid-base titrations: indicators)"
+  },
+  {
+   "stem": "The standard electrode potentials are Zn2+/Zn = -0.76 V and Cu2+/Cu = +0.34 V. What is the standard e.m.f. of the cell Zn | Zn2+ || Cu2+ | Cu?",
+   "source": "OpenStax Chemistry 2e (Standard reduction potentials)"
+  },
+  {
+   "stem": "A current of 2.00 A passes for 965 s through copper(II) sulfate solution between copper electrodes. What mass of copper is deposited at the cathode? (F = 96 500 C/mol; relative atomic mass of Cu = 63.5)",
+   "source": "OpenStax Chemistry 2e (Electrolysis; Faraday's law)"
+  },
+  {
+   "stem": "Which statement about a galvanic (voltaic) cell is NOT correct?",
+   "source": "OpenStax Chemistry 2e (Galvanic cells)"
+  },
+  {
+   "stem": "What is the IUPAC name of the alkane (CH3)2CHCH2CH3?",
+   "source": "OpenStax Chemistry 2e (Hydrocarbons: naming alkanes)"
+  },
+  {
+   "stem": "Propene reacts with hydrogen bromide. According to Markovnikov's rule, which compound is the major product?",
+   "source": "OpenStax Chemistry 2e (Hydrocarbons: reactions of alkenes)"
+  },
+  {
+   "stem": "Ethanoic acid is heated with methanol and a few drops of concentrated sulfuric acid. What is the name of the ester formed?",
+   "source": "OpenStax Chemistry 2e (Carboxylic acids and esters)"
+  },
+  {
+   "stem": "Nylon-6,6 forms from hexane-1,6-diamine and hexanedioic acid. Which small molecule is eliminated each time a link is made?",
+   "source": "OpenStax Chemistry 2e (Polymers: condensation polymers)"
+  },
+  {
+   "stem": "Which experimental observation supports the delocalised model of benzene rather than Kekule's structure with three separate C=C double bonds?",
+   "source": "OpenStax Chemistry 2e (Aromatic hydrocarbons: benzene structure)"
+  },
+  {
+   "stem": "In the Gram stain, why do Gram-positive bacteria appear purple at the end of the procedure?",
+   "source": "OpenStax Microbiology (Staining microscopic specimens: Gram stain)"
+  },
+  {
+   "stem": "A trainee transfers 1 cm3 of a bacterial culture into 9 cm3 of sterile water, mixes, and repeats the transfer three more times (four dilutions in all). Then 0.1 cm3 from the last tube gives 32 colonies on an agar plate. How many colony-forming units per cm3 were in the original culture?",
+   "source": "OpenStax Microbiology (Counting bacteria: serial dilution and plate count)"
+  },
+  {
+   "stem": "Which cells secrete antibodies into the blood during an immune response?",
+   "source": "OpenStax Biology 2e (Antibodies; B cells and T cells)"
+  },
+  {
+   "stem": "Producers in an ecosystem fix 50 000 kJ per square metre per year. If 10% of the energy is transferred at each trophic level, how much reaches the tertiary consumers?",
+   "source": "OpenStax Biology 2e (Energy flow through ecosystems: ecological efficiency)"
+  },
+  {
+   "stem": "Trainees capture and mark 40 beetles and release them. Later they capture 50 beetles, of which 10 are marked. Using the Lincoln index, what is the estimated population?",
+   "source": "Mark-recapture method (Lincoln-Petersen estimate); OpenStax Biology 2e (Population size and density)"
+  },
+  {
+   "stem": "Which process in the nitrogen cycle converts ammonium ions in soil into nitrite and then nitrate?",
+   "source": "OpenStax Biology 2e (Biogeochemical cycles: the nitrogen cycle)"
+  },
+  {
+   "stem": "A resting adult has a heart rate of 72 beats per minute and a stroke volume of 70 cm3. What is the cardiac output?",
+   "source": "OpenStax Anatomy and Physiology 2e (Cardiac physiology: cardiac output)"
+  },
+  {
+   "stem": "Which event occurs during the depolarisation phase of an action potential in a neurone?",
+   "source": "OpenStax Biology 2e (How neurons communicate: the action potential)"
+  },
+  {
+   "stem": "After a carbohydrate-rich meal the blood glucose level rises. Which response is part of the negative feedback that restores the level?",
+   "source": "OpenStax Biology 2e (Homeostasis: regulation of blood glucose)"
+  },
+  {
+   "stem": "In photosynthesis, which substance is the source of the oxygen gas released by a leaf?",
+   "source": "OpenStax Biology 2e (The light-dependent reactions of photosynthesis)"
+  },
+  {
+   "stem": "Which statement about transport in plants is NOT correct?",
+   "source": "OpenStax Biology 2e (Transport of water and solutes in plants)"
+  },
+  {
+   "stem": "Many trainees think that respiration is the same as breathing. Which activity best helps them to see that respiration happens in cells?",
+   "source": "Common student misconceptions about respiration in biology teaching; Driver, R. et al. (1994), Making Sense of Secondary Science"
+  },
+  {
+   "stem": "Trainees often use \"strong\" and \"concentrated\" for acids as if the words meant the same. Which activity best separates the two ideas?",
+   "source": "OpenStax Chemistry 2e (Relative strengths of acids and bases); misconceptions about acid strength and concentration"
+  },
+  {
+   "stem": "In the four levels of inquiry of Banchi and Bell (2008), which level supplies only the question and leaves the procedure and the explanation to the trainees?",
+   "source": "Banchi, H. and Bell, R. (2008), The many levels of inquiry, Science and Children 46(2), 26-29"
+  },
+  {
+   "stem": "Which of the following is NOT correct preparation of a burette before a titration?",
+   "source": "OpenStax Chemistry 2e (Acid-base titrations: apparatus); standard titration technique"
+  },
+  {
+   "stem": "In paper chromatography a spot moves 3.6 cm while the solvent front moves 9.0 cm from the baseline. What is the Rf value of the spot?",
+   "source": "OpenStax Chemistry 2e (Chromatography); standard definition of the retention factor Rf"
+  },
+  {
+   "stem": "A trainee calibrates an eyepiece graticule against a stage micrometer whose divisions are 10 micrometres apart. At the chosen objective, 50 graticule divisions cover exactly 20 stage divisions. A cell measures 12 graticule divisions. What is its length?",
+   "source": "OpenStax Biology 2e (Microscopy: calibration with a stage micrometer); standard practical technique"
+  },
+  {
+   "stem": "In a laboratory risk assessment, how is \"risk\" correctly distinguished from \"hazard\"?",
+   "source": "Hazard and risk definitions used in laboratory risk assessment (e.g. WHO Laboratory Biosafety Manual, 4th edition, risk assessment)"
+  },
+  {
+   "stem": "Which of the following is NOT acceptable in a school practical that uses bacterial cultures grown on agar?",
+   "source": "School microbiology safety guidance (e.g. ASE/CLEAPSS Safeguards in the School Laboratory: microorganisms)"
+  },
+  {
+   "stem": "Which of the following is NOT an acceptable way to measure a 25.0 cm3 sample of solution for a titration?",
+   "source": "OpenStax Chemistry 2e (Measurements: apparatus accuracy); standard titration technique"
+  },
+  {
+   "stem": "To estimate the density of daisy plants on a school field, how should the 1 square metre quadrats be placed to avoid bias?",
+   "source": "OpenStax Biology 2e (Population ecology: sampling methods); standard ecology fieldwork technique"
+  },
+  {
+   "stem": "Which sequence is correct when a leaf is tested for starch?",
+   "source": "Standard practical for testing leaves for starch; OpenStax Biology 2e (Photosynthesis: starch as a product)"
+  },
+  {
+   "stem": "How should a pH meter be calibrated before it is used to measure a solution of unknown pH?",
+   "source": "Standard laboratory practice for pH meter calibration (e.g. IUPAC recommendations on pH measurement; manufacturer manuals)"
+  },
+  {
+   "stem": "In aseptic technique, why is an inoculating loop heated until red hot and then left to cool before it touches the culture?",
+   "source": "OpenStax Microbiology (Microbial culture techniques: aseptic technique)"
+  },
+  {
+   "stem": "Trainees place potato cylinders in sucrose solutions of different concentrations and plot the percentage change in mass against concentration. At which concentration does the solution have the same water potential as the potato tissue?",
+   "source": "OpenStax Biology 2e, section 30.5 (water potential: water moves from higher to lower water potential); standard osmosis practical with plant tissue"
+  },
+  {
+   "stem": "In the ESSP 2024-2029 outcome on basic secondary education, the percentage of students transitioning from secondary to higher education is to increase from 58% to:",
+   "source": "Education Sector Strategic Plan (ESSP) 2024-2029, abridged version (MINEDUC, October 2024), outcome on basic secondary education"
+  },
+  {
+   "stem": "Trainees decompose hydrogen peroxide with manganese(IV) oxide and collect the gas. Which test confirms that the gas is oxygen?",
+   "source": "Standard school chemistry gas tests (e.g. OpenStax Chemistry 2e on oxygen as a combustion supporter; CLEAPSS/ASE practical guidance)"
+  },
+  {
+   "stem": "In the ESSP 2024-2029 outcome on basic secondary education, the number of learners fed at school is to increase from 710,799 to:",
+   "source": "Education Sector Strategic Plan (ESSP) 2024-2029, abridged version (MINEDUC, October 2024), outcome on basic secondary education"
+  },
+  {
+   "stem": "How does Article 2(b) of the Order define \"school feeding\"?",
+   "source": "Ministerial Order No 001/MINEDUC/2023 of 04/01/2023 determining benefits for learners (Official Gazette Special of 05/01/2023), Article 2(b)"
+  },
+  {
+   "stem": "Which of the following is NOT among the schools that Article 6 requires to prepare, for all learners, a meal taken at school?",
+   "source": "Ministerial Order No 001/MINEDUC/2023 of 04/01/2023 determining benefits for learners (Official Gazette Special of 05/01/2023), Article 6"
+  },
+  {
+   "stem": "Under Article 7(1)(a), who determines the parents' contribution to the meal, on the basis of the maximum amount that the Government sets?",
+   "source": "Ministerial Order No 001/MINEDUC/2023 of 04/01/2023 determining benefits for learners (Official Gazette Special of 05/01/2023), Article 7(1)(a)"
+  },
+  {
+   "stem": "Under Article 7(2), the funds for the meal are supplemented by several sources. Which of the following is NOT one of them?",
+   "source": "Ministerial Order No 001/MINEDUC/2023 of 04/01/2023 determining benefits for learners (Official Gazette Special of 05/01/2023), Article 7(2)"
+  },
+  {
+   "stem": "Which of the following is among the criteria that the Ministry considers, under Article 8, when it determines the contribution of parents and the Government to feeding learners?",
+   "source": "Ministerial Order No 001/MINEDUC/2023 of 04/01/2023 determining benefits for learners (Official Gazette Special of 05/01/2023), Article 8"
+  },
+  {
+   "stem": "Which equation does the section give for the fermentation of glucose by yeast?",
+   "source": "OpenStax Chemistry 2e, section 20.2 Alcohols and Ethers (openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers), ethanol production"
+  },
+  {
+   "stem": "At what temperature does the section say that ethanol is heated with a limited amount of sulfuric acid to form diethyl ether and water?",
+   "source": "OpenStax Chemistry 2e, section 20.2 Alcohols and Ethers (openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers), ether formation"
+  },
+  {
+   "stem": "A footnote says that the 2013 IUPAC guidelines place the locant as an infix. How is 2-propanol then written?",
+   "source": "OpenStax Chemistry 2e, section 20.2 Alcohols and Ethers (openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers), naming alcohols, footnote"
+  },
+  {
+   "stem": "In which year does the section say that diethyl ether was first used as an anaesthetic?",
+   "source": "OpenStax Chemistry 2e, section 20.2 Alcohols and Ethers (openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers), ethers"
+  },
+  {
+   "stem": "What role does the section give to MTBE, tert-butyl methyl ether, when it is added to gasoline?",
+   "source": "OpenStax Chemistry 2e, section 20.2 Alcohols and Ethers (openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers), ethers: uses"
+  }
  ]
 }
