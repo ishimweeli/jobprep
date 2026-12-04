@@ -60380,5 +60380,409 @@
    "stem": "In which year did Samsung release the first commercial DDR SDRAM chip, of 64 Mbit?",
    "source": "DDR SDRAM (Wikipedia), History"
   }
+ ],
+ "public-work-teacher-a0-rtb-mock-exam-4": [
+  {
+   "stem": "In the NRCS (SCS) curve number method, direct runoff is Q = (P - Ia)^2 / (P - Ia + S), with Ia = 0.2 S and S = 1000/CN - 10 (depths in inches). A catchment with CN = 80 receives a storm of P = 4.0 inches. What is the direct runoff depth?",
+   "source": "Wikipedia, Runoff curve number (Definition: runoff equation, Ia = 0.2S, S = 1000/CN - 10); USDA NRCS National Engineering Handbook Part 630 chapter 10"
+  },
+  {
+   "stem": "In the NRCS curve number method, which of the following soils would NOT be placed in hydrologic soil group D, the group with the highest runoff potential?",
+   "source": "Wikipedia, Runoff curve number (Selection: hydrologic soil groups A to D); USDA NRCS TR-55"
+  },
+  {
+   "stem": "Which statement about the Thiessen polygon method of estimating mean rainfall over a catchment is NOT correct?",
+   "source": "Hydrology textbooks, mean areal precipitation: Thiessen polygon method (for example Chow, Maidment and Mays, Applied Hydrology; Subramanya, Engineering Hydrology)"
+  },
+  {
+   "stem": "How much water falls as rain on a site of 4 hectares during a storm that gives a uniform depth of 25 mm?",
+   "source": "Engineering hydrology textbooks, rainfall depth to volume (volume = depth x area; 1 ha = 10,000 m2)"
+  },
+  {
+   "stem": "Water leaves a small sharp-edged orifice in the side of a tank, the centre of the orifice being 2.0 m below the free water surface. Taking g = 9.81 m/s2 and ignoring losses, what is the velocity of the jet by Torricelli's theorem, v = sqrt(2gh)?",
+   "source": "Wikipedia, Torricelli's law (v = sqrt(2gh)); fluid mechanics textbooks, orifice flow"
+  },
+  {
+   "stem": "Water of kinematic viscosity 1.0 x 10^-6 m2/s flows at a mean velocity of 0.050 m/s in a pipe of 0.10 m internal diameter. What is the Reynolds number, and what flow regime does it indicate?",
+   "source": "Wikipedia, Reynolds number (pipe flow: Re = rho V D / mu, laminar-turbulent transition); fluid mechanics textbooks"
+  },
+  {
+   "stem": "Water flows at 2.0 m/s through a 100 m length of pipe of 0.20 m diameter with a Darcy friction factor f = 0.020. By the Darcy-Weisbach equation hf = f (L/D) V^2 / (2g), with g = 9.81 m/s2, what is the head loss?",
+   "source": "Wikipedia, Darcy-Weisbach equation (head loss form); fluid mechanics textbooks"
+  },
+  {
+   "stem": "A hydraulic jump forms in a rectangular channel where supercritical flow of depth h1 = 0.40 m and Froude number Fr1 = 1.5 meets slower flow downstream. By the Belanger equation, h2/h1 = 0.5 [ sqrt(1 + 8 Fr1^2) - 1 ], what is the depth h2 just downstream of the jump?",
+   "source": "Wikipedia, Hydraulic jump (The Belanger equation and the Froude number)"
+  },
+  {
+   "stem": "A rectangular channel 4.0 m wide carries 12 m3/s. Using yc = (q^2 / g)^(1/3), where q is the discharge per metre width and g = 9.81 m/s2, what is the critical depth?",
+   "source": "Open-channel hydraulics textbooks (critical depth of a rectangular channel); Wikipedia, Open-channel flow and Froude number"
+  },
+  {
+   "stem": "In a rectangular channel the flow is at its critical depth of 0.80 m. What is the specific energy of the flow at this depth?",
+   "source": "Open-channel hydraulics textbooks (specific energy; Emin = 1.5 yc for a rectangular section)"
+  },
+  {
+   "stem": "Among rectangular open channels with the same cross-sectional area, bed slope and roughness, which proportion carries the greatest discharge, being the most efficient hydraulic section?",
+   "source": "Open-channel hydraulics textbooks (best hydraulic section of a rectangular channel); Wikipedia, Manning formula"
+  },
+  {
+   "stem": "A rectangular sharp-crested weir 2.0 m long has a head of 0.30 m over its crest. Using Q = (2/3) Cd L sqrt(2g) H^(3/2) with Cd = 0.62 and g = 9.81 m/s2, what is the discharge?",
+   "source": "Wikipedia, Weir (discharge of a sharp-crested rectangular weir); hydraulics textbooks, weir equation"
+  },
+  {
+   "stem": "Under the Terzaghi filter criterion against piping, whose limiting ratio is quoted as 4 to 5, how must the 15 per cent size of a drain filter material (D15 of the filter) compare with the 85 per cent size of the soil it protects (D85 of the soil)?",
+   "source": "Terzaghi filter rules (D15 filter / D85 soil below 4 to 5; D15 filter / D15 soil above 4 to 5), Terzaghi (1926) and Terzaghi and Peck, as cited in filter-design literature; Wikipedia, French drain (gravel size selected to the soil gradation)"
+  },
+  {
+   "stem": "Stone check dams are to be placed in a roadside earth drain with a longitudinal slope of 4 per cent. Each dam is 0.50 m high, and the top of each downstream dam is to be level with the base of the dam upstream of it. At what spacing should the dams be placed?",
+   "source": "Wikipedia, Check dam (Spacing: the toe of the upstream check dam is at the elevation of the crest of the downstream one, so spacing = dam height / slope)"
+  },
+  {
+   "stem": "A trapezoidal drain has a bed width of 2.0 m, a flow depth of 1.0 m and side slopes of 1.5 horizontal to 1 vertical. What is the wetted perimeter of the flow?",
+   "source": "Open-channel hydraulics textbooks, geometry of a trapezoidal channel; Wikipedia, Manning formula (wetted perimeter)"
+  },
+  {
+   "stem": "Under Manning's equation, what happens to the mean velocity in a given channel if its bed slope is increased fourfold while the cross-section and roughness stay the same?",
+   "source": "Wikipedia, Manning formula (V = (1/n) R^(2/3) S^(1/2)); open-channel hydraulics textbooks"
+  },
+  {
+   "stem": "A culvert is operating under outlet control. Which set of factors, in addition to the headwater depth, then governs how much water it can pass?",
+   "source": "FHWA Hydraulic Design of Highway Culverts (HDS-5), inlet and outlet control; Wikipedia, Culvert (hydraulic performance and design)"
+  },
+  {
+   "stem": "Which of the following is NOT a purpose of a cut-off wall (toe wall) built across the inlet or outlet end of a culvert?",
+   "source": "Culvert design guidance (cut-off walls, toe walls and aprons), for example FHWA HEC-14 and HDS-5; Wikipedia, Culvert (scour and erosion protection)"
+  },
+  {
+   "stem": "Which of the following is NOT a function of the headwalls and wingwalls at the ends of a culvert?",
+   "source": "Culvert design guidance (headwalls and wingwalls), for example FHWA HDS-5; Wikipedia, Culvert (design and engineering, erosion protection)"
+  },
+  {
+   "stem": "Trainees will cut concrete pipe sections with a disc cutter during a culvert practical. Which of the following is NOT a suitable control against respirable silica dust, which can cause silicosis?",
+   "source": "HSE, Construction dust: silica, wet cutting, extraction and respiratory protective equipment; Wikipedia, Silicosis"
+  },
+  {
+   "stem": "A petrol-engine pump is used to dewater a deep trench during a practical. Where should its engine be placed, and why?",
+   "source": "ILO Code of Practice, Safety and health in construction (excavations, engine exhaust and carbon monoxide); HSE guidance on carbon monoxide from petrol-powered equipment"
+  },
+  {
+   "stem": "A chain block used to lower precast culvert units is marked \"SWL 2 t\". What does the marking mean?",
+   "source": "HSE, Lifting Operations and Lifting Equipment Regulations (LOLER) guidance, marking of safe working load; ILO Code of Practice, Safety and health in construction (lifting appliances and gear)"
+  },
+  {
+   "stem": "Trainees will use a portable electric pump on wet ground. Which device cuts the supply automatically if current leaks to earth through a person?",
+   "source": "IEC 60364 and general electrical safety practice (residual current devices for portable equipment on construction sites); HSE guidance on portable electrical equipment"
+  },
+  {
+   "stem": "Which disease can enter through cuts and puncture wounds contaminated with soil, and is prevented by vaccination with periodic boosters?",
+   "source": "WHO, Tetanus fact sheet (spores in soil, wound entry, vaccination and boosters)"
+  },
+  {
+   "stem": "Under the common 1-in-4 rule for setting up a ladder, how far from the wall should the foot of a ladder be placed if the ladder reaches 6 m up the wall?",
+   "source": "HSE, Safe use of ladders and stepladders (the 1 in 4 rule)"
+  },
+  {
+   "stem": "In Edgar Dale's Cone of Experience, which kind of learning experience forms the base of the cone, being the most concrete?",
+   "source": "Wikipedia, Cone of Experience (Edgar Dale, Audio-Visual Methods in Teaching, 1946 and later editions)"
+  },
+  {
+   "stem": "After a trainee slips on the workshop floor, the trainer asks \"why\" repeatedly, each time about the answer just given, until the underlying cause is found. What is this technique called?",
+   "source": "Wikipedia, Five whys (Toyota Production System)"
+  },
+  {
+   "stem": "Trainees plan to enter a large dry culvert under a road to inspect its barrel. Which condition should stop the inspection?",
+   "source": "General safety practice for entering drains and culverts (HSE guidance on work in drains and sewers; ILO Code of Practice, Safety and health in construction)"
+  },
+  {
+   "stem": "In competence-based curriculum development, what is an occupational standard?",
+   "source": "UNESCO-UNEVOC TVETipedia glossary, Occupational standard; competence-based training and curriculum development texts"
+  },
+  {
+   "stem": "A trainer is issued 12 m3 of sand for a masonry practical and returns 2.5 m3 unused at the end of the session. What quantity should the report on utilisation of training consumables show as used?",
+   "source": "Store issue and utilisation record practice; advert duty: provide report on utilization of training consumables (MIFOTRA advert 261100036)"
+  },
+  {
+   "stem": "Before a practical on levelling, the trainer finds that the calibration label on the workshop's digital level shows that its check is overdue. What is the correct action?",
+   "source": "ISO 9001 (monitoring and measuring resources) and general workshop calibration practice; advert duty: maintain tools and equipment used by trade"
+  },
+  {
+   "stem": "A trainee is judged \"not yet competent\" on one performance criterion of a unit of competence in a practical test. Which response is NOT consistent with competence-based assessment?",
+   "source": "RTB Recognition of Prior Learning Operational Manual (Jan 2024), glossary: Competency Based Assessment; advert duty: conduct formative and summative assessments and reassess where need be"
+  },
+  {
+   "stem": "Under Article 82 of Law No 031/2022 of 21/11/2022 governing public procurement, who may be the supervising official of a tender of works?",
+   "source": "Law No 031/2022 of 21/11/2022 governing public procurement, Article 82 (Official Gazette Special of 22/11/2022)"
+  },
+  {
+   "stem": "Under Article 99 of Law No 031/2022, who provides an office for the supervising official at the place where the works are executed, unless the tender document provides otherwise?",
+   "source": "Law No 031/2022 of 21/11/2022 governing public procurement, Article 99 (Official Gazette Special of 22/11/2022)"
+  },
+  {
+   "stem": "What reason does Article 100 of Law No 031/2022 give for the supervising official monitoring the works on a daily basis?",
+   "source": "Law No 031/2022 of 21/11/2022 governing public procurement, Article 100 (Official Gazette Special of 22/11/2022)"
+  },
+  {
+   "stem": "Which statement about the daily site log book under Article 102 of Law No 031/2022 is NOT correct?",
+   "source": "Law No 031/2022 of 21/11/2022 governing public procurement, Article 102 (Official Gazette Special of 22/11/2022)"
+  },
+  {
+   "stem": "In the structure shown in RTB's Brochure (Edition 1, 2021), under which department does the post of Construction and Building Trades Specialist fall?",
+   "source": "RTB Brochure Edition 1 (2021), section 3, RTB Structure"
+  },
+  {
+   "stem": "In RTB's flyer \"TVET programs with amazing opportunities\", which of the following is NOT listed with Public Works under Construction and Building Services?",
+   "source": "RTB, TVET programs with amazing opportunities (flyer), Available TVET programs: Construction and Building Services"
+  },
+  {
+   "stem": "According to RTB's Client Service Charter, how will a client be informed if RTB meets challenges that stop it from keeping a stated timeline because of force majeure?",
+   "source": "RTB Client Service Charter, note (NB) after the list of services provided by RTB"
+  },
+  {
+   "stem": "RTB's Client Service Charter lists several benefits of the Charter for RTB itself. Which of the following is NOT one of them?",
+   "source": "RTB Client Service Charter, Benefits of the Service Charter (To RTB)"
+  },
+  {
+   "stem": "What does the abridged Vision 2050 say Rwanda will have by 2050 in its housing sector, under the Urbanization and Agglomeration pillar?",
+   "source": "Rwanda Vision 2050 (abridged version), pillar 4: Urbanization and Agglomeration"
+  },
+  {
+   "stem": "Under the Competitiveness and Integration pillar, the abridged Vision 2050 lists building a knowledge-intensive economy through several means. Which of the following is NOT one of them?",
+   "source": "Rwanda Vision 2050 (abridged version), pillar 2: Competitiveness and Integration (specific priorities: knowledge-intensive economy)"
+  },
+  {
+   "stem": "The abridged Vision 2050 says that the requirements for achieving its objectives are enshrined in three main elements. Which of the following is NOT one of them?",
+   "source": "Rwanda Vision 2050 (abridged version), Key considerations for success (three main elements)"
+  },
+  {
+   "stem": "The abridged Vision 2050 says that over the next three decades Rwanda will make long-term investments in \"future endowments\". Which of the following is named as one of them?",
+   "source": "Rwanda Vision 2050 (abridged version), Background: Rwanda's changing development context"
+  },
+  {
+   "stem": "According to the abridged Vision 2050, Rwandans' aspiration for a high quality of life will be further appreciated through the quality of which of the following?",
+   "source": "Rwanda Vision 2050 (abridged version), overarching goal 2: High quality and standards of life"
+  },
+  {
+   "stem": "According to the article, what is the chance that a 50-year flood is exceeded in any one year?",
+   "source": "Wikipedia, Return period (Return period as the reciprocal of expected frequency)"
+  },
+  {
+   "stem": "The article gives Weibull's formula for estimating a return period from records: T = (n + 1)/m, where n is the number of years on record and m is the rank of the event when events are arranged in descending order. A 30-year record has an annual maximum discharge that ranks second largest (m = 2). What return period does it have?",
+   "source": "Wikipedia, Return period (Estimating a return period: Weibull's formula)"
+  },
+  {
+   "stem": "Using the article's risk equation, R = 1 - (1 - 1/T)^n, where n is the expected life of the structure, what is the probability that a flood with a 100-year return period is exceeded at least once during a structure's 50-year life?",
+   "source": "Wikipedia, Return period (Risk analysis)"
+  },
+  {
+   "stem": "The article says that, for an event with return period T, the probability of an event stronger than it occurring at least once within a period equal to T is the same whatever the value of T. What is that probability?",
+   "source": "Wikipedia, Return period (Poisson: probability of exceedance within an interval equal to the return period)"
+  },
+  {
+   "stem": "Which statement about return periods is NOT consistent with the article?",
+   "source": "Wikipedia, Return period (Return period as the reciprocal of expected frequency)"
+  }
+ ],
+ "public-works-teacher-a1-rtb-mock-exam-4": [
+  {
+   "stem": "Which bulldozer blade is tall and strongly curved, with large side wings to hold a big load when pushing soil over a relatively long distance?",
+   "source": "Wikipedia, Bulldozer (Description: blade types S, U and S-U; History: U-blade for pushing and carrying soil)"
+  },
+  {
+   "stem": "What is the ripper fitted at the rear of a bulldozer used for?",
+   "source": "Wikipedia, Bulldozer (introduction: ripper loosens dense materials; Description: the blade and the ripper)"
+  },
+  {
+   "stem": "Which of the following jobs is NOT normally done by a motor grader on a gravel road project?",
+   "source": "Wikipedia, Grader (Function: finish grading, canted surfaces for drainage, shallow V-shaped ditches)"
+  },
+  {
+   "stem": "What is the main difference between a wheel loader and a bulldozer?",
+   "source": "Wikipedia, Bulldozer (introduction: the word is sometimes used inaccurately for the front-end loader designed for carrying rather than pushing)"
+  },
+  {
+   "stem": "Which machine combines a front loader bucket and a rear digging arm on one tractor-like unit, and is common on small works such as trenching for pipes?",
+   "source": "Wikipedia, Backhoe loader (introduction and Use)"
+  },
+  {
+   "stem": "Which of the following is NOT a reason why tracked machines such as bulldozers are preferred to wheeled machines on soft or muddy ground?",
+   "source": "Wikipedia, Bulldozer (Description: tracks, traction, low ground pressure and flotation compared with wheeled machines)"
+  },
+  {
+   "stem": "Which machine cuts a thin layer of soil with the lip of its bowl, carries the load in that bowl and spreads it in layers at the fill, and so suits cut-to-fill earthworks over medium distances?",
+   "source": "Wikipedia, Wheel tractor-scraper (Design); Grader"
+  },
+  {
+   "stem": "A cut of 100 m3 (bank measure) swells by 25 per cent when excavated. Tippers carry 5 m3 of loose soil each. How many full loads are needed to haul all the excavated soil?",
+   "source": "Earthmoving textbooks, soil volume states (bank, loose, compacted) and swell; Wikipedia, Earthworks (engineering)"
+  },
+  {
+   "stem": "A road embankment needs 450 m3 of compacted fill. One cubic metre of the borrow-pit soil (bank measure) becomes 0.90 m3 when compacted in the embankment. What volume of soil, in bank measure, must be excavated from the borrow pit?",
+   "source": "Earthmoving textbooks, shrinkage of borrow material (bank to compacted volume); Wikipedia, Earthworks (engineering)"
+  },
+  {
+   "stem": "An excavator with a 0.80 m3 bucket completes a digging cycle in 20 seconds. The bucket fill factor is 0.90 and the machine works 50 minutes in each hour. What is its hourly production in loose measure?",
+   "source": "Earthmoving plant production formula (production = cycles per hour x bucket capacity x fill factor x job efficiency), construction equipment textbooks"
+  },
+  {
+   "stem": "Which of the following is NOT good practice for the topsoil stripped from the formation of a new road?",
+   "source": "Road construction practice, site clearing and topsoil handling (low-volume road construction manuals); Wikipedia, Earthworks (engineering)"
+  },
+  {
+   "stem": "Which roller is normally used for the first compaction of cohesive clay soil in an embankment, kneading the soil with small pads that give a high contact pressure?",
+   "source": "Wikipedia, Road roller (Uses on a road: initial compaction with a padfoot or sheep's foot drum roller)"
+  },
+  {
+   "stem": "How is vibration produced in the drum of a vibratory roller, and why does it help to compact sand and gravel?",
+   "source": "Wikipedia, Road roller (Variations and features: vibration from an eccentric weight); Wikipedia, Compactor (Construction industry)"
+  },
+  {
+   "stem": "Which compaction machine, with a small foot rather than a large base plate, is mainly used to compact the backfill in narrow trenches for water or gas supply pipes?",
+   "source": "Wikipedia, Compactor (Construction industry: the plate, the rammer and the road roller)"
+  },
+  {
+   "stem": "Why can the drums of many rollers be filled with water on site?",
+   "source": "Wikipedia, Road roller (Variations and features: drums filled with water on site)"
+  },
+  {
+   "stem": "Which feature makes the pneumatic-tyred roller useful for sealing the surface of a layer and for working on uneven ground?",
+   "source": "Wikipedia, Road roller (Uses on a road: pneumatic tyre roller kneading action)"
+  },
+  {
+   "stem": "Why is fill spread and compacted in thin layers rather than in one thick layer?",
+   "source": "Wikipedia, Soil compaction (compaction in construction, lift thickness); road earthworks practice"
+  },
+  {
+   "stem": "Fill delivered to an embankment is clearly drier than needed for compaction. What is the correct field action?",
+   "source": "Road earthworks practice (moisture adjustment with a water bowser); Wikipedia, Road roller (water truck used to reach the correct moisture content)"
+  },
+  {
+   "stem": "On a straight length of cambered (crowned) road layer, in which direction does a roller normally work across the width?",
+   "source": "NZ Forest Road Engineering Manual 6.6 Compaction equipment (rolling commences at the outer (lower) edge and progresses towards the centreline or upper edge if superelevated; overlap up to 500 mm); IRC SP 97 and MoRTH Specifications Section 400 (rolling from the edges towards the centre, lower to upper edge on superelevated and one-way cambered portions)"
+  },
+  {
+   "stem": "Which practice is NOT correct when backfilling around a newly laid pipe?",
+   "source": "Pipe laying and trench backfilling practice; Wikipedia, Compactor (trench rammer used for backfill in narrow trenches)"
+  },
+  {
+   "stem": "Which behaviour is NOT safe for a trainee on foot near a working excavator?",
+   "source": "HSE, Safe use of vehicles on construction sites (HSG144), pedestrians and plant; ILO Code of Practice, Safety and health in construction (earth-moving machinery)"
+  },
+  {
+   "stem": "Which statement correctly distinguishes trench shoring from trench shielding?",
+   "source": "Wikipedia, Trench shoring (introduction: shoring should not be confused with shielding)"
+  },
+  {
+   "stem": "A tracked machine begins to roll over on a slope while the operator is wearing the seat belt. What should the operator do?",
+   "source": "ILO Code of Practice, Safety and health in construction (roll-over protective structures and seat belts); HSE guidance on roll-over of plant"
+  },
+  {
+   "stem": "The raised body of a tipper touches an overhead power line and the vehicle may be live. What should the driver do first?",
+   "source": "HSE, Avoiding danger from overhead power lines (GS6); ILO Code of Practice, Safety and health in construction (electrical hazards)"
+  },
+  {
+   "stem": "Which of the following is NOT part of an operator's daily pre-start check of an earthmoving machine?",
+   "source": "Plant operator daily inspection practice; ILO Code of Practice, Safety and health in construction (inspection and maintenance of machinery)"
+  },
+  {
+   "stem": "Using a trench rammer or plate compactor for long periods without breaks can damage the nerves and blood vessels of the hands. What is this condition called?",
+   "source": "HSE, Hand-arm vibration at work (HAVS); Wikipedia, Hand-arm vibration syndrome"
+  },
+  {
+   "stem": "A trainee working in full sun during a compaction practical feels dizzy, sweats heavily and has a headache. Which first-aid step is correct?",
+   "source": "First aid guidance for heat exhaustion (Red Cross, St John Ambulance, NHS); First aid (Wikipedia)"
+  },
+  {
+   "stem": "A trainee reports a hydraulic hose leak on a training excavator. Which action is correct?",
+   "source": "Plant maintenance and defect-reporting practice (HSE, Safe use of work equipment; tagging of defective plant); advert duty: maintain trade machines and equipment used in training"
+  },
+  {
+   "stem": "Before submitting class marks to the supervisor, which check best protects the accuracy of the record?",
+   "source": "Assessment record-keeping practice; advert duty: submit class marks and feedback to the supervisor (MIFOTRA advert 261100037)"
+  },
+  {
+   "stem": "A trainee will operate a roller for the first time. Which arrangement is best for the practical?",
+   "source": "ILO Code of Practice, Safety and health in construction (training and supervision of plant operators); HSE guidance on training plant operators"
+  },
+  {
+   "stem": "Where should engine oil drained from the workshop's training machines be put?",
+   "source": "General hazardous-waste practice (collection of used oil in labelled containers and disposal through authorised handlers); workshop environmental management good practice"
+  },
+  {
+   "stem": "Which of the following is NOT appropriate when trainees demonstrate machine operation to visitors on the school's Open Day?",
+   "source": "Advert duty: assist with relevant marketing activities for the school (for example Open Days), MIFOTRA advert 261100037; general site safety practice for visitors"
+  },
+  {
+   "stem": "Under Article 95 of Law No 031/2022 of 21/11/2022 governing public procurement, what must the successful bidder show the procuring entity about accidents during a works contract?",
+   "source": "Law No 031/2022 of 21/11/2022 governing public procurement, Article 95 (Official Gazette Special of 22/11/2022)"
+  },
+  {
+   "stem": "The successful bidder notifies the procuring entity in writing that the demarcations of the works area are established. Within how many days must the procuring entity inspect them under Article 98 of Law No 031/2022?",
+   "source": "Law No 031/2022 of 21/11/2022 governing public procurement, Article 98 (Official Gazette Special of 22/11/2022)"
+  },
+  {
+   "stem": "Which statement about security at the site under Article 101 of Law No 031/2022 is NOT correct?",
+   "source": "Law No 031/2022 of 21/11/2022 governing public procurement, Article 101 (Official Gazette Special of 22/11/2022)"
+  },
+  {
+   "stem": "In the structure shown in RTB's Brochure (Edition 1, 2021), which post belongs to the Office of the Director General?",
+   "source": "RTB Brochure Edition 1 (2021), section 3, RTB Structure"
+  },
+  {
+   "stem": "According to the structure in RTB's Brochure (Edition 1, 2021), which unit has the fewest posts?",
+   "source": "RTB Brochure Edition 1 (2021), section 3, RTB Structure (number of posts shown for each unit)"
+  },
+  {
+   "stem": "In RTB's flyer \"TVET programs with amazing opportunities\", under which sector is Heavy Machinery listed?",
+   "source": "RTB, TVET programs with amazing opportunities (flyer), Available TVET programs: Transport and Logistics"
+  },
+  {
+   "stem": "Which pillar of Vision 2050 has as its overarching objective an agriculture transformation led equally by women and men professional farmers, with commercialised value chains?",
+   "source": "Rwanda Vision 2050 (abridged version), pillar 3: Agriculture for Wealth Creation"
+  },
+  {
+   "stem": "According to RTB's Client Service Charter, under which Ministry and by which instrument was RTB established?",
+   "source": "RTB Client Service Charter, Introduction; Presidential Order No 123/01 of 15/10/2020 (Official Gazette No 32 bis of 19/10/2020)"
+  },
+  {
+   "stem": "According to NST2, what is Goal 13 of the transport sector?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, Goal 13 and PA-19 (Infrastructure: transport)"
+  },
+  {
+   "stem": "What is Outcome 2 of NST2 priority area PA-19, \"Develop transport infrastructure and services to facilitate economic growth and trade\"?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, PA-19, Outcomes 1 to 5"
+  },
+  {
+   "stem": "Which of the following is NOT a strategic intervention listed under Outcome 2 of PA-19?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, PA-19, Outcomes 1 and 2"
+  },
+  {
+   "stem": "Which institution is NOT listed among the lead institutions for Outcome 2 of PA-19?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, PA-19, Outcome 2 (lead institutions) and Outcome 1"
+  },
+  {
+   "stem": "NST2 records that, during the NST1 period (2017-2024), over 1,600 km of the national road network were constructed together with how many kilometres of feeder roads?",
+   "source": "National Strategy for Transformation (NST2) 2024-2029, section 1.1 Key achievements during the NST1 period (2017-2024)"
+  },
+  {
+   "stem": "According to the article, which part of an excavator contains the operator's cab, counterweight, engine and the fuel and hydraulic oil tanks?",
+   "source": "Wikipedia, Excavator (Configurations: the three main sections)"
+  },
+  {
+   "stem": "How does the article say the house of an excavator can slew through 360 degrees without twisting the hoses that feed the track motors?",
+   "source": "Wikipedia, Excavator (Configurations: the house attaches by a centre pin and hydraulic swivel)"
+  },
+  {
+   "stem": "According to the article, which bucket has a wide, large capacity and a straight cutting edge, and is used for cleaning up and levelling or where the material is soft and teeth are not needed?",
+   "source": "Wikipedia, Excavator (Configurations: bucket types)"
+  },
+  {
+   "stem": "According to the article, what is the backfill (dozer) blade fitted to the undercarriage of most wheeled and compact excavators used for?",
+   "source": "Wikipedia, Excavator (Excavator attachments)"
+  },
+  {
+   "stem": "According to the article, what is the third, lower-pressure hydraulic pump of an excavator used for?",
+   "source": "Wikipedia, Excavator (Configurations: hydraulic pumps)"
+  }
  ]
 }
