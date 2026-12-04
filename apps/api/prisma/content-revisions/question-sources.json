@@ -60784,5 +60784,409 @@
    "stem": "According to the article, what is the third, lower-pressure hydraulic pump of an excavator used for?",
    "source": "Wikipedia, Excavator (Configurations: hydraulic pumps)"
   }
+ ],
+ "laboratory-technician-a0-rtb-mock-exam-4": [
+  {
+   "stem": "According to the WHO fact sheet on listeriosis, invasive listeriosis usually appears 1 to 2 weeks after eating contaminated food, but the incubation period can be as long as how many days?",
+   "source": "WHO, Listeriosis fact sheet (incubation of invasive listeriosis: from a few days to 90 days)"
+  },
+  {
+   "stem": "The WHO fact sheet on listeriosis says that pregnant women are about how many times more likely than other healthy adults to contract the disease?",
+   "source": "WHO, Listeriosis fact sheet (pregnant women about 20 times more likely; people with HIV at least 300 times)"
+  },
+  {
+   "stem": "Why is Listeria monocytogenes of particular concern in chilled, ready-to-eat foods?",
+   "source": "WHO, Listeriosis fact sheet (multiplies at refrigerator temperatures; tolerates salt, smoke and acid)"
+  },
+  {
+   "stem": "Which pair of findings helps a laboratory to distinguish Listeria monocytogenes from Corynebacterium?",
+   "source": "Wikipedia, Listeria monocytogenes (motility at room temperature and haemolysin production differentiate Listeria from Corynebacterium)"
+  },
+  {
+   "stem": "Which pair of laboratory findings is characteristic of Staphylococcus species such as S. aureus?",
+   "source": "Wikipedia, Staphylococcus aureus (Gram-positive cocci in clusters; catalase-positive)"
+  },
+  {
+   "stem": "Which statement about the emetic (vomiting) form of Bacillus cereus food poisoning is correct?",
+   "source": "Wikipedia, Bacillus cereus (emetic form: cereulide not inactivated by reheating, onset 1-5 hours; diarrhoeal form 8-16 hours)"
+  },
+  {
+   "stem": "On MYP (mannitol-egg yolk-polymyxin) agar, as used for presumptive Bacillus cereus under ISO 7932, how do typical colonies appear?",
+   "source": "ISO 7932 (MYP agar for presumptive B. cereus); MYP agar manufacturers and FDA BAM media M95 (mannitol-negative pink colonies, lecithinase precipitate zone)"
+  },
+  {
+   "stem": "Which food-handling failure typically causes outbreaks of Clostridium perfringens food poisoning?",
+   "source": "Wikipedia, Clostridium perfringens, Food poisoning (foods cooked in large batches and held at unsafe temperatures)"
+  },
+  {
+   "stem": "On sorbitol-MacConkey (SMAC) agar, how do colonies of Escherichia coli O157:H7 appear, and why?",
+   "source": "Wikipedia, Escherichia coli O157:H7 (does not ferment sorbitol; colourless colonies on SMAC and CT-SMAC)"
+  },
+  {
+   "stem": "Which food is most often linked to gastroenteritis caused by Vibrio parahaemolyticus?",
+   "source": "Wikipedia, Vibrio parahaemolyticus (raw or undercooked seafood, usually oysters; incubation about 24 hours)"
+  },
+  {
+   "stem": "Which compound causes scombroid fish poisoning, and how does it form?",
+   "source": "Wikipedia, Scombroid food poisoning (histidine converted to histamine by bacterial histidine decarboxylase)"
+  },
+  {
+   "stem": "Which fungi produce aflatoxins, the most toxic of which is aflatoxin B1?",
+   "source": "Wikipedia, Aflatoxin (produced by Aspergillus flavus and A. parasiticus; B1 most toxic)"
+  },
+  {
+   "stem": "Which Enterobacteriaceae pathogen, known before 2007 as Enterobacter sakazakii, is associated with powdered infant formula and survives well in very dry conditions?",
+   "source": "Wikipedia, Cronobacter sakazakii (renamed in 2007; xerotolerance; powdered formula)"
+  },
+  {
+   "stem": "Infection with Campylobacter is the most common trigger of which neurological syndrome?",
+   "source": "Wikipedia, Campylobacter (most common trigger of Guillain-Barre syndrome)"
+  },
+  {
+   "stem": "Which pair of tests is positive for most Campylobacter species?",
+   "source": "Wikipedia, Campylobacter (most species oxidase-positive and catalase-positive)"
+  },
+  {
+   "stem": "Which food is the main source of food-borne infection with Yersinia enterocolitica?",
+   "source": "Wikipedia, Yersinia enterocolitica (main food transmission through undercooked or raw pork)"
+  },
+  {
+   "stem": "In food microbiology, what is the D-value of an organism at a given temperature?",
+   "source": "Wikipedia, Decimal reduction time (D-value: time for a one-log reduction, killing 90% of organisms)"
+  },
+  {
+   "stem": "A spore has a D-value of 3 minutes at 121 degrees C. How long at this temperature is needed to reduce a population from 10^6 to 10^2 spores per mL?",
+   "source": "Wikipedia, Decimal reduction time (each D-value gives a one-log reduction)"
+  },
+  {
+   "stem": "Which pair gives the minimum Codex pasteurisation conditions for milk, in a continuous-flow process and a batch process respectively?",
+   "source": "Wikipedia, Pasteurization (Codex Code of Hygienic Practice for Milk: 72 C for 15 s; 63 C for 30 min)"
+  },
+  {
+   "stem": "Why is the alkaline phosphatase test used to check that milk has been correctly pasteurised?",
+   "source": "Wikipedia, Pasteurization (alkaline phosphatase denatured by pasteurisation; used to monitor efficacy)"
+  },
+  {
+   "stem": "Which statement about food spoilage and foodborne pathogens is correct?",
+   "source": "Wikipedia, Food spoilage (signs of spoilage; pathogens typically odourless, flavourless and undetectable outside the lab)"
+  },
+  {
+   "stem": "On mannitol salt agar containing 7.5 per cent NaCl, how do Staphylococcus aureus colonies appear?",
+   "source": "Wikipedia, Staphylococcus aureus (mannitol salt agar: selective, 7.5% NaCl, yellow colonies from mannitol fermentation)"
+  },
+  {
+   "stem": "Which statement about a Class I biological safety cabinet is correct?",
+   "source": "Wikipedia, Biosafety cabinet, Class I (personnel and environmental protection, no product protection)"
+  },
+  {
+   "stem": "In the US NSF/ANSI 49 classification, what is the minimum inflow velocity of a Type A2 Class II biological safety cabinet?",
+   "source": "Wikipedia, Biosafety cabinet, Class II (Type A1 minimum inflow 75 ft/min; Type A2 100 ft/min)"
+  },
+  {
+   "stem": "Which Class II cabinet types must be hard-ducted to a dedicated exhaust system rather than exhausted through a thimble connection?",
+   "source": "Wikipedia, Biosafety cabinet, Class II (Types B1 and B2 hard-ducted)"
+  },
+  {
+   "stem": "Which description fits a Class III biological safety cabinet?",
+   "source": "Wikipedia, Biosafety cabinet, Class III (gas-tight enclosure with gloves; dunk tank or double-door autoclave)"
+  },
+  {
+   "stem": "Why is a horizontal laminar flow clean bench NOT suitable for work with pathogenic micro-organisms?",
+   "source": "Wikipedia, Laminar flow cabinet (blows unfiltered exhaust air towards the worker; not safe for pathogenic agents)"
+  },
+  {
+   "stem": "Which statement correctly contrasts a fume hood with a laminar flow cabinet?",
+   "source": "Wikipedia, Laminar flow cabinet and Fume hood (fume hood protects the user, not the work materials)"
+  },
+  {
+   "stem": "Which two main types of fume hood exist?",
+   "source": "Wikipedia, Fume hood (two main types: ducted and recirculating)"
+  },
+  {
+   "stem": "According to the reference page on laminar flow cabinets, how long are germicidal UV lamps usually kept on to sterilise the interior and contents before an experiment?",
+   "source": "Wikipedia, Laminar flow cabinet (germicidal lamps usually kept on for fifteen minutes)"
+  },
+  {
+   "stem": "Why is MacConkey agar described as both selective and differential?",
+   "source": "Wikipedia, MacConkey agar (selective for Gram-negative enteric bacteria; differential for lactose fermentation)"
+  },
+  {
+   "stem": "In the Gram stain, what is the role of the iodine solution that is applied after the crystal violet?",
+   "source": "Wikipedia, Gram stain (iodine binds to crystal violet and traps it in the cell)"
+  },
+  {
+   "stem": "In the Gram stain, which step separates Gram-negative cells from Gram-positive cells?",
+   "source": "Wikipedia, Gram stain (decolourisation with ethanol or acetone; Gram-negative cells lose the crystal violet)"
+  },
+  {
+   "stem": "What does the streak plate technique achieve?",
+   "source": "Wikipedia, Streaking (microbiology) (isolation of a pure strain through consecutive dilution)"
+  },
+  {
+   "stem": "What does a positive coagulase test show?",
+   "source": "Wikipedia, Staphylococcus aureus (coagulase converts fibrinogen to fibrin; catalase and DNase tests)"
+  },
+  {
+   "stem": "Flammable gases such as propane and hydrogen fall under which fire class in the European and Australian system, and in the US system?",
+   "source": "Wikipedia, Fire class (flammable gases: Class C in European/Australian system, Class B in US system)"
+  },
+  {
+   "stem": "According to RTB's Procedure Manual for incubation centres management (2025), how many times a year is regular recruitment of tenants planned and carried out?",
+   "source": "RTB, Incubation Centers Management Procedure Manual (2025), section 2.4.2 Application procedures (regular recruitment 2 times per year)"
+  },
+  {
+   "stem": "According to the Manual, how much notice must applicants be given before the final presentation to the selection committee?",
+   "source": "RTB, Incubation Centers Management Procedure Manual (2025), section 2.5 Selection process (final presentation screening schedule)"
+  },
+  {
+   "stem": "In the final presentation described in the Manual, how long do applicants have to introduce their project and business plan, and how long does the question-and-answer session last?",
+   "source": "RTB, Incubation Centers Management Procedure Manual (2025), section 2.5 Selection process (final presentation review)"
+  },
+  {
+   "stem": "What minimum weekly time commitment does the Manual say incubatees are typically expected to give to programme activities and business development tasks?",
+   "source": "RTB, Incubation Centers Management Procedure Manual (2025), section 2.7 Responsibilities of an incubatee"
+  },
+  {
+   "stem": "Which of the following is NOT among the areas for which Article 9 of Law No 70/2019 says the metrology organ carries out metrological controls on equipment?",
+   "source": "Law No 70/2019 of 10/01/2020 governing metrology in Rwanda (OG n 9 of 09/03/2020), Article 9"
+  },
+  {
+   "stem": "Under Article 8 of Law No 70/2019, to which standards is the accuracy of the working measurement standards maintained and traceable?",
+   "source": "Law No 70/2019 of 10/01/2020 governing metrology in Rwanda, Article 8"
+  },
+  {
+   "stem": "Under Article 10 of the Law, to what is a measuring equipment that is in use subjected by the metrology organ or any other authorised person?",
+   "source": "Law No 70/2019 of 10/01/2020 governing metrology in Rwanda, Article 10"
+  },
+  {
+   "stem": "Under Article 14 of the Law, what fine applies to a person who misuses measurements and measuring equipment, or who uses non-standard, unstamped, uncontrolled or rejected measuring equipment?",
+   "source": "Law No 70/2019 of 10/01/2020 governing metrology in Rwanda, Article 14"
+  },
+  {
+   "stem": "Within how many working days from receipt of the written notice may a person appeal in writing to the Minister against an administrative sanction imposed under the Law?",
+   "source": "Law No 70/2019 of 10/01/2020 governing metrology in Rwanda, Article 23 (and Article 22)"
+  },
+  {
+   "stem": "According to the WHO fact sheet, which two species make up the genus Salmonella?",
+   "source": "WHO, Salmonella (non-typhoidal) fact sheet (two species; over 2,500 serotypes)"
+  },
+  {
+   "stem": "Which two serotypes does the fact sheet name as the most important ones transmitted from animals to humans?",
+   "source": "WHO, Salmonella (non-typhoidal) fact sheet (S. Enteritidis and S. Typhimurium most important)"
+  },
+  {
+   "stem": "According to the fact sheet, symptoms of non-typhoidal salmonellosis typically begin within what time after ingestion of the contaminated food?",
+   "source": "WHO, Salmonella (non-typhoidal) fact sheet (onset 6-72 hours, usually 12-36 hours)"
+  },
+  {
+   "stem": "What does the fact sheet say about routine antimicrobial treatment of mild or moderate salmonellosis in healthy people?",
+   "source": "WHO, Salmonella (non-typhoidal) fact sheet, Treatment"
+  },
+  {
+   "stem": "Which of the following is NOT one of the WHO Five Keys to Safer Food named in the fact sheet?",
+   "source": "WHO, Salmonella (non-typhoidal) fact sheet, Prevention (Five Keys to Safer Food)"
+  }
+ ],
+ "manufacturing-technology-teacher-a0-rtb-mock-exam-4": [
+  {
+   "stem": "On a vernier caliper, 50 vernier divisions together span 49 divisions of the main scale, and each main-scale division is 1 mm. What is the least count of the caliper?",
+   "source": "Wikipedia, Vernier scale (least count = S - V = S/n; standard vernier caliper constant 0.02 mm)"
+  },
+  {
+   "stem": "With its jaws closed, a vernier caliper reads +0.06 mm. When the caliper is used on a shaft, the reading is 23.48 mm. What is the corrected diameter of the shaft?",
+   "source": "Wikipedia, Vernier scale (zero error: actual reading = main scale + vernier scale - zero error; a positive error is subtracted)"
+  },
+  {
+   "stem": "A metric micrometer has a spindle thread pitch of 0.5 mm and a thimble with 50 divisions. The sleeve shows 7.5 mm, and thimble division 28 is level with the datum line of the sleeve. What is the reading?",
+   "source": "Wikipedia, Micrometer (device) (metric micrometer: 2 threads per mm, 50 thimble graduations of 0.01 mm)"
+  },
+  {
+   "stem": "What is the purpose of the ratchet stop at the end of the handle of a micrometer?",
+   "source": "Wikipedia, Micrometer (device) (ratchet stop limits applied pressure by slipping at a calibrated torque)"
+  },
+  {
+   "stem": "Why are the frames of many micrometers fitted with insulating plastic plates?",
+   "source": "Wikipedia, Micrometer (device), thermal considerations (insulating plates prevent heating from the hand)"
+  },
+  {
+   "stem": "Who invented gauge blocks (slip gauges), and in which year?",
+   "source": "Wikipedia, Gauge block (invented by Carl Edvard Johansson in 1896; Swedish patent 1901)"
+  },
+  {
+   "stem": "A properly wrung pair of gauge blocks is held together by a very thin film between the faces. About how thick is this wringing film?",
+   "source": "Wikipedia, Gauge block (wring film about 25 nm)"
+  },
+  {
+   "stem": "In the older grade names for gauge blocks (AAA, AA, A and B), which grade has the tightest tolerance and is used as a reference standard?",
+   "source": "Wikipedia, Gauge block (grades: reference AAA, calibration AA, inspection A, workshop B)"
+  },
+  {
+   "stem": "A sine bar with its rollers 100 mm apart is to be set at an angle of 30 degrees. What height of gauge-block stack must be placed under one roller?",
+   "source": "Wikipedia, Sine bar (sin(angle) = perpendicular / hypotenuse; height built up with gauge blocks)"
+  },
+  {
+   "stem": "What does a go/no-go gauge tell an inspector about a workpiece feature?",
+   "source": "Wikipedia, Go/no go gauge (does not return a size; the part is acceptable or must be rejected)"
+  },
+  {
+   "stem": "How are the anvils of a go/no-go snap (gap) gauge with two adjacent pairs of anvils set up?",
+   "source": "Wikipedia, Go/no go gauge (snap gauges: outer pair upper limit, inner pair lower limit)"
+  },
+  {
+   "stem": "A steel part 200 mm long is measured at 30 degrees C instead of the standard 20 degrees C. Taking the coefficient of linear expansion of steel as 12 x 10^-6 per degree C, by how much is the part longer than at 20 degrees C?",
+   "source": "Wikipedia, Gauge block (blocks accurate at 20 degrees C) and Micrometer (device) (thermal expansion of steel); linear expansion formula"
+  },
+  {
+   "stem": "Which statement about Abbe error in a vernier caliper and a micrometer is correct?",
+   "source": "Keyence, Abbe principle (micrometers follow it, hand calipers do not); Wikipedia, Abbe error"
+  },
+  {
+   "stem": "A hole has limits of size 20.000 mm and 20.021 mm. The mating shaft has limits of 19.980 mm and 19.993 mm. What are the minimum and maximum clearances?",
+   "source": "Wikipedia, Engineering fit (clearance found from hole and shaft limits); ISO 286 limits and fits"
+  },
+  {
+   "stem": "A shaft has upper and lower limits of size of 24.980 mm and 24.959 mm. What is the tolerance on its diameter?",
+   "source": "ISO 286-1 (tolerance = difference between upper and lower limits of size)"
+  },
+  {
+   "stem": "A hole is machined to limits of 30.000 mm and 30.021 mm and the shaft to limits of 30.035 mm and 30.048 mm. Which kind of fit results, and over what range?",
+   "source": "Wikipedia, Engineering fit (interference fit: hole smaller than shaft); ISO 286 limits and fits"
+  },
+  {
+   "stem": "Which surface roughness parameter is the average of the absolute height deviations of the profile from the mean line?",
+   "source": "Wikipedia, Surface roughness (Ra defined as the average of absolute height deviations; BS EN ISO 4287)"
+  },
+  {
+   "stem": "On the ISO roughness grade scale, which arithmetic average roughness Ra corresponds to grade N7?",
+   "source": "Wikipedia, Surface roughness (roughness grade table: N7 = 1.6 micrometres)"
+  },
+  {
+   "stem": "Which of the following is NOT a form tolerance in geometric dimensioning and tolerancing (ASME Y14.5 and ISO GPS)?",
+   "source": "Wikipedia, Geometric dimensioning and tolerancing (characteristic symbols grouped as form, profile, orientation, location, runout)"
+  },
+  {
+   "stem": "In geometric dimensioning and tolerancing, what is a datum?",
+   "source": "Wikipedia, Geometric dimensioning and tolerancing (a datum is a theoretically exact plane, line, point, or axis)"
+  },
+  {
+   "stem": "In first-angle projection, where is the view of the left side of an object drawn in relation to the front view?",
+   "source": "Wikipedia, Technical drawing (first-angle and third-angle projection); ISO 5456-2"
+  },
+  {
+   "stem": "Which international standard codifies many of the symbols and principles of technical drawing, such as views, lines and sections?",
+   "source": "Wikipedia, Technical drawing (symbols and principles codified in ISO 128)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the three types of hazardous mechanical components that OSHA's publication on safeguarding equipment and protecting employees from amputations (OSHA 3170) identifies?",
+   "source": "OSHA 3170, Safeguarding Equipment and Protecting Employees from Amputations, Hazardous Mechanical Components"
+  },
+  {
+   "stem": "Which type of machine guard moves according to the size of the stock entering the point of operation, stays in place when the machine is at rest, and is pushed away when stock enters?",
+   "source": "OSHA 3170, Table 1, Commonly Used Machine Guards (self-adjusting guard)"
+  },
+  {
+   "stem": "Which safeguard shuts off or disengages power and prevents the machine from starting up while the safeguard is open?",
+   "source": "OSHA 3170, Table 1 (interlocking barrier guards) and Table 2 (safeguarding devices)"
+  },
+  {
+   "stem": "According to OSHA's publication on safeguarding equipment, when are secondary safeguarding methods, such as awareness devices and safe work procedures, acceptable instead of guards or safeguarding devices?",
+   "source": "OSHA 3170, Secondary Safeguarding Methods"
+  },
+  {
+   "stem": "Which of the following is NOT one of the criteria that OSHA 3170 lists for effective machine safeguarding?",
+   "source": "OSHA 3170, Criteria for Machine Safeguarding"
+  },
+  {
+   "stem": "In international machinery safety standards, how is an emergency stop control classified in relation to guards and safeguarding devices?",
+   "source": "ISO 13850:2015 clause 4.1.2 (emergency stop is a complementary protective measure, not a substitute for safeguarding); ISO 12100"
+  },
+  {
+   "stem": "Which ISO standard sets out the general requirements for emergency stop devices on machinery?",
+   "source": "Wikipedia, Kill switch (emergency stop function and general requirements set out in ISO 13850)"
+  },
+  {
+   "stem": "A bin of magnesium swarf from a machining practical catches fire. Which extinguishing agent is recommended for such a combustible-metal fire?",
+   "source": "Wikipedia, Fire class (Class D: combustible metals; NFPA recommends dry powder agents)"
+  },
+  {
+   "stem": "Under OSHA's welding, cutting and brazing standard (29 CFR 1910.252), for how long after welding or cutting is complete must a fire watch be maintained?",
+   "source": "29 CFR 1910.252(a)(2)(iii), fire watch at least a half hour after completion of welding or cutting"
+  },
+  {
+   "stem": "Through which two routes do cutting fluids mainly cause illness or injury to workers?",
+   "source": "Wikipedia, Cutting fluid (health hazards: skin contact with compromised fluids and inhalation)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the five characteristics of a grinding wheel that are indicated by codes on its label?",
+   "source": "Wikipedia, Grinding wheel (five characteristics of a cutting wheel)"
+  },
+  {
+   "stem": "What is the difference between dressing and truing a grinding wheel?",
+   "source": "Wikipedia, Grinding wheel, Dressing (dressing exposes fresh abrasive; truing makes the surface parallel to the reference plane)"
+  },
+  {
+   "stem": "According to the reference page on the dual education system, which law formally established the dual system in Germany?",
+   "source": "Wikipedia, Dual education system (history of dual education in Germany: Vocational Training Act of 1969; reforms of 2005)"
+  },
+  {
+   "stem": "In the German dual system, students are trained in the company for how many days a week?",
+   "source": "Wikipedia, Dual education system (company training three to five days a week)"
+  },
+  {
+   "stem": "According to RTB's guidelines on business incubation centres (October 2024), what is the minimum number of full-time staff of an incubator linked to a TVET school?",
+   "source": "RTB, Guidelines for the Establishment and Operationalization of Business Incubation Centers in TSS and VTC (October 2024), section 2.5 Legal status of BIC"
+  },
+  {
+   "stem": "Under RTB's guidelines on business incubation centres (October 2024), where must a stand-alone incubator be registered?",
+   "source": "RTB Guidelines on Business Incubation Centers (October 2024), section 2.5 Legal status of BIC"
+  },
+  {
+   "stem": "The RTB guidelines say that direct financial support from stakeholders to an incubator would be gradually reduced over what period, as the incubator becomes largely self-financing?",
+   "source": "RTB Guidelines on Business Incubation Centers (October 2024), section 2.7 Financing model"
+  },
+  {
+   "stem": "What do the RTB guidelines on business incubation centres (October 2024) say about the management of the production unit of an incubation centre?",
+   "source": "RTB Guidelines on Business Incubation Centers (October 2024), section 2.10 BIC production unit"
+  },
+  {
+   "stem": "Which of the following is NOT one of the systems with which the Teacher Management Information System (TMIS) is integrated, according to the TDM Policy?",
+   "source": "MINEDUC, Teacher Development and Management Policy (November 2024), section 2.4.3 Teacher Management Information System"
+  },
+  {
+   "stem": "Which of the following is NOT among the things that a Teacher License enables a teacher to do, according to the TDM Policy?",
+   "source": "MINEDUC, Teacher Development and Management Policy (November 2024), section 2.2 Teacher License"
+  },
+  {
+   "stem": "The TDM Policy says that teachers who continue their studies after completing three years of teaching are offered non-refundable scholarships. On what condition?",
+   "source": "MINEDUC, Teacher Development and Management Policy (November 2024), section 2.3.2 Scholarships and professional teacher training"
+  },
+  {
+   "stem": "In the policy's list of teacher categories, which category comes immediately above 'Senior teacher'?",
+   "source": "MINEDUC, Teacher Development and Management Policy (November 2024), section 2.4.7 Teacher career advancement and leadership"
+  },
+  {
+   "stem": "Which of the following is NOT among the Continuous Professional Development courses that the TDM Policy lists for teachers?",
+   "source": "MINEDUC, Teacher Development and Management Policy (November 2024), section 2.3.1 Teacher training and CPD"
+  },
+  {
+   "stem": "According to the reference note on engineering fits, which description is given for the 'location / transition' type of fit?",
+   "source": "Wikipedia, Engineering fit (clearance, location/transition and interference fits)"
+  },
+  {
+   "stem": "In a hole-basis system of fits, what is kept fixed and what is varied?",
+   "source": "Wikipedia, Engineering fit (hole basis versus shaft basis)"
+  },
+  {
+   "stem": "In the ISO codes for fits, which letters are used for hole tolerances and which for shaft tolerances?",
+   "source": "Wikipedia, Engineering fit (uppercase letters are hole tolerances, lowercase are shaft tolerances)"
+  },
+  {
+   "stem": "A 50 mm hole has limits of +0.000 mm and +0.039 mm, and the mating shaft has limits of -0.050 mm and -0.025 mm. What is the range of clearance?",
+   "source": "Wikipedia, Engineering fit (worked example of a 50 mm close running fit H8/f7: potential clearance +0.025 mm to +0.089 mm)"
+  },
+  {
+   "stem": "Which preferred hole-basis fit does the reference note list as the 'sliding' clearance fit?",
+   "source": "Wikipedia, Engineering fit (table of preferred fits: sliding = H7/g6 on the hole basis)"
+  }
  ]
 }
