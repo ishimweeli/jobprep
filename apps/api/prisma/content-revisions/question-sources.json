@@ -61996,5 +61996,409 @@
    "stem": "What role does the section give to MTBE, tert-butyl methyl ether, when it is added to gasoline?",
    "source": "OpenStax Chemistry 2e, section 20.2 Alcohols and Ethers (openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers), ethers: uses"
   }
+ ],
+ "electronic-and-telecommunication-teacher-a0-rtb-mock-exam-4": [
+  {
+   "stem": "A full adder receives A = 1, B = 1 and a carry-in of 1. What are its sum and carry-out outputs?",
+   "source": "Adder (electronics), Wikipedia: full adder truth table"
+  },
+  {
+   "stem": "How many select lines does a 16-to-1 digital multiplexer need to choose any one of its data inputs?",
+   "source": "Multiplexer, Wikipedia: a 2^n-to-1 multiplexer has n select lines"
+  },
+  {
+   "stem": "A 3-to-8 line decoder with active-high outputs Y0 to Y7 receives the inputs A2 A1 A0 = 1 0 1. Which output goes high?",
+   "source": "Binary decoder, Wikipedia: 3-to-8 line decoder"
+  },
+  {
+   "stem": "Which one of the following Boolean identities is NOT correct?",
+   "source": "Boolean algebra (Wikipedia), absorption and distributive laws"
+  },
+  {
+   "stem": "A three-input NOR gate is fed with all eight possible input combinations in turn. For how many of these combinations is its output 1?",
+   "source": "Logic gate (Wikipedia): NOR gate truth table"
+  },
+  {
+   "stem": "In a common-anode seven-segment display, what must be done to light one segment?",
+   "source": "Seven-segment display (Wikipedia): common anode and common cathode devices"
+  },
+  {
+   "stem": "What is the 8-bit packed BCD (binary-coded decimal) representation of the decimal number 59?",
+   "source": "Binary-coded decimal (Wikipedia): packed BCD"
+  },
+  {
+   "stem": "A 4-to-2 priority encoder gives priority to the highest-numbered input. Inputs D3 and D1 are high while D2 and D0 are low. What is the binary output?",
+   "source": "Priority encoder (Wikipedia)"
+  },
+  {
+   "stem": "A transmitter adds an even-parity bit to the 7-bit data 1011011. Which parity bit does it append?",
+   "source": "Parity bit (Wikipedia): even parity"
+  },
+  {
+   "stem": "In a four-variable Karnaugh map, a valid group of four adjacent 1s eliminates how many variables from its product term?",
+   "source": "Karnaugh map (Wikipedia): grouping rules"
+  },
+  {
+   "stem": "The two inputs of a NAND gate are connected together. The gate then behaves as:",
+   "source": "NAND gate (Wikipedia): making a NOT gate from a NAND gate"
+  },
+  {
+   "stem": "In an SR latch built from two cross-coupled NOR gates, which input combination is the restricted (forbidden) one?",
+   "source": "Flip-flop (electronics), Wikipedia: SR NOR latch, restricted combination R = S = 1"
+  },
+  {
+   "stem": "Three T flip-flops, each with T held high, are cascaded so that each is clocked by the output of the previous one. The first is clocked at 16 kHz. What is the output frequency of the third?",
+   "source": "Flip-flop (electronics), Wikipedia: toggle flip-flop divides the clock frequency by two"
+  },
+  {
+   "stem": "In the data sheet of a D flip-flop, what does the setup time specify?",
+   "source": "Flip-flop (electronics), Wikipedia: setup time and hold time"
+  },
+  {
+   "stem": "A Johnson (twisted-ring) counter is built from four flip-flops. How many distinct states does it pass through in one full cycle?",
+   "source": "Ring counter (Wikipedia): a Johnson counter has 2N states, a straight ring counter N"
+  },
+  {
+   "stem": "A 4-bit serial-in shift register is cleared to 0000 and receives the serial bits 1, 1, 0, 1 (first bit first) on four successive clock pulses. Reading the register from the flip-flop that receives the serial input to the last flip-flop, its contents are:",
+   "source": "Shift register (Wikipedia): serial-in operation"
+  },
+  {
+   "stem": "Why should unused inputs of a 74HC gate be tied to the supply or to ground instead of being left unconnected?",
+   "source": "CMOS (Wikipedia) and 74HC logic family practice: unused inputs must be tied to a defined level"
+  },
+  {
+   "stem": "Which statement about the 74-series logic families is NOT correct?",
+   "source": "7400-series integrated circuits, Wikipedia: 74HC, 74HCT and 74LS subfamilies"
+  },
+  {
+   "stem": "On an Arduino Uno, which pair of digital pins can be used with attachInterrupt() for external interrupts?",
+   "source": "Arduino Language Reference: attachInterrupt(), board table for Uno Rev3"
+  },
+  {
+   "stem": "Inside an interrupt service routine written for an Arduino board, how does the function millis() behave?",
+   "source": "Arduino Language Reference: attachInterrupt(), note on the attached function"
+  },
+  {
+   "stem": "Which of the following is NOT an interrupt mode defined for attachInterrupt() on the Arduino Uno?",
+   "source": "Arduino Language Reference: attachInterrupt(), modes LOW, CHANGE, RISING, FALLING"
+  },
+  {
+   "stem": "A trainer wants trainees to capture the timing of eight digital lines at once and to see a decoded I2C or SPI transaction. Which instrument is designed for this task?",
+   "source": "Logic analyzer, Wikipedia: timing diagrams, protocol decodes, triggering"
+  },
+  {
+   "stem": "A trainer assesses trainees' soldered boards against IPC-A-610, Acceptability of Electronic Assemblies (Revision J of 2024; the class definitions are the same in earlier revisions). Which statement about its classes is NOT correct?",
+   "source": "IPC-A-610J-2024, Acceptability of Electronic Assemblies (summaries by ANSI Blog and iConnect007)"
+  },
+  {
+   "stem": "A trainee probes a mains-powered device with an oscilloscope whose probe ground is connected to earth. Why is the device supplied through an isolation transformer?",
+   "source": "Isolation transformer, Wikipedia: use with test and servicing equipment"
+  },
+  {
+   "stem": "Which statement about the IEC 61010 measurement categories (CAT ratings) of multimeters, as explained by Fluke, is NOT correct?",
+   "source": "Fluke, Electrical safety standards (fluke.com learn/blog/safety/safe-test-tools-real-world-use), IEC 61010 measurement categories"
+  },
+  {
+   "stem": "A radio receiver of eight stages in series gives no output. A trainer teaches the half-split method of fault finding. Where should the first measurement be made?",
+   "source": "Troubleshooting, Wikipedia: half-splitting as a binary search across the range of dependencies"
+  },
+  {
+   "stem": "Which of the following is NOT a convention normally followed when a circuit diagram (schematic) is drawn?",
+   "source": "Circuit diagram, Wikipedia: layout conventions, junction dots, reference designators"
+  },
+  {
+   "stem": "A trainee touches the hot tip of a soldering iron and gets a minor burn on a finger. What is the first aid step to take first?",
+   "source": "NHS, Burns and scalds: first aid (nhs.uk/conditions/burns-and-scalds)"
+  },
+  {
+   "stem": "Which statement about a Class II (double-insulated) mains appliance is NOT correct?",
+   "source": "Appliance classes, Wikipedia: Class I, Class II and Class III"
+  },
+  {
+   "stem": "On a basic logic probe, the PULSE indicator flashing while the probe tip touches a node means that:",
+   "source": "Logic probe (Wikipedia): high, low and pulse indications"
+  },
+  {
+   "stem": "A laboratory bench power supply is set to 5 V with its current limit at 100 mA. A trainee accidentally short-circuits its output. What happens?",
+   "source": "Bench power supply practice: constant-voltage and constant-current modes (Wikipedia, Power supply unit (laboratory))"
+  },
+  {
+   "stem": "A trainee clocks a counter from a mechanical push-button and the display jumps by several counts for each press. What is the cause and the usual remedy?",
+   "source": "Switch (Wikipedia), contact bounce and debouncing"
+  },
+  {
+   "stem": "A trainer gives an ungraded quiz on binary numbers and Boolean algebra in the first lesson of the digital electronics module. Which of the following is NOT an appropriate use of its results?",
+   "source": "Diagnostic assessment (formative assessment practice), e.g. Black and Wiliam, Inside the Black Box"
+  },
+  {
+   "stem": "Which assessment gives the most valid evidence that a trainee can build and test a 4-bit counter on a breadboard?",
+   "source": "Validity in assessment (Gronlund, Assessment of Student Achievement); competency-based assessment practice"
+  },
+  {
+   "stem": "During a practical test a trainee's oscilloscope fails through no fault of the trainee. Which of the following is NOT an appropriate response by the assessor?",
+   "source": "Principles of competency-based assessment: fairness"
+  },
+  {
+   "stem": "Trainees design, build and demonstrate an Arduino-based door alarm for a local shop and are assessed on the result. This is an example of:",
+   "source": "Authentic assessment (Wiggins, 1990) and performance-based assessment in TVET"
+  },
+  {
+   "stem": "According to the Ministry of ICT and Innovation's page on its e-waste campaign, which regulation issued by RURA governs e-waste management in Rwanda?",
+   "source": "MINICT, Rwanda launches campaign to boost e-waste collection and recycling (minict.gov.rw/news-detail/...)"
+  },
+  {
+   "stem": "Which company does ITU describe as Rwanda's largest e-waste recycling company, operating under a public-private partnership with the Government of Rwanda?",
+   "source": "ITU-D, WEEE Policy in Rwanda (itu.int, Environment, Spotlight)"
+  },
+  {
+   "stem": "According to the MINEDUC news item on the launch of the 2024/2025 national practical examinations for TVET students at ESSA Nyarugunga, how many candidates from across the country were taking part?",
+   "source": "MINEDUC news: Minister of State launches 2024/2025 national practical exams for TVET students (mineduc.gov.rw)"
+  },
+  {
+   "stem": "At the Global Skills Connect conference on 4 June 2025, the Minister of Education named two ways in which Rwanda places TVET at the centre of its development agenda. Which pair did he name?",
+   "source": "MINEDUC news: Minister Nsengimana champions TVET as catalyst, Global Skills Connect 2025 (mineduc.gov.rw)"
+  },
+  {
+   "stem": "According to the article, the ILO project of which the workshop formed a part is scheduled to run until:",
+   "source": "ILO news, Advancing quality apprenticeships in Rwanda's digital economy, 6 March 2025 (ilo.org)"
+  },
+  {
+   "stem": "Which institution funds the ILO project, according to the article?",
+   "source": "ILO news, Advancing quality apprenticeships in Rwanda's digital economy, 6 March 2025 (ilo.org)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the four priority areas that the group discussions identified?",
+   "source": "ILO news, Advancing quality apprenticeships in Rwanda's digital economy, 6 March 2025 (ilo.org)"
+  },
+  {
+   "stem": "Under the priority area of standardised agreements, what did participants want to develop?",
+   "source": "ILO news, Advancing quality apprenticeships in Rwanda's digital economy, 6 March 2025 (ilo.org)"
+  },
+  {
+   "stem": "In which sector was the first pilot apprenticeship being prepared, according to the ILO specialist quoted in the article?",
+   "source": "ILO news, Advancing quality apprenticeships in Rwanda's digital economy, 6 March 2025 (ilo.org)"
+  },
+  {
+   "stem": "What does each SNx400 package contain, according to the data sheet?",
+   "source": "Texas Instruments SN5400, SN7400, SN74LS00, SN74S00 data sheet SDLS025D (revised May 2017), section 3 Description"
+  },
+  {
+   "stem": "Which input levels does the data sheet give for the TTL-compliant inputs of the SNx400 devices?",
+   "source": "Texas Instruments SN5400, SN7400 data sheet SDLS025D (revised May 2017), section 1 Features and 6.3"
+  },
+  {
+   "stem": "Which recommended supply voltage range does the data sheet give for the SN74xx00 devices?",
+   "source": "Texas Instruments SN5400, SN7400 data sheet SDLS025D (revised May 2017), sections 6.3 and 8.3"
+  },
+  {
+   "stem": "In the 14-pin packages (D, N, NS) of the SN7400, which pins carry VCC and GND?",
+   "source": "Texas Instruments SN5400, SN7400 data sheet SDLS025D (revised May 2017), section 5 Pin Configuration and Functions"
+  },
+  {
+   "stem": "What bypass capacitor does the data sheet recommend for a device with a single supply pin?",
+   "source": "Texas Instruments SN5400, SN7400 data sheet SDLS025D (revised May 2017), section 10 Power Supply Recommendations"
+  }
+ ],
+ "electronic-and-telecommunication-teacher-a1-rtb-mock-exam-4": [
+  {
+   "stem": "Which of the following is the binary equivalent of the decimal number 45?",
+   "source": "Binary number (Wikipedia): conversion between binary and decimal"
+  },
+  {
+   "stem": "What is the decimal value of the binary number 11010?",
+   "source": "Binary number (Wikipedia): conversion between binary and decimal"
+  },
+  {
+   "stem": "What is the decimal value of the hexadecimal number 3F?",
+   "source": "Hexadecimal (Wikipedia): conversion to decimal"
+  },
+  {
+   "stem": "Which of the following is NOT a valid hexadecimal number?",
+   "source": "Hexadecimal (Wikipedia): digits 0-9 and A-F"
+  },
+  {
+   "stem": "Which of the following binary additions is NOT correct?",
+   "source": "Binary number (Wikipedia): binary addition"
+  },
+  {
+   "stem": "How many gates does a standard 7404 integrated circuit contain, and of what type?",
+   "source": "7400-series integrated circuits, Wikipedia: 74x04 hex inverter"
+  },
+  {
+   "stem": "A 2-input OR gate has an output of logic 0 only when:",
+   "source": "Logic gate (Wikipedia): OR gate truth table"
+  },
+  {
+   "stem": "What is the largest decimal number that can be stored in an unsigned 4-bit binary number?",
+   "source": "Binary number (Wikipedia): range of an n-bit unsigned number"
+  },
+  {
+   "stem": "Which two wire pairs are exchanged between the T568A and T568B termination schemes?",
+   "source": "ANSI/TIA-568, Wikipedia: T568A and T568B pinouts"
+  },
+  {
+   "stem": "According to the Fiber Optic Association's guidance on installing Category 5e, 6 and 6A twisted-pair cable, what is the maximum pulling tension that may be applied to the cable during installation?",
+   "source": "Fiber Optic Association, Premises cabling installation (foa.org/tech/ref/premises/install.html); same limit in TIA-568 practice"
+  },
+  {
+   "stem": "According to the Fiber Optic Association's installation guidance, what is the maximum length over which the twist of a pair may be undone where a Category 5e or 6 cable is terminated?",
+   "source": "Fiber Optic Association, Premises cabling installation (foa.org/tech/ref/premises/install.html)"
+  },
+  {
+   "stem": "Strictly speaking, the 'RJ45' plug fitted to an Ethernet patch cord is which type of modular connector?",
+   "source": "Modular connector (Wikipedia): 8P8C and the RJ45 misnomer"
+  },
+  {
+   "stem": "Under the TIA-598 jacket colour code, which jacket colour normally identifies a single-mode fibre cable?",
+   "source": "TIA-598 fibre colour code, as explained by the Fiber Optic Association (thefoa.org/tech/ColCodes.htm)"
+  },
+  {
+   "stem": "A CCTV installer terminates a coaxial cable with a connector that locks with a quarter-turn bayonet coupling. Which connector is this?",
+   "source": "BNC connector (Wikipedia): bayonet coupling, used for video and CCTV"
+  },
+  {
+   "stem": "Which fibre-optic connector uses a 1.25 mm ferrule, half the diameter of the 2.5 mm ferrule of the SC and ST connectors?",
+   "source": "Optical fiber connector, Wikipedia: table of connector types, ferrule diameters"
+  },
+  {
+   "stem": "How are angle-polished (APC) fibre connectors visibly distinguished?",
+   "source": "Optical fiber connector, Wikipedia: APC connectors distinguished by a green boot or body"
+  },
+  {
+   "stem": "The Fiber Optic Association's safety rules say that before looking at the end of a disconnected fibre a technician should:",
+   "source": "Fiber Optic Association (thefoa.org), Safety in working with fiber optics and safety poster"
+  },
+  {
+   "stem": "Which practice is NOT consistent with the Fiber Optic Association's safety rules for handling fibre scraps?",
+   "source": "Fiber Optic Association (thefoa.org), Safety rules for fiber optics (safety poster)"
+  },
+  {
+   "stem": "The core of a standard single-mode optical fibre has a diameter of about:",
+   "source": "Single-mode optical fiber (Wikipedia): core diameter of about 8-10 micrometres"
+  },
+  {
+   "stem": "A single-mode link is 12 km long with a fibre loss of 0.35 dB/km. It contains two connector pairs of 0.5 dB each and three fusion splices of 0.1 dB each. What is the total link loss?",
+   "source": "Optical power budget: sum of fibre, connector and splice losses (Fiber Optic Association, link loss budget)"
+  },
+  {
+   "stem": "Which group of RJ45 pins is NOT used for data in a 100BASE-TX link?",
+   "source": "Ethernet over twisted pair, Wikipedia: 10BASE-T and 100BASE-TX use pins 1-2 and 3-6"
+  },
+  {
+   "stem": "Which wiring fault can a basic continuity cable tester NOT detect?",
+   "source": "Structured cabling practice: split pair fault, ANSI/TIA-568 wiremap testing (Wikipedia, Twisted pair)"
+  },
+  {
+   "stem": "In equipment wired to the IEC 60446 colour code, which wire insulation marks the protective earth conductor?",
+   "source": "IEC 60446 (colour code of conductors); summary on Wikipedia, Electrical wiring"
+  },
+  {
+   "stem": "In a breadboard practical, which observation is evidence of the process the trainee followed, rather than of the finished product?",
+   "source": "Performance assessment of practical skills: process criteria versus product criteria (e.g. Gronlund, Assessment of Student Achievement)"
+  },
+  {
+   "stem": "Why should a flooded lead-acid battery be charged in a well-ventilated area?",
+   "source": "Lead-acid battery, Wikipedia: safety, gassing and explosion hazard"
+  },
+  {
+   "stem": "Which statement about a standard dual in-line package (DIP) integrated circuit is NOT correct?",
+   "source": "Dual in-line package, Wikipedia: pin numbering and 0.1 inch lead pitch"
+  },
+  {
+   "stem": "What is the purpose of the flux in electronic solder?",
+   "source": "Standard soldering practice; Texas Instruments / electronics workshop references"
+  },
+  {
+   "stem": "To see the small ripple on the 12 V output of a power supply on an oscilloscope, which input coupling setting is normally used?",
+   "source": "Oscilloscope, Wikipedia: AC coupling connects a capacitor in series with the input"
+  },
+  {
+   "stem": "In a structured-cabling installation, why should each cable be given a unique label at both ends before it is terminated?",
+   "source": "ANSI/TIA-606 cabling administration practice (labelling at both ends), Wikipedia: Structured cabling"
+  },
+  {
+   "stem": "Which of the following copper wires has the largest conductor diameter?",
+   "source": "American wire gauge, Wikipedia: gauge numbers decrease as diameter increases"
+  },
+  {
+   "stem": "A trainee sets a multimeter to its mA current range and connects the probes directly across a 9 V battery. What is most likely to happen?",
+   "source": "Multimeter (Wikipedia): ammeter ranges have a very low resistance and are fuse-protected"
+  },
+  {
+   "stem": "An outdoor telecom cabinet is rated IP54. What does this rating tell the installer?",
+   "source": "IP Code (IEC 60529), Wikipedia: first digit 5, second digit 4"
+  },
+  {
+   "stem": "Which evidence is the most direct for judging a trainee's RJ45 termination skill?",
+   "source": "Competency-based assessment practice: direct observation and product evidence as valid, authentic evidence"
+  },
+  {
+   "stem": "A checklist for a fibre-cleaving assessment includes the criterion 'puts all fibre scraps in the marked container'. How should the assessor treat this criterion?",
+   "source": "Competency-based assessment practice: critical criteria in performance checklists"
+  },
+  {
+   "stem": "In the Australian VET system (ASQA), the rules of evidence for competency-based assessment are validity, sufficiency, authenticity and currency. Which rule requires that the evidence is the trainee's own work?",
+   "source": "ASQA, Standards for RTOs, Clause 1.8 / Practice guide: Assessment (asqa.gov.au)"
+  },
+  {
+   "stem": "According to the MINEDUC news item on the Global Skills Connect conference of June 2025, which one of these sectors is NOT among those for which practical ways of closing skills gaps were discussed?",
+   "source": "MINEDUC news, Minister Nsengimana champions TVET at Global Skills Connect 2025 (mineduc.gov.rw)"
+  },
+  {
+   "stem": "According to the MINEDUC news item on the RP Skills Challenge 2025, in which one of these disciplines did participants compete?",
+   "source": "MINEDUC news, RP Skills Challenge 2025 highlights Government's commitment to expanding TVET enrolment (mineduc.gov.rw)"
+  },
+  {
+   "stem": "According to the MINEDUC report on the RP Skills Challenge 2025, how were the participants chosen?",
+   "source": "MINEDUC news: RP Skills Challenge 2025 highlights Government's commitment to expanding TVET enrolment (mineduc.gov.rw)"
+  },
+  {
+   "stem": "According to the Minister of ICT and Innovation, quoted on the ministry's e-waste campaign page, what share of global e-waste is formally recycled?",
+   "source": "MINICT, Rwanda launches campaign to boost e-waste collection and recycling (minict.gov.rw/news-detail/...)"
+  },
+  {
+   "stem": "Which of the following is NOT listed among the partners of the national e-waste campaign on the Ministry of ICT and Innovation's page?",
+   "source": "MINICT, Rwanda launches campaign to boost e-waste collection and recycling (minict.gov.rw/news-detail/...)"
+  },
+  {
+   "stem": "Which three organisations convened the validation workshop of 2 July 2026 in Kigali on the draft Digital Skills Competency Framework for TVET teachers?",
+   "source": "ILO article, Preparing Rwanda's teachers for the future of work (ilo.org), published 2 July 2026"
+  },
+  {
+   "stem": "On which national framework is the draft Digital Skills Competency Framework for TVET teachers anchored?",
+   "source": "ILO article, Preparing Rwanda's teachers for the future of work (ilo.org), published 2 July 2026"
+  },
+  {
+   "stem": "Which of the following is NOT among the draft domains of the framework named in the article?",
+   "source": "ILO article, Preparing Rwanda's teachers for the future of work (ilo.org), published 2 July 2026"
+  },
+  {
+   "stem": "Which of the following does the article give as a purpose of the framework?",
+   "source": "ILO article, Preparing Rwanda's teachers for the future of work (ilo.org), published 2 July 2026"
+  },
+  {
+   "stem": "The article calls teachers 'the critical link' between which two things?",
+   "source": "ILO article, Preparing Rwanda's teachers for the future of work (ilo.org), published 2 July 2026"
+  },
+  {
+   "stem": "What voltage range does the Arduino UNO R3 user manual give for the DC barrel jack (VIN)?",
+   "source": "Arduino UNO R3 User Manual, SKU A000066 (modified 19/11/2026), section 2.2 Power Consumption"
+  },
+  {
+   "stem": "What does the note under the power table say about the maximum VIN voltage?",
+   "source": "Arduino UNO R3 User Manual, SKU A000066 (modified 19/11/2026), section 2.2 Power Consumption, note"
+  },
+  {
+   "stem": "How much SRAM does the ATmega328P processor have, according to the features list?",
+   "source": "Arduino UNO R3 User Manual, SKU A000066 (modified 19/11/2026), Features"
+  },
+  {
+   "stem": "Which function does analog pin A4 share on the UNO R3, according to the pinout tables?",
+   "source": "Arduino UNO R3 User Manual, SKU A000066 (modified 19/11/2026), section 5.1 JANALOG"
+  },
+  {
+   "stem": "What conservative thermal limits does the manual give for the whole board?",
+   "source": "Arduino UNO R3 User Manual, SKU A000066 (modified 19/11/2026), section 2.1 Recommended Operating Conditions"
+  }
  ]
 }
