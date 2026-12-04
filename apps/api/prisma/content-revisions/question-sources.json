@@ -65228,5 +65228,409 @@
    "stem": "Which of the following words does the programme list among the vocabulary of context 5?",
    "source": "REB, Programme de français au tronc commun (Kigali 2022), 2nd year, context 5: Faits divers, exploitation lexicale"
   }
+ ],
+ "it-technician-rtb-mock-exam-5": [
+  {
+   "stem": "Which robocopy option is NOT correctly described?",
+   "source": "Microsoft Learn, Windows commands, https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/robocopy"
+  },
+  {
+   "stem": "Which chkdsk parameter fixes errors on a volume and also locates bad sectors and recovers readable information?",
+   "source": "Microsoft Learn, Windows commands, https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/chkdsk"
+  },
+  {
+   "stem": "A new Group Policy was linked to the organizational unit of the laboratory computers, but one computer still shows the old settings. Which command reapplies all policy settings, whether or not they have changed?",
+   "source": "Microsoft Learn, Windows commands, https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/gpupdate"
+  },
+  {
+   "stem": "Which crontab entry runs the script /usr/local/bin/backup.sh at 23:30 every Friday?",
+   "source": "Cron (Wikipedia), https://en.wikipedia.org/wiki/Cron"
+  },
+  {
+   "stem": "Which command opens the crontab of the current user in an editor, so that a scheduled job can be added?",
+   "source": "Cron (Wikipedia), https://en.wikipedia.org/wiki/Cron"
+  },
+  {
+   "stem": "Which command gives the owner of report.txt read and write permission, the group read permission only, and others no access?",
+   "source": "chmod (Wikipedia), numeric notation, https://en.wikipedia.org/wiki/Chmod"
+  },
+  {
+   "stem": "Which Linux command shows the used and the available space of each mounted file system?",
+   "source": "GNU Coreutils manual, df invocation, https://www.gnu.org/software/coreutils/manual/html_node/df-invocation.html"
+  },
+  {
+   "stem": "Which backup rotation scheme keeps daily, weekly and monthly sets, with the daily sets reused most often?",
+   "source": "Backup rotation scheme (Wikipedia), https://en.wikipedia.org/wiki/Backup_rotation_scheme"
+  },
+  {
+   "stem": "Which command should an administrator use to edit /etc/sudoers, because it locks the file and checks the syntax before saving?",
+   "source": "Sudo (Wikipedia), visudo, https://en.wikipedia.org/wiki/Sudo"
+  },
+  {
+   "stem": "What does a full disk image backup contain that a backup of the Documents folder does not?",
+   "source": "Disk image (Wikipedia), https://en.wikipedia.org/wiki/Disk_image"
+  },
+  {
+   "stem": "Which command ends the process with process ID 1234 on a Windows computer, even if the process does not respond?",
+   "source": "Microsoft Learn, Windows commands, https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/taskkill"
+  },
+  {
+   "stem": "What is special about the signal SIGKILL (signal 9), which a Linux administrator sends with kill -9?",
+   "source": "signal(7), Linux manual page, https://man7.org/linux/man-pages/man7/signal.7.html"
+  },
+  {
+   "stem": "How many echo requests does the Windows ping command send by default, and how many bytes of data does each carry?",
+   "source": "Microsoft Learn, Windows commands, https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ping"
+  },
+  {
+   "stem": "Which statement about the tracert command is NOT correct?",
+   "source": "Microsoft Learn, Windows commands, https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/tracert"
+  },
+  {
+   "stem": "Which Windows command lists the routers on the path like tracert, and then sends pings to each of them for some time to calculate the packet loss at each hop?",
+   "source": "Microsoft Learn, Windows commands, https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/pathping"
+  },
+  {
+   "stem": "Which command displays the table in which a Windows computer stores the physical (MAC) address that belongs to each IPv4 address on its local network?",
+   "source": "Microsoft Learn, Windows commands, https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/arp"
+  },
+  {
+   "stem": "Which netstat parameter is NOT correctly matched with its output?",
+   "source": "Microsoft Learn, Windows commands, https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/netstat"
+  },
+  {
+   "stem": "In the laser-printing process, what does the laser beam do to the photosensitive drum?",
+   "source": "Laser printing (Wikipedia), https://en.wikipedia.org/wiki/Laser_printing"
+  },
+  {
+   "stem": "Pages from a laser printer come out with toner that smears and rubs off with a finger. Which part is the most likely cause?",
+   "source": "Laser printing (Wikipedia), fusing, https://en.wikipedia.org/wiki/Laser_printing"
+  },
+  {
+   "stem": "Which TCP port does the Internet Printing Protocol (IPP) use for printing over a network?",
+   "source": "List of TCP and UDP port numbers (Wikipedia), https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers; Internet Printing Protocol (Wikipedia)"
+  },
+  {
+   "stem": "A technician wants to find the largest packet that crosses a link without being fragmented. Which combination of ping options sends packets of a chosen size with the Do not Fragment flag set?",
+   "source": "Microsoft Learn, ping, https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ping"
+  },
+  {
+   "stem": "A network printer in the laboratory must always receive the same IP address from the DHCP server, without being configured by hand. Which DHCP feature does this?",
+   "source": "RFC 2131, Dynamic Host Configuration Protocol, section 1 (manual and automatic allocation), https://www.rfc-editor.org/rfc/rfc2131"
+  },
+  {
+   "stem": "In its most widely used mode, with the transmission power limited to 2.5 milliwatts, what range does Bluetooth give to a wireless mouse or headset?",
+   "source": "Bluetooth (Wikipedia), https://en.wikipedia.org/wiki/Bluetooth"
+  },
+  {
+   "stem": "Why should the WPS PIN feature be disabled on the access points of a school?",
+   "source": "Wi-Fi Protected Setup (Wikipedia), https://en.wikipedia.org/wiki/Wi-Fi_Protected_Setup"
+  },
+  {
+   "stem": "Which statement about WPA2 is NOT correct?",
+   "source": "Wi-Fi Protected Access (Wikipedia), https://en.wikipedia.org/wiki/Wi-Fi_Protected_Access"
+  },
+  {
+   "stem": "A caller who says that he is the head teacher invents an urgent story and asks the technician to reset the password of a teacher without any check. Which type of attack is this?",
+   "source": "Pretexting (Wikipedia), https://en.wikipedia.org/wiki/Pretexting"
+  },
+  {
+   "stem": "A person stands behind a teacher in the staff room and watches the keyboard while the teacher types a password. Which technique is this?",
+   "source": "Shoulder surfing (computer security) (Wikipedia), https://en.wikipedia.org/wiki/Shoulder_surfing_(computer_security)"
+  },
+  {
+   "stem": "On which day of the month does Microsoft normally release its security updates, known as Patch Tuesday?",
+   "source": "Patch Tuesday (Wikipedia), https://en.wikipedia.org/wiki/Patch_Tuesday"
+  },
+  {
+   "stem": "Which standard is normally used with dm-crypt for full-disk encryption on Linux, in a role similar to that of BitLocker on Windows?",
+   "source": "Linux Unified Key Setup (Wikipedia), https://en.wikipedia.org/wiki/Linux_Unified_Key_Setup"
+  },
+  {
+   "stem": "A teacher reports that a school tablet that is managed by the mobile device management (MDM) system of the school was stolen. Which action protects the data on it?",
+   "source": "Mobile device management (Wikipedia), https://en.wikipedia.org/wiki/Mobile_device_management"
+  },
+  {
+   "stem": "Which of the following is NOT one of the four essential freedoms of free software as defined by the Free Software Foundation?",
+   "source": "Free software (Wikipedia), https://en.wikipedia.org/wiki/Free_software"
+  },
+  {
+   "stem": "What does the GNU General Public License require of a person who distributes a modified version of GPL software?",
+   "source": "GNU General Public License (Wikipedia), https://en.wikipedia.org/wiki/GNU_General_Public_License"
+  },
+  {
+   "stem": "In a tiered support structure, what is the first job of a Tier 1 specialist?",
+   "source": "Technical support (Wikipedia), tiered support, https://en.wikipedia.org/wiki/Technical_support"
+  },
+  {
+   "stem": "When the Tier II specialists cannot find a solution to a problem, to which level is the issue passed on?",
+   "source": "Technical support (Wikipedia), tiered support, https://en.wikipedia.org/wiki/Technical_support"
+  },
+  {
+   "stem": "In IT service management, what does a configuration management database (CMDB) store?",
+   "source": "Configuration management database (Wikipedia), https://en.wikipedia.org/wiki/Configuration_management_database"
+  },
+  {
+   "stem": "A teacher says that she will use a new e-learning platform only if it helps her to teach and if it is easy to use. Which two factors does the technology acceptance model of Fred Davis give as the basis of users' acceptance of a technology?",
+   "source": "Technology acceptance model (Wikipedia), https://en.wikipedia.org/wiki/Technology_acceptance_model"
+  },
+  {
+   "stem": "In IT service management, what is the first goal of the incident management process when a user reports that a service does not work?",
+   "source": "Incident management (Wikipedia), https://en.wikipedia.org/wiki/Incident_management"
+  },
+  {
+   "stem": "After a training session a technician hands out a questionnaire with statements to be rated from \"strongly disagree\" to \"strongly agree\". What is this kind of scale called?",
+   "source": "Likert scale (Wikipedia), https://en.wikipedia.org/wiki/Likert_scale"
+  },
+  {
+   "stem": "How does a logical network diagram differ from a physical network diagram?",
+   "source": "Network topology (Wikipedia), https://en.wikipedia.org/wiki/Network_topology"
+  },
+  {
+   "stem": "Which protocol should a technician use to open a secure command-line session on a remote Linux server, with the traffic encrypted?",
+   "source": "List of TCP and UDP port numbers (Wikipedia), https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers"
+  },
+  {
+   "stem": "In its section on teacher performance management, which tools does the policy name to align the efforts of teachers with the objectives of the school and the national education goals?",
+   "source": "Teacher Development and Management Policy (MINEDUC, November 2024), https://planipolis.iiep.unesco.org/sites/default/files/ressources/rwanda_TDM_POLICY_2024.pdf, section 2.4.4"
+  },
+  {
+   "stem": "Which of the following is NOT among the incentives that the policy says were introduced in 2019 to attract students to the teaching profession and to retain teachers?",
+   "source": "Teacher Development and Management Policy (MINEDUC, November 2024), https://planipolis.iiep.unesco.org/sites/default/files/ressources/rwanda_TDM_POLICY_2024.pdf, section 2.4.6"
+  },
+  {
+   "stem": "According to the policy, for TVET the number of public and private teachers increased from 4,161 in 2017 to what number in 2023/2024?",
+   "source": "Teacher Development and Management Policy (MINEDUC, November 2024), https://planipolis.iiep.unesco.org/sites/default/files/ressources/rwanda_TDM_POLICY_2024.pdf, section 2.6"
+  },
+  {
+   "stem": "How often does the policy say that school leaders will receive a comprehensive evaluation from the Ministry in charge of education?",
+   "source": "Teacher Development and Management Policy (MINEDUC, November 2024), https://planipolis.iiep.unesco.org/sites/default/files/ressources/rwanda_TDM_POLICY_2024.pdf, section 2.7.3"
+  },
+  {
+   "stem": "Which qualification levels does the policy name as the first criterion of a qualified teacher in technical secondary schools (TSS) and general secondary schools?",
+   "source": "Teacher Development and Management Policy (MINEDUC, November 2024), https://planipolis.iiep.unesco.org/sites/default/files/ressources/rwanda_TDM_POLICY_2024.pdf, section 2.7.1"
+  },
+  {
+   "stem": "What does ipconfig display when it is used without parameters?",
+   "source": "Microsoft Learn, Windows commands, https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig"
+  },
+  {
+   "stem": "What does ipconfig /displaydns show?",
+   "source": "Microsoft Learn, Windows commands, https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig"
+  },
+  {
+   "stem": "What is the purpose of ipconfig /registerdns?",
+   "source": "Microsoft Learn, Windows commands, https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig"
+  },
+  {
+   "stem": "Which statement about the ipconfig command is NOT correct?",
+   "source": "Microsoft Learn, Windows commands, https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig"
+  },
+  {
+   "stem": "How can the technician refer, in an ipconfig command, to every adapter whose name begins with the text Local?",
+   "source": "Microsoft Learn, Windows commands, https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/ipconfig"
+  }
+ ],
+ "computer-systems-and-architecture-teacher-a0-rtb-mock-exam-5": [
+  {
+   "stem": "What is the Trusted Platform Module (TPM) that Windows 11 requires, in version 2.0, on a computer?",
+   "source": "Trusted Platform Module (Wikipedia), https://en.wikipedia.org/wiki/Trusted_Platform_Module"
+  },
+  {
+   "stem": "The classic master boot record is a single 512-byte sector. After the 64-byte partition table (four entries of 16 bytes) and the two-byte boot signature, how many bytes are left for the bootstrap code?",
+   "source": "Master boot record (Wikipedia), https://en.wikipedia.org/wiki/Master_boot_record (total size 446 + 4x16 + 2)"
+  },
+  {
+   "stem": "How many bits of data does each cell of triple-level cell (TLC) NAND flash memory store?",
+   "source": "Multi-level cell (Wikipedia), https://en.wikipedia.org/wiki/Multi-level_cell"
+  },
+  {
+   "stem": "Why does the controller of a solid-state drive use wear levelling?",
+   "source": "Solid-state drive (Wikipedia), wear leveling, https://en.wikipedia.org/wiki/Solid-state_drive"
+  },
+  {
+   "stem": "A hard disk drive spins at 7,200 revolutions per minute. Taking the average rotational latency as half a revolution, what is it?",
+   "source": "Hard disk drive (Wikipedia), average rotational latency = 60 x 1000 / 2 / R, https://en.wikipedia.org/wiki/Hard_disk_drive"
+  },
+  {
+   "stem": "An M.2 solid-state drive is labelled \"2280\" in its data sheet. What do these four digits tell the technician?",
+   "source": "M.2 (Wikipedia), naming scheme WWLL-HH-K-K, https://en.wikipedia.org/wiki/M.2"
+  },
+  {
+   "stem": "PCI Express 3.0 raised the transfer rate to 8 GT/s per lane. Which line encoding replaced 8b/10b in that version, cutting the overhead to about 1.5 percent?",
+   "source": "PCI Express (Wikipedia), PCI Express 3.0, https://en.wikipedia.org/wiki/PCI_Express"
+  },
+  {
+   "stem": "A PCIe 3.0 NVMe drive uses a x4 link. If one PCIe 3.0 lane gives about 985 MB/s of usable data in each direction, what is the approximate maximum one-way bandwidth of the link?",
+   "source": "PCI Express (Wikipedia), comparison table: PCIe 3.0 0.985 GB/s per lane, https://en.wikipedia.org/wiki/PCI_Express"
+  },
+  {
+   "stem": "A hard disk is sold as 1 TB, where the maker counts 1 TB as 10^12 bytes. About how many gibibytes (GiB, units of 2^30 bytes) is this?",
+   "source": "Binary prefix, IEC 80000-13 (gibi = 2^30); arithmetic checked twice"
+  },
+  {
+   "stem": "Which statement about ECC (error-correcting code) memory is NOT correct?",
+   "source": "ECC memory (Wikipedia), https://en.wikipedia.org/wiki/ECC_memory"
+  },
+  {
+   "stem": "In a typical multi-core desktop processor, which cache level is usually shared by several cores instead of being private to one core?",
+   "source": "CPU cache (Wikipedia), https://en.wikipedia.org/wiki/CPU_cache"
+  },
+  {
+   "stem": "Which structure does NTFS use to keep a record for every file and folder on a volume?",
+   "source": "NTFS (Wikipedia), master file table, https://en.wikipedia.org/wiki/NTFS"
+  },
+  {
+   "stem": "Which statement about the NAND flash memory of a solid-state drive is NOT correct?",
+   "source": "Flash memory (Wikipedia), NAND flash architecture, https://en.wikipedia.org/wiki/Flash_memory"
+  },
+  {
+   "stem": "Which of the following is NOT shared by the threads of one process?",
+   "source": "Thread (computing) (Wikipedia), https://en.wikipedia.org/wiki/Thread_(computing)"
+  },
+  {
+   "stem": "Which feature distinguishes round-robin scheduling from first-come-first-served scheduling?",
+   "source": "Round-robin scheduling (Wikipedia), https://en.wikipedia.org/wiki/Round-robin_scheduling"
+  },
+  {
+   "stem": "Three processes P1, P2 and P3 arrive together at time 0, in this order, with CPU bursts of 24 ms, 3 ms and 3 ms. Under first-come-first-served scheduling, what is the average waiting time?",
+   "source": "Scheduling (computing) (Wikipedia), first come first served; arithmetic checked twice, https://en.wikipedia.org/wiki/Scheduling_(computing)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the four conditions that must hold at the same time for a deadlock to occur?",
+   "source": "Deadlock (computer science) (Wikipedia), Coffman 1971, https://en.wikipedia.org/wiki/Deadlock_(computer_science)"
+  },
+  {
+   "stem": "Which statement about containers and virtual machines is NOT correct?",
+   "source": "OS-level virtualization (Wikipedia), https://en.wikipedia.org/wiki/OS-level_virtualization"
+  },
+  {
+   "stem": "Which pair of names refers to the processor extensions that support hardware-assisted virtualisation in x86 processors?",
+   "source": "x86 virtualization (Wikipedia), https://en.wikipedia.org/wiki/X86_virtualization"
+  },
+  {
+   "stem": "Why is a graphics processing unit well suited to rendering images and to workloads such as machine learning?",
+   "source": "Graphics processing unit (Wikipedia), https://en.wikipedia.org/wiki/Graphics_processing_unit"
+  },
+  {
+   "stem": "Which organisation defines OpenCL, the open standard for writing programs that run on GPUs as well as on CPUs?",
+   "source": "Graphics processing unit (Wikipedia), GPGPU: OpenCL is an open standard defined by the Khronos Group"
+  },
+  {
+   "stem": "A trainee wires a 5 V sensor output directly to a GPIO pin of a Raspberry Pi. What does the Raspberry Pi documentation say about its GPIO pins?",
+   "source": "Raspberry Pi documentation, GPIO header, https://www.raspberrypi.com/documentation/computers/raspberry-pi.html"
+  },
+  {
+   "stem": "Which statement about the I2C bus is NOT correct?",
+   "source": "I2C (Wikipedia), https://en.wikipedia.org/wiki/I%C2%B2C"
+  },
+  {
+   "stem": "A UART link is set to 9600 baud with 8N1 framing: one start bit, 8 data bits, no parity bit and one stop bit. What is the maximum number of data bytes that it can carry per second?",
+   "source": "UART (Wikipedia), start bit and stop bit framing, https://en.wikipedia.org/wiki/Universal_asynchronous_receiver-transmitter"
+  },
+  {
+   "stem": "In x86 assembly language, which instruction normally follows CMP AX, BX when the program must jump only if the two values are equal?",
+   "source": "x86 instruction listings (Wikipedia), conditional jumps, https://en.wikipedia.org/wiki/X86_instruction_listings"
+  },
+  {
+   "stem": "A trainer shows the trainees the Cornell system of note-taking. What is written in the narrow cue column on the left of the page?",
+   "source": "Cornell Notes (Wikipedia), https://en.wikipedia.org/wiki/Cornell_Notes"
+  },
+  {
+   "stem": "In the 5S method for keeping a workshop in order, what does the step called seiton, \"set in order\", ask the people who work there to do?",
+   "source": "5S (methodology) (Wikipedia), https://en.wikipedia.org/wiki/5S_(methodology)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the pillars of total productive maintenance (TPM)?",
+   "source": "Total productive maintenance (Wikipedia), the eight pillars of TPM, https://en.wikipedia.org/wiki/Total_productive_maintenance"
+  },
+  {
+   "stem": "In the usual definition of thermal design power (TDP), what does the TDP rating of a processor tell a technician who has to choose a cooler?",
+   "source": "Thermal design power (Wikipedia), https://en.wikipedia.org/wiki/Thermal_design_power"
+  },
+  {
+   "stem": "Ten identical power supplies were each run for 3,000 hours in a burn-in test and six failures were recorded. What is the observed mean time between failures (MTBF)?",
+   "source": "Mean time between failures (Wikipedia), https://en.wikipedia.org/wiki/Mean_time_between_failures; arithmetic checked twice"
+  },
+  {
+   "stem": "In an electronics project, what does the bill of materials (BOM) list?",
+   "source": "Bill of materials (Wikipedia), https://en.wikipedia.org/wiki/Bill_of_materials"
+  },
+  {
+   "stem": "A technician looks for a fault in a long chain of ten serial stages by measuring at the middle of the chain, and then at the middle of the faulty half. Which method is this?",
+   "source": "Troubleshooting (Wikipedia), half-splitting, https://en.wikipedia.org/wiki/Troubleshooting"
+  },
+  {
+   "stem": "In a failure mode and effects analysis (FMEA) worksheet, a failure mode is rated severity 7, occurrence 4 and detection 3. What is its risk priority number (RPN)?",
+   "source": "Failure mode and effects analysis (Wikipedia), RPN, https://en.wikipedia.org/wiki/Failure_mode_and_effects_analysis; arithmetic checked twice"
+  },
+  {
+   "stem": "Trainees take apart a donated device to deduce how it was designed. Which three basic steps do all reverse engineering processes consist of?",
+   "source": "Reverse engineering (Wikipedia), https://en.wikipedia.org/wiki/Reverse_engineering"
+  },
+  {
+   "stem": "A technician records the causes of 200 repairs in a school laboratory. Which chart shows the causes as bars in descending order, with a line for the cumulative total, so that the few causes behind most repairs are easy to see?",
+   "source": "Pareto chart (Wikipedia), https://en.wikipedia.org/wiki/Pareto_chart"
+  },
+  {
+   "stem": "A school plans the promotion of its computer workshop. Which four elements make up the traditional marketing mix, the \"4 Ps\"?",
+   "source": "Marketing mix (Wikipedia), https://en.wikipedia.org/wiki/Marketing_mix"
+  },
+  {
+   "stem": "What does the basic 80 Plus certification (the level without a metal name such as Bronze) require of a computer power supply?",
+   "source": "80 Plus (Wikipedia), https://en.wikipedia.org/wiki/80_Plus"
+  },
+  {
+   "stem": "What is the most common cause of a cold solder joint made by hand?",
+   "source": "Soldering (Wikipedia), cold joints and dry joints, https://en.wikipedia.org/wiki/Soldering"
+  },
+  {
+   "stem": "Which international treaty, opened for signature in 1989 and in force since 1992, controls the transboundary movement of hazardous wastes such as discarded electronic equipment?",
+   "source": "Basel Convention (Wikipedia), https://en.wikipedia.org/wiki/Basel_Convention"
+  },
+  {
+   "stem": "What is the main objective of total productive maintenance (TPM) in a workshop?",
+   "source": "Total productive maintenance (Wikipedia), https://en.wikipedia.org/wiki/Total_productive_maintenance"
+  },
+  {
+   "stem": "How many risk categories does RTB recognise in its Risk Management Policy and Framework?",
+   "source": "RTB Risk Management Policy and Framework (October 2024), https://www.rtb.gov.rw/fileadmin/user_upload/RTB/Publications/RTB_Risk_management_policy_and_Framework.pdf, Risk Management Statement and section 7"
+  },
+  {
+   "stem": "The RTB risk management framework is anchored on which standard?",
+   "source": "RTB Risk Management Policy and Framework (October 2024), https://www.rtb.gov.rw/fileadmin/user_upload/RTB/Publications/RTB_Risk_management_policy_and_Framework.pdf, section 5.2"
+  },
+  {
+   "stem": "According to the policy statement, which tool is the basis for identifying, analysing, evaluating and treating risks at RTB?",
+   "source": "RTB Risk Management Policy and Framework (October 2024), https://www.rtb.gov.rw/fileadmin/user_upload/RTB/Publications/RTB_Risk_management_policy_and_Framework.pdf, Risk Management Statement and section 9.1.1"
+  },
+  {
+   "stem": "In the risk categorisation of the policy, credit risk is the failure of which group to meet repayment obligations to RTB when they fall due?",
+   "source": "RTB Risk Management Policy and Framework (October 2024), https://www.rtb.gov.rw/fileadmin/user_upload/RTB/Publications/RTB_Risk_management_policy_and_Framework.pdf, section 7 (Financial risk, credit risk)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the principles of risk management at RTB listed in section 4 of the policy?",
+   "source": "RTB Risk Management Policy and Framework (October 2024), https://www.rtb.gov.rw/fileadmin/user_upload/RTB/Publications/RTB_Risk_management_policy_and_Framework.pdf, section 4"
+  },
+  {
+   "stem": "At which version did Intel stop developing the Extensible Firmware Interface (EFI) specification in 2005, handing it over to the Unified EFI Forum?",
+   "source": "UEFI (Wikipedia), https://en.wikipedia.org/wiki/UEFI, History"
+  },
+  {
+   "stem": "Where does the UEFI boot manager find the boot configuration that tells it which operating system loader to run?",
+   "source": "UEFI (Wikipedia), https://en.wikipedia.org/wiki/UEFI, UEFI booting"
+  },
+  {
+   "stem": "On an x86-64 computer, what standardised path of the OS boot loader allows UEFI to start automatically from a removable USB flash drive?",
+   "source": "UEFI (Wikipedia), https://en.wikipedia.org/wiki/UEFI, UEFI booting"
+  },
+  {
+   "stem": "When Secure Boot is first enabled it is in \"setup\" mode. Which mode does it enter once the platform key (PK) has been written to the firmware?",
+   "source": "UEFI (Wikipedia), https://en.wikipedia.org/wiki/UEFI, Secure Boot"
+  },
+  {
+   "stem": "Which file system family does the UEFI specification define for use on the EFI system partition?",
+   "source": "UEFI (Wikipedia), https://en.wikipedia.org/wiki/UEFI, EFI system partition"
+  }
  ]
 }
