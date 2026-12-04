@@ -59572,5 +59572,409 @@
    "stem": "In the skills of context 1, which two types of vowels must learners identify and distinguish?",
    "source": "REB Programme de français, combinaisons non littéraires, S4-S6 (2nd edition, Kigali 2022), section 5.2.2, contexte 1 L'intégrité"
   }
+ ],
+ "ict-teacher-a0-rtb-mock-exam-4": [
+  {
+   "stem": "When a technician runs the ping command to test whether a server answers, which pair of ICMP messages does the tool rely on (RFC 792)?",
+   "source": "RFC 792 Internet Control Message Protocol (September 1981), Echo or Echo Reply Message"
+  },
+  {
+   "stem": "In RFC 2131, a DHCP server sends a DHCPNAK message to a client. What does it tell the client?",
+   "source": "RFC 2131 (March 1997), section 3 Table 2 DHCP messages and section 4.3.2"
+  },
+  {
+   "stem": "Under RFC 1035, what is the size limit of a DNS message carried by UDP, and what happens to a longer message?",
+   "source": "RFC 1035 Domain Names - Implementation and Specification (November 1987), sections 2.3.4 and 4.2.1"
+  },
+  {
+   "stem": "Which transport does RFC 1035 say must be used when a secondary name server copies a whole zone from the primary server (an AXFR zone transfer)?",
+   "source": "RFC 1035 (November 1987), section 4.2.1 UDP usage and section 4.3.5 Zone transfer"
+  },
+  {
+   "stem": "In a zone file, which resource record type makes the name www.school.example an alias for the host name lab-server.school.example?",
+   "source": "RFC 1035 (November 1987), section 3.2.2 TYPE values and section 3.3.1 CNAME RDATA format"
+  },
+  {
+   "stem": "According to RFC 6335, which range of port numbers is called the User Ports (also known as the Registered Ports)?",
+   "source": "RFC 6335 Service Name and Port Number Procedures (August 2011), section 6"
+  },
+  {
+   "stem": "Which TCP port is assigned by IANA to SMTP for the transfer of mail between mail servers (RFC 5321)?",
+   "source": "RFC 5321 Simple Mail Transfer Protocol (October 2008), section 4.5.4.2 and IANA port-number registry"
+  },
+  {
+   "stem": "Which protocol, using UDP port 123, lets the computers of a school network keep their clocks synchronised with a time server?",
+   "source": "Network Time Protocol (Wikipedia), RFC 5905; IANA port-number registry"
+  },
+  {
+   "stem": "In which order are the segments exchanged in the TCP three-way handshake that opens a connection (RFC 9293)?",
+   "source": "RFC 9293 Transmission Control Protocol (August 2022), section 3.5 Establishing a connection"
+  },
+  {
+   "stem": "A router discards an IPv4 datagram because its Time to Live has reached zero. Which ICMP message does it send back to the source (RFC 792)?",
+   "source": "RFC 792 Internet Control Message Protocol (September 1981), Time Exceeded Message"
+  },
+  {
+   "stem": "A 45 MB file is copied over a link that really delivers 90 Mbit/s. Using 1 byte = 8 bits and decimal units (1 MB = 8 Mbit), how long does the copy take?",
+   "source": "Data-rate units (bit and byte), standard networking arithmetic; IEC 80000-13"
+  },
+  {
+   "stem": "In the T568B termination of an eight-pin 8P8C plug, which wire colours are on pins 1 and 2?",
+   "source": "ANSI/TIA-568 (Wikipedia), pin-out table for T568A and T568B"
+  },
+  {
+   "stem": "Under TIA/EIA-568-B, what is the maximum length of the horizontal run of installed twisted-pair cable between the telecommunications room and the wall outlet?",
+   "source": "ANSI/TIA-568 (Wikipedia), horizontal cabling distances"
+  },
+  {
+   "stem": "How does 1000BASE-T Ethernet use the four pairs of a twisted-pair cable?",
+   "source": "Ethernet over twisted pair (Wikipedia), 1000BASE-T; IEEE 802.3ab clause 40"
+  },
+  {
+   "stem": "Which cable category is specified to carry 10GBASE-T over the full 100 m channel length?",
+   "source": "Ethernet over twisted pair (Wikipedia), 10GBASE-T and cable category notes; IEEE 802.3an"
+  },
+  {
+   "stem": "In the Spanning Tree Protocol, which switch is elected as the root bridge?",
+   "source": "Spanning Tree Protocol (Wikipedia); IEEE 802.1D"
+  },
+  {
+   "stem": "In which frequency band does IEEE 802.11ac (Wi-Fi 5) operate?",
+   "source": "IEEE 802.11ac (Wikipedia); Wi-Fi (Wikipedia), generations"
+  },
+  {
+   "stem": "A Cisco router learns the same destination network from both OSPF and RIP, using default settings. Which route does it install, and why?",
+   "source": "Administrative distance (Wikipedia); Cisco, What is Administrative Distance?"
+  },
+  {
+   "stem": "A laboratory computer sends data to a server on a different network. To which destination MAC address does it address the Ethernet frame?",
+   "source": "Default gateway (Wikipedia); RFC 1122 section 3.3.1 Routing outbound datagrams"
+  },
+  {
+   "stem": "IEEE 802.1Q puts a 12-bit VLAN identifier in the frame tag, and the values 0 and 4095 are reserved. How many VLAN IDs can therefore be assigned to ordinary VLANs?",
+   "source": "IEEE 802.1Q (Wikipedia), VLAN identifier (VID) field"
+  },
+  {
+   "stem": "A trainer teaches the bottom-up approach to network troubleshooting. Where does a trainee begin when a computer cannot reach the school server?",
+   "source": "Cisco Networking Academy, troubleshooting methodologies (bottom-up, top-down, divide and conquer); OSI model (Wikipedia)"
+  },
+  {
+   "stem": "In the TPACK framework of Mishra and Koehler (2006), which three kinds of knowledge must an ICT teacher combine?",
+   "source": "Mishra and Koehler, \"Technological Pedagogical Content Knowledge\", Teachers College Record 108(6), 2006"
+  },
+  {
+   "stem": "What did the review of Pashler and colleagues (2008) conclude about teaching to match learners' preferred \"learning styles\", such as visual, auditory or kinaesthetic?",
+   "source": "Pashler, McDaniel, Rohrer and Bjork, \"Learning Styles: Concepts and Evidence\", Psychological Science in the Public Interest 9(3), 2008"
+  },
+  {
+   "stem": "A trainer shares lab notes online and wants others to be able to copy and adapt them, but not to use them commercially. Which Creative Commons licence element states the \"no commercial use\" condition?",
+   "source": "Creative Commons, About the Licenses (creativecommons.org/share-your-work/cclicenses)"
+  },
+  {
+   "stem": "Before a school disposes of old laboratory computers that held learners' records, the drives must be sanitised. Which three sanitisation methods does NIST SP 800-88 Rev. 2 (September 2025, which replaced Rev. 1) define?",
+   "source": "NIST SP 800-88 Rev. 2, Guidelines for Media Sanitization (September 2025), section 3.1 Sanitization Methods"
+  },
+  {
+   "stem": "According to Richard Mayer's multimedia principle, how do people learn better from a networking lesson?",
+   "source": "Mayer, Multimedia Learning (Cambridge University Press, 2nd ed. 2009), chapter 12 multimedia principle"
+  },
+  {
+   "stem": "Following the CompTIA A+ troubleshooting methodology, what comes immediately after a technician establishes a theory of probable cause, such as \"the cable is unplugged\"?",
+   "source": "CompTIA A+ exam objectives, troubleshooting methodology (best-practice steps)"
+  },
+  {
+   "stem": "In the SIFT method for evaluating online information (Mike Caulfield), what does the letter T stand for?",
+   "source": "Caulfield, Web Literacy for Student Fact-Checkers (2017), the four moves (SIFT)"
+  },
+  {
+   "stem": "In a productive-failure lesson design (Manu Kapur), when do learners receive explicit instruction on the target concept?",
+   "source": "Kapur, \"Productive failure\", Cognition and Instruction 26(3), 2008"
+  },
+  {
+   "stem": "Which four strategies make up reciprocal teaching, as developed by Palincsar and Brown?",
+   "source": "Palincsar and Brown, \"Reciprocal teaching of comprehension-fostering and comprehension-monitoring activities\", Cognition and Instruction 1(2), 1984"
+  },
+  {
+   "stem": "Which of the following is NOT one of the five permissions (\"5Rs\") that David Wiley uses to define open educational resources?",
+   "source": "Wiley, Defining the \"Open\" in Open Content and Open Educational Resources (opencontent.org/definition)"
+  },
+  {
+   "stem": "Why should trainees' personal phones join a separate guest Wi-Fi network instead of the computer laboratory network?",
+   "source": "NIST SP 800-153, Guidelines for Securing Wireless Local Area Networks (2012), section on separating WLANs from internal networks; standard school-network practice"
+  },
+  {
+   "stem": "Under Article 20 of Law No 058/2021, within how long from receipt of a data subject's portability request must the data controller inform him or her in writing or electronically?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy, Art 20 (OG Special of 15/10/2021); rwandalii.org"
+  },
+  {
+   "stem": "Under Article 26 of Law No 058/2021, if a data subject needs representation for a reason other than age or impairment, by whom is he or she represented?",
+   "source": "Law No 058/2021 of 13/10/2021, Art 26(4) (OG Special of 15/10/2021); rwandalii.org"
+  },
+  {
+   "stem": "Under Article 33 of Law No 058/2021, a data controller holding a registration certificate may apply for its renewal within how many working days before the expiry date?",
+   "source": "Law No 058/2021 of 13/10/2021, Art 33 (OG Special of 15/10/2021); rwandalii.org"
+  },
+  {
+   "stem": "Under Article 61 of Law No 058/2021, a person who provides false information during or after registration as a data controller is liable upon conviction to imprisonment of:",
+   "source": "Law No 058/2021 of 13/10/2021, Art 61 (OG Special of 15/10/2021); rwandalii.org"
+  },
+  {
+   "stem": "In its promise of \"Equality when dealing with Clients\", which of the following grounds does RTB's Client Service Charter name expressly among those on which discrimination will not be allowed?",
+   "source": "RTB Client Service Charter, Promises to Clients, 1 Equality when dealing with Clients"
+  },
+  {
+   "stem": "The ICT Sector Strategic Plan 2024-2029 of the Ministry of ICT and Innovation has three objectives. Which of the following is NOT one of them?",
+   "source": "Ministry of ICT and Innovation, ICT Sector Strategic Plan 2024-2029, section 3.1.3 Goal and Objectives"
+  },
+  {
+   "stem": "The ICT Sector Strategic Plan 2024-2029 sets out 27 priorities. How many strategic interventions are they cascaded into?",
+   "source": "ICT Sector Strategic Plan 2024-2029 (MINICT), section 3.2 Priorities"
+  },
+  {
+   "stem": "The ICT Sector Strategic Plan 2024-2029 sets a target for the number of citizens trained in basic coding and advanced ICT skills. What is it?",
+   "source": "ICT Sector Strategic Plan 2024-2029 (MINICT), section 3.3.1 Priority 1 and section 2.1.3"
+  },
+  {
+   "stem": "The ICT in Education Policy of April 2016 says that it complements which national strategy and implements that strategy's \"SMART EDUCATION\" policy?",
+   "source": "MINEDUC, ICT in Education Policy (April 2016), section 1 Introduction and Context"
+  },
+  {
+   "stem": "According to the policy, MINEDUC is shifting away from the One Laptop per Child programme to which concept, to reduce costs and increase access and equity?",
+   "source": "MINEDUC, ICT in Education Policy (April 2016), section 1"
+  },
+  {
+   "stem": "Under the institutional framework of the policy, who chairs the \"ICT in Education Steering Committee\"?",
+   "source": "MINEDUC, ICT in Education Policy (April 2016), section 9 Institutional Framework"
+  },
+  {
+   "stem": "Which of the following is NOT one of the four strategic objectives of the ICT in Education Policy?",
+   "source": "MINEDUC, ICT in Education Policy (April 2016), section 4 Strategic Objectives"
+  },
+  {
+   "stem": "Under policy area 8.7 (management, support and sustainability), which public-private partnership programme does the policy promote for ICT penetration in schools and higher education?",
+   "source": "MINEDUC, ICT in Education Policy (April 2016), section 8.7 Management, Support, and Sustainability"
+  },
+  {
+   "stem": "Which address block does RFC 1918 call the \"20-bit block\"?",
+   "source": "RFC 1918 Address Allocation for Private Internets (February 1996), section 3"
+  },
+  {
+   "stem": "Computers in a school need only e-mail and file transfer to the outside world, handled by application layer gateways. Into which category of hosts does RFC 1918 place them?",
+   "source": "RFC 1918 (February 1996), section 2 Motivation"
+  },
+  {
+   "stem": "Which statement about the private address blocks of RFC 1918 is NOT correct?",
+   "source": "RFC 1918 (February 1996), section 3 Private Address Space"
+  },
+  {
+   "stem": "What does RFC 1918 expect of routers in networks that do not use private address space, especially those of Internet service providers?",
+   "source": "RFC 1918 (February 1996), section 3"
+  },
+  {
+   "stem": "To reduce the risk of address clashes if two organisations later connect their networks, what does RFC 1918 strongly recommend when sub-blocks are allocated inside the private space?",
+   "source": "RFC 1918 (February 1996), section 5 Operational Considerations"
+  }
+ ],
+ "software-development-teacher-a0-rtb-mock-exam-4": [
+  {
+   "stem": "A card has the CSS box-sizing: border-box; width: 300px; padding: 20px; border: 5px solid black. What is the width of its content area?",
+   "source": "MDN Web Docs, CSS box-sizing and The box model (developer.mozilla.org/en-US/docs/Web/CSS/box-sizing)"
+  },
+  {
+   "stem": "In normal flow, a paragraph with margin-bottom: 45px is followed by a paragraph with margin-top: -20px. What is the distance between the two paragraphs?",
+   "source": "MDN Web Docs, Mastering margin collapsing (margin collapsing with negative margins)"
+  },
+  {
+   "stem": "Which declaration has no effect on a non-replaced inline element such as a span?",
+   "source": "CSS 2.1 specification, section 10.2 Content width: the width property; MDN Web Docs, display: inline"
+  },
+  {
+   "stem": "How is an HTML label element explicitly associated with an input control?",
+   "source": "MDN Web Docs, The label element (developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/label)"
+  },
+  {
+   "stem": "How should a purely decorative image be marked up so that screen readers ignore it, according to the W3C Web Accessibility Initiative?",
+   "source": "W3C WAI Web Accessibility Tutorials, Images: Decorative images (www.w3.org/WAI/tutorials/images/decorative/)"
+  },
+  {
+   "stem": "Success Criterion 2.5.8 (Target Size, Minimum) was added in WCAG 2.2 at level AA. What minimum size does it require for pointer targets such as buttons, in the absence of an exception?",
+   "source": "W3C, Understanding Success Criterion 2.5.8: Target Size (Minimum), WCAG 2.2"
+  },
+  {
+   "stem": "An element has position: absolute. Relative to what is it offset by its top and left values?",
+   "source": "MDN Web Docs, CSS position property (absolute, relative, fixed)"
+  },
+  {
+   "stem": "A stylesheet sets html { font-size: 20px; } and gives a paragraph font-size: 1.5rem. What is the computed font size of the paragraph?",
+   "source": "MDN Web Docs, CSS length: relative length units based on the root element's font (rem)"
+  },
+  {
+   "stem": "In a flex container with flex-direction: column, along which direction does justify-content distribute the items?",
+   "source": "MDN Web Docs, Basic concepts of flexbox (main axis and cross axis) and justify-content"
+  },
+  {
+   "stem": "What does <meta name=\"viewport\" content=\"width=device-width\"> tell a mobile browser?",
+   "source": "MDN Web Docs, Viewport meta element (developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport)"
+  },
+  {
+   "stem": "A button is inside a div, which is inside the body. Each of the three has a click listener added with default options, and the user clicks the button. In which order do the listeners run?",
+   "source": "MDN Web Docs, Event bubbling (Learn web development: Core / Scripting)"
+  },
+  {
+   "stem": "Which option makes an event listener run in the capture phase, before the listeners of the target element?",
+   "source": "MDN Web Docs, Event bubbling, section Event capture"
+  },
+  {
+   "stem": "Which of the following JavaScript expressions evaluates to true?",
+   "source": "MDN Web Docs, Equality comparisons and sameness (JavaScript Guide)"
+  },
+  {
+   "stem": "Which statement about JSON text is correct according to RFC 8259?",
+   "source": "RFC 8259 The JavaScript Object Notation (JSON) Data Interchange Format (December 2017), sections 4 and 7"
+  },
+  {
+   "stem": "A script calls fetch(\"/api/results\") and the server answers 404 Not Found. What happens to the promise returned by fetch()?",
+   "source": "MDN Web Docs, Using the Fetch API (checking that the fetch was successful)"
+  },
+  {
+   "stem": "How does sessionStorage differ from localStorage?",
+   "source": "MDN Web Docs, Web Storage API"
+  },
+  {
+   "stem": "Taking http://store.company.com/dir/page.html as the base, which URL has the same origin?",
+   "source": "MDN Web Docs, Same-origin policy (developer.mozilla.org/en-US/docs/Web/Security/Defenses/Same-origin_policy)"
+  },
+  {
+   "stem": "A script runs el.textContent = \"<b>Done</b>\". What does the user see in the element?",
+   "source": "MDN Web Docs, Node: textContent property"
+  },
+  {
+   "stem": "What does [3, 8, 5, 12].map(n => n * 2).filter(n => n > 10) return?",
+   "source": "MDN Web Docs, Array.prototype.map() and Array.prototype.filter()"
+  },
+  {
+   "stem": "In a Vue template, what does the shorthand @click=\"save\" mean?",
+   "source": "Vue.js documentation, Template Syntax: directives and shorthands (vuejs.org/guide/essentials/template-syntax)"
+  },
+  {
+   "stem": "In the PRIMM approach to teaching programming (Sentance, Waite and Kallia), which activity comes directly after \"Run\"?",
+   "source": "Sentance, Waite and Kallia, \"Teaching computer programming with PRIMM: a sociocultural perspective\", Computer Science Education 29(2-3), 2019"
+  },
+  {
+   "stem": "What is a Parsons problem in a programming lesson?",
+   "source": "Parsons and Haden, \"Parson's programming puzzles: a fun and effective learning tool for first programming courses\", Eighth Australasian Computing Education Conference, 2006"
+  },
+  {
+   "stem": "In the Use-Modify-Create progression (Lee and colleagues, 2011), what do learners do in the \"Modify\" stage?",
+   "source": "Lee et al., \"Computational thinking for youth in practice\", ACM Inroads 2(1), 2011"
+  },
+  {
+   "stem": "In computing education, what is a \"notional machine\"?",
+   "source": "du Boulay, \"Some difficulties of learning to program\", Journal of Educational Computing Research 2(1), 1986; Fincher et al., Notional Machines in Computing Education (2020)"
+  },
+  {
+   "stem": "What is subgoal labelling in worked examples of programming?",
+   "source": "Margulieux, Catrambone and Guzdial, \"Employing subgoals in computer programming education\", Computer Science Education 26(1), 2016"
+  },
+  {
+   "stem": "A trainer suspects copying in programming assignments. What does a tool such as MOSS (Measure Of Software Similarity) do?",
+   "source": "Schleimer, Wilkerson and Aiken, \"Winnowing: local algorithms for document fingerprinting\", SIGMOD 2003; Stanford MOSS service"
+  },
+  {
+   "stem": "A trainer teaches rubber duck debugging to trainees who are stuck on a bug in their program. What do they do?",
+   "source": "Hunt and Thomas, The Pragmatic Programmer (1999); Wikipedia, Rubber duck debugging"
+  },
+  {
+   "stem": "What is mob programming, as a trainer may use it with a class?",
+   "source": "Zuill and Meadows, Mob Programming: A Whole Team Approach (2016); mobprogramming.org"
+  },
+  {
+   "stem": "A trainer asks trainees to test their web page by putting the mouse aside and moving to every link and button using only the Tab key. Which accessibility requirement does this check most directly?",
+   "source": "W3C, WCAG 2.2, Success Criterion 2.1.1 Keyboard (Operable); WAI, Easy checks: keyboard access"
+  },
+  {
+   "stem": "A trainer runs a class software project on a Kanban board. What is the purpose of a work-in-progress (WIP) limit on a column?",
+   "source": "Anderson, Kanban: Successful Evolutionary Change for Your Technology Business (2010); Atlassian Kanban guide"
+  },
+  {
+   "stem": "Why can a trainer ask trainees to run a linter (a static analysis tool) before they submit a program?",
+   "source": "Static program analysis and Lint (software) (Wikipedia); ESLint documentation"
+  },
+  {
+   "stem": "A trainer wants every trainee to start a back-end practical with the same tools, libraries and settings, and to be able to reset them after mistakes. Which preparation is most suitable?",
+   "source": "Docker documentation, What is a container?; virtual machine images (standard lab practice)"
+  },
+  {
+   "stem": "Under Article 12 of Law No 058/2021, processing the personal data of a convict is carried out under whose supervision?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy, Art 12 (OG Special of 15/10/2021); rwandalii.org"
+  },
+  {
+   "stem": "Which of the following must an applicant for registration as a data controller or data processor indicate under Article 30 of Law No 058/2021?",
+   "source": "Law No 058/2021 of 13/10/2021, Art 30 (OG Special of 15/10/2021); rwandalii.org"
+  },
+  {
+   "stem": "Which act is an offence under Article 57 of Law No 058/2021?",
+   "source": "Law No 058/2021 of 13/10/2021, Art 57 (OG Special of 15/10/2021); rwandalii.org"
+  },
+  {
+   "stem": "In addition to the penalties provided for in Law No 058/2021, what may the court order under Article 63?",
+   "source": "Law No 058/2021 of 13/10/2021, Art 63 (OG Special of 15/10/2021); rwandalii.org"
+  },
+  {
+   "stem": "Under Article 64 of Law No 058/2021, which organ is in charge of settling conflicts that arise in relation to the Law?",
+   "source": "Law No 058/2021 of 13/10/2021, Art 64 (OG Special of 15/10/2021); rwandalii.org"
+  },
+  {
+   "stem": "According to the ICT Sector Strategic Plan 2024-2029, the Rwanda Coding Academy (RCA), established in 2019, aims to produce youth who are proficient in which field?",
+   "source": "ICT Sector Strategic Plan 2024-2029 (MINICT), section 2.1.3 Skills, Talent Development and Job Creation, item d"
+  },
+  {
+   "stem": "Which intervention does the ICT Sector Strategic Plan 2024-2029 list under its priority on basic coding and advanced ICT skills?",
+   "source": "ICT Sector Strategic Plan 2024-2029 (MINICT), section 3.3.1 Priority 1"
+  },
+  {
+   "stem": "Alongside DAP 2.0, which framework does the ICT Sector Strategic Plan 2024-2029 say will be implemented under its priority to ensure universal basic digital literacy?",
+   "source": "ICT Sector Strategic Plan 2024-2029 (MINICT), section 3.3.1 Priority 2"
+  },
+  {
+   "stem": "Which two institutions developed the National AI Policy, with support from GIZ FAIR Forward, the Centre for the 4th Industrial Revolution Rwanda and The Future Society?",
+   "source": "Ministry of ICT and Innovation, The National AI Policy (Republic of Rwanda, 2023), Executive Summary"
+  },
+  {
+   "stem": "According to the highlights of the National AI Policy, how many priority policy areas and how many key policy recommendations does it contain?",
+   "source": "Ministry of ICT and Innovation, The National AI Policy (Republic of Rwanda, 2023), Highlights"
+  },
+  {
+   "stem": "The 2023 National AI Policy recommends establishing which body, housed within MINICT, to coordinate the implementation plan and champion responsible AI?",
+   "source": "Ministry of ICT and Innovation, The National AI Policy (Republic of Rwanda, 2023), Highlights and Executive Summary"
+  },
+  {
+   "stem": "Which of the following is NOT one of the six priority policy areas of the National AI Policy?",
+   "source": "Ministry of ICT and Innovation, The National AI Policy (Republic of Rwanda, 2023), Executive Summary: six priority areas"
+  },
+  {
+   "stem": "Which body, composed of AI academic and industry leaders, does the policy propose to advise the government and the private sector?",
+   "source": "Ministry of ICT and Innovation, The National AI Policy (Republic of Rwanda, 2023), key policy recommendation 11"
+  },
+  {
+   "stem": "What is the specificity, written as ID-CLASS-TYPE, of the selector #page #nav li.active?",
+   "source": "MDN Web Docs, Specificity (developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity), How is specificity calculated?"
+  },
+  {
+   "stem": "Rule A is section#intro p { color: green; } and rule B is .page .content .text p { color: yellow; }. Both match a paragraph and both are in the same stylesheet, in either order. Which colour is applied, and why?",
+   "source": "MDN Web Docs, Specificity (developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity), Three-column comparison"
+  },
+  {
+   "stem": "A paragraph has the attribute style=\"color: purple\". What is the only way to override that colour from an author stylesheet?",
+   "source": "MDN Web Docs, Specificity (developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity), Inline styles and The !important exception"
+  },
+  {
+   "stem": "What is the specificity of the selector :where(#defaultTheme) a?",
+   "source": "MDN Web Docs, Specificity (developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity), The :where() exception"
+  },
+  {
+   "stem": "What is the specificity of the selector main :is(h1, .title) span?",
+   "source": "MDN Web Docs, Specificity (developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Specificity), The :is(), :not(), :has() and CSS nesting exceptions"
+  }
  ]
 }
