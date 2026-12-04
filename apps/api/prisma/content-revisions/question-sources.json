@@ -62804,5 +62804,409 @@
    "stem": "Which measure does Article 28(1)(e) require States to take in relation to school attendance?",
    "source": "UN Convention on the Rights of the Child (1989), Article 28(1)(e) (text: https://www.unicef.org/child-rights-convention/convention-text)"
   }
+ ],
+ "logistician-rtb-mock-exam-4": [
+  {
+   "stem": "In an ABC-XYZ classification of the items held in a store, what does the XYZ part of the classification measure?",
+   "source": "DHL Logistics Glossary, XYZ analysis (lot.dhl.com/glossary/xyz-analysis); Mecalux, ABC-XYZ analysis"
+  },
+  {
+   "stem": "In XYZ analysis the variability of an item's demand is usually expressed as the coefficient of variation. How is it calculated?",
+   "source": "Mecalux, ABC-XYZ analysis (CV = standard deviation / average demand); DHL Logistics Glossary, XYZ analysis"
+  },
+  {
+   "stem": "A school store's supplier made 40 deliveries during the year. A delivery counts as on time and in full (OTIF) only if it arrived on the promised date and carried the complete quantity ordered. Thirty-four deliveries met both conditions, three were late but complete, and three were on time but short. What is the supplier's OTIF rate?",
+   "source": "DHL Logistics Glossary, On-Time In-Full (OTIF); McKinsey, Defining on-time, in-full in the consumer sector"
+  },
+  {
+   "stem": "In a term, trainers asked the school store for 800 units of a consumable, and the store could supply 720 units from stock, the rest being back-ordered. What is the fill rate, taken as the units filled as a percentage of the units ordered?",
+   "source": "Wikipedia, Service level (fill rate: the number of units filled as a percentage of the total ordered)"
+  },
+  {
+   "stem": "A school store issues on average 50 units of an item a day, with a standard deviation of 6 units a day, and the supplier's lead time is a fixed 9 days. Using the formula ROP = (average daily use x lead time) + z x (standard deviation of daily use x square root of lead time), with z = 1.65 for a 95% service level, what is the reorder point to the nearest unit?",
+   "source": "Wikipedia, Reorder point and Safety stock (ROP = L x E(D) + z x sigma_D x sqrt(L); z = 1.65 for a 95% service level)"
+  },
+  {
+   "stem": "A school store reviews its cleaning materials every two weeks and orders enough to bring its stock position up to an order-up-to level of 1,200 units. At a review there are 340 units on the shelf and 200 units already ordered but not yet delivered, with no back-orders. How many units should be ordered?",
+   "source": "Standard periodic-review (R, S) inventory system; Silver, Pyke and Peterson, Inventory Management and Production Planning and Scheduling"
+  },
+  {
+   "stem": "In a lean store that uses a kanban system, what is the purpose of the kanban card attached to a container of an item?",
+   "source": "Wikipedia, Kanban (the card signals a depletion of product, parts or inventory)"
+  },
+  {
+   "stem": "A school buys 200 metal chairs at FRW 15,000 each. Transport to the school costs FRW 90,000, and insurance and loading together cost FRW 30,000. What is the landed cost of one chair?",
+   "source": "Wikipedia, Landed cost; IAS 2 Inventories, para 11 (cost of purchase includes transport and handling)"
+  },
+  {
+   "stem": "In stores management, what is meant by shrinkage?",
+   "source": "Wikipedia, Shrinkage (accounting); standard stores control practice"
+  },
+  {
+   "stem": "Under a consignment stock arrangement, who owns the goods held in the school's store until the school uses them?",
+   "source": "Wikipedia, Consignment (the consignor retains title until the goods are sold or used)"
+  },
+  {
+   "stem": "In the usual purchase-to-pay cycle for goods, which order of documents is correct from the start to the end of the cycle?",
+   "source": "Standard purchase-to-pay process; RTB Basic TVET School Leadership and Management Procedure Manual (purchasing stage and three-way matching)"
+  },
+  {
+   "stem": "Under a vendor-managed inventory (VMI) arrangement for school consumables, who decides the size and the timing of each replenishment order?",
+   "source": "Wikipedia, Vendor-managed inventory (the vendor is the decision-maker who determines the order size)"
+  },
+  {
+   "stem": "Which of the following would NOT be a sound measure in a periodic rating of a regular supplier of school consumables?",
+   "source": "Standard supplier performance rating practice (quality, delivery, price, service); CIPS supplier appraisal guidance"
+  },
+  {
+   "stem": "In a term, a supplier delivered 2,500 exercise books. At inspection 2,375 were accepted and the rest were rejected. What is the supplier's quality rating, taken as accepted units as a percentage of the units received?",
+   "source": "Standard vendor rating: quality rating = units accepted / units received x 100"
+  },
+  {
+   "stem": "A school store rates three regular suppliers of uniforms out of 10 on price (weight 50%), quality (weight 30%) and delivery (weight 20%). Supplier X scores 8, 6 and 9; supplier Y scores 7, 9 and 6; supplier Z scores 9, 5 and 6. Which supplier has the highest weighted score?",
+   "source": "Standard weighted-point supplier rating method"
+  },
+  {
+   "stem": "Which of the following is NOT normally shown on a purchase order sent to a supplier?",
+   "source": "Standard purchasing practice: contents of a purchase order"
+  },
+  {
+   "stem": "A school returns 10 damaged desks to a supplier that has already invoiced them. Which document does the supplier normally issue to reduce the amount that the school owes?",
+   "source": "Wikipedia, Credit note (a reduction in the amount owed by a buyer under an earlier invoice)"
+  },
+  {
+   "stem": "What is the main purpose of reconciling a supplier's statement of account with the school's own records?",
+   "source": "Standard accounts payable practice: supplier statement reconciliation"
+  },
+  {
+   "stem": "The planned price of a ream of paper in the school's procurement plan is FRW 4,500. The school pays FRW 4,800 a ream for 300 reams. What is the purchase price variance?",
+   "source": "Standard budgetary control: purchase price variance = (actual price - standard price) x quantity"
+  },
+  {
+   "stem": "A supplier's invoice is for 100 notebooks at FRW 2,000 each, but the goods received note shows that only 90 notebooks were accepted. The school applies three-way matching, which means that an invoice is paid only for the quantity that the goods received note shows as accepted. What amount should the logistician pass for payment, pending a credit note or delivery of the missing notebooks?",
+   "source": "Standard three-way matching (purchase order, goods received note, invoice); RTB Basic TVET School Leadership and Management Procedure Manual (three-way matching before payment)"
+  },
+  {
+   "stem": "A fire breaks out in a stack of waste paper and wooden pallets behind the school store. To which class of fire does it belong?",
+   "source": "Wikipedia, Fire class (definitions of classes A, B, D and F)"
+  },
+  {
+   "stem": "Why should a solid stream of water not be used on a fire in spilled petrol?",
+   "source": "Wikipedia, Fire class (class B: do not use a solid water stream)"
+  },
+  {
+   "stem": "Which type of pallet racking gives the storekeeper direct access to every pallet in the store, whatever its position?",
+   "source": "Wikipedia, Pallet racking"
+  },
+  {
+   "stem": "Why does the logistician record the batch (lot) number of a food or chemical consumable on the goods received note?",
+   "source": "MINEDUC, Rwanda School Feeding Operational Guidelines 2025, Version 2.0, section 4.2 (traceability: lot number on labels); standard goods-receiving practice"
+  },
+  {
+   "stem": "Which equipment is the most suitable for a storekeeper to move one loaded pallet a short distance across the flat floor of a small school store?",
+   "source": "Wikipedia, Pallet jack"
+  },
+  {
+   "stem": "In one month a school vehicle covered 1,600 km. Fuel cost FRW 320,000, servicing and repairs cost FRW 128,000, and the driver's allowances cost FRW 32,000. What was the running cost per kilometre for the three items together?",
+   "source": "Standard fleet costing: running cost per km = total running costs / distance travelled"
+  },
+  {
+   "stem": "A school bus is serviced every 5,000 km, and its last service was done when the odometer read 38,200 km. The logbook now shows 42,900 km. What should the logistician do?",
+   "source": "Standard fleet preventive maintenance practice; MIFOTRA advert 261100045 (verify the school's vehicle logbook regularly)"
+  },
+  {
+   "stem": "Which of the following is NOT normally part of the pre-trip (walk-around) check that a driver makes before a school vehicle leaves?",
+   "source": "Standard vehicle pre-trip inspection practice (driver daily checks)"
+  },
+  {
+   "stem": "A new cleaning chemical is delivered to the school store. Which supplier document sets out, in 16 standard sections, the hazards of the product and the measures for its handling, storage, first aid and firefighting?",
+   "source": "Wikipedia, Safety data sheet (GHS format: 16 sections, including section 7 Handling and storage)"
+  },
+  {
+   "stem": "What is the main advantage of RFID tags over barcode labels when assets are counted?",
+   "source": "Wikipedia, Radio-frequency identification (tags need not be within the line of sight of the reader)"
+  },
+  {
+   "stem": "Under Article 55 of Law No 031/2022 of 21/11/2022 governing public procurement, in which situation is a framework agreement used?",
+   "source": "Law No 031/2022 of 21/11/2022 governing public procurement (OG Special 22/11/2022), Art 55"
+  },
+  {
+   "stem": "Article 76 of Law No 031/2022 allows a procuring entity to use lots in a tender to promote economic interests. Which of the following is one of the interests that it names?",
+   "source": "Law No 031/2022 of 21/11/2022 governing public procurement (OG Special 22/11/2022), Art 76"
+  },
+  {
+   "stem": "According to the Rwanda School Feeding Operational Guidelines (2025, version 2.0), within how many days at most after the deadline for submissions must the School Feeding Tender Committee gather to open the tender box, and what quorum must be present?",
+   "source": "MINEDUC, Rwanda School Feeding Operational Guidelines 2025, Version 2.0, section 3.3.4 (guide for special food procurement, Step 4: bid opening and evaluation)"
+  },
+  {
+   "stem": "To keep their temperature under control during transport, in which order do the Rwanda School Feeding Operational Guidelines (2025, version 2.0) say perishable items should be handled when a vehicle is loaded and unloaded?",
+   "source": "MINEDUC, Rwanda School Feeding Operational Guidelines 2025, Version 2.0, section 4.1.3 (loading and unloading)"
+  },
+  {
+   "stem": "A receiving team inspects a sample of 80 pens drawn from a consignment of 2,000, under a single sampling plan whose acceptance number is 3. Five defective pens are found in the sample. What is the correct decision?",
+   "source": "ISO 2859-1 (sampling procedures for inspection by attributes, single sampling plans); standard receiving inspection practice"
+  },
+  {
+   "stem": "Following the Rwanda School Feeding Operational Guidelines (2025, version 2.0), a storekeeper must hand out maize for 480 learners at 125 g each. The maize is stored in 50 kg bags. How should the storekeeper hand it out?",
+   "source": "MINEDUC, Rwanda School Feeding Operational Guidelines 2025, Version 2.0, section 4.6.2 (handing out food to cooks: number of children x amount of food per child (g) / 1,000 = kg)"
+  },
+  {
+   "stem": "In order picking in a store, what is meant by batch picking?",
+   "source": "Wikipedia, Order picking (batch picking, zone picking, wave picking)"
+  },
+  {
+   "stem": "In a cycle-counting programme based on ABC analysis, how often are class A items counted compared with class C items?",
+   "source": "Standard inventory control (ABC-based cycle counting); Wikipedia, ABC analysis (A items need tight control and accurate records)"
+  },
+  {
+   "stem": "What does the bullwhip effect describe in a supply chain?",
+   "source": "Wikipedia, Bullwhip effect"
+  },
+  {
+   "stem": "In logistics, what is a third-party logistics (3PL) provider?",
+   "source": "Wikipedia, Third-party logistics"
+  },
+  {
+   "stem": "According to section 4.6.3 of the guidelines, how often must the storekeeper carry out a stock control of the food storeroom, and on which day of the week is it ideally done?",
+   "source": "MINEDUC, Rwanda School Feeding Operational Guidelines 2025, Version 2.0, section 4.6.3 (food stock control)"
+  },
+  {
+   "stem": "When food in the storeroom is suspected to have become unfit for use in school meals, whom does the headteacher invite to visit the school to assess the food and decide whether it is fit for human consumption?",
+   "source": "MINEDUC, Rwanda School Feeding Operational Guidelines 2025, Version 2.0, section 4.6.3 (box: disposal of food that has become unfit, steps 2 and 3)"
+  },
+  {
+   "stem": "If the officer who assesses the suspected food concludes that it is unfit for human consumption, what does he or she do?",
+   "source": "MINEDUC, Rwanda School Feeding Operational Guidelines 2025, Version 2.0, section 4.6.3 (box: disposal of food that has become unfit, step 5)"
+  },
+  {
+   "stem": "Which two purposes does section 4.6.4 give for the food register kept as the Food Management Sheet or store card?",
+   "source": "MINEDUC, Rwanda School Feeding Operational Guidelines 2025, Version 2.0, section 4.6.4 (food register)"
+  },
+  {
+   "stem": "Under section 4.6.5, by which day of the week at the latest must the cooks hand the storekeeper their schedule of planned meals for the two weeks ahead?",
+   "source": "MINEDUC, Rwanda School Feeding Operational Guidelines 2025, Version 2.0, section 4.6.5 (storeroom management and forecasting)"
+  },
+  {
+   "stem": "According to the reference, how is the book value of an asset worked out?",
+   "source": "Wikipedia, Depreciation (book value = original cost - accumulated depreciation)"
+  },
+  {
+   "stem": "A workshop machine costs FRW 2,500,000. Using the declining-balance method at 40% a year, charged on the book value at the start of each year, what is the depreciation charge for the second year?",
+   "source": "Wikipedia, Depreciation (declining balance: a fixed rate applied to the declining book value)"
+  },
+  {
+   "stem": "A pump costs FRW 7,000,000 and has a residual value of FRW 1,000,000. It is expected to run for 12,000 hours in its life, and in one year it runs for 1,500 hours. What is the depreciation charge for that year under the units-of-production method?",
+   "source": "Wikipedia, Depreciation (units of production: (cost - residual value) / estimated total units x units produced in the year)"
+  },
+  {
+   "stem": "A vehicle costs FRW 16,000,000, has a residual value of FRW 1,000,000 and a life of 5 years. Under the sum-of-the-years'-digits method, what is the depreciation charge for the first year?",
+   "source": "Wikipedia, Depreciation (SYD depreciation = depreciable base x remaining useful life / sum of the years' digits)"
+  },
+  {
+   "stem": "Which statement about depreciation methods is correct according to the reference?",
+   "source": "Wikipedia, Depreciation (SYD more accelerated than straight-line; units-of-production charges more in heavy-use years)"
+  }
+ ],
+ "secretary-a2-rtb-mock-exam-4": [
+  {
+   "stem": "A letter from a partner company asks the school for a decision that will take two weeks to prepare. What should the secretary send in the meantime?",
+   "source": "Standard business correspondence practice (acknowledgement of receipt); MIFOTRA advert 261100064 (Secretary, RTB) (proper reception and dispatching of correspondences)"
+  },
+  {
+   "stem": "Before an outgoing letter is sealed in its envelope, which check is the most important?",
+   "source": "Standard dispatch practice; MIFOTRA advert 261100064 (Secretary, RTB) (proper reception and dispatching of correspondences)"
+  },
+  {
+   "stem": "A courier delivers a parcel addressed to the school and asks the secretary to sign a delivery receipt. What should the secretary do?",
+   "source": "Standard registry and mail-handling practice; MIFOTRA advert 261100064 (Secretary, RTB) (receive, check and record incoming mails)"
+  },
+  {
+   "stem": "The secretary is typing a letter to a woman whose name is known but whose marital status is not. Which title should she use before the woman's name in the address?",
+   "source": "Wikipedia, Ms. (default form of address for women regardless of marital status; recommended in business letters)"
+  },
+  {
+   "stem": "A circular e-mail sent to 40 staff members asks each of them to confirm attendance to the sender only. Which option should the secretary use to confirm?",
+   "source": "Standard office e-mail practice (Reply and Reply all)"
+  },
+  {
+   "stem": "Which set of headings is normally found at the top of an internal memorandum?",
+   "source": "Standard business writing practice (memorandum format)"
+  },
+  {
+   "stem": "A circular letter to all parents announces a change in the date on which the school reopens. What must it state clearly so that parents can act on it?",
+   "source": "Standard business correspondence practice (circulars); MIFOTRA advert 261100064 (Secretary, RTB)"
+  },
+  {
+   "stem": "When the secretary proofreads a letter before it is presented for signature, which items should be checked most carefully?",
+   "source": "Standard secretarial practice (proofreading correspondence)"
+  },
+  {
+   "stem": "In a letter, the abbreviation i.e. is used to mean:",
+   "source": "Cambridge Dictionary and Oxford Learner's Dictionaries, i.e. (Latin id est, that is)"
+  },
+  {
+   "stem": "What does the notation cc at the foot of a letter show?",
+   "source": "Standard business correspondence practice (copy notation)"
+  },
+  {
+   "stem": "What is the difference between a backup and an archive of electronic records?",
+   "source": "Standard records and information management practice (backup versus archive)"
+  },
+  {
+   "stem": "A secretary finds an unlabelled USB flash drive in the school car park. What should she do?",
+   "source": "CISA, Using Caution with USB Drives (do not plug an unknown USB drive into your computer)"
+  },
+  {
+   "stem": "When is a file normally closed?",
+   "source": "Standard registry practice (closing and storing files)"
+  },
+  {
+   "stem": "Which of the following is NOT good practice for protecting the password of the school's e-mail account?",
+   "source": "Standard information security practice (password protection)"
+  },
+  {
+   "stem": "An e-mail that appears to come from a bank asks the secretary to click a link and confirm the school's account password. What should she do?",
+   "source": "Standard information security practice (phishing awareness)"
+  },
+  {
+   "stem": "Which keyboard shortcut locks a Windows computer, so that the secretary can leave her desk without logging off?",
+   "source": "Microsoft Support, Windows keyboard shortcuts (Windows logo key + L locks your PC)"
+  },
+  {
+   "stem": "In a chronological filing arrangement, how are the papers arranged?",
+   "source": "Standard filing systems (chronological, alphabetical, subject and geographical filing)"
+  },
+  {
+   "stem": "Which file format is designed specifically for the long-term archiving of electronic documents?",
+   "source": "ISO 19005 (PDF/A, electronic document file format for long-term preservation); Library of Congress, PDF/A"
+  },
+  {
+   "stem": "A parent asks for a copy of a class list to see her own child's results. The list also shows the results of the other learners. What should the secretary do?",
+   "source": "Law No 058/2021 of 13/10/2021 relating to the protection of personal data and privacy, Art 5 (privacy) and Art 37 (principles relating to processing)"
+  },
+  {
+   "stem": "Which of the following can normally be destroyed without waiting for the end of a retention period?",
+   "source": "Standard records management practice (convenience copies and official records)"
+  },
+  {
+   "stem": "A caller asks for the bursar, and the secretary must transfer the call. What should she do before connecting the caller?",
+   "source": "Standard telephone etiquette (secretarial practice); MIFOTRA advert 261100064 (receive school clients and visitors)"
+  },
+  {
+   "stem": "A visitor arrives at the reception desk while the secretary is on the telephone. What is the best response?",
+   "source": "Standard reception practice (dealing with simultaneous demands); MIFOTRA advert 261100064 (receive school clients and visitors and provide orientation)"
+  },
+  {
+   "stem": "At a formal meeting, which agenda item gives members the chance to raise matters that were not listed on the agenda?",
+   "source": "Standard meeting procedure (structure of an agenda)"
+  },
+  {
+   "stem": "What is a resolution in meeting procedure?",
+   "source": "Standard meeting procedure (motions and resolutions)"
+  },
+  {
+   "stem": "Using the urgent-important matrix, how should the secretary treat a task that is both urgent and important, such as a letter due at the District office this afternoon?",
+   "source": "Eisenhower matrix (time management); standard secretarial practice (prioritising work)"
+  },
+  {
+   "stem": "The secretary prints a confidential letter on the office's shared printer. What is the safest practice?",
+   "source": "Standard information security practice (secure printing); MIFOTRA advert 261100064 (security of school correspondences)"
+  },
+  {
+   "stem": "A 30-page school policy has its headings formatted with the Heading 1 and Heading 2 styles. The secretary wants a list of these headings with their page numbers at the start, one that can be updated automatically. Which feature creates it?",
+   "source": "Microsoft Support, Insert a table of contents in Word (built from heading styles; Update Table)"
+  },
+  {
+   "stem": "During an online meeting with many participants, the secretary is not speaking. What should she do with her microphone?",
+   "source": "Standard online meeting etiquette (muting when not speaking)"
+  },
+  {
+   "stem": "A caller leaves a telephone number for the headteacher to call back. How can the secretary make sure that she recorded it correctly?",
+   "source": "Standard telephone practice (confirming details by reading them back); MIFOTRA advert 261100064"
+  },
+  {
+   "stem": "Which is the best way for the secretary to reduce the number of visitors who forget an appointment with the headteacher?",
+   "source": "Standard secretarial practice (appointments and diary management)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the guiding principles of the National Data Governance Framework?",
+   "source": "National Institute of Statistics of Rwanda (NISR), National Data Governance Framework (2025; statistics.gov.rw), section 3 (data governance guiding principles)"
+  },
+  {
+   "stem": "How does the framework define a data catalogue?",
+   "source": "National Institute of Statistics of Rwanda (NISR), National Data Governance Framework (2025; statistics.gov.rw), sections 6.3.1 and 6.2.1 (metadata management guidelines; definitions of data catalogue, data lineage, business glossary and registry)"
+  },
+  {
+   "stem": "Which activities belong to Phase 2 (Operational) of the data governance program roadmap in the framework?",
+   "source": "National Institute of Statistics of Rwanda (NISR), National Data Governance Framework (2025; statistics.gov.rw), section 6 (Figure 5: data governance program roadmap)"
+  },
+  {
+   "stem": "A school office runs its petty cash on the imprest system with a float of FRW 100,000. At the end of the month the paid vouchers total FRW 63,500. How much cash should be in the box before it is topped up, and how much is needed to restore the float?",
+   "source": "Standard petty cash imprest system (cash in hand plus vouchers equals the float)"
+  },
+  {
+   "stem": "A video conference with a partner in London is fixed for 15:00 Kigali time. Rwanda uses Central Africa Time, which is UTC+2, and London is on UTC+0 in the period concerned. What time is it in London when the conference starts?",
+   "source": "timeanddate.com, Current local time in Rwanda (Central Africa Time, UTC+2, no daylight saving)"
+  },
+  {
+   "stem": "A chairperson announces that the meeting is adjourned sine die. What does this mean?",
+   "source": "Merriam-Webster and Oxford Learner's Dictionaries, sine die (without day); standard meeting procedure"
+  },
+  {
+   "stem": "At an annual general meeting, a member who cannot attend appoints another person to attend and vote on his or her behalf. What is that person called?",
+   "source": "Standard meeting procedure (proxies); Oxford Learner's Dictionaries, proxy"
+  },
+  {
+   "stem": "What is an extraordinary general meeting?",
+   "source": "Standard meeting procedure (types of meetings)"
+  },
+  {
+   "stem": "An audit has been announced at the school. Some invoices are about to reach the end of their retention period and are due for destruction. What should the secretary do?",
+   "source": "Standard records management practice (suspension of disposal for audit or legal hold)"
+  },
+  {
+   "stem": "What does a digital signature on an electronic document provide?",
+   "source": "Wikipedia, Digital signature (authentication, integrity and non-repudiation)"
+  },
+  {
+   "stem": "Which institution does the framework designate as the official custodian of data governance within the Government of Rwanda?",
+   "source": "National Institute of Statistics of Rwanda (NISR), National Data Governance Framework (2025; statistics.gov.rw), section 5.1 (central coordination at national level)"
+  },
+  {
+   "stem": "What type of operating model does section 5 of the framework adopt for data governance in the Government of Rwanda?",
+   "source": "National Institute of Statistics of Rwanda (NISR), National Data Governance Framework (2025; statistics.gov.rw), section 5 (data governance operating model)"
+  },
+  {
+   "stem": "Which of the following is NOT a responsibility of a Data Owner under section 6.2.1 of the framework?",
+   "source": "National Institute of Statistics of Rwanda (NISR), National Data Governance Framework (2025; statistics.gov.rw), section 6.2.1 (data owners and data custodians)"
+  },
+  {
+   "stem": "According to section 6.3.6, what do institutions apply when data reaches the end of its retention period?",
+   "source": "National Institute of Statistics of Rwanda (NISR), National Data Governance Framework (2025; statistics.gov.rw), section 6.3.6 (data lifecycle management)"
+  },
+  {
+   "stem": "Who leads the data team that provides strategic oversight and decision-making for data governance in an institution, under section 6.2.1?",
+   "source": "National Institute of Statistics of Rwanda (NISR), National Data Governance Framework (2025; statistics.gov.rw), section 6.2.1 (minimum governance components and roles)"
+  },
+  {
+   "stem": "Which letter format does the guidance page describe as one in which the entire letter is left justified and single spaced, except for a double space between paragraphs?",
+   "source": "Purdue Online Writing Lab, Basic Business Letters (owl.purdue.edu), block format"
+  },
+  {
+   "stem": "In the modified block format, how are the date and the closing placed?",
+   "source": "Purdue Online Writing Lab, Basic Business Letters (owl.purdue.edu), modified block format"
+  },
+  {
+   "stem": "How does the semi-block format differ from the modified block format?",
+   "source": "Purdue Online Writing Lab, Basic Business Letters (owl.purdue.edu), semi-block format"
+  },
+  {
+   "stem": "How far from the top of the page does the guidance page say that the date should be written?",
+   "source": "Purdue Online Writing Lab, Basic Business Letters (owl.purdue.edu), elements of a business letter (date)"
+  },
+  {
+   "stem": "How many lines does the guidance page leave between the closing and the sender's typed name, to leave room for the signature?",
+   "source": "Purdue Online Writing Lab, Basic Business Letters (owl.purdue.edu), elements of a business letter (closing and signature)"
+  }
  ]
 }
