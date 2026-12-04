@@ -61188,5 +61188,409 @@
    "stem": "Which preferred hole-basis fit does the reference note list as the 'sliding' clearance fit?",
    "source": "Wikipedia, Engineering fit (table of preferred fits: sliding = H7/g6 on the hole basis)"
   }
+ ],
+ "multimedia-production-teacher-a0-rtb-mock-exam-4": [
+  {
+   "stem": "According to the Nyquist condition, how must the sampling frequency fs relate to the highest frequency f in a signal if the signal is to be sampled without aliasing?",
+   "source": "Aliasing (Wikipedia), https://en.wikipedia.org/wiki/Aliasing"
+  },
+  {
+   "stem": "A pure 30 kHz tone reaches an analogue-to-digital converter that samples at 44.1 kHz and has no anti-aliasing filter. At what frequency does the tone appear in the sampled signal?",
+   "source": "Aliasing (Wikipedia), https://en.wikipedia.org/wiki/Aliasing, alias formula |f + N*fs|"
+  },
+  {
+   "stem": "Linear PCM audio recorded at 16 bits per sample has a theoretical dynamic range of about how many decibels?",
+   "source": "Audio bit depth (Wikipedia), https://en.wikipedia.org/wiki/Audio_bit_depth, 16-bit about 96 dB; SNR = 1.76 + 6.02 b dB"
+  },
+  {
+   "stem": "When a 24-bit mix is reduced to 16 bits for release, what is dither used for?",
+   "source": "Dither (Wikipedia), https://en.wikipedia.org/wiki/Dither"
+  },
+  {
+   "stem": "A microphone with a figure-8 (bi-directional) polar pattern is placed between two people who face each other across a table. Which statement is correct?",
+   "source": "Microphone (Wikipedia), https://en.wikipedia.org/wiki/Microphone, bi-directional (figure-8) pattern"
+  },
+  {
+   "stem": "On the equal-loudness contours (ISO 226) first measured by Fletcher and Munson, in which range of frequencies is the human ear most sensitive?",
+   "source": "Equal-loudness contour (Wikipedia), https://en.wikipedia.org/wiki/Equal-loudness_contour"
+  },
+  {
+   "stem": "When the voltage (amplitude) of an audio signal is doubled, by about how many decibels does its level rise?",
+   "source": "Decibel (Wikipedia), https://en.wikipedia.org/wiki/Decibel, 20 log10 for field quantities"
+  },
+  {
+   "stem": "What does a Foley artist do in the post-production of a film?",
+   "source": "Foley (filmmaking) (Wikipedia), https://en.wikipedia.org/wiki/Foley_(filmmaking)"
+  },
+  {
+   "stem": "In room acoustics, what is meant by the reverberation time RT60 of a room?",
+   "source": "Reverberation (Wikipedia), https://en.wikipedia.org/wiki/Reverberation"
+  },
+  {
+   "stem": "In the ADSR envelope of a synthesiser, which stage describes a level and not a length of time?",
+   "source": "Envelope (music) (Wikipedia), https://en.wikipedia.org/wiki/Envelope_(music)"
+  },
+  {
+   "stem": "In chroma key compositing, why are green or blue backdrops preferred to other colours?",
+   "source": "Chroma key (Wikipedia), https://en.wikipedia.org/wiki/Chroma_key"
+  },
+  {
+   "stem": "What is colour spill in a green-screen shot?",
+   "source": "Chroma key (Wikipedia), https://en.wikipedia.org/wiki/Chroma_key, spill"
+  },
+  {
+   "stem": "What is the difference between closed captions and subtitles for a video?",
+   "source": "Closed captioning (Wikipedia), https://en.wikipedia.org/wiki/Closed_captioning"
+  },
+  {
+   "stem": "Why is the 2D coordinate system of a texture called UV and not XYZ?",
+   "source": "UV mapping (Wikipedia), https://en.wikipedia.org/wiki/UV_mapping"
+  },
+  {
+   "stem": "How does ray tracing form an image of a 3D scene?",
+   "source": "Ray tracing (graphics) (Wikipedia), https://en.wikipedia.org/wiki/Ray_tracing_(graphics)"
+  },
+  {
+   "stem": "What is a normal map used for on a low-polygon model?",
+   "source": "Normal mapping (Wikipedia), https://en.wikipedia.org/wiki/Normal_mapping"
+  },
+  {
+   "stem": "What happens in gimbal lock when an object's orientation is described by three Euler angles?",
+   "source": "Gimbal lock (Wikipedia), https://en.wikipedia.org/wiki/Gimbal_lock"
+  },
+  {
+   "stem": "A modeller blocks out a character as a coarse quad mesh and then applies Catmull-Clark subdivision. What does the operation do?",
+   "source": "Subdivision surface (Wikipedia), https://en.wikipedia.org/wiki/Subdivision_surface"
+  },
+  {
+   "stem": "On the reality-virtuality continuum introduced by Paul Milgram in 1994, what is the whole area between the real environment and the virtual environment called?",
+   "source": "Reality-virtuality continuum (Wikipedia), https://en.wikipedia.org/wiki/Reality%E2%80%93virtuality_continuum"
+  },
+  {
+   "stem": "Which sequence of tasks does a basic game loop repeat in every cycle while the game is running?",
+   "source": "Video game programming (Wikipedia), https://en.wikipedia.org/wiki/Video_game_programming, game structure"
+  },
+  {
+   "stem": "A trainer shows a narrated animation on how a camera lens focuses light. According to Mayer's coherence principle, what should be done with interesting but irrelevant facts and video clips?",
+   "source": "Mayer, R. E. (2023), Research-Based Principles for Designing Multimedia Instruction, In Their Own Words, APA Division 2, https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf, The Coherence Principle"
+  },
+  {
+   "stem": "Which of the following is NOT a form of signaling in Mayer's signaling principle?",
+   "source": "Mayer, R. E. (2023), Research-Based Principles for Designing Multimedia Instruction, In Their Own Words, APA Division 2, https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf, The Signaling Principle"
+  },
+  {
+   "stem": "A trainer splits a narrated animation on how a studio camera works into short parts, and the trainees press a \"continue\" button when they are ready for the next part. Which principle of Mayer is applied?",
+   "source": "Mayer, R. E. (2023), Research-Based Principles for Designing Multimedia Instruction, In Their Own Words, APA Division 2, https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf, The Segmenting Principle"
+  },
+  {
+   "stem": "According to Mayer's personalization principle, which style of wording helps people to learn more deeply from a narrated lesson?",
+   "source": "Mayer, R. E. (2023), Research-Based Principles for Designing Multimedia Instruction, In Their Own Words, APA Division 2, https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf, The Personalization Principle"
+  },
+  {
+   "stem": "A trainer adds on-screen captions that repeat, word for word, the narration of an animation about how a shutter works. What does Mayer's redundancy principle say about this?",
+   "source": "Mayer, R. E. (2023), Research-Based Principles for Designing Multimedia Instruction, In Their Own Words, APA Division 2, https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf, Redundancy Principle"
+  },
+  {
+   "stem": "According to Paivio's dual-coding theory, why does pairing a word with a relevant image help trainees to remember it?",
+   "source": "Dual-coding theory (Wikipedia), https://en.wikipedia.org/wiki/Dual-coding_theory"
+  },
+  {
+   "stem": "In Belbin's Team Inventory, which team role is described as creative and unorthodox and as a generator of ideas?",
+   "source": "Belbin Team Inventory (Wikipedia), https://en.wikipedia.org/wiki/Belbin_Team_Inventory"
+  },
+  {
+   "stem": "According to Csikszentmihalyi, which condition must be met for a trainee to enter a state of flow while working on an editing task?",
+   "source": "Flow (psychology) (Wikipedia), https://en.wikipedia.org/wiki/Flow_(psychology)"
+  },
+  {
+   "stem": "A trainer keeps a static photograph of the speaker in a corner of the screen during a whole narrated animation. What does Mayer's image principle say about the effect on learning?",
+   "source": "Mayer, R. E. (2023), Research-Based Principles for Designing Multimedia Instruction, In Their Own Words, APA Division 2, https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf, The Image Principle"
+  },
+  {
+   "stem": "Researchers compared brainstorming in real groups with the nominal group technique, in which people generate ideas separately. Which result did they report?",
+   "source": "Brainstorming (Wikipedia), https://en.wikipedia.org/wiki/Brainstorming, Diehl and Stroebe research"
+  },
+  {
+   "stem": "Under Article 315(4) of Law No 055/2024 on the protection of intellectual property, who owns a work created by a Rwandan civil servant in the execution of a contract of employment, unless the contract provides otherwise?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 315(4)"
+  },
+  {
+   "stem": "Article 291(1) of Law No 055/2024 allows a natural person to make a single private copy of a published work. Which of the following is NOT excluded from this permission by Article 291(2)?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 291(1)-(2)"
+  },
+  {
+   "stem": "Under Article 300(2) of Law No 055/2024, within what period must a broadcasting organisation destroy an ephemeral recording that it has made of a work, unless a different agreement has been made?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 300(1)-(2)"
+  },
+  {
+   "stem": "Under Article 285(2) of Law No 055/2024, when is the author of an unregistered work presumed to be the owner of the copyright?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 285(2)"
+  },
+  {
+   "stem": "In the Double Diamond design process model of the British Design Council, which phase uses the insights gained during research to frame the challenge as a clear problem statement?",
+   "source": "Design Council, The Double Diamond, https://www.designcouncil.org.uk/our-resources/framework-for-innovation/"
+  },
+  {
+   "stem": "According to the project management triangle, also called the iron triangle, what is expected to follow when the budget of a production is cut without any change to its schedule or scope?",
+   "source": "Project management triangle (Wikipedia), https://en.wikipedia.org/wiki/Project_management_triangle"
+  },
+  {
+   "stem": "NIOSH sets a recommended exposure limit for occupational noise. Which value does it recommend, averaged over an eight-hour workday?",
+   "source": "CDC NIOSH, Occupational Noise Exposure, https://www.cdc.gov/niosh/noise/about/index.html"
+  },
+  {
+   "stem": "Which description of the gamification of learning is given in the educational literature?",
+   "source": "Gamification of learning (Wikipedia), https://en.wikipedia.org/wiki/Gamification_of_learning"
+  },
+  {
+   "stem": "Which Belbin team role is described as a perfectionist who often goes the extra mile to make sure that the work is accurate?",
+   "source": "Belbin Team Inventory (Wikipedia), https://en.wikipedia.org/wiki/Belbin_Team_Inventory"
+  },
+  {
+   "stem": "In the SCAMPER checklist for generating design ideas, which word does the letter E stand for?",
+   "source": "SCAMPER (Wikipedia), https://en.wikipedia.org/wiki/SCAMPER"
+  },
+  {
+   "stem": "Which of the following is NOT among the elements that, according to Article 320(1), an assignment contract for economic rights on a work must indicate at least?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 320(1)"
+  },
+  {
+   "stem": "Under Article 322, how may an author grant an exclusive, semi-exclusive or non-exclusive licence for the exercise of economic rights in a work?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 322"
+  },
+  {
+   "stem": "What kind of licence does Article 324(3) say the competent authority issues for the use of an orphan work?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 324(3)"
+  },
+  {
+   "stem": "Under Article 325, not later than how many years after the expiration of a licence issued for an orphan work may the owner of the work collect the royalties fixed in the licence?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 325"
+  },
+  {
+   "stem": "Under Article 328(2), within what period after the expiry of a publishing contract of determined duration may the publisher sell the copies remaining in stock, unless the author prefers to take them over?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 328(2)"
+  },
+  {
+   "stem": "According to Recommendation ITU-R BT.2020-2, which pair of pixel counts (horizontal x vertical) does it specify for UHDTV systems?",
+   "source": "Recommendation ITU-R BT.2020-2 (10/2015), https://www.itu.int/rec/R-REC-BT.2020, Table 1 Picture spatial characteristics"
+  },
+  {
+   "stem": "Which statement about the picture temporal characteristics in Table 2 of Recommendation ITU-R BT.2020-2 is correct?",
+   "source": "Recommendation ITU-R BT.2020-2 (10/2015), https://www.itu.int/rec/R-REC-BT.2020, Table 2 Picture temporal characteristics"
+  },
+  {
+   "stem": "How many bits per component does the coding format of Recommendation ITU-R BT.2020-2 allow?",
+   "source": "Recommendation ITU-R BT.2020-2 (10/2015), https://www.itu.int/rec/R-REC-BT.2020, Table 5 Digital representation"
+  },
+  {
+   "stem": "In the non-constant luminance form of Recommendation ITU-R BT.2020-2, how is the luma signal Y' derived from the non-linear signals R', G' and B'?",
+   "source": "Recommendation ITU-R BT.2020-2 (10/2015), https://www.itu.int/rec/R-REC-BT.2020, Table 4 Signal format"
+  },
+  {
+   "stem": "Which chromaticity coordinates (CIE 1931) does Recommendation ITU-R BT.2020-2 give for the red primary?",
+   "source": "Recommendation ITU-R BT.2020-2 (10/2015), https://www.itu.int/rec/R-REC-BT.2020, Table 3 System colorimetry"
+  }
+ ],
+ "multimedia-production-teacher-a1-rtb-mock-exam-4": [
+  {
+   "stem": "In the Noise Reduction effect of Audacity 3.x, what must a trainee do first?",
+   "source": "Audacity Manual, Noise Reduction, https://manual.audacityteam.org/man/noise_reduction.html"
+  },
+  {
+   "stem": "In the Noise Reduction effect of Audacity 3.x, what does the \"Noise reduction (dB)\" setting control?",
+   "source": "Audacity Manual, Noise Reduction, https://manual.audacityteam.org/man/noise_reduction.html"
+  },
+  {
+   "stem": "A trainee peak-normalises a narration that contains a steady background hiss. What happens to the signal-to-noise ratio of the recording?",
+   "source": "Audio normalization (Wikipedia), https://en.wikipedia.org/wiki/Audio_normalization"
+  },
+  {
+   "stem": "A trainee records a voice-over and the letters p and b make bursts of air that distort the recording. What helps, and where is it normally placed?",
+   "source": "Pop filter (Wikipedia), https://en.wikipedia.org/wiki/Pop_filter"
+  },
+  {
+   "stem": "Which statement about the FLAC audio format is correct?",
+   "source": "FLAC (Wikipedia), https://en.wikipedia.org/wiki/FLAC"
+  },
+  {
+   "stem": "A voice recorded in a workshop contains a low rumble from the floor and from passing traffic. Which filter removes the rumble with the least effect on the voice?",
+   "source": "High-pass filter (Wikipedia), https://en.wikipedia.org/wiki/High-pass_filter"
+  },
+  {
+   "stem": "Why do sound editors record room tone at a location before the crew leaves?",
+   "source": "Room tone (Wikipedia), https://en.wikipedia.org/wiki/Room_tone"
+  },
+  {
+   "stem": "In a standard 3-pin XLR connector used for balanced audio, which pin is the shield ground and which pin carries the positive (hot) signal?",
+   "source": "XLR connector (Wikipedia), https://en.wikipedia.org/wiki/XLR_connector"
+  },
+  {
+   "stem": "A three-contact TRS jack can carry two different kinds of signal. Which pair is correct?",
+   "source": "Phone connector (audio) (Wikipedia), https://en.wikipedia.org/wiki/Phone_connector_(audio)"
+  },
+  {
+   "stem": "A trainee records a 3-minute stereo interview as uncompressed PCM at 44,100 samples per second and 16 bits per sample. About how large is the file? (1 MB = 1,000,000 bytes)",
+   "source": "Arithmetic from the definition of linear PCM: rate x bytes per sample x channels x seconds; Audio bit depth (Wikipedia), https://en.wikipedia.org/wiki/Audio_bit_depth"
+  },
+  {
+   "stem": "In a vector drawing program, a path segment uses a cubic Bezier curve, as in SVG and PostScript. How many points define one such segment?",
+   "source": "Bezier curve (Wikipedia), https://en.wikipedia.org/wiki/B%C3%A9zier_curve"
+  },
+  {
+   "stem": "On a cubic Bezier segment from P0 to P3, what do the two middle points P1 and P2 do?",
+   "source": "Bezier curve (Wikipedia), https://en.wikipedia.org/wiki/B%C3%A9zier_curve"
+  },
+  {
+   "stem": "A trainee wants to know the aperture, shutter speed and ISO that were used for a JPEG photograph taken last month. Which metadata stored in the file records these camera settings?",
+   "source": "Exif (Wikipedia), https://en.wikipedia.org/wiki/Exif"
+  },
+  {
+   "stem": "Which RGB colour space, proposed by HP and Microsoft in 1996, is the usual choice for images that will be shown on monitors and on the World Wide Web?",
+   "source": "SRGB (Wikipedia), https://en.wikipedia.org/wiki/SRGB"
+  },
+  {
+   "stem": "Which statement about the WebP image format is correct?",
+   "source": "WebP (Wikipedia), https://en.wikipedia.org/wiki/WebP"
+  },
+  {
+   "stem": "A trainee exports a lesson video with variable bitrate (VBR) instead of constant bitrate (CBR) at the same average bitrate. What is the effect?",
+   "source": "Variable bitrate (Wikipedia), https://en.wikipedia.org/wiki/Variable_bitrate"
+  },
+  {
+   "stem": "In two-pass video encoding, what happens in the first pass?",
+   "source": "Variable bitrate (Wikipedia), https://en.wikipedia.org/wiki/Variable_bitrate, multi-pass encoding"
+  },
+  {
+   "stem": "How is each frame of a 1080i video built?",
+   "source": "Interlaced video (Wikipedia), https://en.wikipedia.org/wiki/Interlaced_video"
+  },
+  {
+   "stem": "Which statement about the timecode line of an entry in an SRT subtitle file is correct?",
+   "source": "SubRip (Wikipedia), https://en.wikipedia.org/wiki/SubRip"
+  },
+  {
+   "stem": "Which is the correct order of the parts of one entry in an SRT subtitle file?",
+   "source": "SubRip (Wikipedia), https://en.wikipedia.org/wiki/SubRip"
+  },
+  {
+   "stem": "Which statement expresses Mayer's modality principle?",
+   "source": "Mayer, R. E. (2023), Research-Based Principles for Designing Multimedia Instruction, In Their Own Words, APA Division 2, https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf, The Modality Principle"
+  },
+  {
+   "stem": "Before showing a narrated animation on how a mixing desk works, a trainer first teaches the names and characteristics of the faders, knobs and buses. Which principle of Mayer is applied?",
+   "source": "Mayer, R. E. (2023), Research-Based Principles for Designing Multimedia Instruction, In Their Own Words, APA Division 2, https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf, The Pre-training Principle"
+  },
+  {
+   "stem": "A trainer plays the whole narration of a lesson on lighting first and then shows the matching animation afterwards. Which principle of Mayer advises showing the narration and the graphics at the same time?",
+   "source": "Mayer, R. E. (2023), Research-Based Principles for Designing Multimedia Instruction, In Their Own Words, APA Division 2, https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf, The Temporal Contiguity Principle"
+  },
+  {
+   "stem": "A trainer places the labels of a camera diagram in a list at the bottom of the screen. Which principle of Mayer advises placing printed words near the part of the graphic that they describe?",
+   "source": "Mayer, R. E. (2023), Research-Based Principles for Designing Multimedia Instruction, In Their Own Words, APA Division 2, https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf, The Spatial Contiguity Principle"
+  },
+  {
+   "stem": "According to Mayer's voice principle, which kind of narration helps people to learn more deeply from a lesson?",
+   "source": "Mayer, R. E. (2023), Research-Based Principles for Designing Multimedia Instruction, In Their Own Words, APA Division 2, https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf, The Voice Principle"
+  },
+  {
+   "stem": "According to Mayer's embodiment principle, what should an on-screen instructor do so that people learn more deeply?",
+   "source": "Mayer, R. E. (2023), Research-Based Principles for Designing Multimedia Instruction, In Their Own Words, APA Division 2, https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf, The Embodiment Principle"
+  },
+  {
+   "stem": "A trainee listens to the sound of a recording in headphones and moves the microphone until the sound is clean. Which level of Simpson's psychomotor taxonomy is shown, since the sensory cues guide the movement?",
+   "source": "Bloom's taxonomy (Wikipedia), https://en.wikipedia.org/wiki/Bloom%27s_taxonomy, psychomotor domain (Simpson, 1972)"
+  },
+  {
+   "stem": "A trainee has practised setting up a tripod until the movements have become habitual, but the performance is not yet fully skilful. Which level of Simpson's psychomotor taxonomy is shown?",
+   "source": "Bloom's taxonomy (Wikipedia), https://en.wikipedia.org/wiki/Bloom%27s_taxonomy, psychomotor domain (Simpson, 1972)"
+  },
+  {
+   "stem": "A trainee modifies a camera-handling routine to suit an unusual location, such as filming from a moving vehicle. Which level of Simpson's psychomotor taxonomy is shown?",
+   "source": "Bloom's taxonomy (Wikipedia), https://en.wikipedia.org/wiki/Bloom%27s_taxonomy, psychomotor domain (Simpson, 1972)"
+  },
+  {
+   "stem": "In his 1956 article \"The Magical Number Seven, Plus or Minus Two\", George Miller reported that short-term memory holds about how many chunks of information?",
+   "source": "Chunking (psychology) (Wikipedia), https://en.wikipedia.org/wiki/Chunking_(psychology)"
+  },
+  {
+   "stem": "Which learning theory, developed by Seymour Papert and described in his book Mindstorms (1980), holds that learning is especially effective when the learner is constructing a meaningful product?",
+   "source": "Constructionism (learning theory) (Wikipedia), https://en.wikipedia.org/wiki/Constructionism_(learning_theory)"
+  },
+  {
+   "stem": "In Mayer's analysis of multimedia learning, what causes essential processing?",
+   "source": "Mayer, R. E. (2023), Research-Based Principles for Designing Multimedia Instruction, In Their Own Words, APA Division 2, https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf, Overview of Multimedia Instruction"
+  },
+  {
+   "stem": "Under Article 321(1) of Law No 055/2024, what is the position of an author who gives the original or a copy of his or her work to another person as a gift?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 321(1)"
+  },
+  {
+   "stem": "Under Article 299(1) of Law No 055/2024, for which purposes may the legitimate owner of a copy of a computer program make a copy or adaptation without the author's authorisation and without royalty?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 299(1)"
+  },
+  {
+   "stem": "Under Article 301 of Law No 055/2024, which of the following public performances of a work is permitted without the author's consent and without royalties?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 301"
+  },
+  {
+   "stem": "Article 305 of Law No 055/2024 says that the free uses of a work without authorisation, which are listed in Articles 291 to 304, must not prejudice what?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 305"
+  },
+  {
+   "stem": "What does the width of a horizontal bar represent in a Gantt chart used to plan a production?",
+   "source": "Gantt chart (Wikipedia), https://en.wikipedia.org/wiki/Gantt_chart"
+  },
+  {
+   "stem": "What is a model release in photography and video production?",
+   "source": "Model release (Wikipedia), https://en.wikipedia.org/wiki/Model_release"
+  },
+  {
+   "stem": "Which of the following is NOT one of the nine team roles in Belbin's Team Inventory?",
+   "source": "Belbin Team Inventory (Wikipedia), https://en.wikipedia.org/wiki/Belbin_Team_Inventory"
+  },
+  {
+   "stem": "According to Mayer's generative activity principle, which of the following activities can a trainer prompt so that trainees learn more deeply?",
+   "source": "Mayer, R. E. (2023), Research-Based Principles for Designing Multimedia Instruction, In Their Own Words, APA Division 2, https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf, The Generative Activity Principle"
+  },
+  {
+   "stem": "Under Article 338, a phonogram is protected if at least one of three conditions is fulfilled. Which of the following is one of them?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 338"
+  },
+  {
+   "stem": "Which of the following is a ground on which a broadcast is protected under Article 339?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 339"
+  },
+  {
+   "stem": "Under Article 344(2), if a performer has authorised the fixation of a performance in an audio-visual fixation, who has the exclusive right to authorise the use of that performance in the audio-visual work, unless otherwise agreed?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 344(2)-(3)"
+  },
+  {
+   "stem": "Which of the following is NOT an act that a broadcasting organisation has the exclusive right to carry out or to authorise under Article 346?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 346"
+  },
+  {
+   "stem": "Under Article 348, how is the adequate remuneration shared when a phonogram published for commercial purposes is broadcast or disclosed to the public?",
+   "source": "Law No 055/2024 of 20/06/2024 on the protection of intellectual property, Official Gazette Special of 31/07/2024, Art 348(1)-(2)"
+  },
+  {
+   "stem": "According to EBU Recommendation R68-2000, how far below the maximum possible coding level of the digital system should the alignment level of digital audio equipment be?",
+   "source": "EBU Technical Recommendation R68-2000, Alignment level in digital audio production equipment and in digital audio recorders, https://tech.ebu.ch/docs/r/r068.pdf, recommendation"
+  },
+  {
+   "stem": "R68-2000 describes an alignment signal as a sine wave whose level is below the permitted maximum level of the audio programme by how much?",
+   "source": "EBU Technical Recommendation R68-2000, Alignment level in digital audio production equipment and in digital audio recorders, https://tech.ebu.ch/docs/r/r068.pdf, considerations"
+  },
+  {
+   "stem": "What minimum resolution does R68-2000 say recordings should have when they are made with linear coding and no pre-emphasis?",
+   "source": "EBU Technical Recommendation R68-2000, Alignment level in digital audio production equipment and in digital audio recorders, https://tech.ebu.ch/docs/r/r068.pdf, introductory paragraph"
+  },
+  {
+   "stem": "R68-2000 notes that, because of the characteristics of quasi-peak programme meters, true programme peaks can exceed the indicated reading by how much?",
+   "source": "EBU Technical Recommendation R68-2000, Alignment level in digital audio production equipment and in digital audio recorders, https://tech.ebu.ch/docs/r/r068.pdf, considerations"
+  },
+  {
+   "stem": "In Table 1 of R68-2000, what is the digital code for the positive-peak alignment level of a 24-bit audio system?",
+   "source": "EBU Technical Recommendation R68-2000, Alignment level in digital audio production equipment and in digital audio recorders, https://tech.ebu.ch/docs/r/r068.pdf, Table 1"
+  }
  ]
 }
