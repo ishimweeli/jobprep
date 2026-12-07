@@ -66440,5 +66440,611 @@
    "stem": "Which position does Orton define as the end point for the temperatures on its chart?",
    "source": "Orton Ceramic Foundation: Temperature Equivalents for Orton Pyrometric Cones (F), cone numbers 022-14 (2016), clock-face reading: end point at 90 degrees bend, 5 o’clock"
   }
+ ],
+ "communication-specialist-rppa-mock-exam-1": [
+  {
+   "stem": "The public relations planning model outlined by Seton Hall University (adapted from Hayes and Kumar) is abbreviated RPIE. For which sequence of steps do the letters stand?",
+   "source": "Seton Hall University, RPIE Model Outline (adapted from Hayes and Kumar, Public Relations Cases): https://www.shu.edu/documents/RPIE-MODEL.pdf; also O'Reilly, Public Relations chapter \"RPIE: Research, Planning, Implementation, and Evaluation\": https://oreilly.com/library/view/public-relations-in/9781637424087/text/Chapter07.xhtml"
+  },
+  {
+   "stem": "The RPPA communication plan contains the line: \"Distribute 3,000 printed copies of the revised bidders' guide to District offices by 30 March.\" In the Seton Hall RPIE outline (adapted from Hayes and Kumar), which kind of objective is this?",
+   "source": "Seton Hall University, RPIE Model Outline (adapted from Hayes and Kumar, Public Relations Cases): https://www.shu.edu/documents/RPIE-MODEL.pdf"
+  },
+  {
+   "stem": "In the Seton Hall RPIE outline (adapted from Hayes and Kumar), how is a strategy statement described?",
+   "source": "Seton Hall University, RPIE Model Outline (adapted from Hayes and Kumar, Public Relations Cases): https://www.shu.edu/documents/RPIE-MODEL.pdf"
+  },
+  {
+   "stem": "According to the Seton Hall RPIE outline (adapted from Hayes and Kumar), how are behavioural objectives usually measured?",
+   "source": "Seton Hall University, RPIE Model Outline (adapted from Hayes and Kumar, Public Relations Cases): https://www.shu.edu/documents/RPIE-MODEL.pdf"
+  },
+  {
+   "stem": "RPPA asks business associations and local journalists to pass its message about the new bidding rules on to their members and readers. In the list of publics in the Wikipedia article on public relations, what is a public that helps send a message to another public called?",
+   "source": "Wikipedia, Public relations, section on publics: https://en.wikipedia.org/wiki/Public_relations"
+  },
+  {
+   "stem": "In the list of publics in the Wikipedia article on public relations, what is a latent public?",
+   "source": "Wikipedia, Public relations, section on publics: https://en.wikipedia.org/wiki/Public_relations"
+  },
+  {
+   "stem": "What is the primary purpose of an editorial calendar (publishing schedule)?",
+   "source": "Wikipedia, Editorial calendar: https://en.wikipedia.org/wiki/Editorial_calendar"
+  },
+  {
+   "stem": "Hootsuite describes a common 70/20/10 rule for planning social media content: 70% of posts deliver value to the audience, 20% share content from other sources and 10% are directly promotional. RPPA plans 40 posts for a month. How many of them should share content from other sources?",
+   "source": "Hootsuite, Social media metrics: https://blog.hootsuite.com/social-media-metrics/"
+  },
+  {
+   "stem": "The Public Relations Society of America (PRSA) code of ethics sets out core values for practitioners. Which of the following is NOT one of the six values listed in the Wikipedia article on public relations?",
+   "source": "Wikipedia, Public relations, section on ethics (PRSA code of ethics): https://en.wikipedia.org/wiki/Public_relations"
+  },
+  {
+   "stem": "Which of the following is NOT an aim of messaging in public relations?",
+   "source": "Wikipedia, Public relations, section on publics: https://en.wikipedia.org/wiki/Public_relations"
+  },
+  {
+   "stem": "Which statement about the inverted pyramid style of news writing is NOT correct?",
+   "source": "Wikipedia, Inverted pyramid (journalism): https://en.wikipedia.org/wiki/Inverted_pyramid_(journalism)"
+  },
+  {
+   "stem": "What is \"burying the lead\"?",
+   "source": "Wikipedia, Inverted pyramid (journalism): https://en.wikipedia.org/wiki/Inverted_pyramid_(journalism)"
+  },
+  {
+   "stem": "In news and feature writing, what is a \"kicker\"?",
+   "source": "Wikipedia, Inverted pyramid (journalism): https://en.wikipedia.org/wiki/Inverted_pyramid_(journalism)"
+  },
+  {
+   "stem": "An RPPA Facebook post promoting the registration link for a bidder training session was shown 48,000 times and the link was clicked 1,200 times. Using CTR = clicks / impressions x 100, what is the click-through rate?",
+   "source": "Wikipedia, Click-through rate: https://en.wikipedia.org/wiki/Click-through_rate ; Hootsuite, Social media metrics: https://blog.hootsuite.com/social-media-metrics/"
+  },
+  {
+   "stem": "RPPA pays FRW 900,000 for a boosted video that is shown 600,000 times. Using CPM = ad spend / impressions x 1,000, what is the cost per thousand impressions?",
+   "source": "Wikipedia, Cost per mille: https://en.wikipedia.org/wiki/Cost_per_mille ; Hootsuite, Social media metrics: https://blog.hootsuite.com/social-media-metrics/"
+  },
+  {
+   "stem": "A post reached 18,000 accounts. The page has 24,000 followers. The post received 540 reactions, 126 comments and 54 shares. Using engagement rate by reach (ERR) = total engagements / reach x 100, what is the ERR?",
+   "source": "Hootsuite, How to calculate engagement rate: https://blog.hootsuite.com/calculate-engagement-rate/"
+  },
+  {
+   "stem": "Three RPPA posts have an ERR of 2.4%, 3.6% and 4.5%. Hootsuite averages the ERR of several posts by adding the individual rates and dividing by the number of posts. What is the average ERR?",
+   "source": "Hootsuite, How to calculate engagement rate: https://blog.hootsuite.com/calculate-engagement-rate/"
+  },
+  {
+   "stem": "A two-minute explainer video on bid submission received 90,000 views and 2,700 engagements. Using engagement rate by views (ER views) = engagements / video views x 100, what is the result?",
+   "source": "Hootsuite, How to calculate engagement rate: https://blog.hootsuite.com/calculate-engagement-rate/"
+  },
+  {
+   "stem": "Before comparing a reach figure from Facebook with one from LinkedIn in a quarterly report, what does Hootsuite advise?",
+   "source": "Hootsuite, Social media metrics: https://blog.hootsuite.com/social-media-metrics/"
+  },
+  {
+   "stem": "Which of the following is NOT a common component of a public relations media kit (press kit)?",
+   "source": "Wikipedia, Press kit: https://en.wikipedia.org/wiki/Press_kit"
+  },
+  {
+   "stem": "The Procurement unit sends the Communication Specialist a draft news item saying that a tender closes on 12 March, but the tender notice on the e-procurement portal gives 14 March. What should the Specialist do before publishing?",
+   "source": "Advert 261100026 (Communication Specialist, RPPA), duty 6; Law n 031/2022 of 21/11/2022 governing public procurement, OG Special of 22/11/2022, Art 27 (tender notice posted on the e-procurement portal)"
+  },
+  {
+   "stem": "Research for a campaign on the new bidding rules shows that most small suppliers in rural Districts follow community radio and attend sector meetings, while few use Facebook. Which plan best follows the audience research?",
+   "source": "Seton Hall University, RPIE Model Outline: https://www.shu.edu/documents/RPIE-MODEL.pdf"
+  },
+  {
+   "stem": "Suppose RPPA publishes revised e-procurement guidelines for small suppliers on Tuesday 3 June, to take effect on 1 July. Which opening paragraph of a news story follows the inverted pyramid style?",
+   "source": "Wikipedia, Inverted pyramid (journalism): https://en.wikipedia.org/wiki/Inverted_pyramid_(journalism)"
+  },
+  {
+   "stem": "A user posts on the RPPA Facebook page that RPPA \"sells tenders\" and gives no evidence. The Specialist must handle it in line with institutional protocols. Which response is best?",
+   "source": "Advert 261100026, duty 3 (monitor digital conversations, respond or escalate in line with institutional protocols)"
+  },
+  {
+   "stem": "A radio journalist phones the Communication Specialist and asks for RPPA's official position on a bidder's complaint. Under Article 23 of the Presidential Order governing RPPA, who serves as the spokesperson of RPPA?",
+   "source": "Presidential Order n 052/01 of 02/08/2023 governing RPPA, OG Special of 03/08/2023, Art 23(2)(a)-(b)"
+  },
+  {
+   "stem": "A post explaining the new e-procurement guideline reached 40,000 accounts, but only 80 people clicked the link in its call to action. Which interpretation is best supported by these figures?",
+   "source": "Advert 261100026, duty 3 (track reach and engagement and use insights); Hootsuite, Social media metrics: https://blog.hootsuite.com/social-media-metrics/"
+  },
+  {
+   "stem": "An automatic sentiment tool classifies this comment on the RPPA page as positive: \"Great, another portal outage on the closing day of the tender!\" What is the most likely reason, and what should the Specialist do?",
+   "source": "Wikipedia, Sentiment analysis (Evaluation): https://en.wikipedia.org/wiki/Sentiment_analysis"
+  },
+  {
+   "stem": "The Specialist must turn this sentence of a technical guideline into plain language for small suppliers: \"Tenderers shall be obliged to submit tax clearance documentation concurrently with the transmission of their tender documents.\" Which rewrite is clearest for that audience?",
+   "source": "plainlanguage.gov, definition of plain language: https://www.plainlanguage.gov/about/definitions/"
+  },
+  {
+   "stem": "RPPA sets this objective: \"By 30 September, raise from 40% to 60% the share of surveyed bidders who can correctly state the new submission deadline.\" Following the Seton Hall RPIE outline (adapted from Hayes and Kumar), how would progress on this objective be measured?",
+   "source": "Seton Hall University, RPIE Model Outline: https://www.shu.edu/documents/RPIE-MODEL.pdf"
+  },
+  {
+   "stem": "The Director General wants a one-page quarterly summary for the goal \"raise awareness of RPPA's bidder training\". Which set of indicators is best tied to that goal?",
+   "source": "Hootsuite, Social media metrics (metrics versus KPIs): https://blog.hootsuite.com/social-media-metrics/"
+  },
+  {
+   "stem": "Under the Presidential Order of 02/08/2023 governing RPPA, within which category of public institutions does RPPA fall?",
+   "source": "Presidential Order n 052/01 of 02/08/2023 governing RPPA, OG Special of 03/08/2023, Art 2"
+  },
+  {
+   "stem": "Which authority supervises RPPA under Article 3 of the Presidential Order governing RPPA?",
+   "source": "Presidential Order n 052/01 of 02/08/2023 governing RPPA, OG Special of 03/08/2023, Art 3"
+  },
+  {
+   "stem": "The head office of RPPA is in the City of Kigali. Under Article 4 of the Order, who must approve a relocation of the head office elsewhere in Rwanda?",
+   "source": "Presidential Order n 052/01 of 02/08/2023 governing RPPA, OG Special of 03/08/2023, Art 4(1)"
+  },
+  {
+   "stem": "Under Article 14 of the Order, a member of the Board of Directors of RPPA loses membership if he or she is absent from meetings without valid reason how many consecutive times?",
+   "source": "Presidential Order n 052/01 of 02/08/2023 governing RPPA, OG Special of 03/08/2023, Art 14(1)(e)"
+  },
+  {
+   "stem": "Under Article 24 of the Order, what is one responsibility of the Deputy Director General of RPPA?",
+   "source": "Presidential Order n 052/01 of 02/08/2023 governing RPPA, OG Special of 03/08/2023, Arts 12, 13, 23, 24"
+  },
+  {
+   "stem": "Under Article 7 of Law n 04/2013 of 08/02/2013 relating to access to information, what must every public and private organ to which the Law applies do with vital information?",
+   "source": "Law n 04/2013 of 08/02/2013 relating to access to information, OG n 10 of 11/03/2013, Art 7"
+  },
+  {
+   "stem": "Under Article 12 of the Order, which of the following is a responsibility of the Chairperson of the Board of Directors of RPPA?",
+   "source": "Presidential Order n 052/01 of 02/08/2023 governing RPPA, OG Special of 03/08/2023, Arts 12(g), 22, 23"
+  },
+  {
+   "stem": "Which of the following is NOT a source of the property of RPPA listed in Article 25 of the Order?",
+   "source": "Presidential Order n 052/01 of 02/08/2023 governing RPPA, OG Special of 03/08/2023, Art 25(2)"
+  },
+  {
+   "stem": "Which statement about requests for explanations on a tender document is NOT correct under Article 29 of Law n 031/2022?",
+   "source": "Law n 031/2022 of 21/11/2022 governing public procurement, OG Special of 22/11/2022, Art 29"
+  },
+  {
+   "stem": "Which statement about tender notices is correct under Article 27 of Law n 031/2022?",
+   "source": "Law n 031/2022 of 21/11/2022 governing public procurement, OG Special of 22/11/2022, Art 27"
+  },
+  {
+   "stem": "According to Article 5 of the Presidential Order governing RPPA, what is the mission of RPPA?",
+   "source": "Presidential Order n 052/01 of 02/08/2023 governing RPPA, OG Special of 03/08/2023, Art 5"
+  },
+  {
+   "stem": "Article 5 of the Presidential Order governing RPPA (not the procurement law) says that RPPA carries out its mission in order to ensure certain values in all public procurement activities. Which of the following is NOT one of them?",
+   "source": "Presidential Order n 052/01 of 02/08/2023 governing RPPA, OG Special of 03/08/2023, Art 5"
+  },
+  {
+   "stem": "Which of the following is NOT one of the responsibilities of RPPA listed in Article 6 of the Order?",
+   "source": "Presidential Order n 052/01 of 02/08/2023 governing RPPA, OG Special of 03/08/2023, Art 6(5), (6), (7)"
+  },
+  {
+   "stem": "Which list is RPPA required to draw up and publish under Article 6 of the Order?",
+   "source": "Presidential Order n 052/01 of 02/08/2023 governing RPPA, OG Special of 03/08/2023, Art 6(8)"
+  },
+  {
+   "stem": "Which of the following is a power of RPPA under Article 7 of the Order?",
+   "source": "Presidential Order n 052/01 of 02/08/2023 governing RPPA, OG Special of 03/08/2023, Art 7(c)"
+  },
+  {
+   "stem": "In which publication and year was the SMART framework first proposed by George T. Doran?",
+   "source": "Wikipedia, SMART criteria: https://en.wikipedia.org/wiki/SMART_criteria (History)"
+  },
+  {
+   "stem": "In Doran's original SMART criteria, what did the letter A stand for?",
+   "source": "Wikipedia, SMART criteria: https://en.wikipedia.org/wiki/SMART_criteria (History)"
+  },
+  {
+   "stem": "According to the article, what does Doran say about quantifying objectives at every management level?",
+   "source": "Wikipedia, SMART criteria (History; Doran, Management Review, November 1981): https://en.wikipedia.org/wiki/SMART_criteria"
+  },
+  {
+   "stem": "According to the article, how are goals and objectives distinguished in the common use of the SMART framework?",
+   "source": "Wikipedia, SMART criteria: https://en.wikipedia.org/wiki/SMART_criteria (Common usage)"
+  },
+  {
+   "stem": "The article says the SMART acronym is linked to which management concept associated with Peter Drucker?",
+   "source": "Wikipedia, SMART criteria: https://en.wikipedia.org/wiki/SMART_criteria (introduction)"
+  }
+ ],
+ "communication-and-mass-education-specialist-ncd-mock-exam-1": [
+  {
+   "stem": "In stakeholder analysis, on which three attributes does the salience model of Mitchell and colleagues classify stakeholders?",
+   "source": "Wikipedia, Stakeholder analysis: https://en.wikipedia.org/wiki/Stakeholder_analysis"
+  },
+  {
+   "stem": "Families of malnourished children in a remote sector have an urgent and legitimate need for NCD's support but little power to make themselves heard, and they may lean on other groups to speak for them. In the salience model, what type of stakeholder are they?",
+   "source": "Wikipedia, Stakeholder analysis: https://en.wikipedia.org/wiki/Stakeholder_analysis"
+  },
+  {
+   "stem": "In the list of publics in the Wikipedia article on public relations, which type of public has a high interest in an organisation, like its primary publics, but will not be directly affected by the organisation's decisions?",
+   "source": "Wikipedia, Public relations, section on publics: https://en.wikipedia.org/wiki/Public_relations"
+  },
+  {
+   "stem": "In the list of publics in the Wikipedia article on public relations, what are non-traditional publics?",
+   "source": "Wikipedia, Public relations, section on publics: https://en.wikipedia.org/wiki/Public_relations"
+  },
+  {
+   "stem": "Which of the following is NOT one of the six components of the Health Belief Model as listed by the US Centers for Disease Control and Prevention (CDC)?",
+   "source": "CDC, Appendix I: Understanding what drives behavior change: https://www.cdc.gov/suicide/playbook/behavior-change.html"
+  },
+  {
+   "stem": "In the Transtheoretical (Stages of Change) Model described by the CDC, which stage comes immediately after contemplation?",
+   "source": "CDC, Appendix I: Understanding what drives behavior change: https://www.cdc.gov/suicide/playbook/behavior-change.html"
+  },
+  {
+   "stem": "In the CDC summary of behaviour change models, which behaviour-change theory emphasises observational learning, social influences and self-efficacy?",
+   "source": "CDC, Appendix I: Understanding what drives behavior change: https://www.cdc.gov/suicide/playbook/behavior-change.html"
+  },
+  {
+   "stem": "According to the CDC description of the Transtheoretical Model, the goal is to get a person through each stage to which stage, described as the ideal stage of behaviour?",
+   "source": "CDC, Appendix I: Understanding what drives behavior change: https://www.cdc.gov/suicide/playbook/behavior-change.html"
+  },
+  {
+   "stem": "According to the Wikipedia article on stakeholder analysis, which type of stakeholder is described as those who will be impacted the least?",
+   "source": "Wikipedia, Stakeholder analysis (Stakeholder types): https://en.wikipedia.org/wiki/Stakeholder_analysis"
+  },
+  {
+   "stem": "Which two dimensions are plotted against each other in Mendelow's matrix, a common stakeholder mapping technique?",
+   "source": "Wikipedia, Stakeholder analysis: https://en.wikipedia.org/wiki/Stakeholder_analysis"
+  },
+  {
+   "stem": "In media monitoring, what are the individual entries that mention a tracked keyword, such as the name of an organisation, called?",
+   "source": "Wikipedia, Media monitoring: https://en.wikipedia.org/wiki/Media_monitoring"
+  },
+  {
+   "stem": "What is the monitoring of online consumer sources such as blogs, forums and social networks more specifically known as?",
+   "source": "Wikipedia, Media monitoring: https://en.wikipedia.org/wiki/Media_monitoring"
+  },
+  {
+   "stem": "A post on the NCD page received 1,800 engagements and was shown 36,000 times. Using ER impressions = engagements / impressions x 100, what is the result?",
+   "source": "Hootsuite, How to calculate engagement rate: https://blog.hootsuite.com/calculate-engagement-rate/"
+  },
+  {
+   "stem": "The NCD Facebook page has 25,000 followers. One post earned 1,000 reactions, 250 comments and 250 shares. Using ER post = total engagements on the post / total followers x 100, what is the engagement rate?",
+   "source": "Hootsuite, How to calculate engagement rate: https://blog.hootsuite.com/calculate-engagement-rate/"
+  },
+  {
+   "stem": "A page with 500 followers received 150 engagements over 10 days. Using average daily ER = total engagements for X days / (X x followers) x 100, what is the result?",
+   "source": "Hootsuite, How to calculate engagement rate: https://blog.hootsuite.com/calculate-engagement-rate/"
+  },
+  {
+   "stem": "NCD spends FRW 360,000 on a boosted campaign that generates 12,000 engagements. Using cost per engagement (CPE) = total amount spent / total engagements, what is the CPE?",
+   "source": "Hootsuite, How to calculate engagement rate: https://blog.hootsuite.com/calculate-engagement-rate/"
+  },
+  {
+   "stem": "A post on child nutrition was seen three times by each of 5,000 different accounts. What are its reach and its impressions?",
+   "source": "Hootsuite, How to calculate engagement rate: https://blog.hootsuite.com/calculate-engagement-rate/"
+  },
+  {
+   "stem": "Which statement about media relations is NOT correct?",
+   "source": "Wikipedia, Media relations: https://en.wikipedia.org/wiki/Media_relations"
+  },
+  {
+   "stem": "In media relations, what is an information subsidy?",
+   "source": "Wikipedia, Media relations: https://en.wikipedia.org/wiki/Media_relations"
+  },
+  {
+   "stem": "When NCD invites journalists to a media event at which no statements are made and no questions are allowed, so that they only take pictures and film, what is the event called?",
+   "source": "Wikipedia, Press conference: https://en.wikipedia.org/wiki/Press_conference"
+  },
+  {
+   "stem": "An NCD survey finds that the main reason caregivers do not attend growth monitoring is that the health centre is too far from their village. Which component of the Health Belief Model should the campaign address first?",
+   "source": "CDC, Appendix I: Understanding what drives behavior change: https://www.cdc.gov/suicide/playbook/behavior-change.html"
+  },
+  {
+   "stem": "An NCD flyer on home-based early childhood development (ECD) groups reaches a caregiver. She reads it but is still not sure that joining a group would help her child. In the Stages of Change model described by the CDC, which stage is she in?",
+   "source": "CDC, Appendix I: Understanding what drives behavior change (Transtheoretical or Stages of Change Model): https://www.cdc.gov/suicide/playbook/behavior-change.html"
+  },
+  {
+   "stem": "A TV crew invited by NCD wants to film children at an ECD centre during a media site visit. According to UNICEF's ethical reporting guidelines, what must be obtained first?",
+   "source": "UNICEF, Ethical reporting guidelines: https://www.unicef.org/media/reporting-guidelines"
+  },
+  {
+   "stem": "A mother agrees to be photographed with her undernourished child, but the Specialist fears that the neighbours may stigmatise the family. According to UNICEF's guidelines, what should be done when it is unclear whether a child is at risk?",
+   "source": "UNICEF, Ethical reporting guidelines: https://www.unicef.org/media/reporting-guidelines"
+  },
+  {
+   "stem": "For a photograph, a photographer asks a girl to carry water on her head although this is not a task she does in her own life, so that the image looks \"authentic\". Which UNICEF principle does this break?",
+   "source": "UNICEF, Ethical reporting guidelines: https://www.unicef.org/media/reporting-guidelines"
+  },
+  {
+   "stem": "While tracking mentions of NCD in social media posts about child development, the Specialist must separate direct mentions from indirect ones, as Hootsuite does. Which post is an indirect mention of NCD?",
+   "source": "Hootsuite, Social media metrics (social share of voice): https://blog.hootsuite.com/social-media-metrics/"
+  },
+  {
+   "stem": "While compiling the daily press review, the Specialist finds a newspaper article that misquotes the Director General on child nutrition. What is the best step?",
+   "source": "Advert 261100044 (Communication and Mass Education Specialist, NCD), duty 6; Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 22"
+  },
+  {
+   "stem": "Why can the average daily engagement rate give a fuller picture of audience interaction than a rate calculated post by post?",
+   "source": "Hootsuite, How to calculate engagement rate: https://blog.hootsuite.com/calculate-engagement-rate/"
+  },
+  {
+   "stem": "In one month NCD was mentioned 150 times in social media posts about child development, and other organisations in the field were mentioned 450 times. Using share of voice = brand mentions / total industry mentions (yours plus others) x 100, what is NCD's share of voice?",
+   "source": "Hootsuite, Social media metrics (social share of voice): https://blog.hootsuite.com/social-media-metrics/"
+  },
+  {
+   "stem": "NCD wants a powerful testimonial from a child for an advocacy campaign, but an interview could embarrass the child's family in the community. Which UNICEF principle should guide the decision?",
+   "source": "UNICEF, Ethical reporting guidelines: https://www.unicef.org/media/reporting-guidelines"
+  },
+  {
+   "stem": "Under the Presidential Order establishing the National Child Development Agency, NCD is which kind of institution?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 4"
+  },
+  {
+   "stem": "Under Article 3 of the Order establishing NCD, how may NCD have branches elsewhere in the country?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 3"
+  },
+  {
+   "stem": "Which authority supervises NCD under Article 7 of the Order?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 7"
+  },
+  {
+   "stem": "According to Article 20 of the Order, the Executive Organ of NCD is comprised of the Director General. What else may it have?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 20"
+  },
+  {
+   "stem": "Which of the following is NOT a duty of the Director General of NCD under Article 22 of the Order?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Arts 10, 12 and 22"
+  },
+  {
+   "stem": "Which of the following is NOT one of the additional responsibilities of the Board of Directors of NCD listed in Article 10 of the Order?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 10(5)"
+  },
+  {
+   "stem": "Under Article 4 of Law n 71/2018 relating to the protection of the child, what is established by an Order of the Minister in charge of children?",
+   "source": "Law n 71/2018 of 31/08/2018 relating to the protection of the child, OG n 37 bis of 10/09/2018, Art 4"
+  },
+  {
+   "stem": "Under Article 8 of Law n 71/2018, who has the duty to provide the child with information suitable to his or her life and welfare?",
+   "source": "Law n 71/2018 of 31/08/2018 relating to the protection of the child, OG n 37 bis of 10/09/2018, Art 8"
+  },
+  {
+   "stem": "Under Article 38 of the Constitution of the Republic of Rwanda (2023), how are the conditions for exercising and respecting freedom of press, of expression and of access to information determined?",
+   "source": "Constitution of the Republic of Rwanda, OG Special of 04/08/2023, Art 38(3)"
+  },
+  {
+   "stem": "Under Article 6 of Law n 04/2013 relating to access to information, when must a public organ or a private body to which the Law applies disclose information?",
+   "source": "Law n 04/2013 of 08/02/2013 relating to access to information, OG n 10 of 11/03/2013, Art 6"
+  },
+  {
+   "stem": "According to Article 5 of the Presidential Order establishing NCD, what is the general mission of NCD?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 5"
+  },
+  {
+   "stem": "From which point does Article 6(1) require NCD to coordinate all activities that support the early childhood development programme?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 6(1)"
+  },
+  {
+   "stem": "What does Article 6(8) require NCD to do with information relating to the promotion of best practices and research in the field of the child's rights and development?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 6(8)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the responsibilities of NCD listed in Article 6 of the Order?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 6(2), (3), (7)"
+  },
+  {
+   "stem": "What does Article 6(9) require NCD to establish for children?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 6(9)"
+  },
+  {
+   "stem": "According to the WHO report \"Outbreak communication: best practices for communicating with the public during an outbreak\" (WHO/CDS/2005.32), how many critical practices did the participants identify as influencing the effectiveness of outbreak communication?",
+   "source": "WHO, Outbreak communication: best practices for communicating with the public during an outbreak (WHO/CDS/2005.32; report of the expert consultation held in Singapore, 21-23 September 2004), section \"Best practices for effective communication\""
+  },
+  {
+   "stem": "The report says that trust derives from the public's perceptions of which three attributes of the authorities?",
+   "source": "WHO, Outbreak communication: best practices for communicating with the public during an outbreak (WHO/CDS/2005.32; report of the expert consultation held in Singapore, 21-23 September 2004), \"Build trust\""
+  },
+  {
+   "stem": "How does the report define transparency?",
+   "source": "WHO, Outbreak communication: best practices for communicating with the public during an outbreak (WHO/CDS/2005.32; report of the expert consultation held in Singapore, 21-23 September 2004), \"Be transparent\""
+  },
+  {
+   "stem": "What does the report say is the effect of a delayed announcement of an outbreak?",
+   "source": "WHO, Outbreak communication: best practices for communicating with the public during an outbreak (WHO/CDS/2005.32; report of the expert consultation held in Singapore, 21-23 September 2004), \"Announce early\""
+  },
+  {
+   "stem": "How does the report describe effective risk communication today, in contrast with early risk communication?",
+   "source": "WHO, Outbreak communication: best practices for communicating with the public during an outbreak (WHO/CDS/2005.32; report of the expert consultation held in Singapore, 21-23 September 2004), \"Respect public concerns\""
+  }
+ ],
+ "communication-officer-ncd-mock-exam-1": [
+  {
+   "stem": "Which list gives the five basic components of the Shannon-Weaver model of communication?",
+   "source": "Wikipedia, Shannon-Weaver model: https://en.wikipedia.org/wiki/Shannon%E2%80%93Weaver_model"
+  },
+  {
+   "stem": "In the Shannon-Weaver model, what is noise?",
+   "source": "Wikipedia, Shannon-Weaver model: https://en.wikipedia.org/wiki/Shannon%E2%80%93Weaver_model"
+  },
+  {
+   "stem": "Which sequence gives the five questions of Lasswell's model of communication (1948)?",
+   "source": "Wikipedia, Lasswell's model of communication: https://en.wikipedia.org/wiki/Lasswell%27s_model_of_communication"
+  },
+  {
+   "stem": "At which three levels do Shannon and Weaver identify problems in the study of communication?",
+   "source": "Wikipedia, Shannon-Weaver model: https://en.wikipedia.org/wiki/Shannon%E2%80%93Weaver_model"
+  },
+  {
+   "stem": "A text scores 65 on the Flesch Reading-Ease scale. How does the Flesch interpretation table describe a score between 60 and 70?",
+   "source": "Wikipedia, Flesch-Kincaid readability tests: https://en.wikipedia.org/wiki/Flesch%E2%80%93Kincaid_readability_tests"
+  },
+  {
+   "stem": "A leaflet text has 100 words, 5 sentences and 140 syllables. Using Flesch Reading-Ease = 206.835 - 1.015 x (words / sentences) - 84.6 x (syllables / words), what is the approximate score?",
+   "source": "Wikipedia, Flesch-Kincaid readability tests: https://en.wikipedia.org/wiki/Flesch%E2%80%93Kincaid_readability_tests"
+  },
+  {
+   "stem": "On a web page or a printed poster, what is the main goal of a call to action such as a button or a QR code?",
+   "source": "Wikipedia, Call to action (marketing): https://en.wikipedia.org/wiki/Call_to_action_(marketing)"
+  },
+  {
+   "stem": "What are infographics?",
+   "source": "Wikipedia, Infographic: https://en.wikipedia.org/wiki/Infographic"
+  },
+  {
+   "stem": "An NCD web page uses a small image of a printer inside a button that prints the page. According to the W3C Web Accessibility Initiative alt decision tree, what should the alt text of that image communicate?",
+   "source": "W3C WAI, An alt Decision Tree: https://www.w3.org/WAI/tutorials/images/decision-tree/"
+  },
+  {
+   "stem": "In media relations, what is a media list?",
+   "source": "Wikipedia, Media relations: https://en.wikipedia.org/wiki/Media_relations"
+  },
+  {
+   "stem": "For the same leaflet text with 100 words, 5 sentences and 140 syllables, the Officer also calculates the Flesch-Kincaid Grade Level = 0.39 x (words / sentences) + 11.8 x (syllables / words) - 15.59. What is the approximate US school grade level?",
+   "source": "Wikipedia, Flesch-Kincaid readability tests: https://en.wikipedia.org/wiki/Flesch%E2%80%93Kincaid_readability_tests"
+  },
+  {
+   "stem": "A post on responsive parenting reached 8,000 accounts and was saved 360 times. Using save rate = total saves / reach x 100, what is the save rate?",
+   "source": "Hootsuite, Social media metrics (save rate formula): https://blog.hootsuite.com/social-media-metrics/"
+  },
+  {
+   "stem": "How is a press conference often announced to the media?",
+   "source": "Wikipedia, Press conference: https://en.wikipedia.org/wiki/Press_conference"
+  },
+  {
+   "stem": "According to Wikipedia, which criterion do journalists use when deciding whether to use material that an organisation provides to them?",
+   "source": "Wikipedia, Media relations: https://en.wikipedia.org/wiki/Media_relations"
+  },
+  {
+   "stem": "The NCD Facebook page had 8,000 followers at the start of the month. It gained 640 new followers and lost 40. Using follower growth rate = net new followers / total audience x 100, with the 8,000 followers at the start of the month as the total audience, what is the rate?",
+   "source": "Hootsuite, Social media metrics: https://blog.hootsuite.com/social-media-metrics/"
+  },
+  {
+   "stem": "A link in an NCD post received 1,500 clicks and 120 of those visitors registered for a parenting session. Using conversion rate = conversions / clicks x 100, what is the conversion rate?",
+   "source": "Hootsuite, Social media metrics: https://blog.hootsuite.com/social-media-metrics/"
+  },
+  {
+   "stem": "NCD spends FRW 180,000 on an advertisement that receives 1,200 clicks. Using cost per click (CPC) = total ad spend / total clicks, what is the CPC?",
+   "source": "Hootsuite, Social media metrics: https://blog.hootsuite.com/social-media-metrics/"
+  },
+  {
+   "stem": "In journalism, what is a sound bite?",
+   "source": "Wikipedia, Sound bite: https://en.wikipedia.org/wiki/Sound_bite"
+  },
+  {
+   "stem": "According to the Wikipedia article on Lasswell's model, in 1958 Richard Braddock extended Lasswell's five-question formula into a 7W model. Which two questions did he add?",
+   "source": "Wikipedia, Lasswell's model of communication: https://en.wikipedia.org/wiki/Lasswell%27s_model_of_communication"
+  },
+  {
+   "stem": "According to the Wikipedia article on the Shannon-Weaver model, which theorist added a feedback loop to the model, so that communication is understood as an interactive process?",
+   "source": "Wikipedia, Shannon-Weaver model: https://en.wikipedia.org/wiki/Shannon%E2%80%93Weaver_model"
+  },
+  {
+   "stem": "A partner sends the Officer a photograph of a child who is a victim of sexual abuse for use in a leaflet on child protection. According to UNICEF's ethical reporting guidelines, what must be done with the identity of the child?",
+   "source": "UNICEF, Ethical reporting guidelines: https://www.unicef.org/media/reporting-guidelines"
+  },
+  {
+   "stem": "The Officer publishes a photograph of an identified child on the NCD website. According to the UNICEF ethical reporting guidelines, what should accompany the image?",
+   "source": "UNICEF, Ethical reporting guidelines: https://www.unicef.org/media/reporting-guidelines"
+  },
+  {
+   "stem": "Suppose NCD is holding a Sector-Level ECD Day. Which line is the best call to action for the poster?",
+   "source": "Wikipedia, Call to action (marketing): https://en.wikipedia.org/wiki/Call_to_action_(marketing)"
+  },
+  {
+   "stem": "The date of an NCD parenting session changes. Before updating the website and the social media handles, what should the Communication Officer do?",
+   "source": "Advert 261100050 (Communication Officer, NCD), duty: update vital information on the NCD website and its social media handles"
+  },
+  {
+   "stem": "The Officer plans a video interview with a family about child nutrition. According to UNICEF's ethical reporting guidelines, what must be ensured about the place and the background of the interview?",
+   "source": "UNICEF, Ethical reporting guidelines: https://www.unicef.org/media/reporting-guidelines"
+  },
+  {
+   "stem": "The Officer wants to see exactly which social media posts led visitors to register for an NCD parenting session on the website. Which tool does Hootsuite name as the most reliable way to bridge this attribution gap?",
+   "source": "Hootsuite, Social media metrics (conversion rate and UTM parameters): https://blog.hootsuite.com/social-media-metrics/"
+  },
+  {
+   "stem": "An NCD web page shows a photograph of mothers practising handwashing with soap at a water point. The photograph contributes meaning to the page. According to the W3C alt decision tree, which alt text is best?",
+   "source": "W3C WAI, An alt Decision Tree: https://www.w3.org/WAI/tutorials/images/decision-tree/"
+  },
+  {
+   "stem": "Before the start of ECD Week, NCD wants journalists to meet the Director General and technical staff, ask general questions and take photographs, without a formal programme or a main statement. Which event best fits this description?",
+   "source": "Wikipedia, Press conference (Media day): https://en.wikipedia.org/wiki/Press_conference"
+  },
+  {
+   "stem": "The Officer selects pictures for the cover of a leaflet. Which choice follows UNICEF's guidance on diversity and stereotypes?",
+   "source": "UNICEF, Ethical reporting guidelines: https://www.unicef.org/media/reporting-guidelines"
+  },
+  {
+   "stem": "The Officer plans weekly posts so that parenting tips appear on Mondays and stories from ECD centres on Thursdays. According to the editorial calendar practice described by Wikipedia, what is the benefit of grouping content on set days?",
+   "source": "Wikipedia, Editorial calendar: https://en.wikipedia.org/wiki/Editorial_calendar"
+  },
+  {
+   "stem": "Article 1 of the Presidential Order says that the Order establishes the National Child Development Agency. What else does it determine?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 1"
+  },
+  {
+   "stem": "Which are the management organs of NCD under Article 8 of the Order?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 8"
+  },
+  {
+   "stem": "Which of the following is NOT a source of the property of NCD listed in Article 23 of the Order?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 23"
+  },
+  {
+   "stem": "To whom does the internal audit service of NCD submit its report, according to Article 25 of the Order?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 25"
+  },
+  {
+   "stem": "Within how long after the closure of the financial year must the Director General of NCD submit the annual financial statements to the supervising authority, after their approval by the Board, according to Article 26 of the Order?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 26"
+  },
+  {
+   "stem": "Under Article 7 of Law n 71/2018 relating to the protection of the child, whose obligation is it to get a child to medical examination and treatment?",
+   "source": "Law n 71/2018 of 31/08/2018 relating to the protection of the child, OG n 37 bis of 10/09/2018, Art 7"
+  },
+  {
+   "stem": "Under Article 10 of Law n 71/2018, a child has the right to freedom of association and of peaceful assembly. On what condition is this right exercised?",
+   "source": "Law n 71/2018 of 31/08/2018 relating to the protection of the child, OG n 37 bis of 10/09/2018, Art 10"
+  },
+  {
+   "stem": "How does Article 2 of Law n 04/2013 define a \"public organ\" for the purposes of access to information?",
+   "source": "Law n 04/2013 of 08/02/2013 relating to access to information, OG n 10 of 11/03/2013, Art 2(5)"
+  },
+  {
+   "stem": "Which of the following is part of the right of access to information under Article 3 of Law n 04/2013?",
+   "source": "Law n 04/2013 of 08/02/2013 relating to access to information, OG n 10 of 11/03/2013, Art 3"
+  },
+  {
+   "stem": "Those who were supposed to disclose information failed to do so within the time limits of Law n 04/2013, and a person then publishes it. Without prejudice to Article 4, when does Article 16 protect that person from punishment?",
+   "source": "Law n 04/2013 of 08/02/2013 relating to access to information, OG n 10 of 11/03/2013, Art 16"
+  },
+  {
+   "stem": "How many members does the Board of Directors of NCD have, and what is their term of office, according to Article 9 of the Order?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 9"
+  },
+  {
+   "stem": "How often does the Board of Directors of NCD hold its ordinary meeting, according to Article 15 of the Order?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 15"
+  },
+  {
+   "stem": "What is the quorum for a meeting of the Board of Directors of NCD under Article 15 of the Order?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 15"
+  },
+  {
+   "stem": "Under Article 17 of the Order, within how many days is a copy of the signed resolutions of a Board meeting sent to the supervising authority of NCD?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 17"
+  },
+  {
+   "stem": "What is the role of the Director General of NCD at meetings of the Board of Directors, according to Article 18 of the Order?",
+   "source": "Presidential Order establishing the National Child Development Agency (OG Special of 04/09/2020): https://rwandalii.org/akn/rw/act/po/2020/83/eng@2020-09-04, Art 18"
+  },
+  {
+   "stem": "What does the guide say should always be indicated at the top of a press release about its timing?",
+   "source": "Purdue OWL, Writing Press Releases: https://owl.purdue.edu/owl/subject_specific_writing/journalism_and_journalistic_writing/press_releases.html"
+  },
+  {
+   "stem": "How does the guide say a press release should be closed?",
+   "source": "Purdue OWL, Writing Press Releases: https://owl.purdue.edu/owl/subject_specific_writing/journalism_and_journalistic_writing/press_releases.html"
+  },
+  {
+   "stem": "Where does the guide say the section \"Notes to editors\", with extra information, should be placed?",
+   "source": "Purdue OWL, Writing Press Releases: https://owl.purdue.edu/owl/subject_specific_writing/journalism_and_journalistic_writing/press_releases.html"
+  },
+  {
+   "stem": "What does the guide say about the length of a press release?",
+   "source": "Purdue OWL, Writing Press Releases: https://owl.purdue.edu/owl/subject_specific_writing/journalism_and_journalistic_writing/press_releases.html"
+  },
+  {
+   "stem": "Which presentation does the guide say makes a press release easier to use for the media?",
+   "source": "Purdue OWL, Writing Press Releases: https://owl.purdue.edu/owl/subject_specific_writing/journalism_and_journalistic_writing/press_releases.html"
+  }
  ]
 }
