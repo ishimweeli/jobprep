@@ -67450,5 +67450,611 @@
    "stem": "When does the sheet say health surveillance for silicosis should be provided?",
    "source": "HSE COSHH essentials in ceramics: Silica, sheet CR1 (03/2019), section Health surveillance"
   }
+ ],
+ "communication-specialist-rppa-mock-exam-2": [
+  {
+   "stem": "In the Wikipedia article on press releases, which of the following is NOT listed among the common structural elements of a press release?",
+   "source": "Wikipedia, \"Press release\", section Elements (read 2026-12-08)"
+  },
+  {
+   "stem": "RPPA writes a press release on the launch of new standard bidding documents. According to the Wikipedia article on press releases, which questions does the introduction, the first paragraph of the release, generally answer?",
+   "source": "Wikipedia, \"Press release\", section on structure"
+  },
+  {
+   "stem": "Which statement about news embargoes is supported by the Wikipedia article on press releases?",
+   "source": "Wikipedia, \"Press release\", section Embargoes"
+  },
+  {
+   "stem": "According to the Wikipedia article on press releases, what is a communiqué?",
+   "source": "Wikipedia, \"Press release\", opening section"
+  },
+  {
+   "stem": "RPPA hosts a panel on procurement reform under the Chatham House Rule, as quoted in Wikipedia. What may participants do with the information received?",
+   "source": "Wikipedia, \"Chatham House Rule\"; Wikipedia, \"Source (journalism)\", section Speaking terms"
+  },
+  {
+   "stem": "A Director General briefs a journalist \"on background\". According to the table of speaking terms in the Wikipedia article on journalistic sources, what may the journalist do?",
+   "source": "Wikipedia, \"Source (journalism)\", section Speaking terms"
+  },
+  {
+   "stem": "According to the Wikipedia article on William Benoit's image repair (restoration) theory, which list gives the components of the strategy called \"reducing offensiveness\"?",
+   "source": "Wikipedia, \"Image repair theory\", section on strategies"
+  },
+  {
+   "stem": "In the Wikipedia article on the modes of persuasion, which less well-known fourth term is added to ethos, pathos and logos and refers to the timeliness of a presentation?",
+   "source": "Wikipedia, \"Modes of persuasion\""
+  },
+  {
+   "stem": "In North America, which mark traditionally appears after the body of a press release to show the media that the release has ended?",
+   "source": "Wikipedia, \"Press release\", element Close"
+  },
+  {
+   "stem": "According to the Wikipedia article on speechwriters, what must a speechwriter be prepared to accept, because with few exceptions speechwriters are not officially credited or acknowledged?",
+   "source": "Wikipedia, \"Speechwriter\""
+  },
+  {
+   "stem": "A 60-second explainer on the e-procurement portal receives 24,000 video views, and 9,000 of those views are watched to the end. Using video completion rate = completed views / total video views x 100 (Hootsuite), what is the rate?",
+   "source": "Hootsuite, \"Social media metrics\", metric 20 Video completion rate (formula as stated)"
+  },
+  {
+   "stem": "In an RPPA social inbox survey on the Net Promoter Score, 250 customers answer: 150 are promoters, 60 are passives and 40 are detractors. Using Hootsuite's formula (percentage of promoters minus percentage of detractors), what is the NPS?",
+   "source": "Hootsuite, \"Social media metrics\", Net promoter score"
+  },
+  {
+   "stem": "After each inbox reply RPPA sends a one-question survey rated on a 5-point scale. Of 250 responses, 180 are a 4 or a 5. Using CSAT = satisfied customers (4 or 5) / total responses x 100, what is the CSAT score?",
+   "source": "Hootsuite, \"Social media metrics\", metric 23 CSAT"
+  },
+  {
+   "stem": "In Hootsuite's description of the Net Promoter Score (NPS), customers answer on a scale of zero to 10. Which score range defines \"promoters\"?",
+   "source": "Hootsuite, \"Social media metrics\", metric 24 Net promoter score"
+  },
+  {
+   "stem": "A short reel for phones is filmed in portrait orientation so that it fills the whole screen. According to the Wikipedia article on vertical video, which \"tallscreen\" aspect ratio is meant?",
+   "source": "Wikipedia, \"Vertical video\"; Wikipedia, \"Aspect ratio (image)\""
+  },
+  {
+   "stem": "Which supply does the IEC 61938 standard variant called P48 provide to condenser microphones through a balanced microphone cable, according to the Wikipedia article on phantom power?",
+   "source": "Wikipedia, \"Phantom power\" (IEC 61938:2018 variants P12, P24, P48)"
+  },
+  {
+   "stem": "According to the Wikipedia article on shots in filmmaking, what is a two shot?",
+   "source": "Wikipedia, \"Shot (filmmaking)\""
+  },
+  {
+   "stem": "According to the Wikipedia article on hashtags, in which year did Chris Messina first propose using hashtags on Twitter to tag topics of interest?",
+   "source": "Wikipedia, \"Hashtag\", section History"
+  },
+  {
+   "stem": "According to the Wikipedia article on content moderation, what characterises \"reactive moderation\"?",
+   "source": "Wikipedia, \"Content moderation\", section User moderation"
+  },
+  {
+   "stem": "According to the Wikipedia article on content moderation, what is \"supervisor moderation\", also known as unilateral moderation?",
+   "source": "Wikipedia, \"Content moderation\", section Supervisor moderation"
+  },
+  {
+   "stem": "WCAG 2.2 Success Criterion 3.1.1 requires that the default human language of each web page can be programmatically determined. At which conformance level is it?",
+   "source": "W3C WAI, Understanding Success Criterion 3.1.1: Language of Page"
+  },
+  {
+   "stem": "WCAG 2.2 Success Criterion 1.4.10 (Reflow, Level AA) asks that vertically scrolling content can be presented without scrolling in two dimensions at a width equivalent to how many CSS pixels?",
+   "source": "W3C WAI, Understanding Success Criterion 1.4.10: Reflow"
+  },
+  {
+   "stem": "A Director General tells a journalist that a conversation is \"off the record\". According to the UK conventions listed in the Wikipedia article on journalistic sources, for what is the information provided?",
+   "source": "Wikipedia, \"Source (journalism)\", section Speaking terms"
+  },
+  {
+   "stem": "The Specialist drafts a Director General's speech for a suppliers' forum following Monroe's motivated sequence (attention, need, satisfaction, visualization, action). Which line belongs to the visualization step?",
+   "source": "Wikipedia, \"Monroe's motivated sequence\""
+  },
+  {
+   "stem": "A viral post claims that RPPA debarred a supplier without following the procedure, but RPPA's records show that the procedure was followed in every step. In William Benoit's image repair theory, as summarised in the Wikipedia article, which strategy is effective for an organisation that is innocent?",
+   "source": "Wikipedia, \"Image repair theory\", section on prescriptive recommendations"
+  },
+  {
+   "stem": "Under an RPPA video, a user writes an insulting name for the staff who run the portal, with no argument or evidence. A second user politely complains that the portal was slow on closing day. Which moderation action is best, following the Wikipedia description of content moderation (removing insulting contributions)?",
+   "source": "Wikipedia, \"Content moderation\", opening definition"
+  },
+  {
+   "stem": "A department sends the Specialist a poster in which the RPPA logo has been stretched and printed in a new colour. To apply brand guidelines consistently, what should the Specialist do?",
+   "source": "Wikipedia, \"Logo\" (logo as the central element of an identification system)"
+  },
+  {
+   "stem": "RPPA wants to give journalists two days to prepare for the launch of new standard bidding documents. Following the Wikipedia article on press releases, how should the embargoed release be distributed?",
+   "source": "Wikipedia, \"Press release\", section Embargoes"
+  },
+  {
+   "stem": "The page for registering for a bidder training has the browser tab title \"Page 1\" on every RPPA web page, so users cannot tell the pages apart. Which WCAG 2.2 Level A success criterion does this fail?",
+   "source": "W3C WAI, Understanding Success Criterion 2.4.2: Page Titled"
+  },
+  {
+   "stem": "In a speech to suppliers, the Director General says: \"Our audit of last year's bids shows that 92% of rejected bids lacked one document.\" Which of Aristotle's three appeals, as described in the Wikipedia article on the modes of persuasion, is mainly used?",
+   "source": "Wikipedia, \"Modes of persuasion\""
+  },
+  {
+   "stem": "RPPA compares two weeks using average response time = total time taken for first replies / number of queries. In week 1, 30 queries took 900 minutes in total; in week 2, 50 queries took 1,250 minutes in total. What do the figures show?",
+   "source": "Hootsuite, \"Social media metrics\", metric 22 Average response time"
+  },
+  {
+   "stem": "RPPA records a ready-to-air clip in which the Director General explains the new standard bidding documents, and sends it to television stations so that they can broadcast it intact. According to Wikipedia, what is this item called?",
+   "source": "Wikipedia, \"Press release\", subsection Video"
+  },
+  {
+   "stem": "Under Article 6 of Law n° 02/2013 of 08/02/2013 regulating media, the right to know or to publish documents from the Legislative, Executive or Judicial Powers may be limited where necessary in respect of which of the following?",
+   "source": "Law n° 02/2013 of 08/02/2013 regulating media, Art 6 (RwandaLII, English text)"
+  },
+  {
+   "stem": "Under Article 17 of Law n° 02/2013 regulating media, who may NOT be a publishing director or a chief editor of a media organ?",
+   "source": "Law n° 02/2013, Art 17"
+  },
+  {
+   "stem": "A community volunteer starts a website to publish news about public tenders in his sector. According to Article 19 of Law n° 02/2013 regulating media, what applies to him?",
+   "source": "Law n° 02/2013, Art 19"
+  },
+  {
+   "stem": "Under Article 77 of Law n° 031/2022 of 21/11/2022 governing public procurement, in which languages may the tender document for a local tender be prepared?",
+   "source": "Law n° 031/2022, Art 77 (Official Gazette Special of 22/11/2022)"
+  },
+  {
+   "stem": "Under Article 37 of Law n° 031/2022, on what basis does the public tender committee evaluate and compare bids?",
+   "source": "Law n° 031/2022, Art 37 (Official Gazette Special of 22/11/2022)"
+  },
+  {
+   "stem": "Under Article 51 of Law n° 031/2022, where is the decision of the independent review panel published for a tender run through the e-procurement system?",
+   "source": "Law n° 031/2022, Art 51"
+  },
+  {
+   "stem": "Under Article 75 of Law n° 031/2022 of 21/11/2022 governing public procurement, how is a joint venture of companies that tender together evidenced?",
+   "source": "Law n° 031/2022, Art 75"
+  },
+  {
+   "stem": "Which of the following is one of the additional responsibilities of the Executive Organ of RPPA under Article 22 of the Presidential Order of 02/08/2023 governing RPPA?",
+   "source": "Presidential Order n° 052/01 of 02/08/2023 governing RPPA, Arts 10 and 22 (OG Special of 03/08/2023)"
+  },
+  {
+   "stem": "Under Article 10 of Law n° 02/2013 regulating media, what is the rule on seizure when there is an offence in media?",
+   "source": "Law n° 02/2013, Art 10"
+  },
+  {
+   "stem": "Article 13 guarantees a professional journalist's confidentiality over sources, notes and recordings. When may a court order a journalist to reveal his or her sources?",
+   "source": "Law n° 02/2013, Art 13"
+  },
+  {
+   "stem": "According to Article 14, what is the position of a journalist who reports verbatim the comments of a resourceful person he or she consulted?",
+   "source": "Law n° 02/2013, Art 14"
+  },
+  {
+   "stem": "Under Article 21, to whom is a request for correction, reply or rectification of a published story submitted, and in what ways?",
+   "source": "Law n° 02/2013, Art 21"
+  },
+  {
+   "stem": "For how long must an audio or audiovisual media organ keep and preserve its recorded programmes under Article 23?",
+   "source": "Law n° 02/2013, Art 23"
+  },
+  {
+   "stem": "According to Coombs and Holladay (2002), on what premise is the situational crisis communication theory (SCCT) built?",
+   "source": "Coombs and Holladay (2002), Management Communication Quarterly 16(2):165-186, abstract"
+  },
+  {
+   "stem": "Into how many crisis response strategies did Coombs (1999b) synthesise the many lists of strategies, ordered along a continuum from defensive to accommodative?",
+   "source": "Coombs and Holladay (2002), SCCT Constructs and Assumptions"
+  },
+  {
+   "stem": "Which crisis types did the study place in the accidental cluster?",
+   "source": "Coombs and Holladay (2002), Results"
+  },
+  {
+   "stem": "After the crisis type gives an initial assessment of crisis responsibility, which two factors does the paper say are used to adjust it upward or downward?",
+   "source": "Coombs and Holladay (2002), SCCT Constructs and Assumptions"
+  },
+  {
+   "stem": "For crises that prompt strong attributions of organisational responsibility, such as organisational misdeeds, which responses does the paper say are required?",
+   "source": "Coombs and Holladay (2002), SCCT Constructs and Assumptions"
+  }
+ ],
+ "communication-and-mass-education-specialist-ncd-mock-exam-2": [
+  {
+   "stem": "Which of the following is NOT one of the five components of nurturing care in the Nurturing Care Framework for early childhood development (WHO, UNICEF and the World Bank Group)?",
+   "source": "Nurturing Care Framework, \"The five components of nurturing care\" (nurturing-care.org); WHO news release of 29 June 2023"
+  },
+  {
+   "stem": "In the Nurturing Care Framework's description of its five components, the component \"good health\" refers to the health and well-being of whom?",
+   "source": "Nurturing Care Framework, \"The five components of nurturing care\", component 1 Good health"
+  },
+  {
+   "stem": "Why does the Nurturing Care Framework's definition of \"adequate nutrition\" refer to both maternal and child nutrition?",
+   "source": "Nurturing Care Framework, \"The five components of nurturing care\", component 2 Adequate nutrition"
+  },
+  {
+   "stem": "According to the Center on the Developing Child at Harvard University, what is \"serve and return\"?",
+   "source": "Center on the Developing Child, Harvard University, \"Serve and Return\""
+  },
+  {
+   "stem": "According to the Center on the Developing Child at Harvard University, what is toxic stress?",
+   "source": "Center on the Developing Child, Harvard University, \"Toxic Stress\""
+  },
+  {
+   "stem": "The Center on the Developing Child distinguishes positive, tolerable and toxic stress. What do these three terms describe?",
+   "source": "Center on the Developing Child, Harvard University, \"Toxic Stress\""
+  },
+  {
+   "stem": "WHO and UNICEF recommend that all infants initiate breastfeeding within what time after birth?",
+   "source": "WHO fact sheet \"Infant and young child feeding\" (read 2026-12-08)"
+  },
+  {
+   "stem": "In WHO's description of malnutrition, what is stunting?",
+   "source": "WHO fact sheet \"Malnutrition\" (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the WHO news release of 29 June 2023 on the nurturing care progress report, during which period does the brain develop fastest, with over 80% of neural development taking place?",
+   "source": "WHO news release, 29 June 2023, \"New report calls for greater attention to children's vital first years\""
+  },
+  {
+   "stem": "Which list gives the five strategic actions of the Nurturing Care Framework as stated by WHO in 2023?",
+   "source": "WHO news release, 29 June 2023 (Nurturing Care Framework launched in 2018)"
+  },
+  {
+   "stem": "Which organisations launched the Nurturing Care Framework in 2018?",
+   "source": "WHO news release, 29 June 2023"
+  },
+  {
+   "stem": "In the Nurturing Care Framework, which component is defined as safe and secure environments for children and their families, including physical dangers, emotional stress, environmental risks and access to food and water?",
+   "source": "Nurturing Care Framework, \"The five components of nurturing care\", component 3"
+  },
+  {
+   "stem": "According to Wikipedia, at the boundary between which two adopter categories of Rogers' diffusion of innovations is the \"marketing chasm\" placed?",
+   "source": "Wikipedia, \"Diffusion of innovations\", section on the chasm"
+  },
+  {
+   "stem": "In Everett Rogers' diffusion of innovations, which adopter category has the highest degree of opinion leadership, according to Wikipedia?",
+   "source": "Wikipedia, \"Diffusion of innovations\", Early adopters"
+  },
+  {
+   "stem": "Which list gives the factors of the diffusion of innovations that Wikipedia's article on behaviour change in public health names for an innovation?",
+   "source": "Wikipedia, \"Behavior change (public health)\", section Theories"
+  },
+  {
+   "stem": "According to Wikipedia, who coined the term \"social marketing\" in a 1971 article in the Journal of Marketing?",
+   "source": "Wikipedia, \"Social marketing\""
+  },
+  {
+   "stem": "Lefebvre and Flora (1988) outlined essential components of social marketing, including the use of the marketing mix. Which four elements make up the marketing mix, according to Wikipedia?",
+   "source": "Wikipedia, \"Social marketing\""
+  },
+  {
+   "stem": "In Roger Hart's ladder of children's participation, which three lowest rungs are regarded as not engaging young people in active participation, according to Wikipedia?",
+   "source": "Wikipedia, \"Youth participation\"; Hart (1992), UNICEF Innocenti, as reproduced in Hart (2008), \"Stepping back from the ladder\""
+  },
+  {
+   "stem": "Which behaviour change tool described in Wikipedia's article on behaviour change in public health uses shame, disgust and some peer pressure to lead villages to build and use toilets?",
+   "source": "Wikipedia, \"Behavior change (public health)\", section Examples"
+  },
+  {
+   "stem": "The health action process approach (HAPA) treats the adoption and maintenance of health behaviour as a structured process. Which two phases does it describe, according to Wikipedia?",
+   "source": "Wikipedia, \"Behavior change (public health)\", Health action process approach"
+  },
+  {
+   "stem": "According to Wikipedia, which five main elements does Rogers say influence the spread of a new idea?",
+   "source": "Wikipedia, \"Diffusion of innovations\", opening section"
+  },
+  {
+   "stem": "How many essential components of social marketing did Lefebvre and Flora outline in 1988 when they introduced it to the public health community?",
+   "source": "Wikipedia, \"Social marketing\", section History"
+  },
+  {
+   "stem": "A radio spot tells caregivers to notice a baby's signs of hunger, illness or distress and to respond to them promptly. Which of the five components of nurturing care does the spot mainly promote?",
+   "source": "Nurturing Care Framework, \"The five components of nurturing care\", component 5"
+  },
+  {
+   "stem": "Before launching a handwashing campaign, NCD tests draft posters and spoken messages with a group of caregivers and revises them. Which of the essential components of social marketing outlined by Lefebvre and Flora is being applied?",
+   "source": "Wikipedia, \"Social marketing\", section History"
+  },
+  {
+   "stem": "NCD asks a respected caregiver to keep a new handwashing station in her yard where neighbours can see it working. Which factor of the diffusion of innovations is NCD using?",
+   "source": "Wikipedia, \"Behavior change (public health)\", Diffusion of innovations (relative advantage, compatibility, complexity, trial-ability, observability)"
+  },
+  {
+   "stem": "At a national children's summit, the children themselves choose the theme and then invite adults to take the decisions on the programme together with them. Which rung of Roger Hart's original ladder of children's participation (1992) does this describe?",
+   "source": "Hart, R.A. (1992), Children's Participation: From Tokenism to Citizenship, UNICEF Innocenti Essay 4 (ladder reproduced in Hart 2008, \"Stepping back from the ladder\")"
+  },
+  {
+   "stem": "A draft poster tells mothers to give water and porridge to babies from the age of 3 months. Which correction follows the WHO and UNICEF recommendations?",
+   "source": "WHO fact sheet \"Infant and young child feeding\" (read 2026-12-08)"
+  },
+  {
+   "stem": "A sector survey finds that 236 of 400 mothers of infants under 6 months exclusively breastfed them. The WHO global nutrition targets 2030 set a target of at least 60% exclusive breastfeeding in the first 6 months by 2030. What does the survey show?",
+   "source": "WHO, Global nutrition targets 2030: breastfeeding brief (target of at least 60% by 2030, adopted by the 78th World Health Assembly)"
+  },
+  {
+   "stem": "NCD writes different messages for mothers, fathers and grandmothers after finding that each group gets its information from different sources. Which component of social marketing, as outlined by Lefebvre and Flora, does this apply?",
+   "source": "Wikipedia, \"Social marketing\", section History"
+  },
+  {
+   "stem": "A radio drama shows how severe a child's diarrhoea can become and how easily handwashing with soap can prevent it, so that listeners fear the illness and believe the response will work. Which theory in Wikipedia's article on behaviour change in public health does this best apply?",
+   "source": "Wikipedia, \"Behavior change (public health)\", Protection motivation theory"
+  },
+  {
+   "stem": "During a health-centre visit, a nurse weighs and measures a toddler, talks with the mother about the results and checks the child's immunisations. In the Nurturing Care Framework, which component lists growth monitoring and counselling and immunisation among its illustrative interventions?",
+   "source": "Nurturing Care Framework, \"The five components of nurturing care\", component 1"
+  },
+  {
+   "stem": "An NCD poster says that a person who offers a child alcoholic beverages or tobacco, without selling them, commits an offence. Under Article 27 of Law n° 71/2018 relating to the protection of the child, what penalty applies on first conviction?",
+   "source": "Law n° 71/2018 of 31/08/2018 relating to the protection of the child, Art 27 (OG 37 bis of 10/09/2018)"
+  },
+  {
+   "stem": "Under Article 36 of Law n° 71/2018, what penalty applies to a parent, guardian or person with legal custody who abandons a child in a non-solitary place or neglects him or her?",
+   "source": "Law n° 71/2018, Art 36"
+  },
+  {
+   "stem": "Under Article 37 of Law n° 71/2018, what penalty applies to a parent or other person who engages a child with a physical or mental disability into a habit of begging?",
+   "source": "Law n° 71/2018, Art 37"
+  },
+  {
+   "stem": "Which statement about Article 9 of Law n° 02/2013 regulating media is correct?",
+   "source": "Law n° 02/2013 of 08/02/2013 regulating media, Art 9 (RwandaLII, English text)"
+  },
+  {
+   "stem": "According to the NCDA website's page on its Single Project Implementation Unit (SPIU), the Tubarere Mu Muryango (Let's Raise Children in the Family) programme was established to implement which strategy?",
+   "source": "NCDA website, Programs & Projects (ncda.gov.rw/tubakuze-project), item 1 Tubarere Mu Muryango (read 2026-12-08)"
+  },
+  {
+   "stem": "The Rwanda Stunting Prevention and Reduction Project (SPRP), run since 2018, aims to reduce stunting among children under five in how many districts with the highest stunting rates?",
+   "source": "NCDA website, Programs & Projects, Stunting Prevention and Reduction Project (read 2026-12-08)"
+  },
+  {
+   "stem": "Tubarere Neza, which supports orphans and vulnerable children with school fees, scholastic materials and livelihood assistance, is an NCDA project funded by which partner?",
+   "source": "NCDA website, Programs & Projects, item 2 Tubarere Neza (read 2026-12-08)"
+  },
+  {
+   "stem": "Under Article 20 of Law n° 71/2018, who determines the modalities for assisting a child infected or affected by an incurable disease?",
+   "source": "Law n° 71/2018, Art 20"
+  },
+  {
+   "stem": "Under Article 31 of Law n° 71/2018, what penalty applies to a person who takes a child from his or her parents, legal guardians or those with whom he or she generally lives?",
+   "source": "Law n° 71/2018, Art 31"
+  },
+  {
+   "stem": "Article 11 of Law n° 71/2018 opens with a general rule about the separation of a child from his or her family. What does the rule say?",
+   "source": "Law n° 71/2018, Art 11"
+  },
+  {
+   "stem": "Article 14 gives the child the right to attend any proceeding aimed at separating him or her from the family or guardian and to give an opinion. Through whom may the hearing of the child be done indirectly?",
+   "source": "Law n° 71/2018, Art 14"
+  },
+  {
+   "stem": "What right does Article 15 give a child who has been placed in the custody of a third party?",
+   "source": "Law n° 71/2018, Art 15"
+  },
+  {
+   "stem": "Which of the following is one of the cases in which a child is placed in a social welfare institution under Article 17 of Law n° 71/2018?",
+   "source": "Law n° 71/2018, Art 17"
+  },
+  {
+   "stem": "Under Article 21 of Law n° 71/2018, a pregnant woman or a mother with a child under what age is detained in a special ward of the prison?",
+   "source": "Law n° 71/2018, Art 21"
+  },
+  {
+   "stem": "In the key definitions of the Integrated ECD Models Guidelines (August 2019), early childhood development refers to the sensory-motor, social-emotional and cognitive-language development of a child over which period?",
+   "source": "MIGEPROF/NECDP, Integrated ECD Models Guidelines, August 2019, Key definitions (a)"
+  },
+  {
+   "stem": "What is the maximum number of children in one home-based ECD, after which the village may set up a new home-based ECD, according to the 2019 Integrated ECD Models Guidelines?",
+   "source": "Integrated ECD Models Guidelines (2019), section 3 Home based ECD setting, Step 8"
+  },
+  {
+   "stem": "How is the committee that manages a community-based ECD composed and elected, according to the 2019 Integrated ECD Models Guidelines?",
+   "source": "Integrated ECD Models Guidelines (2019), section 4 Community based ECD setting"
+  },
+  {
+   "stem": "For regular follow-up through home visitation, how often does the note in the 2019 Integrated ECD Models Guidelines say a household is better visited?",
+   "source": "Integrated ECD Models Guidelines (2019), section 2 Home visitation"
+  },
+  {
+   "stem": "Which of the following is NOT one of the integrated ECD services listed in the key definitions of the 2019 Integrated ECD Models Guidelines?",
+   "source": "Integrated ECD Models Guidelines (2019), Key definitions (j)"
+  }
+ ],
+ "communication-officer-ncd-mock-exam-2": [
+  {
+   "stem": "According to the Wikipedia article on brochures, what is a tri-fold (letter or C-fold) brochure?",
+   "source": "Wikipedia, \"Brochure\", section on single-sheet brochures"
+  },
+  {
+   "stem": "According to the Wikipedia article on brochures, how many panels does a bi-fold brochure have?",
+   "source": "Wikipedia, \"Brochure\""
+  },
+  {
+   "stem": "Booklet brochures made from several sheets, with eight or more pages, are most often bound in which way, according to the Wikipedia article on brochures?",
+   "source": "Wikipedia, \"Brochure\", section on booklets"
+  },
+  {
+   "stem": "According to the Wikipedia article on posters, which development in the printing industry in the mid-19th century made the mass production of large, inexpensive images possible?",
+   "source": "Wikipedia, \"Poster\""
+  },
+  {
+   "stem": "According to the Wikipedia article on public service announcements, what is a public service announcement (PSA)?",
+   "source": "Wikipedia, \"Public service announcement\""
+  },
+  {
+   "stem": "The 2009 definition of Entertainment-Education quoted in Wikipedia describes it as a theory-based communication process. What does it purposefully embed in the creation of an entertainment programme?",
+   "source": "Wikipedia, \"Entertainment-education\""
+  },
+  {
+   "stem": "According to Wikipedia, which producer pioneered the entertainment-education method in 1967 by using a Mexican tabloid to encourage readers to join the social security system, and later with telenovelas?",
+   "source": "Wikipedia, \"Entertainment-education\", section History"
+  },
+  {
+   "stem": "The \"sunny 16 rule\", as described in Wikipedia, sets the shutter speed on a sunny day at f/16 to the reciprocal of the ISO film speed. With ISO 100 film and an aperture of f/16, which shutter speed gives an approximately correct exposure?",
+   "source": "Wikipedia, \"Sunny 16 rule\""
+  },
+  {
+   "stem": "In which 1797 book did John Thomas Smith first write down the expression \"rule of thirds\", according to Wikipedia?",
+   "source": "Wikipedia, \"Rule of thirds\", section History"
+  },
+  {
+   "stem": "According to the Wikipedia article on brochures, in which way are brochures commonly printed in full colour?",
+   "source": "Wikipedia, \"Brochure\", section on printing"
+  },
+  {
+   "stem": "Flickr, named in the NCD advert, is an image and video hosting service. By which company was it created in 2004, according to Wikipedia?",
+   "source": "Wikipedia, \"Flickr\""
+  },
+  {
+   "stem": "Since 2018, Flickr has been part of which company, according to the Wikipedia article on Flickr?",
+   "source": "Wikipedia, \"Flickr\", infobox"
+  },
+  {
+   "stem": "Which of these platforms was launched on 4 February 2004, according to Wikipedia?",
+   "source": "Wikipedia, \"Facebook\"; Wikipedia, \"Flickr\"; Wikipedia, \"Twitter\""
+  },
+  {
+   "stem": "In January 2004 Mark Zuckerberg coded the site that became Facebook. What was it first called, according to Wikipedia?",
+   "source": "Wikipedia, \"Facebook\", section History"
+  },
+  {
+   "stem": "The platform that the NCD advert calls Twitter was launched in July 2006. What was its original name, before it was renamed Twitter some months later, according to Wikipedia?",
+   "source": "Wikipedia, \"Twitter\""
+  },
+  {
+   "stem": "On what date was Twitter rebranded to \"X\", according to Wikipedia?",
+   "source": "Wikipedia, \"Twitter\", section on rebranding"
+  },
+  {
+   "stem": "According to the W3C Web Accessibility Initiative's tips on designing for web accessibility, what is visible keyboard focus?",
+   "source": "W3C WAI, \"Designing for Web Accessibility - Tips for Getting Started\""
+  },
+  {
+   "stem": "According to the W3C WAI tips on writing for web accessibility, what should instructions and error messages be like?",
+   "source": "W3C WAI, \"Writing for Web Accessibility - Tips for Getting Started\""
+  },
+  {
+   "stem": "According to the W3C WAI tips, headings and subheadings are important for usability and accessibility in documents longer than how many paragraphs?",
+   "source": "W3C WAI, \"Writing for Web Accessibility - Tips for Getting Started\", Headings"
+  },
+  {
+   "stem": "In the W3C WAI tips on designing for web accessibility, where are labels usually positioned for text fields in left-to-right languages, and where for checkboxes and radio buttons?",
+   "source": "W3C WAI, \"Designing for Web Accessibility - Tips for Getting Started\", form labels"
+  },
+  {
+   "stem": "NCD wants a compact leaflet that shows the steps of handwashing one after another, so that each panel shows the next step as the reader unfolds it. Which fold, listed in the Wikipedia article on brochures as useful for step-by-step content, should the Officer choose?",
+   "source": "Wikipedia, \"Brochure\", section on single-sheet brochures"
+  },
+  {
+   "stem": "NCD wants a single unfolded card, printed on both sides, to put in the literature racks at health centres. Which item described in the Wikipedia article on brochures does this match?",
+   "source": "Wikipedia, \"Brochure\""
+  },
+  {
+   "stem": "NCD must print 40,000 copies of a leaflet for a national awareness week. According to the Wikipedia article on brochures, which printing method generally gives a lower cost per unit for such a large run?",
+   "source": "Wikipedia, \"Brochure\", section on printing"
+  },
+  {
+   "stem": "NCD needs a printed piece that will stay in circulation at health centres and village offices for a year or more. Which statement from the Wikipedia article on brochures supports choosing a folded brochure over other printed marketing material?",
+   "source": "Wikipedia, \"Brochure\""
+  },
+  {
+   "stem": "The scriptwriters of an NCD radio drama start from the issue they want to address, responsive parenting, and build the characters and the story around it. According to the Wikipedia article on entertainment-education, what does this approach distinguish it from?",
+   "source": "Wikipedia, \"Entertainment-education\""
+  },
+  {
+   "stem": "The NCD website lists its ECD guidelines with the link text \"Click here\". Which replacement best follows the W3C WAI tips on writing link text?",
+   "source": "W3C WAI, \"Writing for Web Accessibility - Tips for Getting Started\", Link text"
+  },
+  {
+   "stem": "NCD posts the audio of a radio talk show on parenting on its website, with no pictures. According to the W3C WAI tips on writing for web accessibility, what should accompany the audio?",
+   "source": "W3C WAI, \"Writing for Web Accessibility - Tips for Getting Started\", multimedia"
+  },
+  {
+   "stem": "On the NCD web form for registering for a parenting session, required fields are shown only by red text. Which change follows the W3C WAI tips on designing for web accessibility?",
+   "source": "W3C WAI, \"Designing for Web Accessibility - Tips for Getting Started\", colour"
+  },
+  {
+   "stem": "The Officer photographs a toddler who is walking towards the right edge of the frame at a home-based ECD centre. According to the Wikipedia article on the rule of thirds, where should most of the extra room be left in the picture?",
+   "source": "Wikipedia, \"Rule of thirds\", section on application"
+  },
+  {
+   "stem": "NCD prints a leaflet on A4 sheets folded once in the middle. According to the Wikipedia article on ISO 216, what is the page size of the folded leaflet?",
+   "source": "Wikipedia, \"ISO 216\""
+  },
+  {
+   "stem": "ISO 216 defines A0 as having an area of 1 square metre, and each next size has half the area of the one before it. How many A4 sheets together have the same area as one A0 sheet?",
+   "source": "Wikipedia, \"ISO 216\" (A4 is almost exactly 1/16 of a square metre)"
+  },
+  {
+   "stem": "NCD prints a tri-fold leaflet on A4 paper (210 mm by 297 mm) held in landscape, with the long side folded into three equal panels. What is the width of each panel?",
+   "source": "Wikipedia, \"ISO 216\" (A4 = 210 x 297 mm); Wikipedia, \"Brochure\" (tri-fold = three panels per side)"
+  },
+  {
+   "stem": "Under Article 24 of Law n° 71/2018, for how long may the remand of a child last, and may the court extend it?",
+   "source": "Law n° 71/2018, Art 24"
+  },
+  {
+   "stem": "Under Article 30 of Law n° 71/2018, what penalty applies to a person who refuses to deliver or surrender a child when a legally authorised person asks for the child?",
+   "source": "Law n° 71/2018, Art 30"
+  },
+  {
+   "stem": "Under Article 29 of Law n° 71/2018, what is the basic penalty for a person who involves a child in sport activities that are harmful to his or her health?",
+   "source": "Law n° 71/2018, Art 29"
+  },
+  {
+   "stem": "Under Article 32 of Law n° 71/2018, what is the penalty in case of recidivism for a parent or guardian who, without reasonable cause, neglects legal obligations so that the child's health, security and living conditions are seriously jeopardised?",
+   "source": "Law n° 71/2018, Art 32"
+  },
+  {
+   "stem": "According to the NCDA website, the Tubakuze project, which includes training for journalists on child-sensitive reporting, is funded by the European Union and runs for how long?",
+   "source": "NCDA website, Programs & Projects (ncda.gov.rw/tubakuze-project), Tubakuze (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the NCDA website, the Nkuza Neza programme supported by the LEGO Foundation through the Education Outcomes Fund targets 25,000 children aged 3 to 5 across how many ECD centres nationwide?",
+   "source": "NCDA website, Programs & Projects, Nkuza Neza (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the NCDA news release, where was the first Sector-Level Early Childhood Development Day held, in partnership with the European Union through the Tubakuze project?",
+   "source": "NCDA news, \"NCDA introduces Sector-Level ECD Day for Enhanced Early Childhood Care\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Under Article 25 of Law n° 71/2018, an investigator may suggest a compromise between a child, his or her parent or guardian and the victim, to be approved by a prosecutor, when the offence is punishable by imprisonment of not more than how many years?",
+   "source": "Law n° 71/2018, Art 25"
+  },
+  {
+   "stem": "Which of the following is NOT one of the main obligations of a journalist listed in Article 5 of Law n° 02/2013 regulating media?",
+   "source": "Law n° 02/2013 of 08/02/2013 regulating media, Art 5 (RwandaLII, English text)"
+  },
+  {
+   "stem": "Under Article 7, what is a media organ for children particularly prohibited from doing?",
+   "source": "Law n° 02/2013, Art 7"
+  },
+  {
+   "stem": "According to Article 11, to whom is the right to establish a media company recognised?",
+   "source": "Law n° 02/2013, Art 11"
+  },
+  {
+   "stem": "Notwithstanding Article 6, what does Article 12 give a journalist?",
+   "source": "Law n° 02/2013, Art 12"
+  },
+  {
+   "stem": "Under Article 22, which bodies may, on their own initiative or upon request, exercise the right of reply, correction or rectification for persons subject to accusations in a media organ likely to harm their reputation?",
+   "source": "Law n° 02/2013, Art 22"
+  },
+  {
+   "stem": "How many success criteria does WCAG 2.2 add to WCAG 2.1, and which success criterion is removed as obsolete?",
+   "source": "W3C WAI, \"What's New in WCAG 2.2\" (WCAG 2.2 became a W3C Recommendation on 5 October 2023)"
+  },
+  {
+   "stem": "Success Criterion 3.2.6 Consistent Help (Level A) applies to help mechanisms that are repeated on multiple pages of a set. What does it require?",
+   "source": "W3C WAI, \"What's New in WCAG 2.2\", 3.2.6 Consistent Help (A)"
+  },
+  {
+   "stem": "Success Criterion 2.5.7 Dragging Movements (Level AA) says that functionality that uses a dragging movement must be achievable in which way, unless dragging is essential?",
+   "source": "W3C WAI, \"What's New in WCAG 2.2\", 2.5.7 Dragging Movements (AA)"
+  },
+  {
+   "stem": "Success Criterion 3.3.7 Redundant Entry (Level A) says that information previously entered in the same process and required again must be auto-populated or available for the user to select, except in which cases?",
+   "source": "W3C WAI, \"What's New in WCAG 2.2\", 3.3.7 Redundant Entry (A)"
+  },
+  {
+   "stem": "Which of the following is given as an example of a mechanism that satisfies Success Criterion 3.3.8 Accessible Authentication (Minimum) in the notes of the W3C page?",
+   "source": "W3C WAI, \"What's New in WCAG 2.2\", 3.3.8 Accessible Authentication (Minimum) (AA)"
+  }
  ]
 }
