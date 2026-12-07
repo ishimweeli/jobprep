@@ -66036,5 +66036,409 @@
    "stem": "What do tunnel forms allow, according to the article?",
    "source": "Wikipedia, Formwork (Tunnel forms)"
   }
+ ],
+ "director-of-administration-and-finance-unit-sgf-mock-exam-1": [
+  {
+   "stem": "In a trial balance extracted from the general ledger, which of the following accounts normally carries a CREDIT balance?",
+   "source": "Trial balance (general bookkeeping): normal balances of accounts; contra-account accumulated depreciation"
+  },
+  {
+   "stem": "A cheque payment of FRW 800,000 to a supplier was recorded as a debit to the bank account and a credit to the supplier’s account, the opposite of the correct entry. How is this error classified?",
+   "source": "Bookkeeping error types: error of reversal (trial balance does not detect it)"
+  },
+  {
+   "stem": "A supplier’s invoice for FRW 45,000 was entered as FRW 54,000 in both the expense account and the payables account. What kind of error is this?",
+   "source": "Bookkeeping error types: error of original entry; vouching to source documents"
+  },
+  {
+   "stem": "On 1 April the Fund pays FRW 2,400,000 for twelve months of insurance cover on its premises. The books are closed three months later. What amount is carried forward as a prepayment?",
+   "source": "Accrual accounting: prepayments (adjusting entries at period end)"
+  },
+  {
+   "stem": "Electricity consumed in the last month of the fiscal year costs FRW 340,000, but the bill only arrives, and is paid, in the following month. How is it treated in that year’s accounts?",
+   "source": "Accrual basis of accounting: accrued expenses (IPSAS/IFRS accrual principle)"
+  },
+  {
+   "stem": "Office equipment cost FRW 9,000,000, has a residual value of FRW 1,000,000 and a useful life of 4 years. Using the straight-line method, what is its book value after 3 years?",
+   "source": "Depreciation (straight-line): (cost - residual value) / useful life; book value = cost - accumulated depreciation"
+  },
+  {
+   "stem": "A vehicle costing FRW 10,000,000 is depreciated by the declining-balance method at 30% a year. What is the depreciation charge for the second year?",
+   "source": "Depreciation (declining balance): rate applied to the non-depreciated balance"
+  },
+  {
+   "stem": "At quarter end the Fund invoices an insurer FRW 18,000,000 for contributions due, and the insurer has not yet paid. Which entry records this under the accrual basis?",
+   "source": "Accrual accounting: recognising revenue and receivables; double entry"
+  },
+  {
+   "stem": "In the last week of the fiscal year the Fund receives FRW 24,000,000 from an insurer as an advance payment of contributions that relate wholly to the next fiscal year. How is it shown in the statement of financial position at the year-end?",
+   "source": "Accrual accounting: income received in advance (deferred income)"
+  },
+  {
+   "stem": "What is the primary purpose of extracting a trial balance from the general ledger?",
+   "source": "Trial balance (Wikipedia/standard bookkeeping): purpose and limitations"
+  },
+  {
+   "stem": "The International Public Sector Accounting Standards (IPSAS) are issued by the IPSASB. Which organisation is the IPSASB’s primary funder and supports its work through its structures and processes?",
+   "source": "IPSASB, About the IPSASB (ipsasb.org/about-ipsasb): IFAC is the IPSASB’s primary funder and facilitates its structures and processes"
+  },
+  {
+   "stem": "Under Article 87(2) of Ministerial Order 010/26/10/TC of 29/10/2026, which public entities follow the International Financial Reporting Standards (IFRS) in matters of public financial management, unless the Minister prescribes otherwise?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026 (OG Special 30/10/2026), Art 87(2)"
+  },
+  {
+   "stem": "In the statement of financial position of a public entity prepared under accrual-based standards, what do net assets/equity represent?",
+   "source": "Accounting equation; IPSAS/IFRS statement of financial position and changes in net assets/equity"
+  },
+  {
+   "stem": "Article 88(4) of Ministerial Order 010/26/10/TC says that the preparation of financial statements of a public entity assumes which basis?",
+   "source": "Ministerial Order 010/26/10/TC, Art 88(4)"
+  },
+  {
+   "stem": "Besides the accrual-basis standards, the IPSAS include one standard on financial reporting under the cash basis of accounting. Which core statement does it require?",
+   "source": "IPSASB: IPSAS Financial Reporting Under the Cash Basis of Accounting (Wikipedia: IPSAS)"
+  },
+  {
+   "stem": "In the statement of cash flows, in which category does the cash paid to buy new motor vehicles for the Fund appear?",
+   "source": "Statement of cash flows: operating, investing and financing classification (IPSAS 2 / IAS 7 principles)"
+  },
+  {
+   "stem": "A claimant sues the Fund for FRW 30,000,000. The Fund’s lawyers advise that a loss is possible but not probable. Under IPSAS 19 (Provisions, Contingent Liabilities and Contingent Assets) and its IFRS counterpart IAS 37, how is the claim treated in the statements?",
+   "source": "IPSAS 19 Provisions, Contingent Liabilities and Contingent Assets (current IPSAS handbook, amended) and IAS 37"
+  },
+  {
+   "stem": "Which statement about depreciation of a non-current asset is correct?",
+   "source": "Depreciation vs impairment (Wikipedia: Depreciation; IPSAS/IFRS principles)"
+  },
+  {
+   "stem": "In preparing financial statements, when is an omission or misstatement of an item considered material?",
+   "source": "Materiality concept (IPSAS 1 / IAS 1 and ISA 320 principles)"
+  },
+  {
+   "stem": "Under Article 87(4) of Ministerial Order 010/26/10/TC of 29/10/2026, where public entities are not yet fully compliant with IPSAS or IFRS, who develops and implements the strategy for achieving full compliance within a time frame approved by the Minister?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026 (OG Special of 30/10/2026), Art 87(4)"
+  },
+  {
+   "stem": "The bank statement shows FRW 6,200,000. Cheques of FRW 850,000 issued by the Fund have not yet been presented to the bank, and receipts of FRW 1,300,000 banked on the last day have not yet been credited. What is the adjusted bank balance?",
+   "source": "Bank reconciliation method (Wikipedia: Reconciliation (accounting)); worked sum recomputed twice"
+  },
+  {
+   "stem": "The cash book balance is FRW 3,480,000. The bank statement shows bank charges of FRW 25,000 and a transfer of FRW 140,000 from a debtor, neither of which is in the cash book yet. What is the correct cash book balance after posting them?",
+   "source": "Bank reconciliation: updating the cash book for items on the bank statement; worked sum recomputed twice"
+  },
+  {
+   "stem": "In a bank reconciliation, which of the following items requires the Finance Unit to post an entry in the cash book, rather than only being listed on the reconciliation statement?",
+   "source": "Bank reconciliation: typical reconciling items and the entries that correct them (Wikipedia: Reconciliation (accounting))"
+  },
+  {
+   "stem": "To confirm that payments recorded in the ledger are supported by genuine invoices and approvals, the Director selects ledger entries and checks them back to the supporting documents. What is this procedure called?",
+   "source": "Audit procedures: vouching and tracing (Wikipedia: Audit; standard auditing practice)"
+  },
+  {
+   "stem": "The individual insurer balances in the subsidiary ledger add up to FRW 412,000,000, but the receivables control account in the general ledger shows FRW 418,000,000. What should the Director require first?",
+   "source": "Control account reconciliation (Wikipedia: Reconciliation (accounting)); duty: update the accounts of insurers"
+  },
+  {
+   "stem": "The Fund holds a fixed deposit of FRW 50,000,000 that earns 8% a year, with interest paid only at maturity. How much interest income should be accrued after three months?",
+   "source": "Accrued interest income (accrual accounting); worked sum recomputed twice"
+  },
+  {
+   "stem": "The approved budget for operating expenditure of the Unit is FRW 75,000,000 and actual expenditure is FRW 69,000,000. How is the variance reported?",
+   "source": "Budget variance analysis (budget vs actual); worked sum recomputed twice"
+  },
+  {
+   "stem": "Which sequence correctly shows the order of the accounting cycle for a month-end?",
+   "source": "Accounting cycle (standard bookkeeping; Wikipedia: Trial balance)"
+  },
+  {
+   "stem": "At the end of the fiscal year the temporary accounts are closed. Which of the following balances is carried forward to the next year instead of being closed?",
+   "source": "Closing entries: temporary vs permanent accounts (standard bookkeeping)"
+  },
+  {
+   "stem": "Under Article 98(6) of Ministerial Order 010/26/10/TC, who issues instructions to Central Government and decentralised entities on the format, content and modalities for preparing and submitting quarterly and annual activity reports?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026 (OG Special 30/10/2026), Arts 96(6) and 98(6)"
+  },
+  {
+   "stem": "In one year an insurer collected FRW 3,200,000,000 in premiums for compulsory motor vehicle third-party liability insurance and FRW 1,800,000,000 in premiums for comprehensive motor cover. What contribution to the funds for compensating uninsured accidents (one of the Special Guarantee Fund’s income sources) does Article 11 of Law 029/2025 on accident compensation produce on these premiums?",
+   "source": "Law 029/2025 of 20/10/2025 on accident compensation (OG Special 21/10/2025), Art 11(1)(a); Law 52/2011 Art 16"
+  },
+  {
+   "stem": "Article 11(1)(b) of Law 029/2025 on accident compensation names a second source of funds for compensating uninsured accidents. What is it?",
+   "source": "Law 029/2025 of 20/10/2025 (OG Special 21/10/2025), Art 11(1)(b)"
+  },
+  {
+   "stem": "During the year the Fund approved claims totalling FRW 85,000,000, of which FRW 60,000,000 were paid before the year-end and FRW 25,000,000 remained unpaid. How should the year-end accounts reflect this under the accrual basis?",
+   "source": "Accrual basis: recognising expenses and liabilities (IPSAS/IFRS accrual principle); duties of the unit under SGF Law 52/2011 Art 4"
+  },
+  {
+   "stem": "Under Article 4 of Law 52/2011 establishing the Special Guarantee Fund, which of the following victims falls within the Fund’s mission to compensate?",
+   "source": "Law 52/2011 of 14/12/2011 establishing the Special Guarantee Fund, Art 4; Law 029/2025 Art 9"
+  },
+  {
+   "stem": "The Director supervises the audit of amounts insurers owe the Fund. Which evidence on an insurer’s outstanding balance is generally the most reliable?",
+   "source": "Audit evidence and external confirmation (ISA 500/505 principles; Wikipedia: Audit)"
+  },
+  {
+   "stem": "At the year-end the Fund is owed FRW 60,000,000 of contributions by insurers, all due within the next three months. How are they presented in the statement of financial position?",
+   "source": "Presentation of current assets and receivables (IPSAS 1 / IAS 1 principles; Wikipedia: Accounts receivable)"
+  },
+  {
+   "stem": "A vehicle that cost FRW 14,000,000 and has accumulated depreciation of FRW 9,500,000 is sold for FRW 3,900,000. What is the result of the disposal?",
+   "source": "Disposal of non-current assets: book value vs proceeds (Wikipedia: Depreciation); worked sum recomputed twice"
+  },
+  {
+   "stem": "After an accident, a Fund vehicle with a carrying amount of FRW 8,000,000 is found to have a recoverable amount (recoverable service amount) of only FRW 5,500,000 and will stay in use. Under the impairment standards (IAS 36, and IPSAS 21 and 26 for public entities), how is the fall in value dealt with?",
+   "source": "IPSAS 21 Impairment of Non-Cash-Generating Assets / IPSAS 26 Impairment of Cash-Generating Assets and IAS 36 Impairment of Assets (current IPSAS handbook)"
+  },
+  {
+   "stem": "After the statements were approved, the Fund finds a material error in last year’s claims expense. How do IPSAS 3 (Accounting Policies, Changes in Accounting Estimates and Errors) and IAS 8 require such an error to be treated?",
+   "source": "IPSAS 3 Accounting Policies, Changes in Accounting Estimates and Errors (current IPSAS handbook) and IAS 8"
+  },
+  {
+   "stem": "For the year the Fund shows a surplus of FRW 120,000,000, depreciation of FRW 30,000,000 and an increase in receivables of FRW 20,000,000. Using the indirect method, what is the net cash from operating activities?",
+   "source": "Statement of cash flows, indirect method (IPSAS 2 / IAS 7 principles); worked sum recomputed twice"
+  },
+  {
+   "stem": "By when must heads of subsidiary entities ensure that their monthly financial statements are prepared and submitted to their respective line institutions?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026 (OG Special 30/10/2026), Art 97(1)-(2)"
+  },
+  {
+   "stem": "Which group of entities submits its financial statements on a quarterly basis, within 20 days after the quarter end and after approval by the relevant authority?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026 (OG Special 30/10/2026), Art 97(3)"
+  },
+  {
+   "stem": "A public entity prepares its annual unaudited financial statements. To whom and within what period after the end of the fiscal year must they be submitted?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026 (OG Special 30/10/2026), Art 97(4)"
+  },
+  {
+   "stem": "Which of the following is NOT listed in Article 97(7) among the contents of the financial statements prepared by a public entity?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026 (OG Special 30/10/2026), Art 97(7)"
+  },
+  {
+   "stem": "A public entity submits to the Minister, and publishes on its website, the annual report that includes the audited financial statements. By when must it do so?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026 (OG Special 30/10/2026), Art 97(6)"
+  },
+  {
+   "stem": "You add up the debit and credit balances of the October trial balance. What do you find?",
+   "source": "Trial balance: summing debit and credit balances (Wikipedia: Trial balance); arithmetic recomputed twice"
+  },
+  {
+   "stem": "Suppose the whole difference in the trial balance comes from one entry of the correct amount that was posted to the wrong side of the ledger (a credit entered as a debit). What was the amount of that entry?",
+   "source": "Trial balance: locating differences (an entry posted to the opposite side doubles its effect); standard bookkeeping"
+  },
+  {
+   "stem": "While the cause of the difference is being traced, the accountant balances the trial balance with a temporary entry in a suspense account. Which entry makes the totals agree?",
+   "source": "Suspense accounts and trial balance differences (standard bookkeeping; Order 010/26/10/TC Art 94(2)(e) mentions clearing suspense accounts)"
+  },
+  {
+   "stem": "While reviewing the ledgers you find that a computer bought for FRW 3,000,000 was debited to the repairs expense account, with the credit correctly made to the bank. Which correcting entry should be posted?",
+   "source": "Error of principle and correcting journal entries (standard bookkeeping)"
+  },
+  {
+   "stem": "Even after the difference is found and corrected so that the totals agree, which of the following errors would the trial balance still NOT reveal?",
+   "source": "Trial balance: errors it does not detect (commission, original entry, omission of both sides, principle, compensating) (Wikipedia: Trial balance)"
+  }
+ ],
+ "ceramic-and-sculpture-teacher-a0-rtb-mock-exam-1": [
+  {
+   "stem": "In ceramic science, what particle-size limit is commonly used to define the clay-sized fraction of a material?",
+   "source": "Wikipedia: Clay (particle size below 2 micrometres, ISO 14688)"
+  },
+  {
+   "stem": "Kaolinite, the main mineral of china clay (kaolin), has which chemical formula?",
+   "source": "Wikipedia: Kaolinite (formula and structure); digitalfire.com glossary"
+  },
+  {
+   "stem": "Which statement describes a secondary clay deposit?",
+   "source": "Wikipedia: Clay (primary and secondary clays)"
+  },
+  {
+   "stem": "Why must most earthenware be glazed if it is to hold water?",
+   "source": "Wikipedia: Earthenware (non-vitreous, porous, normally fired below about 1,200 C)"
+  },
+  {
+   "stem": "Which description fits stoneware?",
+   "source": "Wikipedia: Stoneware (vitreous or semi-vitreous, impervious to water)"
+  },
+  {
+   "stem": "Which crystalline phase, formed when kaolin-rich bodies are fired high, gives porcelain much of its strength?",
+   "source": "Wikipedia: Porcelain; Kaolinite (mullite formation on firing)"
+  },
+  {
+   "stem": "What mainly produces the red-brown colour of terracotta fired in an oxidising kiln atmosphere?",
+   "source": "Wikipedia: Earthenware and Terracotta (iron oxides, oxidising firing)"
+  },
+  {
+   "stem": "What is the main job of feldspar in a stoneware or porcelain body?",
+   "source": "Wikipedia: Pottery (clay-body materials: feldspar as flux); Porcelain"
+  },
+  {
+   "stem": "What effect does adding ordinary body-grade quartz (silica, about 200 mesh) to a plastic clay body have on drying?",
+   "source": "Wikipedia: Pottery (quartz reduces drying shrinkage); digitalfire.com drying shrinkage"
+  },
+  {
+   "stem": "Why do sculptors add grog to the clay for a large hollow figure?",
+   "source": "Wikipedia: Pottery (chamotte/grog); Raku ware (grog for thermal shock resistance)"
+  },
+  {
+   "stem": "Compared with kaolin, why is ball clay valued in a clay body?",
+   "source": "Wikipedia: Pottery (clay-body materials: kaolin, ball clay)"
+  },
+  {
+   "stem": "Which material is added in small amounts (a few per cent) to increase the plasticity of a short, non-plastic body?",
+   "source": "Wikipedia: Pottery (bentonite added in small amounts to increase plasticity); Clay (smectite)"
+  },
+  {
+   "stem": "Why can clay that has been fired to a bisque temperature of about 1000 C no longer be returned to a plastic state by soaking it in water?",
+   "source": "Kaolinite dehydroxylation about 450-700 C (Clay Minerals / Wikipedia: Metakaolin); Wikipedia: Clay (firing gives irreversible bonds)"
+  },
+  {
+   "stem": "At about what temperature does quartz in a clay body undergo its reversible inversion, with a small volume change that can crack ware if the kiln heats or cools too fast?",
+   "source": "Wikipedia: Quartz inversion; Ceramic Arts Network: Quartz Inversion and Other Important Stages of Firing Pottery"
+  },
+  {
+   "stem": "A 100 mm line scratched on a wet test bar measures 94 mm when the bar is bone dry. What is the drying shrinkage, calculated on the wet length?",
+   "source": "digitalfire.com glossary: Drying shrinkage (formula on wet length); sum recomputed twice"
+  },
+  {
+   "stem": "A large flat slab tile cracks while drying with a draught blowing over only one face. What is the cause?",
+   "source": "digitalfire.com glossary: Drying shrinkage (cracks form when water content varies across the section)"
+  },
+  {
+   "stem": "What is the main purpose of wedging plastic clay before throwing it on the wheel?",
+   "source": "Standard studio pottery practice (wedging); Wikipedia: Potter’s wheel (preparing the clay)"
+  },
+  {
+   "stem": "How is an engobe usually described, compared with a simple slip?",
+   "source": "Wikipedia: Slip (ceramics) (engobe described as slip with flux, fillers, used to mask the body)"
+  },
+  {
+   "stem": "To join two leather-hard clay parts, such as a handle and a mug, which method is correct?",
+   "source": "Wikipedia: Slip (ceramics) (scratch and slip for joining leather-hard parts)"
+  },
+  {
+   "stem": "At which stage of drying is a thrown bowl normally trimmed on the wheel?",
+   "source": "Wikipedia: Pottery (moisture stages: plastic, leather-hard, bone-dry)"
+  },
+  {
+   "stem": "How do finer particles in a clay body generally affect its properties?",
+   "source": "digitalfire.com glossary: Drying shrinkage (finer particles raise both plasticity and drying shrinkage)"
+  },
+  {
+   "stem": "What happens when plaster of Paris (calcium sulfate hemihydrate) is mixed with water?",
+   "source": "Wikipedia: Plaster (gypsum plaster setting, exothermic; lime plaster sets with CO2)"
+  },
+  {
+   "stem": "In the clay-mixing area the trainer wants to cut trainees’ exposure to respirable dust from dry powdered materials. Which control should come first?",
+   "source": "HSE (UK) COSHH essentials in ceramics, sheet CR1 (buy ready for use, choose non-powder format, enclose with LEV); principles only"
+  },
+  {
+   "stem": "Which method is appropriate for cleaning clay and glaze dust from the workshop floor and benches?",
+   "source": "HSE (UK) COSHH essentials in ceramics: clean by wet methods or suitable vacuum, no dry sweeping (principles only)"
+  },
+  {
+   "stem": "Which loading practice is acceptable in a bisque firing of bone-dry ware?",
+   "source": "Wikipedia: Pottery and Kiln (biscuit firing before glaze firing); standard studio loading practice"
+  },
+  {
+   "stem": "Before a glaze firing, why is the glaze wiped from the foot of a pot?",
+   "source": "Wikipedia: Ceramic glaze (foot left unglazed or spurs used so ware does not stick to kiln furniture)"
+  },
+  {
+   "stem": "Why must a thick, solid clay sculpture be hollowed out, with a small vent hole left, before it is fired?",
+   "source": "Wikipedia: Terracotta (large pieces sag or crack in firing; hollow construction); Nok culture (figures left hollow with openings for drying and firing)"
+  },
+  {
+   "stem": "A sculptor builds a clay figure around a metal armature and wants to fire it in the kiln. What is the correct approach?",
+   "source": "Wikipedia: Armature (sculpture) (armature removed or burnable for fired clay)"
+  },
+  {
+   "stem": "How should leftover wet plaster from mould making be disposed of in the workshop?",
+   "source": "Wikipedia: Plaster (gypsum plaster sets within about an hour, exothermic); standard studio waste practice"
+  },
+  {
+   "stem": "A test bar marked 200 mm when wet measures 190 mm when dry and 171 mm after firing. What is the total shrinkage from wet to fired, calculated on the wet length?",
+   "source": "digitalfire.com glossary: Drying shrinkage (fired shrinkage measured from dry; shrinkages are not additive); sum recomputed twice"
+  },
+  {
+   "stem": "A jug must be 176 mm tall after firing. The clay body shrinks 12% in total from wet to fired (calculated on the wet length). How tall should the jug be when it is thrown?",
+   "source": "Total shrinkage on wet length (digitalfire.com glossary: Drying shrinkage); sum recomputed twice (0.88 x 200 = 176)"
+  },
+  {
+   "stem": "A trainer mixes 40 kg of dry body from kaolin 25%, ball clay 25%, quartz 35% and feldspar 15%. How many kilograms of quartz are needed?",
+   "source": "Wikipedia: Earthenware (general whiteware formula about 25% kaolin, 25% ball clay, 35% quartz, 15% feldspar); sum recomputed twice"
+  },
+  {
+   "stem": "While assessing a trainee throwing a cylinder, the trainer ticks the criterion “centres the clay on the wheel head without wobbling”. What kind of evidence does this criterion record?",
+   "source": "Competence-based assessment practice: process and product evidence; RTB Procedure Manual (trainee performance criteria checklist)"
+  },
+  {
+   "stem": "Twenty trainees each use about 3 kg of plastic clay in a practical session. The trainer adds 10% for wastage and trimming loss when requisitioning. How many kilograms should be requisitioned?",
+   "source": "Trainer duty: plan and requisition consumables before sessions (advert); worked sum recomputed twice"
+  },
+  {
+   "stem": "For the termly report on utilisation of consumables, the store shows 120 kg of plastic clay at the start of the term, a delivery of 80 kg during the term, and 45 kg counted at the end. How much clay was used during the term?",
+   "source": "Trainer duty: report on utilisation of training consumables (advert); stock reconciliation; sum recomputed twice"
+  },
+  {
+   "stem": "Under the Blended Learning Guidelines for TSSs (April 2025), which part of the trainer’s scheme of work must be revised to define how formative and summative assessments are carried out both online and in person, naming tools such as online quizzes, e-portfolios and competency-based practical evaluations?",
+   "source": "RTB / MINEDUC: Blended Learning Guidelines for TSSs, A TVET Trainer’s Guide (April 2025), section 7.1.3, p. 26"
+  },
+  {
+   "stem": "For assessment in a blended learning environment, which mix do the Blended Learning Guidelines for TSSs recommend?",
+   "source": "RTB / MINEDUC: Blended Learning Guidelines for TSSs (April 2025), section 7.1.4, p. 27"
+  },
+  {
+   "stem": "The Blended Learning Guidelines for TSSs encourage learners to create e-portfolios showcasing their work and skills. In what are these e-portfolios said to be documented?",
+   "source": "RTB / MINEDUC: Blended Learning Guidelines for TSSs (April 2025), section 7.1.4, p. 27"
+  },
+  {
+   "stem": "According to the Blended Learning Guidelines for TSSs, competency-based assessment for TVET students is based on what?",
+   "source": "RTB / MINEDUC: Blended Learning Guidelines for TSSs (April 2025), section 7.1.4, p. 28"
+  },
+  {
+   "stem": "In the traditional pottery of Rwanda, which vessel is described as a medium-sized, narrow-necked container that holds up to 25 litres of liquid?",
+   "source": "Google Arts & Culture / Rwanda Cultural Heritage Academy: Rwambonyingabo pot by Potters of Kingogo or Bwishaza"
+  },
+  {
+   "stem": "In the analysis phase, the guidelines describe a “trade-based industry analysis”. How is the trainer said to carry it out?",
+   "source": "RTB / MINEDUC: Blended Learning Guidelines for TSSs, A TVET Trainer’s Guide (April 2025), section 6.1 (Phase 1: Analysis), p. 17"
+  },
+  {
+   "stem": "In the design phase, which of the following is listed among the ONLINE learning activities of a blended course?",
+   "source": "RTB / MINEDUC: Blended Learning Guidelines for TSSs, A TVET Trainer’s Guide (April 2025), section 6.1 (Phase 2: Design), p. 18"
+  },
+  {
+   "stem": "During implementation, trainers use LMS analytics and attendance records to monitor progress and identify at-risk students early. Which interventions does the guide name for such students?",
+   "source": "RTB / MINEDUC: Blended Learning Guidelines for TSSs, A TVET Trainer’s Guide (April 2025), section 6.1 (Phase 4: Implementation, item 5), p. 20"
+  },
+  {
+   "stem": "In the evaluation phase, the trainer conducts a summative course evaluation. Which outcomes does the guide say should be reviewed?",
+   "source": "RTB / MINEDUC: Blended Learning Guidelines for TSSs, A TVET Trainer’s Guide (April 2025), section 6.1 (Phase 5: Evaluation, item 1), p. 20"
+  },
+  {
+   "stem": "Under the further considerations in section 6.2, which two approaches does the guide say trainers consider for imparting practical hands-on skills?",
+   "source": "RTB / MINEDUC: Blended Learning Guidelines for TSSs, A TVET Trainer’s Guide (April 2025), section 6.2.2, p. 21"
+  },
+  {
+   "stem": "Using C = (F - 32) x 5/9, what is the end-point temperature of cone 6 (2232 F) in degrees Celsius, to the nearest degree?",
+   "source": "Orton Ceramic Foundation: Temperature Equivalents for Orton Pyrometric Cones (F), cone numbers 022-14 (2016), cone 6 = 2232 F at 108 F/hr; conversion recomputed twice"
+  },
+  {
+   "stem": "Which cone in the extract has an end point closest to 1000 C, a typical temperature for a bisque firing?",
+   "source": "Orton Ceramic Foundation: Temperature Equivalents for Orton Pyrometric Cones (F), cone numbers 022-14 (2016), cone 06 = 1828 F, cone 04 = 1945 F at 108 F/hr; conversions recomputed twice"
+  },
+  {
+   "stem": "What do pyrometric cones measure that a single thermocouple reading does not?",
+   "source": "Orton Ceramic Foundation: Temperature Equivalents for Orton Pyrometric Cones (F), cone numbers 022-14 (2016), chart text: cones measure heatwork, the combined effect of time and temperature"
+  },
+  {
+   "stem": "The same self-supporting cone 6 is fired with a faster heating rate of 270 F per hour instead of 108 F per hour. How does its bending temperature compare with 2232 F?",
+   "source": "Orton Ceramic Foundation: Temperature Equivalents for Orton Pyrometric Cones (F), cone numbers 022-14 (2016), self-supporting cones tabulated at 27, 108 and 270 F/hr; faster rate gives higher bending temperature"
+  },
+  {
+   "stem": "Which position does Orton define as the end point for the temperatures on its chart?",
+   "source": "Orton Ceramic Foundation: Temperature Equivalents for Orton Pyrometric Cones (F), cone numbers 022-14 (2016), clock-face reading: end point at 90 degrees bend, 5 o’clock"
+  }
  ]
 }
