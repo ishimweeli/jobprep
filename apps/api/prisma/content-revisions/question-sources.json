@@ -70278,5 +70278,611 @@
    "stem": "Which cue payload tag marks the speaker of a cue and requires an annotation, the name of the speaker?",
    "source": "W3C, WebVTT: The Web Video Text Tracks Format, Candidate Recommendation Draft of 20 May 2026, section 4.2.2"
   }
+ ],
+ "communication-specialist-rppa-mock-exam-4": [
+  {
+   "stem": "According to the Wikipedia article on crisis communication, which three phases of crisis management does Timothy Coombs identify?",
+   "source": "Wikipedia, \"Crisis communication\", section on crisis management phases (read 2026-12-08)"
+  },
+  {
+   "stem": "RPPA wants to prepare for a possible reputational crisis before one occurs. According to the Wikipedia article on crisis communication, which step belongs to the pre-crisis stage?",
+   "source": "Wikipedia, \"Crisis communication\", pre-crisis stage (read 2026-12-08)"
+  },
+  {
+   "stem": "The Wikipedia article on crisis communication cites Steven Fink (1986) for another name of the pre-crisis stage. Which name is it?",
+   "source": "Wikipedia, \"Crisis communication\", citing Fink (1986), Crisis management: planning for the inevitable"
+  },
+  {
+   "stem": "According to NIST SP 800-63B-4 (Digital Identity Guidelines, final text of 2025), section 3.1.1.2, what minimum lengths must verifiers and credential service providers require for passwords chosen by users? Which pair is correct?",
+   "source": "NIST SP 800-63B-4 (final, 31 July 2025), section 3.1.1.2 Password Verifiers, pages.nist.gov/800-63-4/sp800-63b/authenticators/ (read 2026-12-08)"
+  },
+  {
+   "stem": "According to NIST SP 800-63B-4, which of the following SHALL NOT be done by verifiers and credential service providers when subscribers choose their passwords?",
+   "source": "NIST SP 800-63B-4 (final, 31 July 2025), section 3.1.1.2 Password Verifiers, pages.nist.gov/800-63-4/sp800-63b/authenticators/ (read 2026-12-08)"
+  },
+  {
+   "stem": "The IT unit proposes that every new password for the institutional X account must contain an upper-case letter, a digit and a symbol. What does NIST SP 800-63B-4 say about such rules?",
+   "source": "NIST SP 800-63B-4, section 3.1.1 Passwords (read 2026-12-08)"
+  },
+  {
+   "stem": "According to NIST SP 800-63B-4, what maximum password length should a verifier be able to permit?",
+   "source": "NIST SP 800-63B-4 (final, 31 July 2025), section 3.1.1.2 Password Verifiers, pages.nist.gov/800-63-4/sp800-63b/authenticators/ (read 2026-12-08)"
+  },
+  {
+   "stem": "When a verifier checks a newly chosen password against a blocklist of commonly used, expected or compromised values, what does NIST SP 800-63B-4 say is compared?",
+   "source": "NIST SP 800-63B-4, section 3.1.1 Passwords (read 2026-12-08)"
+  },
+  {
+   "stem": "An RPPA social media account asks the administrator for a password and then for a fingerprint scan. According to the Wikipedia article on multi-factor authentication, which two categories of factor are these?",
+   "source": "Wikipedia, \"Multi-factor authentication\", factors section (read 2026-12-08)"
+  },
+  {
+   "stem": "An authenticator app on the administrator's phone shows a six-digit code that is randomly generated and refreshes constantly. How does the Wikipedia article on multi-factor authentication name this kind of code?",
+   "source": "Wikipedia, \"Multi-factor authentication\", authenticator apps (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on Twitter, on which date did the domain of the service change from twitter.com to x.com?",
+   "source": "Wikipedia, \"Twitter\", rebrand to X (read 2026-12-08)"
+  },
+  {
+   "stem": "Posts on Twitter were initially limited to 140 characters. According to the Wikipedia article on Twitter, in which year was the limit changed to 280 characters?",
+   "source": "Wikipedia, \"Twitter\", features section (read 2026-12-08)"
+  },
+  {
+   "stem": "RPPA posts a chart on its website in which open tenders are shown in green and closed tenders in red, and nothing else tells the two apart. Which change meets WCAG 2.2 Success Criterion 1.4.1 (Use of Color, Level A)?",
+   "source": "W3C, Understanding SC 1.4.1 Use of Color (WCAG 2.2), w3.org/WAI/WCAG22/Understanding/use-of-color.html (read 2026-12-08)"
+  },
+  {
+   "stem": "RPPA wants to publish a tender notice on its website only as a JPEG picture of the typed notice. Under WCAG 2.2 Success Criterion 1.4.5 (Images of Text, Level AA), what is the rule?",
+   "source": "W3C, Understanding SC 1.4.5 Images of Text (WCAG 2.2), w3.org/WAI/WCAG22/Understanding/images-of-text.html (read 2026-12-08)"
+  },
+  {
+   "stem": "The bars of a chart on the RPPA website are pale yellow on a white background and are hard to tell apart. What minimum contrast ratio against adjacent colours does WCAG 2.2 Success Criterion 1.4.11 (Non-text Contrast, Level AA) require for the parts of graphics that are needed to understand the content?",
+   "source": "W3C, Understanding SC 1.4.11 Non-text Contrast (WCAG 2.2), w3.org/WAI/WCAG22/Understanding/non-text-contrast.html (read 2026-12-08)"
+  },
+  {
+   "stem": "RPPA wants a campaign hashtag for its training of bidders. According to the Wikipedia article on hashtags, a hashtag is terminated by a space or the end of the line. Which of the following would therefore be read as one complete hashtag?",
+   "source": "Wikipedia, \"Hashtag\", Format section (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on hashtags, what happened to the #McDStories campaign that McDonald's launched in January 2012, and what lesson does it give an institution that opens a hashtag to the public?",
+   "source": "Wikipedia, \"Hashtag\", brand campaigns (read 2026-12-08)"
+  },
+  {
+   "stem": "RPPA wants to add a trending hashtag that has nothing to do with procurement to its tender notice, only to reach more people. According to the Wikipedia article on hashtags, what is the risk of adding hashtags to unrelated posts?",
+   "source": "Wikipedia, \"Hashtag\", misuse and spam (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on hashtags, what is the effect of using embedded capital letters (CamelCase), as in #BidderTraining, instead of all lower case?",
+   "source": "Wikipedia, \"Hashtag\", character rules (read 2026-12-08)"
+  },
+  {
+   "stem": "In the 90-9-1 version of the \"1% rule\" for online communities, as described in the Wikipedia article, what do the three percentages stand for?",
+   "source": "Wikipedia, \"1% rule (Internet culture)\" (read 2026-12-08)"
+  },
+  {
+   "stem": "A colleague who administered the RPPA social media accounts has been transferred to another institution. Following the principle of least privilege (as described in the Wikipedia article), what should the Communication Specialist do?",
+   "source": "Wikipedia, \"Principle of least privilege\", definition (read 2026-12-08)"
+  },
+  {
+   "stem": "RPPA wants the strongest practical second authentication factor for the account of the Director General. According to the Wikipedia article on multi-factor authentication, which option is generally the most secure?",
+   "source": "Wikipedia, \"Multi-factor authentication\" (read 2026-12-08)"
+  },
+  {
+   "stem": "An attacker persuades a mobile operator to issue a duplicate SIM card for the number that receives the verification codes of an RPPA account, and then logs in. Which attack is this?",
+   "source": "Wikipedia, \"Multi-factor authentication\", bypass methods (read 2026-12-08)"
+  },
+  {
+   "stem": "The official RPPA account suddenly posts a link that asks bidders to pay a \"registration fee\". Which action should the Communication Specialist take first?",
+   "source": "NCSC (UK), Recovering a hacked account: change the password, log out of all devices and apps, turn on two-step verification, then tell contacts (ncsc.gov.uk/guidance/recovering-a-hacked-account, found 2026-12-08); general practice"
+  },
+  {
+   "stem": "A fake account that copies RPPA's name and logo is asking suppliers for payments. What is the most appropriate response?",
+   "source": "General social media account-safety practice; platform impersonation-reporting procedures"
+  },
+  {
+   "stem": "A rumour says that a bidder was debarred by mistake. RPPA is still checking the facts. Which holding statement should the Communication Specialist publish first?",
+   "source": "Wikipedia, \"Crisis communication\", in-crisis stage (read 2026-12-08)"
+  },
+  {
+   "stem": "An e-mail that appears to come from the social media platform tells the Communication Specialist that the RPPA account will be suspended in 24 hours unless a link is used to \"verify the account\". What should be done?",
+   "source": "General account-security practice; Wikipedia, \"Multi-factor authentication\", phishing among bypass methods"
+  },
+  {
+   "stem": "An RPPA post gave 14 December as the closing date of a tender, but the correct date is 21 December. Which action is the most appropriate?",
+   "source": "Wikipedia, \"Crisis communication\" (early, accurate response); WHO Outbreak communication report (transparency)"
+  },
+  {
+   "stem": "RPPA's Board signs its resolutions after a meeting and a copy goes to the Ministry in charge of finance. The Minister gives no views. Under Article 18 of Presidential Order n° 052/01 of 02/08/2023, when may the Specialist describe the resolutions as definitively approved?",
+   "source": "Presidential Order n° 052/01 of 02/08/2023 governing RPPA, Art 18(1)-(2) (OG Special 03/08/2023)"
+  },
+  {
+   "stem": "The team shares the password of the RPPA account in a WhatsApp group so that anyone can post. What is the best way to correct this?",
+   "source": "Wikipedia, \"Principle of least privilege\"; NIST SP 800-63B-4 (authenticators)"
+  },
+  {
+   "stem": "While the rumour about a debarment is spreading, the content calendar has cheerful promotional posts scheduled for the next two days. What should the Communication Specialist do?",
+   "source": "Wikipedia, \"Crisis communication\", in-crisis stage; general social media crisis practice"
+  },
+  {
+   "stem": "The RPPA crisis plan includes a web page that is prepared in advance and kept unpublished until a crisis starts. How does the Wikipedia article on crisis communication describe such a page?",
+   "source": "Wikipedia, \"Crisis communication\", pre-crisis stage (read 2026-12-08)"
+  },
+  {
+   "stem": "Under Article 15 of Presidential Order n° 052/01 of 02/08/2023, how long before the end of a Board member's term must the Director General of RPPA notify the Ministry in charge of finance, in writing?",
+   "source": "Presidential Order n° 052/01 of 02/08/2023 governing RPPA, Art 15 (OG Special 03/08/2023)"
+  },
+  {
+   "stem": "Under Article 16 of the Order governing RPPA, an extraordinary meeting of the Board of Directors is convened in writing at least how long before the meeting?",
+   "source": "Presidential Order n° 052/01 of 02/08/2023 governing RPPA, Art 16(3)"
+  },
+  {
+   "stem": "Which statement describes a resource person invited to a meeting of the Board of Directors of RPPA under Article 17 of the Order?",
+   "source": "Presidential Order n° 052/01 of 02/08/2023 governing RPPA, Art 17(2)"
+  },
+  {
+   "stem": "Under Article 19 of the Order, who serves as rapporteur when the Board of Directors of RPPA takes a decision on an issue that concerns the Director General personally?",
+   "source": "Presidential Order n° 052/01 of 02/08/2023 governing RPPA, Art 19(2)"
+  },
+  {
+   "stem": "A Board member of RPPA who has disclosed a direct or indirect interest in an issue on the agenda must, under Article 20 of the Order, do what?",
+   "source": "Presidential Order n° 052/01 of 02/08/2023 governing RPPA, Art 20(1)-(2)"
+  },
+  {
+   "stem": "An RPPA leaflet wrongly accuses a named company of corruption. According to the Wikipedia article on the AP Stylebook, which sentence of its Briefing on Media Law distinguishes libel from slander?",
+   "source": "Wikipedia, \"AP Stylebook\" (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on the AP Stylebook, which set of matters does the Stylebook cover as its core style guidance?",
+   "source": "Wikipedia, \"AP Stylebook\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Which dictionary did the 2024-2026 edition of the AP Stylebook adopt as its official dictionary, according to the Wikipedia article?",
+   "source": "Wikipedia, \"AP Stylebook\", editions (read 2026-12-08)"
+  },
+  {
+   "stem": "Under Article 49 of Law n° 031/2022, what right does a bidder who has applied for review have regarding assistance or representation?",
+   "source": "Law n° 031/2022, Art 49 (OG Special 22/11/2022, English column)"
+  },
+  {
+   "stem": "What happens to the procurement proceedings when an appeal is received by the independent review panel, according to Article 49?",
+   "source": "Law n° 031/2022, Art 49 (OG Special 22/11/2022)"
+  },
+  {
+   "stem": "Which of the following is NOT among the decisions that Article 50 allows the independent review panel to recommend?",
+   "source": "Law n° 031/2022, Art 50, items 1 to 7 (OG Special 22/11/2022)"
+  },
+  {
+   "stem": "According to Article 52, what may the procuring entity do if the successful bidder fails to enter into the procurement contract?",
+   "source": "Law n° 031/2022, Art 52 (OG Special 22/11/2022)"
+  },
+  {
+   "stem": "Which of the following must a procurement contract include as a minimum under Article 53?",
+   "source": "Law n° 031/2022, Art 53, item 15 (OG Special 22/11/2022)"
+  },
+  {
+   "stem": "According to the AMEC page, which earlier AMEC frameworks does the Integrated Evaluation Framework replace?",
+   "source": "AMEC, Integrated Evaluation Framework page, amecorg.com/amecframework/ (read 2026-12-08)"
+  },
+  {
+   "stem": "Which stage of the framework measures the effect of communications on the target audience, such as understanding, attitudes, trust, preference, intention to act and online advocacy?",
+   "source": "AMEC Integrated Evaluation Framework page (read 2026-12-08)"
+  },
+  {
+   "stem": "The page says that the Outputs stage gives core measures, both quantitative and qualitative, across which four types of media?",
+   "source": "AMEC Integrated Evaluation Framework page (read 2026-12-08)"
+  },
+  {
+   "stem": "Which stage of the framework covers defining the target audiences and the strategic plan, including the situation analysis, resources and budgets?",
+   "source": "AMEC Integrated Evaluation Framework page (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the page, where should measurement begin?",
+   "source": "AMEC Integrated Evaluation Framework page (read 2026-12-08)"
+  }
+ ],
+ "communication-and-mass-education-specialist-ncd-mock-exam-4": [
+  {
+   "stem": "NCD finds a set of old photographs of children on Flickr Commons. According to the Wikipedia article on Flickr, what kind of images do cultural institutions share through The Commons?",
+   "source": "Wikipedia, \"Flickr\", The Commons (read 2026-12-08)"
+  },
+  {
+   "stem": "NCD wants to upload photographs of a planning meeting to Flickr, but nobody outside the team should see them yet. According to the Wikipedia article on Flickr, who can see an image that is set as private?",
+   "source": "Wikipedia, \"Flickr\", privacy (read 2026-12-08)"
+  },
+  {
+   "stem": "NCD wants to place the same photograph in the album of an ECD event and in the album of a parenting campaign. According to the Wikipedia article on Flickr, how many albums can one photo belong to?",
+   "source": "Wikipedia, \"Flickr\", albums (read 2026-12-08)"
+  },
+  {
+   "stem": "NCD joins a Flickr community built around a shared interest in photographs of early childhood and adds its photographs to it. According to the Wikipedia article on Flickr, what is such a community called and what usually goes with it?",
+   "source": "Wikipedia, \"Flickr\", groups (read 2026-12-08)"
+  },
+  {
+   "stem": "Which three safety levels does the Wikipedia article on Flickr say are used to classify images through content filters, introduced in March 2007?",
+   "source": "Wikipedia, \"Flickr\", content moderation (read 2026-12-08)"
+  },
+  {
+   "stem": "In March 2015 Flickr added two further ways to mark photographs that are free of copyright restrictions. Which two does the Wikipedia article name?",
+   "source": "Wikipedia, \"Flickr\", Creative Commons (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on Flickr, the service hosts the largest collection on the web of photographs under which kind of licence?",
+   "source": "Wikipedia, \"Flickr\", Creative Commons (read 2026-12-08)"
+  },
+  {
+   "stem": "Besides a contact list, which feature does the Wikipedia article on Flickr name for controlling who can see private photographs?",
+   "source": "Wikipedia, \"Flickr\", privacy (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on the social norms approach, researchers H. Wesley Perkins and Alan Berkowitz reported in the mid-1980s that students at a small U.S. college overestimated what?",
+   "source": "Wikipedia, \"Social norms approach\" (read 2026-12-08)"
+  },
+  {
+   "stem": "A survey in a sector finds that most caregivers do NOT take their children to growth monitoring. According to the Wikipedia article on the social norms approach, what is the risk of publishing this finding as a norm message?",
+   "source": "Wikipedia, \"Social norms approach\" (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on the social norms approach, how is the success of a social norms campaign checked, and what is done with the results?",
+   "source": "Wikipedia, \"Social norms approach\" (read 2026-12-08)"
+  },
+  {
+   "stem": "What other name does the Wikipedia article give to the social norms approach (Perkins and Berkowitz) in health campaigns?",
+   "source": "Wikipedia, \"Social norms approach\" (read 2026-12-08)"
+  },
+  {
+   "stem": "How do Thaler and Sunstein define a nudge, as quoted in the Wikipedia article on nudge theory?",
+   "source": "Wikipedia, \"Nudge theory\", definition (read 2026-12-08)"
+  },
+  {
+   "stem": "The Wikipedia article on nudge theory describes train-station snack shops in the Netherlands where fruit and healthy snacks were relocated next to the cash register. What happened?",
+   "source": "Wikipedia, \"Nudge theory\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Which application of nudges in health care does the Wikipedia article on nudge theory name?",
+   "source": "Wikipedia, \"Nudge theory\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Which term do Thaler and Sunstein use, according to the Wikipedia article on nudge theory, for influencing people's behaviour without coercion?",
+   "source": "Wikipedia, \"Nudge theory\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Which pair of terms from Daniel Kahneman does the Wikipedia article on nudge theory use for fast, automatic thinking and slow, reflective thinking?",
+   "source": "Wikipedia, \"Nudge theory\" (read 2026-12-08)"
+  },
+  {
+   "stem": "The Wikipedia article on nudge theory cites Pichert and Katsikopoulos (2008) for an example of a default option. What did they find?",
+   "source": "Wikipedia, \"Nudge theory\", default options (read 2026-12-08)"
+  },
+  {
+   "stem": "How does the Wikipedia article on the framing effect (Tversky and Kahneman) describe it?",
+   "source": "Wikipedia, \"Framing effect (psychology)\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Who proposed loss aversion, and in which work, according to the Wikipedia article on loss aversion?",
+   "source": "Wikipedia, \"Loss aversion\" (read 2026-12-08)"
+  },
+  {
+   "stem": "A sector survey shows that most caregivers take their children to growth monitoring, but most caregivers also believe that few others do. Following the social norms approach, which message should the Communication and Mass Education Specialist use?",
+   "source": "Wikipedia, \"Social norms approach\", misperceived norms and pluralistic ignorance (read 2026-12-08)"
+  },
+  {
+   "stem": "A poster says: \"Nine in ten caregivers in this sector wash their hands with soap after using the toilet.\" Which kind of norm, in the distinction of Cialdini used in the Wikipedia article on the social norms approach, does the message communicate?",
+   "source": "Wikipedia, \"Social norms approach\", descriptive and injunctive norms (read 2026-12-08)"
+  },
+  {
+   "stem": "A radio spot says: \"Elders in this sector disapprove of leaving toddlers alone at home.\" Which kind of norm, in the distinction of Cialdini used in the Wikipedia article on the social norms approach, does the message communicate?",
+   "source": "Wikipedia, \"Social norms approach\" (read 2026-12-08)"
+  },
+  {
+   "stem": "In a focus group, most caregivers privately say that smacking toddlers is wrong, but each believes that the other caregivers approve of it. Which term from the Wikipedia article on the social norms approach describes this?",
+   "source": "Wikipedia, \"Social norms approach\" (read 2026-12-08)"
+  },
+  {
+   "stem": "A project officer assumes that all caregivers in the sector own a smartphone and use it for health information, because she does so herself. Which term from the Wikipedia article on the social norms approach describes this error?",
+   "source": "Wikipedia, \"Social norms approach\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Before designing a social norms message, the Specialist wants to confirm that a norm is misperceived in a sector. What must the survey measure?",
+   "source": "Wikipedia, \"Social norms approach\" (read 2026-12-08)"
+  },
+  {
+   "stem": "For a training session on message framing, the Specialist quotes the Asian disease problem of Tversky and Kahneman, as described in the Wikipedia article on the framing effect. Which statement agrees with the article?",
+   "source": "Wikipedia, \"Framing effect (psychology)\", Asian disease problem (read 2026-12-08)"
+  },
+  {
+   "stem": "A caregiver is told what her household stands to lose if a child misses growth monitoring, and what it stands to gain if the child attends. According to the Wikipedia article on loss aversion (Kahneman and Tversky, prospect theory), how are losses empirically treated compared with equivalent gains?",
+   "source": "Wikipedia, \"Loss aversion\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Households that already own a water filter value it more highly than an identical filter that they do not own. Which effect, named by Thaler in 1980 and later explained through loss aversion (Kahneman, Knetsch and Thaler, 1990), does this describe?",
+   "source": "Wikipedia, \"Loss aversion\", endowment effect (read 2026-12-08)"
+  },
+  {
+   "stem": "NCD has 1,400 photographs and short videos from an ECD event and wants to store them in a free Flickr account. According to the Wikipedia article on Flickr, what is the position since January 2019?",
+   "source": "Wikipedia, \"Flickr\", free accounts (read 2026-12-08)"
+  },
+  {
+   "stem": "NCD wants its first stunting-prevention messages to reach households before the damage becomes largely irreversible. According to the Wikipedia article on stunted growth, which group should the first messages target?",
+   "source": "Wikipedia, \"Stunted growth\" (read 2026-12-08)"
+  },
+  {
+   "stem": "A child of three years has a weight-for-age value 2.3 standard deviations below the median of the WHO Child Growth Standards. Which WHO indicator definition does this child meet?",
+   "source": "WHO Nutrition Landscape Information System, Malnutrition in children (who.int/data/nutrition/nlis/info/malnutrition-in-children) (read 2026-12-08)"
+  },
+  {
+   "stem": "Which of the following is listed among the standards on the WHO page on the Child Growth Standards, besides length/height-for-age and weight-for-age?",
+   "source": "WHO, Child growth standards page, who.int/tools/child-growth-standards/standards (read 2026-12-08)"
+  },
+  {
+   "stem": "Which of the following does the Wikipedia article on stunted growth list among the causes of stunting?",
+   "source": "Wikipedia, \"Stunted growth\", causes (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the WHO fact sheet on malnutrition, what is low weight-for-height called, and what does it usually indicate?",
+   "source": "WHO, Malnutrition fact sheet (who.int/news-room/fact-sheets/detail/malnutrition) (read 2026-12-08)"
+  },
+  {
+   "stem": "The WHO Child Growth Standards were developed from which study, according to the WHO page on the standards?",
+   "source": "WHO, Child growth standards, who.int/tools/child-growth-standards/standards (read 2026-12-08)"
+  },
+  {
+   "stem": "In which year did WHO publish its Child Growth Standards for length/height-for-age, weight-for-age, weight-for-length/height and body mass index-for-age?",
+   "source": "WHO, Child growth standards page (read 2026-12-08)"
+  },
+  {
+   "stem": "Which of the following is an additional responsibility of the Executive Organ of NCD under Article 21 of Presidential Order n° 083/01 of 28/08/2020?",
+   "source": "Presidential Order n° 083/01 of 28/08/2020 establishing NCD, Art 21 (OG Special 04/09/2020)"
+  },
+  {
+   "stem": "Under Article 22 of the Order establishing NCD, to whom does the Director General submit the report on the management of the equipment and property of NCD?",
+   "source": "Presidential Order n° 083/01 of 28/08/2020, Art 22(5)"
+  },
+  {
+   "stem": "What does Article 24 of the Order establishing NCD say about the budget of NCD?",
+   "source": "Presidential Order n° 083/01 of 28/08/2020, Art 24"
+  },
+  {
+   "stem": "Article 24(1) of the Convention on the Rights of the Child recognises the right of the child to the enjoyment of which standard of health?",
+   "source": "UN Convention on the Rights of the Child, Art 24(1) (unicef.org/child-rights-convention/convention-text, read 2026-12-08)"
+  },
+  {
+   "stem": "To combat disease and malnutrition within the framework of primary health care, Article 24(2)(c) refers, among other means, to which provision?",
+   "source": "UN Convention on the Rights of the Child, Art 24(2)(c)"
+  },
+  {
+   "stem": "Article 24(2)(e) requires States to ensure that all segments of society, in particular parents and children, are informed and supported in the use of basic knowledge of child health and nutrition. Which of the following is NOT listed in that paragraph?",
+   "source": "UN Convention on the Rights of the Child, Art 24(2)(e)"
+  },
+  {
+   "stem": "Under Article 27(2), who has the primary responsibility to secure the conditions of living necessary for the child's development, and within what limits?",
+   "source": "UN Convention on the Rights of the Child, Art 27(2)"
+  },
+  {
+   "stem": "Article 27(3) says that, in case of need, States shall provide material assistance and support programmes, particularly with regard to which three matters?",
+   "source": "UN Convention on the Rights of the Child, Art 27(3)"
+  },
+  {
+   "stem": "According to the Wikipedia article on positive deviance, who first applied the approach in programming, with which organisation and in which country?",
+   "source": "Wikipedia, \"Positive deviance\" (read 2026-12-08)"
+  },
+  {
+   "stem": "How many steps does the article list for the approach, from an invitation to change to scaling up?",
+   "source": "Wikipedia, \"Positive deviance\" (read 2026-12-08)"
+  },
+  {
+   "stem": "How does the article describe positive deviance?",
+   "source": "Wikipedia, \"Positive deviance\" (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the article, what is the step that follows \"discovering uncommon practices or behaviours\"?",
+   "source": "Wikipedia, \"Positive deviance\", steps (read 2026-12-08)"
+  },
+  {
+   "stem": "Which statement about the Vietnam pilot of Jerry and Monique Sternin agrees with the article?",
+   "source": "Wikipedia, \"Positive deviance\", Vietnam pilot (read 2026-12-08); Singhal, Sternin and Dura, Positive Deviance Wisdom Series (PD-Vietnam, 2010)"
+  }
+ ],
+ "communication-officer-ncd-mock-exam-4": [
+  {
+   "stem": "How does the Wikipedia article on storyboards describe a storyboard?",
+   "source": "Wikipedia, \"Storyboard\", opening definition (read 2026-12-08)"
+  },
+  {
+   "stem": "The Officer films a whole scene in one single take, with no editing. According to the Wikipedia article on shots in filmmaking, what is such a shot called?",
+   "source": "Wikipedia, \"Shot (filmmaking)\" (read 2026-12-08)"
+  },
+  {
+   "stem": "How does the Wikipedia article on shots in filmmaking define a shot in production?",
+   "source": "Wikipedia, \"Shot (filmmaking)\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Which tool, built from photographs, does the Wikipedia article on storyboards say is used to test the effectiveness of a proposed storyboard with audiences before a full television advertisement is made?",
+   "source": "Wikipedia, \"Storyboard\", advertising (read 2026-12-08)"
+  },
+  {
+   "stem": "In the Wikipedia article on shots in filmmaking, where does the frame stop in an extreme close-up?",
+   "source": "Wikipedia, \"Shot (filmmaking)\", shot sizes (read 2026-12-08)"
+  },
+  {
+   "stem": "Where does the frame end in a medium-long shot, according to the Wikipedia article on shots in filmmaking?",
+   "source": "Wikipedia, \"Shot (filmmaking)\", shot sizes (read 2026-12-08)"
+  },
+  {
+   "stem": "How does the Wikipedia article on shots in filmmaking describe a reverse shot?",
+   "source": "Wikipedia, \"Shot (filmmaking)\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Which kind of software does the Wikipedia article on podcasts say a listener uses to check a podcast series for updates and to download any new episodes?",
+   "source": "Wikipedia, \"Podcast\" (read 2026-12-08)"
+  },
+  {
+   "stem": "The word \"podcast\" is a portmanteau of which two words, according to the Wikipedia article?",
+   "source": "Wikipedia, \"Podcast\", etymology (read 2026-12-08)"
+  },
+  {
+   "stem": "A mother with a small data bundle wants to hear an NCD podcast episode again later without using data. According to the Wikipedia article on podcasts, what can she do with podcast files?",
+   "source": "Wikipedia, \"Podcast\" (read 2026-12-08)"
+  },
+  {
+   "stem": "In the edit, the Officer replaces one picture by another while the audio stays the same. According to the Wikipedia article on shots in filmmaking, what is a shot created this way called?",
+   "source": "Wikipedia, \"Shot (filmmaking)\" (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on B-roll, where does the term come from?",
+   "source": "Wikipedia, \"B-roll\", origin of the term (read 2026-12-08)"
+  },
+  {
+   "stem": "What does the Latin phrase \"vox populi\", from which \"vox pop\" comes, mean, according to the Wikipedia article?",
+   "source": "Wikipedia, \"Vox pop\" (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on vox pops, why is vox pop material heavily edited, and what should the selected clips still be?",
+   "source": "Wikipedia, \"Vox pop\", broadcasting practice (read 2026-12-08)"
+  },
+  {
+   "stem": "In a video diary the Officer cuts out the middle of one continuous shot of a mother, so that the picture jumps forward. According to the Wikipedia article on jump cuts, what does such a cut abruptly communicate?",
+   "source": "Wikipedia, \"Jump cut\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Besides varying the position of the camera, what do some schools also call for in order to avoid a jump cut, according to the Wikipedia article on jump cuts?",
+   "source": "Wikipedia, \"Jump cut\" (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on plain language, what does the Plain Writing Act of 2010, signed by President Obama, oblige US federal executive bodies to do?",
+   "source": "Wikipedia, \"Plain language\" (read 2026-12-08)"
+  },
+  {
+   "stem": "The Wikipedia article on plain language recommends the active voice, in which the subject does the action of the verb. Which sentence of a leaflet for parents uses the active voice?",
+   "source": "Wikipedia, \"Plain language\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Which ISO standard, published in 2023, does the Wikipedia article on plain language cite under the title \"Plain language - Part 1: Governing principles and guidelines\"?",
+   "source": "Wikipedia, \"Plain language\", standards (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Center for Plain Language, as quoted in the Wikipedia article on plain language, when is a document written in plain language?",
+   "source": "Wikipedia, \"Plain language\" (read 2026-12-08)"
+  },
+  {
+   "stem": "The Officer plans to record vox pops with parents at a market about a new ECD centre. Which approach agrees with the Wikipedia description of vox pops?",
+   "source": "Wikipedia, \"Vox pop\", broadcasting practice (read 2026-12-08)"
+  },
+  {
+   "stem": "Eight parents were interviewed in a vox pop and six supported the new ECD centre. How should the Officer describe the result in a news item?",
+   "source": "Wikipedia, \"Vox pop\" (read 2026-12-08)"
+  },
+  {
+   "stem": "A video about parenting shows pictures of children playing as supporting footage while the mother is speaking. How does the Wikipedia article on B-roll describe the sound of such footage?",
+   "source": "Wikipedia, \"B-roll\", uses (read 2026-12-08)"
+  },
+  {
+   "stem": "The Officer is filming a video interview with a mother about parenting. According to the Wikipedia article on B-roll, when is the supporting footage often shot in news and documentary work?",
+   "source": "Wikipedia, \"B-roll\", interview coverage (read 2026-12-08)"
+  },
+  {
+   "stem": "The Officer draws storyboard frames for a vertical video for social media. According to the Wikipedia article on storyboards, what do frames traditionally match?",
+   "source": "Wikipedia, \"Storyboard\", key elements (read 2026-12-08)"
+  },
+  {
+   "stem": "A video about an ECD centre opens with a wide view of the building and its playground, showing the environment around the children. Which shot is this, according to the Wikipedia article on shots in filmmaking?",
+   "source": "Wikipedia, \"Shot (filmmaking)\" (read 2026-12-08)"
+  },
+  {
+   "stem": "A video about a village opens with a very wide view of the hills and the whole sector, with the people tiny in the frame, used for epic views and panoramas. Which shot size does the Wikipedia article on shots in filmmaking call this?",
+   "source": "Wikipedia, \"Shot (filmmaking)\", shot sizes (read 2026-12-08)"
+  },
+  {
+   "stem": "For an interview with a father, the Officer sets the frame so that it stops just above the waist. Which shot size is this, according to the Wikipedia article on shots in filmmaking?",
+   "source": "Wikipedia, \"Shot (filmmaking)\" (read 2026-12-08)"
+  },
+  {
+   "stem": "The Officer wants parents to receive each new episode of an NCD audio series on their phones automatically. On which technology is podcast syndication based, according to the Wikipedia article on podcasts?",
+   "source": "Wikipedia, \"Podcast\", syndication (read 2026-12-08)"
+  },
+  {
+   "stem": "A draft leaflet says: \"Caregivers are hereby advised that it is imperative that the aforementioned child be presented at the health facility on a monthly basis for the purpose of weighing.\" Following the advice in the Wikipedia article on plain language that sentences be short and include only necessary information, which rewrite is best?",
+   "source": "Wikipedia, \"Plain language\", clear writing guidance (read 2026-12-08)"
+  },
+  {
+   "stem": "In a two-line lower third that identifies a speaker on screen, how does the Wikipedia article on lower thirds say the lines are arranged?",
+   "source": "Wikipedia, \"Lower third\" (read 2026-12-08)"
+  },
+  {
+   "stem": "To make two consecutive shots of the same speaker look continuous and avoid a jump cut, by at least how many degrees must the camera position vary from its previous position, according to the guideline in the Wikipedia article on jump cuts?",
+   "source": "Wikipedia, \"Jump cut\", 30-degree rule (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the WHO feature story \"Helping children learn, be happy and thrive\" (March 2020), which actions can caregivers use to strengthen bonds with a baby?",
+   "source": "WHO, \"Helping children learn, be happy and thrive\", feature story of 5 March 2020 (read 2026-12-08)"
+  },
+  {
+   "stem": "Which family-support policies does the same WHO feature story name for governments?",
+   "source": "WHO, \"Helping children learn, be happy and thrive\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Which health workers does the same WHO feature story say can help parents identify and respond to a baby's needs?",
+   "source": "WHO, \"Helping children learn, be happy and thrive\" (read 2026-12-08)"
+  },
+  {
+   "stem": "In which settings does the same WHO feature story say that additional support is needed for caregivers and children?",
+   "source": "WHO, \"Helping children learn, be happy and thrive\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Which of the following is a duty of the Director General of NCD under Article 22 of Presidential Order n° 083/01 of 28/08/2020?",
+   "source": "Presidential Order n° 083/01 of 28/08/2020 establishing NCD, Art 22(7) (OG Special 04/09/2020)"
+  },
+  {
+   "stem": "What does the Director General of NCD prepare and submit to the Board of Directors under Article 22(8) of the Order?",
+   "source": "Presidential Order n° 083/01 of 28/08/2020, Art 22(8)"
+  },
+  {
+   "stem": "What does Article 28 of the Order establishing NCD repeal?",
+   "source": "Presidential Order n° 083/01 of 28/08/2020, Art 28"
+  },
+  {
+   "stem": "When does the Presidential Order establishing NCD come into force, according to Article 29?",
+   "source": "Presidential Order n° 083/01 of 28/08/2020, Art 29"
+  },
+  {
+   "stem": "Under Article 18(1) of the Convention on the Rights of the Child, what will be the basic concern of parents or legal guardians in the upbringing and development of the child?",
+   "source": "UN Convention on the Rights of the Child, Art 18(1) (unicef.org/child-rights-convention/convention-text, read 2026-12-08)"
+  },
+  {
+   "stem": "Which principle does Article 18(1) require States Parties to use their best efforts to ensure is recognised?",
+   "source": "UN Convention on the Rights of the Child, Art 18(1)"
+  },
+  {
+   "stem": "What does Article 18(2) require States Parties to do in order to guarantee and promote the rights set out in the Convention?",
+   "source": "UN Convention on the Rights of the Child, Art 18(2)"
+  },
+  {
+   "stem": "According to Article 18(3), which children have the right to benefit from child-care services and facilities for which they are eligible?",
+   "source": "UN Convention on the Rights of the Child, Art 18(3)"
+  },
+  {
+   "stem": "Which right does Article 31(1) recognise?",
+   "source": "UN Convention on the Rights of the Child, Art 31(1)"
+  },
+  {
+   "stem": "According to the Creative Commons page on the six licences, which licence is the most permissive and which is the least permissive?",
+   "source": "Creative Commons, \"About CC licenses\", creativecommons.org/share-your-work/cclicenses/ (read 2026-12-08)"
+  },
+  {
+   "stem": "NCD wants adaptations of its leaflet photographs to be allowed for non-commercial purposes only, and wants every adaptation to be shared under the same or a compatible licence. Which of the six licences on the page matches?",
+   "source": "creativecommons.org, About CC licenses (share-your-work/cclicenses) (read 2026-12-08)"
+  },
+  {
+   "stem": "NCD wants partners to be able to copy and redistribute a poster, including commercially, but without any changes to it. Which of the six licences on the page matches?",
+   "source": "creativecommons.org, About CC licenses (share-your-work/cclicenses) (read 2026-12-08)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the six licences listed on the page?",
+   "source": "Creative Commons, \"About CC licenses\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Which element is included in all six licences, requiring that credit be given to the creator?",
+   "source": "Creative Commons, \"About CC licenses\" (read 2026-12-08)"
+  }
  ]
 }
