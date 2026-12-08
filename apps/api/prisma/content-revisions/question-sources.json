@@ -68460,5 +68460,611 @@
    "stem": "What does the sheet say about the ventilation fans at the start of work in the kiln area?",
    "source": "HSE COSHH essentials in ceramics: Silica, sheet CR4, Equipment and procedures"
   }
+ ],
+ "communication-specialist-rppa-mock-exam-3": [
+  {
+   "stem": "According to the Wikipedia article on the Barcelona Principles, where and in which year did public relations practitioners from 33 countries agree the original Barcelona Principles at a summit convened by AMEC?",
+   "source": "Wikipedia, \"Barcelona Principles\", opening section (read 2026-12-08)"
+  },
+  {
+   "stem": "Which statement is the first of the Barcelona Principles 3.0 (AMEC, 2020), as listed in the Wikipedia article on the Barcelona Principles?",
+   "source": "Wikipedia, \"Barcelona Principles\", list of the principles updated in 2020"
+  },
+  {
+   "stem": "What did the original Barcelona Principles (2010) say about advertising value equivalents (AVEs), according to the Wikipedia article on the Barcelona Principles?",
+   "source": "Wikipedia, \"Barcelona Principles\", original principle on AVEs"
+  },
+  {
+   "stem": "According to the Wikipedia article on the Excellence theory (Grunig and colleagues), on which model of public relations should an effective organisation base its internal and external communication and relationship building?",
+   "source": "Wikipedia, \"Excellence theory\" (read 2026-12-08)"
+  },
+  {
+   "stem": "The Excellence study that produced the Excellence theory was headed by James E. Grunig in 1985. According to Wikipedia, whose foundation funded it?",
+   "source": "Wikipedia, \"Excellence theory\", opening paragraph"
+  },
+  {
+   "stem": "In the current list of John Kotter's 8-Step Process for Leading Change (published by Kotter Inc. and listed in the Wikipedia article on change management), which stage comes immediately after \"Build a Guiding Coalition\"?",
+   "source": "Wikipedia, \"Change management\", section John Kotter's 8-Step Process for Leading Change; Kotter Inc., \"The 8 Steps for Leading Change\" (kotterinc.com), same list of steps"
+  },
+  {
+   "stem": "In Kurt Lewin's three-step change model, as described in the Wikipedia article on change management, which step \"destabilizes the equilibrium\" by breaking down old attitudes, behaviours, customs and traditions?",
+   "source": "Wikipedia, \"Change management\", section Kurt Lewin's 3-step change model"
+  },
+  {
+   "stem": "According to the Wikipedia article on the Excellence theory, how should an effective organisation organise its public relations or communication function?",
+   "source": "Wikipedia, \"Excellence theory\", section Overview (four categories of characteristics of effective public relations)"
+  },
+  {
+   "stem": "RPPA spends FRW 4,000,000 on a bidder-awareness campaign, and the benefits that can be attributed to it are valued at FRW 5,000,000. Using ROI = (benefits - cost) / cost x 100, what is the return on investment?",
+   "source": "Wikipedia, \"Return on investment\" (ratio of net income to the cost of the investment)"
+  },
+  {
+   "stem": "According to the Wikipedia article on John Kotter, which describes his 1996 book Leading Change, within which time window are the short-term wins in his model considered necessary to maintain stakeholder commitment to a change effort?",
+   "source": "Wikipedia, \"John Kotter\", section on Leading Change (1996)"
+  },
+  {
+   "stem": "RPPA wants to evaluate its awareness campaign in line with the Barcelona Principles 3.0 as listed in Wikipedia. What should the measurement and evaluation identify?",
+   "source": "Wikipedia, \"Barcelona Principles\", list updated in 2020"
+  },
+  {
+   "stem": "Wikipedia gives the maximum margin of error at 95% confidence for a proportion as MOE = 0.98 / square root of n (for p near 50%). What is the maximum margin of error for a survey of 400 bidders?",
+   "source": "Wikipedia, \"Margin of error\", maximum margin of error at 95% confidence (0.98/sqrt n)"
+  },
+  {
+   "stem": "Wikipedia states that the maximum margin of error for a sample size of 1,000 is plus or minus 3.1% at the 95% confidence level. What does it give for the 99% confidence level?",
+   "source": "Wikipedia, \"Margin of error\", caption of the log-log graph of MOE against sample size"
+  },
+  {
+   "stem": "Why does Wikipedia calculate the \"maximum margin of error\" of a poll by setting the proportion p equal to 0.5?",
+   "source": "Wikipedia, \"Margin of error\", section on maximum margin of error"
+  },
+  {
+   "stem": "According to the Wikipedia article on robots.txt, who proposed the robots exclusion standard in February 1994, and for which company was he working?",
+   "source": "Wikipedia, \"robots.txt\", History"
+  },
+  {
+   "stem": "Which statement about robots.txt is NOT correct, according to the Wikipedia article on the robots exclusion standard?",
+   "source": "Wikipedia, \"robots.txt\", Standard and Security sections"
+  },
+  {
+   "stem": "According to Wikipedia's list of HTTP status codes, which code tells clients that a page has moved and that future requests should be redirected to the new URI, and is considered best practice for upgrading users from HTTP to HTTPS?",
+   "source": "Wikipedia, \"List of HTTP status codes\", 301 Moved Permanently"
+  },
+  {
+   "stem": "According to Wikipedia's list of HTTP status codes, which code means that the server cannot handle the request because it is overloaded or down for maintenance, and that this is generally a temporary state?",
+   "source": "Wikipedia, \"List of HTTP status codes\", 503 Service Unavailable"
+  },
+  {
+   "stem": "The Wikipedia article on records management notes that ISO 15489 and other best practices favour a particular basis for classifying records. Which basis is it?",
+   "source": "Wikipedia, \"Records management\", section on classification"
+  },
+  {
+   "stem": "According to the Wikipedia article on records management, what is an inactive record?",
+   "source": "Wikipedia, \"Records management\", section on inactive records"
+  },
+  {
+   "stem": "In the Wikipedia article on records management, what does \"defensible disposition\" (or \"defensible destruction\") help an organisation to do?",
+   "source": "Wikipedia, \"Records management\", section on defensibility"
+  },
+  {
+   "stem": "A national copyright law allows institutions to copy short extracts of a work for training without asking the author. According to Wikipedia, the three-step test in Article 9(2) of the Berne Convention requires such an exception to meet which conditions?",
+   "source": "Wikipedia, \"Berne Convention\", section on exceptions (Article 9(2))"
+  },
+  {
+   "stem": "RPPA has trained its staff on a new registration procedure, but the portal still asks for a paper approval form that no longer has any purpose, so staff keep using the old way. The Director General has the redundant step removed. Which stage of Kotter's current 8-step process (published by Kotter Inc. and listed in the Wikipedia article on change management) is this?",
+   "source": "Wikipedia, \"Change management\", section John Kotter's 8-Step Process for Leading Change; Kotter Inc., \"The 8 Steps for Leading Change\" (kotterinc.com)"
+  },
+  {
+   "stem": "After a successful pilot, RPPA rewrites its manuals, circulars and appraisal forms so that the new registration procedure becomes the normal way of working. Which step of Lewin's three-step model, as described in Wikipedia, is this?",
+   "source": "Wikipedia, \"Change management\", section Kurt Lewin's 3-step change model"
+  },
+  {
+   "stem": "RPPA surveys staff on a new filing procedure and scores each ADKAR element from 1 to 5: Awareness 5, Desire 4, Knowledge 2, Ability 3, Reinforcement 1. According to the Wikipedia description of ADKAR, where a person scores three or below that step must be addressed before moving forward. Which element should the change team address first?",
+   "source": "Wikipedia, \"Change management\", section The Prosci ADKAR Model (1-5 scale, barrier point)"
+  },
+  {
+   "stem": "RPPA runs a bidder survey on a national database of 2 million registered users and another on a district database of 80,000 users, drawing a random sample of 1,000 users in each. According to the Wikipedia article on margin of error, how do the maximum margins of error of the two surveys compare?",
+   "source": "Wikipedia, \"Margin of error\", section on population size and the finite population correction"
+  },
+  {
+   "stem": "RPPA plans a press release headed \"Most bidders are satisfied\", based on a sample survey. According to the Wikipedia article on journalism ethics and standards, what do opinion surveys and statistical information deserve?",
+   "source": "Wikipedia, \"Journalism ethics and standards\", section Accuracy and standards for factual reporting"
+  },
+  {
+   "stem": "RPPA has deliberately removed an obsolete page of a tender that was cancelled, and it will never come back. Which HTTP status code, according to Wikipedia's list, best tells clients and search engines that the resource is gone for good and should be dropped from their indices?",
+   "source": "Wikipedia, \"List of HTTP status codes\", 410 Gone"
+  },
+  {
+   "stem": "The website www.rppa.example has a robots.txt file that blocks crawlers from a draft folder. A new subdomain, training.rppa.example, hosts draft course material that crawlers should also stay out of. According to the Wikipedia article on robots.txt, what must the web team do?",
+   "source": "Wikipedia, \"robots.txt\", section on scope (one origin)"
+  },
+  {
+   "stem": "A records officer proposes to shred the files of a closed 2018 case to free storage space. According to the Wikipedia article on records management, what must be true when destruction of physical records is appropriate?",
+   "source": "Wikipedia, \"Records management\", section on disposal of physical records"
+  },
+  {
+   "stem": "An RPPA staff member heard from one person that a bidder was excluded unfairly, and wants to mention it in a news item. According to the Wikipedia article on journalism ethics and standards, how are events with only a single eyewitness reported?",
+   "source": "Wikipedia, \"Journalism ethics and standards\", section Accuracy and standards for factual reporting"
+  },
+  {
+   "stem": "After a reorganisation, RPPA's management sends staff only a long e-mail announcement, and frontline staff say they do not understand the change. According to the Wikipedia article on internal communications, which approach is suggested by research on the \"broadcasting\" model?",
+   "source": "Wikipedia, \"Internal communications\", paragraph citing Quirke (2008) and Larkin and Larkin (1994)"
+  },
+  {
+   "stem": "Under Article 4 of Law n° 031/2022 of 21/11/2022 governing public procurement, which organ may authorise a public procuring entity to conduct procurement proceedings without using the e-procurement system?",
+   "source": "Law n° 031/2022 of 21/11/2022 governing public procurement, OG Special of 22/11/2022, Art 4"
+  },
+  {
+   "stem": "Article 8 of Law n° 031/2022 requires certain persons to cooperate with the State organ in charge of public procurement for the smooth achievement of their respective missions. Which of the following lists those persons?",
+   "source": "Law n° 031/2022, Art 8 (collaboration in the organisation of public procurement)"
+  },
+  {
+   "stem": "Under Article 30 of Law n° 031/2022 of 21/11/2022 governing public procurement, how must the procuring entity make a copy of an addendum to the tender document available to bidders?",
+   "source": "Law n° 031/2022 of 21/11/2022, OG Special of 22/11/2022, Art 30 (modalities for modifications to the tender document), English column"
+  },
+  {
+   "stem": "Which of the following is NOT a responsibility of the procurement officer of a procuring entity under Article 11 of Law n° 031/2022?",
+   "source": "Law n° 031/2022, Art 11 (procurement officer and his or her responsibilities)"
+  },
+  {
+   "stem": "Under Article 28 of Law n° 031/2022, the procuring entity charges any person wishing to bid a fee for obtaining the tender document. What determines the cost of the tender document?",
+   "source": "Law n° 031/2022, Art 28 (availability of tender document)"
+  },
+  {
+   "stem": "Article 9(1) of the United Nations Convention against Corruption (2003) requires procurement systems based on transparency, competition and objective criteria to address which of the following?",
+   "source": "United Nations Convention against Corruption (2003), Art 9(1)(a), UNODC text"
+  },
+  {
+   "stem": "Article 13(2) of the United Nations Convention against Corruption requires each State Party to ensure that the relevant anti-corruption bodies are known to the public. How must the public be able to use them for reporting incidents?",
+   "source": "United Nations Convention against Corruption (2003), Art 13(2)"
+  },
+  {
+   "stem": "Under Article 34 of Law n° 031/2022, until when may a bid submitted through the e-procurement system, or outside it, be subjected to amendment?",
+   "source": "Law n° 031/2022, Art 34 (amendment to bid)"
+  },
+  {
+   "stem": "Under Article 44, what must the procuring entity do after it has taken a decision to cancel procurement proceedings?",
+   "source": "Law n° 031/2022, Art 44, last paragraph (cancellation of procurement proceedings)"
+  },
+  {
+   "stem": "According to Article 44, the procuring entity takes a decision to cancel procurement proceedings in which of the following situations?",
+   "source": "Law n° 031/2022, Art 44 (cancellation of procurement proceedings)"
+  },
+  {
+   "stem": "Under Article 45, may a procuring entity re-publish a tender that it cancelled because the tender was no longer necessary?",
+   "source": "Law n° 031/2022, Art 45 (effects of rejection of bids or cancellation)"
+  },
+  {
+   "stem": "Which of the following does Article 46 forbid the procuring entity to do?",
+   "source": "Law n° 031/2022, Art 46 (notification of tender award)"
+  },
+  {
+   "stem": "According to Article 47, at what stage of the procurement proceedings may a prospective bidder or an actual bidder apply for a review of conduct that violates the Law?",
+   "source": "Law n° 031/2022, Art 47 (right to ask for review of the decision of the procuring entity)"
+  },
+  {
+   "stem": "How does the Sitemap protocol require a Sitemap file to be encoded and its data values to be written?",
+   "source": "sitemaps.org, \"Sitemaps XML format\" (protocol 0.9), opening section"
+  },
+  {
+   "stem": "According to the protocol, which child entry of a url entry must be included, all other tags being optional?",
+   "source": "sitemaps.org, \"Sitemaps XML format\", list of required and optional tags"
+  },
+  {
+   "stem": "What are the limits for a single Sitemap file under the protocol?",
+   "source": "sitemaps.org, \"Using Sitemap index files (to group multiple sitemap files)\""
+  },
+  {
+   "stem": "What are the valid values and the default for the optional priority tag of a URL in a Sitemap?",
+   "source": "sitemaps.org, \"Sitemaps XML format\", priority tag"
+  },
+  {
+   "stem": "For which kind of URL does the protocol say the value \"never\" of the changefreq tag should be used?",
+   "source": "sitemaps.org, \"Sitemaps XML format\", changefreq tag"
+  }
+ ],
+ "communication-and-mass-education-specialist-ncd-mock-exam-3": [
+  {
+   "stem": "According to the W.K. Kellogg Foundation Logic Model Development Guide and to the opening description of a logic model in Wikipedia, along which chain do logic models lead?",
+   "source": "Wikipedia, \"Logic model\", opening paragraph; W.K. Kellogg Foundation, Logic Model Development Guide (2004), logic model components"
+  },
+  {
+   "stem": "According to the W.K. Kellogg Foundation Logic Model Development Guide (2004), within what timeframe should the short-term outcomes of a program be attainable?",
+   "source": "W.K. Kellogg Foundation, Logic Model Development Guide (2004), definition of outcomes and impact"
+  },
+  {
+   "stem": "According to Wikipedia, during the Second World War Robert K. Merton had twelve participants at a radio studio react to content. How did they register their reactions?",
+   "source": "Wikipedia, \"Focus group\", section History"
+  },
+  {
+   "stem": "Wikipedia lists variants of the focus group. In a \"dual moderator focus group\", what do the two moderators do?",
+   "source": "Wikipedia, \"Focus group\", section Types"
+  },
+  {
+   "stem": "A focus group is described in Wikipedia as a group interview involving a small number of demographically predefined participants. Up to how many participants does the article say there are sometimes?",
+   "source": "Wikipedia, \"Focus group\", opening paragraph"
+  },
+  {
+   "stem": "Which limitation of the focus group method does Wikipedia list?",
+   "source": "Wikipedia, \"Focus group\", section on limitations"
+  },
+  {
+   "stem": "According to the Wikipedia article on questionnaire construction, what should the list of prepared responses to a multiple-choice question be?",
+   "source": "Wikipedia, \"Questionnaire construction\", section on response categories"
+  },
+  {
+   "stem": "According to the Wikipedia article on questionnaire construction, where are questions about age, income and marital status generally placed, and why?",
+   "source": "Wikipedia, \"Questionnaire construction\", section on question order"
+  },
+  {
+   "stem": "According to Wikipedia, what is accidental (also called grab, convenience or opportunity) sampling?",
+   "source": "Wikipedia, \"Sampling (statistics)\", section Accidental sampling"
+  },
+  {
+   "stem": "Judgement sampling is also known as expert or purposive sampling. How are the samples selected, according to Wikipedia?",
+   "source": "Wikipedia, \"Sampling (statistics)\", section Judgement sampling"
+  },
+  {
+   "stem": "Wikipedia calls the ratio of the size of a random selection from a stratum to the size of that stratum's population a \"sampling fraction\". NCD draws a random sample of 90 caregivers from a list of 1,800. What is the sampling fraction?",
+   "source": "Wikipedia, \"Sampling (statistics)\", section Stratified sampling (sampling fraction)"
+  },
+  {
+   "stem": "Which four elements make up the Lundy model of child participation (model of Professor Laura Lundy, Queen's University Belfast, 2007), as presented by the EU Platform for Children's Participation?",
+   "source": "EU For Children (eu-for-children.europa.eu), \"Lundy model\" page (read 2026-12-08); Lundy (2007), \"Voice is not enough\", British Educational Research Journal 33(6), 927-942"
+  },
+  {
+   "stem": "In the Lundy model (model of Professor Laura Lundy, Queen's University Belfast, 2007) as described by the EU For Children platform, what does the element \"Audience\" require?",
+   "source": "EU For Children, \"Lundy model\" page; Lundy (2007), \"Voice is not enough\", British Educational Research Journal 33(6), 927-942"
+  },
+  {
+   "stem": "In the Lundy model (model of Professor Laura Lundy, Queen's University Belfast, 2007) as described by the EU For Children platform, what does the element \"Influence\" require?",
+   "source": "EU For Children, \"Lundy model\" page; Lundy (2007), \"Voice is not enough\", British Educational Research Journal 33(6), 927-942"
+  },
+  {
+   "stem": "According to the EU For Children platform, which right of children is the Lundy model (model of Professor Laura Lundy, Queen's University Belfast, 2007) created to put into practice?",
+   "source": "EU For Children, \"Lundy model\" page; Lundy (2007), \"Voice is not enough\", British Educational Research Journal 33(6), 927-942"
+  },
+  {
+   "stem": "The UN General Assembly adopted the Convention on the Rights of the Child on 20 November 1989. On which date did it come into force, according to Wikipedia?",
+   "source": "Wikipedia, \"Convention on the Rights of the Child\", Background section"
+  },
+  {
+   "stem": "Two optional protocols to the Convention on the Rights of the Child were adopted on 25 May 2000. Which subjects do they cover, according to Wikipedia?",
+   "source": "Wikipedia, \"Convention on the Rights of the Child\", sections on optional protocols"
+  },
+  {
+   "stem": "According to Wikipedia, what does the third optional protocol to the Convention on the Rights of the Child, adopted in December 2011, allow?",
+   "source": "Wikipedia, \"Convention on the Rights of the Child\", Background section"
+  },
+  {
+   "stem": "According to the Wikipedia article on early childhood development, which four domains does its table of example developmental milestones use?",
+   "source": "Wikipedia, \"Early childhood development\", section Milestones"
+  },
+  {
+   "stem": "Which educator is quoted in Wikipedia as saying that \"play is the highest expression of human development in childhood, for it alone is the free expression of what is in the child's soul\"?",
+   "source": "Wikipedia, \"Early childhood education\", section Froebel's play theory"
+  },
+  {
+   "stem": "According to Wikipedia, where and in which year did Maria Montessori open the Casa dei Bambini, where she first applied her method of education?",
+   "source": "Wikipedia, \"Early childhood education\", section Maria Montessori's approach"
+  },
+  {
+   "stem": "According to Wikipedia, under whose leadership was the Reggio Emilia educational philosophy developed in northern Italy shortly after the Second World War?",
+   "source": "Wikipedia, \"Early childhood education\", section Reggio Emilia approach"
+  },
+  {
+   "stem": "NCD can only reach caregivers of children with disabilities by telephone and online, because they live far apart. Wikipedia describes a phone or web focus group as a live group conducted over the phone and online. How many participants does it give for this variant?",
+   "source": "Wikipedia, \"Focus group\", section Types"
+  },
+  {
+   "stem": "A moderator opens a focus group of caregivers on a draft radio drama. According to the Wikipedia article on focus groups, which opening best prepares the participants?",
+   "source": "Wikipedia, \"Focus group\", section on conducting a session"
+  },
+  {
+   "stem": "Before a national survey of caregivers, NCD tries its draft questionnaire on a small subset of target respondents. According to the Wikipedia article on questionnaire construction, what can the results of such a pretest reveal?",
+   "source": "Wikipedia, \"Questionnaire construction\", section on pretesting"
+  },
+  {
+   "stem": "A draft question asks caregivers: \"Was the NCD radio programme informative and entertaining?\" Wikipedia notes that if a survey question contains more than one issue, the researcher will not know which one the respondent is answering. What is the best correction?",
+   "source": "Wikipedia, \"Questionnaire construction\", section on question wording"
+  },
+  {
+   "stem": "A draft questionnaire opens with: \"Don't you agree that every responsible parent should enrol a child in an ECD centre?\" According to the Wikipedia article on questionnaire construction, what is the main flaw?",
+   "source": "Wikipedia, \"Questionnaire construction\", section on question wording"
+  },
+  {
+   "stem": "NCD wants to ask caregivers about physical punishment of children at home. According to the Wikipedia article on questionnaire construction, which statement about telephone interviews should guide the choice of survey mode?",
+   "source": "Wikipedia, \"Questionnaire construction\", section on methods of collection"
+  },
+  {
+   "stem": "NCD asks caregivers: \"On a scale from 1 to 10, with 10 the most useful, how useful was the radio programme?\" According to the Wikipedia article on questionnaire construction, which type of closed-ended question is this?",
+   "source": "Wikipedia, \"Questionnaire construction\", section Types of questions"
+  },
+  {
+   "stem": "NCD wants the views of families caring for children with rare disabilities who are not on any register. Wikipedia says one sampling approach is particularly useful where the population is hidden or difficult to enumerate. Which approach is it?",
+   "source": "Wikipedia, \"Sampling (statistics)\", section Snowball sampling"
+  },
+  {
+   "stem": "A baseline survey finds that 42% of caregivers wash their hands with soap at critical times. After a campaign, the endline survey finds 58%. Using relative change = (endline - baseline) / baseline x 100, which statement is correct?",
+   "source": "Calculation from the stated formula; baseline and endline figures are illustrative"
+  },
+  {
+   "stem": "A draft question for caregivers reads: \"Do you disagree that the ECD radio drama was not useful?\" According to the Wikipedia article on questionnaire construction, what should be done with such double negatives?",
+   "source": "Wikipedia, \"Questionnaire construction\", section on question wording"
+  },
+  {
+   "stem": "Under Article 11 of the Presidential Order of 28/08/2020 establishing the National Child Development Agency, what is the Board of Directors of NCD?",
+   "source": "Presidential Order establishing the National Child Development Agency, OG Special of 04/09/2020, Art 11"
+  },
+  {
+   "stem": "Which of the following is a duty of the Chairperson of the Board of Directors of NCD under Article 12 of the Order?",
+   "source": "Presidential Order establishing the National Child Development Agency, Art 12"
+  },
+  {
+   "stem": "Which of the following is NOT one of the reasons for loss of membership of the Board of Directors of NCD listed in Article 14 of the Order?",
+   "source": "Presidential Order establishing the National Child Development Agency, Art 14"
+  },
+  {
+   "stem": "Under Article 16 of the Order, the Board of Directors of NCD may invite any person from whom it seeks advice on an item on the agenda. What may the invited person do?",
+   "source": "Presidential Order establishing the National Child Development Agency, Art 16"
+  },
+  {
+   "stem": "Under Article 19 of the Order, many or all members of the Board of Directors of NCD have an interest in an issue, so that no decision can be taken. Who decides on the issue, and within how many days?",
+   "source": "Presidential Order establishing the National Child Development Agency, Art 19"
+  },
+  {
+   "stem": "Under Article 9 of Law n° 04/2013 of 08/02/2013 relating to access to information, in which languages and by what means may information be requested?",
+   "source": "Law n° 04/2013 of 08/02/2013 relating to access to information, OG n° 10 of 11/03/2013, Art 9"
+  },
+  {
+   "stem": "Under Article 11 of Law n° 04/2013, what determines the time limit for the provision of information, or for the explanations given when a request is refused?",
+   "source": "Law n° 04/2013, Art 11 (examining an application for information)"
+  },
+  {
+   "stem": "Which target of the Sustainable Development Goals, according to the United Nations, aims to ensure by 2030 that all girls and boys have access to quality early childhood development, care and pre-primary education so that they are ready for primary education?",
+   "source": "United Nations, Department of Economic and Social Affairs, \"Goal 4\", sdgs.un.org (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the children's version of Article 12, \"Respect for children's views\", what do children have the right to do?",
+   "source": "UNICEF, \"Children's version of the Convention on the Rights of the Child\", Art 12 (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the children's version of Article 13, \"Sharing thoughts freely\", in what ways may children share what they learn, think and feel?",
+   "source": "UNICEF, \"Children's version of the Convention on the Rights of the Child\", Art 13"
+  },
+  {
+   "stem": "According to the children's version of Article 16, \"Protection of privacy\", which things must the law protect from any attack?",
+   "source": "UNICEF, \"Children's version of the Convention on the Rights of the Child\", Art 16"
+  },
+  {
+   "stem": "According to the children's version of Article 17, \"Access to information\", what should governments encourage the media to do?",
+   "source": "UNICEF, \"Children's version of the Convention on the Rights of the Child\", Art 17"
+  },
+  {
+   "stem": "According to the children's version of Article 42, \"Everyone must know children's rights\", what should governments do?",
+   "source": "UNICEF, \"Children's version of the Convention on the Rights of the Child\", Art 42"
+  },
+  {
+   "stem": "According to the article, what is true of a simple random sample of a given size?",
+   "source": "Wikipedia, \"Sampling (statistics)\", section Simple random sampling"
+  },
+  {
+   "stem": "In systematic sampling, selection starts at a random point and then takes every kth element of an ordered list, with k = population size / sample size. NCD has a list of 1,500 ECD centres and wants a sample of 50. What is k?",
+   "source": "Wikipedia, \"Sampling (statistics)\", section Systematic sampling (k = population size / sample size)"
+  },
+  {
+   "stem": "According to the article, which is one of the potential benefits of stratified sampling?",
+   "source": "Wikipedia, \"Sampling (statistics)\", section Stratified sampling"
+  },
+  {
+   "stem": "Compared with simple random sampling, what does the article say cluster sampling generally requires to achieve the same level of accuracy?",
+   "source": "Wikipedia, \"Sampling (statistics)\", section Cluster sampling"
+  },
+  {
+   "stem": "Why does the article classify quota sampling as a nonprobability method, even though the population is first segmented into mutually exclusive subgroups as in stratified sampling?",
+   "source": "Wikipedia, \"Sampling (statistics)\", section Quota sampling"
+  }
+ ],
+ "communication-officer-ncd-mock-exam-3": [
+  {
+   "stem": "According to the Wikipedia article on Gestalt psychology, what does the law of closure state?",
+   "source": "Wikipedia, \"Gestalt psychology\", section Law of closure (read 2026-12-08)"
+  },
+  {
+   "stem": "According to Wikipedia, the fundamental principle of perceptual grouping for Gestalt psychologists is the law of Prägnanz. By what other name is it known?",
+   "source": "Wikipedia, \"Gestalt psychology\", section Perceptual grouping - the law of Prägnanz"
+  },
+  {
+   "stem": "According to Wikipedia, which Danish psychologist carried out the pioneering work on figure-ground organisation, in which the perceptual field is structured into a figure and a background?",
+   "source": "Wikipedia, \"Gestalt psychology\", section Figure-ground organization"
+  },
+  {
+   "stem": "According to Wikipedia, which three psychologists founded Gestalt psychology in the early twentieth century?",
+   "source": "Wikipedia, \"Gestalt psychology\", section History"
+  },
+  {
+   "stem": "Through a series of experiments Max Wertheimer found that an observer of a pair of alternating bars of light can see an illusion of movement between them. What did he call this perception of motion absent any moving object?",
+   "source": "Wikipedia, \"Gestalt psychology\", section History (phi phenomenon)"
+  },
+  {
+   "stem": "According to Edward Tufte, as reported in the Wikipedia article on data and information visualization, which ratio should be maximised in a graphic?",
+   "source": "Wikipedia, \"Data and information visualization\", section on principles (Tufte)"
+  },
+  {
+   "stem": "According to the Wikipedia article on data and information visualization, citing Cleveland and McGill, which graphical forms outperform pie charts for making comparisons?",
+   "source": "Wikipedia, \"Data and information visualization\", section on principles (Cleveland and McGill)"
+  },
+  {
+   "stem": "According to the Wikipedia article on data and information visualization, the Minard diagram shows the losses suffered by Napoleon's army in the 1812-1813 period. How many variables does it plot?",
+   "source": "Wikipedia, \"Data and information visualization\", section on principles (Minard diagram)"
+  },
+  {
+   "stem": "According to the Wikipedia article on DMARC, what does SPF (Sender Policy Framework) check?",
+   "source": "Wikipedia, \"DMARC\", section Alignment (SPF)"
+  },
+  {
+   "stem": "According to the Wikipedia article on DMARC, what does DKIM (DomainKeys Identified Mail) allow?",
+   "source": "Wikipedia, \"DMARC\", section Alignment (DKIM)"
+  },
+  {
+   "stem": "According to the Wikipedia article on email marketing, what is opt-in email advertising, also called permission marketing?",
+   "source": "Wikipedia, \"Email marketing\", section on opt-in email advertising"
+  },
+  {
+   "stem": "According to the Wikipedia article on Dublin Core, how many terms did the Dublin Core vocabulary published in 1999 consist of?",
+   "source": "Wikipedia, \"Dublin Core\", section Core elements"
+  },
+  {
+   "stem": "Where was the 1995 workshop, hosted by OCLC and the National Center for Supercomputing Applications, from which the Dublin Core metadata set arose?",
+   "source": "Wikipedia, \"Dublin Core\", section History"
+  },
+  {
+   "stem": "Which international standard, published in 2017, covers the Dublin Core \"Core\" elements, according to the Wikipedia article on Dublin Core?",
+   "source": "Wikipedia, \"Dublin Core\", section History (2017 entry)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the original 15 Dublin Core elements listed in Wikipedia?",
+   "source": "Wikipedia, \"Dublin Core\", sections Core elements and Qualified Dublin Core"
+  },
+  {
+   "stem": "The \"Dumb-Down Principle\" is the guiding principle for qualifying Dublin Core elements. What does it say an application that does not understand a specific element refinement should do?",
+   "source": "Wikipedia, \"Dublin Core\", section Qualified Dublin Core"
+  },
+  {
+   "stem": "According to the Wikipedia article on records management, what is an active record?",
+   "source": "Wikipedia, \"Records management\", section on active records"
+  },
+  {
+   "stem": "The Wikipedia article on records management says retrieval requirements are most pressing in which contexts?",
+   "source": "Wikipedia, \"Records management\", section on retrieval"
+  },
+  {
+   "stem": "Among the elements of the harm limitation principle listed in the Wikipedia article on journalism ethics and standards, journalists are told to be cautious about identifying which persons?",
+   "source": "Wikipedia, \"Journalism ethics and standards\", section Harm limitation principle"
+  },
+  {
+   "stem": "According to the harm limitation principle in the Wikipedia article on journalism ethics and standards, what alone can justify intrusion into anyone's privacy?",
+   "source": "Wikipedia, \"Journalism ethics and standards\", section Harm limitation principle"
+  },
+  {
+   "stem": "According to Wikipedia, on which date was the first version of the Berne Convention signed?",
+   "source": "Wikipedia, \"Berne Convention\", section History"
+  },
+  {
+   "stem": "Which of the following countries was among the original signatories of the first Berne Convention in 1886, according to Wikipedia?",
+   "source": "Wikipedia, \"Berne Convention\", section History"
+  },
+  {
+   "stem": "On an NCD poster, each photograph of a parenting session is separated from its caption by a wide gap, while the captions sit close to the next photograph, so readers match photographs to the wrong captions. Which Gestalt law, as described in Wikipedia, explains why readers group the caption with the nearer picture?",
+   "source": "Wikipedia, \"Gestalt psychology\", section Law of proximity"
+  },
+  {
+   "stem": "A designer adds a three-dimensional perspective effect and a decorative background to a bar chart in an NCD report. According to Tufte, as reported in Wikipedia, what is such extraneous decoration called?",
+   "source": "Wikipedia, \"Data and information visualization\", section on principles (chartjunk)"
+  },
+  {
+   "stem": "In an NCD chart, one bar must be spotted instantly among twelve. According to the Wikipedia article on data and information visualization, which change takes advantage of pre-attentive processing?",
+   "source": "Wikipedia, \"Data and information visualization\", section on pre-attentive attributes"
+  },
+  {
+   "stem": "Someone is sending e-mails that falsely appear to come from NCD's domain. NCD publishes a DMARC policy, and wants receiving servers to refuse messages that fail both SPF and DKIM checks instead of delivering them. According to the Wikipedia article on DMARC, which policy action does this?",
+   "source": "Wikipedia, \"DMARC\", opening section (policy: reject or quarantine)"
+  },
+  {
+   "stem": "The Officer adds Dublin Core metadata to a photograph on the NCD website. Which Dublin Core element should hold the name of the person who made the photograph?",
+   "source": "Wikipedia, \"Dublin Core\", section Core elements (creator)"
+  },
+  {
+   "stem": "During an audit, NCD staff cannot find an old e-mail approving a purchase. According to the Wikipedia article on records management, retrieval becomes particularly complex for which records?",
+   "source": "Wikipedia, \"Records management\", section on retrieval"
+  },
+  {
+   "stem": "A caregiver forgets the password of her account on the NCD parenting portal and clicks \"reset password\". The e-mail that the portal then sends is triggered by her own action. According to the Wikipedia article on email marketing, what type of e-mail is it?",
+   "source": "Wikipedia, \"Email marketing\", section Types (transactional emails, direct emails)"
+  },
+  {
+   "stem": "The Officer wants to photograph and interview a family that has just lost a young child, for an NCD story. Which element of the harm limitation principle in the Wikipedia article on journalism ethics and standards applies most directly?",
+   "source": "Wikipedia, \"Journalism ethics and standards\", section Harm limitation principle"
+  },
+  {
+   "stem": "NCD wants to reproduce an illustration made by an author from another country that is party to the Berne Convention. According to Wikipedia, how must each party to the Convention treat works of authors from other parties?",
+   "source": "Wikipedia, \"Berne Convention\", section on national treatment"
+  },
+  {
+   "stem": "NCD keeps original signed agreements with its partners. According to the Wikipedia article on records management, what kind of storage may more sensitive or vital paper records require?",
+   "source": "Wikipedia, \"Records management\", section on storage of physical records"
+  },
+  {
+   "stem": "According to the Wikipedia article on the African Charter on the Rights and Welfare of the Child (ACRWC), in which year did the Charter enter into force?",
+   "source": "Wikipedia, \"African Charter on the Rights and Welfare of the Child\", opening section"
+  },
+  {
+   "stem": "According to the Wikipedia article on the ACRWC, when must a State that has ratified the Charter submit its initial report to the African Committee of Experts, and how often afterwards?",
+   "source": "Wikipedia, \"African Charter on the Rights and Welfare of the Child\", section on state party reports"
+  },
+  {
+   "stem": "The preamble of Law n° 71/2018 relating to the protection of the child recalls the UN Convention on the Rights of the Child of 20 November 1989. By which Presidential Order does it say the Convention was ratified?",
+   "source": "Law n° 71/2018 of 31/08/2018 relating to the protection of the child, OG 37 bis of 10/09/2018, preamble"
+  },
+  {
+   "stem": "The preamble of Law n° 71/2018 also recalls the African Charter on the rights and welfare of the child of 11 June 1990. By which Presidential Order does it say the Charter was ratified?",
+   "source": "Law n° 71/2018, preamble (Pursuant to the African Charter on the rights and welfare of the child)"
+  },
+  {
+   "stem": "Under Article 13 of Law n° 04/2013 relating to access to information, which private organs does the Law apply to?",
+   "source": "Law n° 04/2013 of 08/02/2013, OG n° 10 of 11/03/2013, Art 13"
+  },
+  {
+   "stem": "Under Article 14 of Law n° 04/2013, any interested person may ask a competent court to order a private organ to which the Law does not apply to provide some information. In whose interest must the information be required?",
+   "source": "Law n° 04/2013, Art 14 (access to information in a private organ to which the Law does not apply)"
+  },
+  {
+   "stem": "Under Article 13 of the Presidential Order establishing the National Child Development Agency, what is a duty of the Deputy Chairperson of the Board of Directors of NCD?",
+   "source": "Presidential Order establishing the National Child Development Agency, OG Special of 04/09/2020, Art 13"
+  },
+  {
+   "stem": "Article 27 of the Presidential Order establishing NCD entrusts its implementation to the Prime Minister and to which Ministers?",
+   "source": "Presidential Order establishing the National Child Development Agency, Art 27"
+  },
+  {
+   "stem": "Under Article 19 of Law n° 71/2018, what does a child who seeks to obtain refugee status or is recognised as a refugee receive, whether alone or accompanied by his or her parents or any other person?",
+   "source": "Law n° 71/2018 of 31/08/2018 relating to the protection of the child, Art 19 (refugee child)"
+  },
+  {
+   "stem": "According to Article 23 of Law n° 71/2018, what is the consequence of failing to mention in a sentence the elements of the child's personality that justify it?",
+   "source": "Law n° 71/2018, Art 23 (child under prosecution)"
+  },
+  {
+   "stem": "What is the maximum term of imprisonment for a person who shows a child pornographic images or sounds, under Article 33 of Law n° 71/2018?",
+   "source": "Law n° 71/2018, Art 33 (showing a child pornographic images or sounds)"
+  },
+  {
+   "stem": "Under Article 34 of Law n° 71/2018, what is the fine for a person who records a picture or the voice of a child, if it is of a pornographic nature?",
+   "source": "Law n° 71/2018, Art 34 (recording a child's pornographic picture or voice)"
+  },
+  {
+   "stem": "Under Article 35 of Law n° 71/2018, what is the fine for a person who displays, sells, rents, disseminates or distributes pornographic material involving children?",
+   "source": "Law n° 71/2018, Art 35 (advertising children pornographic images)"
+  },
+  {
+   "stem": "According to the web.dev page \"Web Vitals\", which three metrics are the Core Web Vitals?",
+   "source": "web.dev, \"Web Vitals\" (read 2026-12-08)"
+  },
+  {
+   "stem": "To provide a good user experience, within how long of when the page first starts loading should the Largest Contentful Paint occur, according to the page?",
+   "source": "web.dev, \"Web Vitals\", section Core Web Vitals"
+  },
+  {
+   "stem": "What Interaction to Next Paint value does the page give as the threshold for a good user experience?",
+   "source": "web.dev, \"Web Vitals\", section Core Web Vitals"
+  },
+  {
+   "stem": "What Cumulative Layout Shift value does the page recommend that pages maintain, to measure visual stability?",
+   "source": "web.dev, \"Web Vitals\", section Core Web Vitals"
+  },
+  {
+   "stem": "At which point of the distribution of page loads does the page say a good threshold should be measured to ensure that most users meet the targets, so that a page passes only if all three metrics meet them?",
+   "source": "web.dev, \"Web Vitals\", section Core Web Vitals"
+  }
  ]
 }
