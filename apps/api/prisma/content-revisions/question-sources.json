@@ -71288,5 +71288,611 @@
    "stem": "In its maintenance advice, what does the sheet say that noisy or vibrating ventilation fans can indicate?",
    "source": "HSE COSHH essentials in ceramics: Silica, CR2 Casting (control approach 1, general ventilation; published 03/2019), Maintenance, examination and testing"
   }
+ ],
+ "communication-specialist-rppa-mock-exam-5": [
+  {
+   "stem": "According to the Wikipedia article on market segmentation, which of the following is a variable used in geographic segmentation?",
+   "source": "Wikipedia, \"Market segmentation\", segmentation bases (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on market segmentation, how is psychographic segmentation measured?",
+   "source": "Wikipedia, \"Market segmentation\", psychographic segmentation (read 2026-12-08)"
+  },
+  {
+   "stem": "The OpenStax textbook Principles of Marketing (section on essential factors in effective market segmentation) remembers the criteria for effective segments with the acronym ADAMS. Which of the following is NOT one of them?",
+   "source": "OpenStax, Principles of Marketing, section 5.4 'Essential Factors in Effective Market Segmentation' (openstax.org/books/principles-marketing/pages/5-4-essential-factors-in-effective-market-segmentation, read 2026-12-08)"
+  },
+  {
+   "stem": "In the segmentation, targeting and positioning (STP) process described in the Wikipedia article on market segmentation, what does targeting comprise?",
+   "source": "Wikipedia, \"Market segmentation\", segmentation, targeting and positioning (read 2026-12-08)"
+  },
+  {
+   "stem": "In the OpenStax textbook Principles of Marketing, which question does the criterion 'actionable' ask about a segment?",
+   "source": "OpenStax, Principles of Marketing, section 5.4 'Essential Factors in Effective Market Segmentation' (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on market segmentation, which base divides consumers into groups according to their observed behaviours?",
+   "source": "Wikipedia, \"Market segmentation\", behavioural segmentation (read 2026-12-08)"
+  },
+  {
+   "stem": "In the Wikipedia article on the AIDA model, at which stage does the consumer \"develop a favorable disposition towards the brand\"?",
+   "source": "Wikipedia, \"AIDA (marketing)\", the four stages (read 2026-12-08)"
+  },
+  {
+   "stem": "The Wikipedia article on AIDA describes hierarchy-of-effects models as following a cognition, affect, behaviour sequence. Which AIDA stages does it place in the affective group?",
+   "source": "Wikipedia, \"AIDA (marketing)\", cognitive, affective and behavioural mapping (read 2026-12-08)"
+  },
+  {
+   "stem": "Which criticism of the AIDA model does the Wikipedia article make?",
+   "source": "Wikipedia, \"AIDA (marketing)\", criticisms (read 2026-12-08)"
+  },
+  {
+   "stem": "The Wikipedia article on AIDA lists the variant AIDAS. What does it add after the Action stage?",
+   "source": "Wikipedia, \"AIDA (marketing)\", extensions and variants (read 2026-12-08)"
+  },
+  {
+   "stem": "In the Google Analytics Help reference on dimensions and metrics for Google Analytics 4, what does the metric \"views\" count?",
+   "source": "Google Analytics Help, \"[GA4] Dimensions and metrics\", Views (read 2026-12-08)"
+  },
+  {
+   "stem": "In Google Analytics 4, what is the bounce rate according to Google Analytics Help?",
+   "source": "Google Analytics Help, \"[GA4] Dimensions and metrics\" and \"[GA4] Engagement rate and bounce rate\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Google Analytics Help says an engaged session is a session that meets any of three criteria. Which of the following is NOT one of them?",
+   "source": "Google Analytics Help, \"[GA4] Engagement rate and bounce rate\", engaged session (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Google Analytics Help reference on dimensions and metrics, new users are the new unique user IDs that logged which event?",
+   "source": "Google Analytics Help, \"[GA4] Dimensions and metrics\", New users (read 2026-12-08)"
+  },
+  {
+   "stem": "Which definition does the Google Analytics Help reference on dimensions and metrics give for total users?",
+   "source": "Google Analytics Help, \"[GA4] Dimensions and metrics\", Total users (read 2026-12-08)"
+  },
+  {
+   "stem": "How does Mailchimp's help page on open and click rates define the open rate?",
+   "source": "Mailchimp Help, \"About Open and Click Rates\" (read 2026-12-08)"
+  },
+  {
+   "stem": "How does Mailchimp's help page on open and click rates define the click rate?",
+   "source": "Mailchimp Help, \"About Open and Click Rates\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Why does Mailchimp say that its open rate is not 100% accurate?",
+   "source": "Mailchimp Help, \"About Open and Click Rates\" (read 2026-12-08)"
+  },
+  {
+   "stem": "A recipient clicks a link in an e-mail for which no open was recorded. According to Mailchimp's help page on open and click rates, how does Mailchimp treat such a click?",
+   "source": "Mailchimp Help, 'About Open and Click Rates' (mailchimp.com/help/about-open-and-click-rates/, read 2026-12-08)"
+  },
+  {
+   "stem": "What does Mailchimp's help page on open and click rates say about bot activity, including Apple Mail Privacy Protection?",
+   "source": "Mailchimp Help, \"About Open and Click Rates\" (read 2026-12-08)"
+  },
+  {
+   "stem": "In March the RPPA website recorded 18,000 sessions, of which 11,520 were engaged sessions. Using the Google Analytics 4 definitions, what are the engagement rate and the bounce rate?",
+   "source": "Google Analytics Help, \"[GA4] Dimensions and metrics\" (engagement rate, bounce rate); calculation by the writer"
+  },
+  {
+   "stem": "A visitor opens the \"Tenders\" page of the RPPA website, leaves after 8 seconds without opening another page, and no key event is recorded. How does Google Analytics 4 treat this session?",
+   "source": "Google Analytics Help, \"[GA4] Engagement rate and bounce rate\", engaged session criteria (read 2026-12-08)"
+  },
+  {
+   "stem": "A visitor opens the Guidelines page of the RPPA website, then the Tenders page, and leaves 6 seconds after arriving. No key event is recorded. How does Google Analytics 4 treat this session?",
+   "source": "Google Analytics Help, 'Engagement rate and bounce rate' (support.google.com/analytics/answer/12195621, read 2026-12-08)"
+  },
+  {
+   "stem": "The Google Analytics Help reference defines \"sessions per active user\" as the average number of sessions per active user. In April the RPPA site recorded 24,000 sessions from 8,000 active users. What is the figure?",
+   "source": "Google Analytics Help, \"[GA4] Dimensions and metrics\", Sessions per active user (read 2026-12-08); calculation by the writer"
+  },
+  {
+   "stem": "RPPA sent a newsletter to 10,000 addresses. 400 messages bounced, so 9,600 were delivered; 2,400 recipients opened the email and 480 clicked at least one link. Using Mailchimp's definitions, what are the open rate and the click rate?",
+   "source": "Mailchimp Help, \"About Open and Click Rates\" (delivered emails as base); calculation by the writer"
+  },
+  {
+   "stem": "RPPA builds three lists: suppliers registered in Rubavu and Nyagatare Districts; firms whose owners are women under 35; bidders who log in to the e-procurement portal more than ten times a month. Which segmentation bases do the three lists use, in this order?",
+   "source": "Wikipedia, \"Market segmentation\", segmentation bases (read 2026-12-08)"
+  },
+  {
+   "stem": "An RPPA web page explains the benefits of supplier registration and shows how registration fits into the normal routine of a small firm. According to the Wikipedia description of the AIDA stages, which stage does this page serve?",
+   "source": "Wikipedia, \"AIDA (marketing)\", the four stages (read 2026-12-08)"
+  },
+  {
+   "stem": "RPPA plans 40 posts for the quarter and divides them among the AIDA stages in the ratio Attention : Interest : Desire : Action = 4 : 3 : 2 : 1. How many posts are planned for Interest and Action together?",
+   "source": "Wikipedia, \"AIDA (marketing)\", stages; calculation by the writer"
+  },
+  {
+   "stem": "The brand manual of RPPA gives its blue as #09C. The web developer needs the six-digit form. According to the Wikipedia article on web colours, what is the six-digit form?",
+   "source": "Wikipedia, \"Web colors\", hex triplet shorthand (read 2026-12-08)"
+  },
+  {
+   "stem": "The brand manual of RPPA gives a dark blue as the hexadecimal triplet #2E5A88. According to the Wikipedia article on web colours, the three bytes are the red, green and blue components in that order, each from 00 to FF. What are the decimal values of red, green and blue?",
+   "source": "Wikipedia, 'Web colors', hex triplet (read 2026-12-08); arithmetic checked"
+  },
+  {
+   "stem": "Why was the 216-colour 'web-safe' palette created, according to the Wikipedia article on web colours?",
+   "source": "Wikipedia, 'Web colors', web-safe colors (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on spot color, what is a spot color?",
+   "source": "Wikipedia, 'Spot color' (read 2026-12-08)"
+  },
+  {
+   "stem": "The brand manual of RPPA asks that its blue looks identical on banners, folders and pens ordered from different printers over several years. According to the Wikipedia article on spot color, which approach suits this need?",
+   "source": "Wikipedia, 'Spot color' (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on web colours, how many colours can be specified with a six-digit hexadecimal triplet in the sRGB gamut?",
+   "source": "Wikipedia, \"Web colors\", hex triplet (read 2026-12-08)"
+  },
+  {
+   "stem": "The 216 \"web-safe\" colours were built from how many equally spaced levels in each of the red, green and blue channels?",
+   "source": "Wikipedia, \"Web colors\", web-safe colors (read 2026-12-08)"
+  },
+  {
+   "stem": "Under Article 9 of the Presidential Order governing RPPA, how many members does the Board of Directors have and what is their term of office?",
+   "source": "Presidential Order n° 052/01 of 02/08/2023 governing RPPA, Art 9 (OG Special 03/08/2023, English column)"
+  },
+  {
+   "stem": "How does Article 11 of the Presidential Order governing RPPA describe the Board of Directors?",
+   "source": "Presidential Order n° 052/01 of 02/08/2023 governing RPPA, Art 11 (OG Special 03/08/2023, English column)"
+  },
+  {
+   "stem": "Which of the following is a responsibility of the Vice Chairperson of the Board of Directors of RPPA under Article 13 of the Presidential Order?",
+   "source": "Presidential Order n° 052/01 of 02/08/2023 governing RPPA, Arts 12 and 13 (OG Special 03/08/2023, English column)"
+  },
+  {
+   "stem": "According to Article 21 of the Presidential Order governing RPPA, what does the Executive Organ comprise?",
+   "source": "Presidential Order n° 052/01 of 02/08/2023 governing RPPA, Art 21 (OG Special 03/08/2023, English column)"
+  },
+  {
+   "stem": "Under Article 23(1) of the Presidential Order governing RPPA, what power does the Director General hold?",
+   "source": "Presidential Order n° 052/01 of 02/08/2023 governing RPPA, Art 23(1) (OG Special 03/08/2023, English column)"
+  },
+  {
+   "stem": "Under Article 36 of Law n° 031/2022, how are bids opened?",
+   "source": "Law n° 031/2022 of 21/11/2022, Art 36 (OG Special 22/11/2022, English column)"
+  },
+  {
+   "stem": "Under Article 38 of Law n° 031/2022, when is a bid responsive?",
+   "source": "Law n° 031/2022 of 21/11/2022, Art 38 (OG Special 22/11/2022, English column)"
+  },
+  {
+   "stem": "Under the last paragraphs of Article 39 of Law n° 031/2022, who is the successful bidder, and in which case does that rule not apply?",
+   "source": "Law n° 031/2022 of 21/11/2022, Art 39 (OG Special 22/11/2022, English column)"
+  },
+  {
+   "stem": "According to Article 40 of Law n° 031/2022, which step must the procuring entity take after the analysis of bids and before awarding the tender?",
+   "source": "Law n° 031/2022 of 21/11/2022, Art 40 (OG Special 22/11/2022, English column)"
+  },
+  {
+   "stem": "Which statement about requests for clarification during the evaluation of bids is correct under Article 41 of Law n° 031/2022?",
+   "source": "Law n° 031/2022 of 21/11/2022, Art 41 (OG Special 22/11/2022, English column)"
+  },
+  {
+   "stem": "How does the Nielsen Norman Group article define a persona?",
+   "source": "Nielsen Norman Group, \"Personas Make Users Memorable\" (read 2026-12-08)"
+  },
+  {
+   "stem": "On what basis does the article say personas must be built?",
+   "source": "Nielsen Norman Group, \"Personas Make Users Memorable\" (read 2026-12-08)"
+  },
+  {
+   "stem": "How does the article describe the way clear characters begin to form when personas are created from research data?",
+   "source": "Nielsen Norman Group, \"Personas Make Users Memorable\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Why does the article say persona creation is best done as a team?",
+   "source": "Nielsen Norman Group, \"Personas Make Users Memorable\" (read 2026-12-08)"
+  },
+  {
+   "stem": "Which statement agrees with the article on the details and the use of a persona?",
+   "source": "Nielsen Norman Group, \"Personas Make Users Memorable\" (read 2026-12-08)"
+  }
+ ],
+ "communication-and-mass-education-specialist-ncd-mock-exam-5": [
+  {
+   "stem": "In the UNICEF module \"School Readiness and Transitions\" (a companion to the Child Friendly Schools Manual), school readiness is defined by three interlinked dimensions. Which are they?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 1, Defining school readiness, p. 3"
+  },
+  {
+   "stem": "According to the UNICEF module on school readiness, which activities does a ready family carry out with its children as part of the learning environment at home?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 1, the \"ready families\" dimension, p. 4"
+  },
+  {
+   "stem": "Which practice does the UNICEF module on school readiness associate with a ready school?",
+   "source": "UNICEF, 'School Readiness and Transitions', a companion to the Child Friendly Schools Manual (2012), chapter 1 (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the UNICEF module on school readiness, which three factors should be present for a child to get the most benefit from play?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 3, Play: a desired principle for learning, p. 10"
+  },
+  {
+   "stem": "In the UNICEF module on school readiness, what is the technique known as \"scaffolding\"?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 3, Play: a desired principle for learning, p. 11"
+  },
+  {
+   "stem": "In the UNICEF module on school readiness, continuity has two parts. Which two?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 3, Continuity: a desired principle for programmes and services, p. 11"
+  },
+  {
+   "stem": "What does the UNICEF module on school readiness say about children aged 6 to 8 who learn in their mother tongue, compared with children instructed in the official language earlier or exclusively?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 3, Family environment and school environment continuity, p. 13"
+  },
+  {
+   "stem": "At which three developmental points does the UNICEF module say the benefits of school readiness are most profound?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 2, Benefits and costs, p. 7"
+  },
+  {
+   "stem": "The UNICEF module on school readiness describes a gap in coverage of early childhood programmes in many parts of the world. Which gap is it?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 2, Costs of inaction, p. 8"
+  },
+  {
+   "stem": "Which of the following is listed in the UNICEF module among the broad domains of development and learning that determine children's success in school?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 1, the \"ready children\" dimension, p. 4"
+  },
+  {
+   "stem": "The CDC \"Learn the Signs. Act Early.\" milestones page (reviewed 17 February 2026) has a checklist for each of twelve ages. For which of the following ages is there NO checklist?",
+   "source": "CDC, \"Learn the Signs. Act Early.\" developmental milestones, cdc.gov/act-early/milestones (read 2026-12-08)"
+  },
+  {
+   "stem": "In the CDC milestone checklists, what are milestones said to be?",
+   "source": "CDC, milestone checklist for 3 years, cdc.gov/act-early/milestones/3-years.html (read 2026-12-08)"
+  },
+  {
+   "stem": "The CDC milestones page says the American Academy of Pediatrics recommends general developmental screening with standardized, validated tools at which ages?",
+   "source": "CDC, \"Learn the Signs. Act Early.\" developmental milestones, cdc.gov/act-early/milestones (read 2026-12-08)"
+  },
+  {
+   "stem": "What does the CDC say about the relationship between its milestone checklists and developmental screening?",
+   "source": "CDC, milestone checklist for 3 years, cdc.gov/act-early/milestones/3-years.html (read 2026-12-08)"
+  },
+  {
+   "stem": "The CDC milestone checklists group milestones into four categories. Which of the following is NOT one of them?",
+   "source": "CDC, milestone checklists for 6 months, 1 year, 2 years, 3 years and 4 years, cdc.gov/act-early/milestones (read 2026-12-08)"
+  },
+  {
+   "stem": "Which of the following is listed in the CDC milestone checklist for 6 months (page reviewed 17 February 2026)?",
+   "source": "CDC, milestone checklists for 6 months, 1 year, 2 years and 3 years, cdc.gov/act-early/milestones (read 2026-12-08)"
+  },
+  {
+   "stem": "Which of the following is listed in the CDC milestone checklist for 1 year (page reviewed 17 February 2026)?",
+   "source": "CDC, milestone checklists for 1 year, 2 years, 3 years and 4 years, cdc.gov/act-early/milestones (read 2026-12-08)"
+  },
+  {
+   "stem": "Which of the following is listed among the movement and physical development milestones in the CDC milestone checklist for 3 years (page reviewed 17 February 2026)?",
+   "source": "CDC, milestone checklists for 2 years, 3 years and 4 years, cdc.gov/act-early/milestones (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the CDC milestone pages, in which situation should a caregiver act early and talk with the child's doctor?",
+   "source": "CDC, milestone checklists for 1 year, 2 years, 3 years and 4 years, cdc.gov/act-early/milestones (read 2026-12-08)"
+  },
+  {
+   "stem": "If the caregiver or the doctor is still concerned after the caregiver has shared concerns and asked about screening, what do the CDC milestone pages advise next?",
+   "source": "CDC, milestone checklists for 1 year, 2 years and 3 years, cdc.gov/act-early/milestones (read 2026-12-08)"
+  },
+  {
+   "stem": "NCD wants to persuade village leaders that meetings between parents and teachers should use the language that families speak at home. Which finding reported in the UNICEF module on school readiness supports this message?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 3, Family environment and school environment continuity, p. 13"
+  },
+  {
+   "stem": "NCD advises an ECD centre on preparing its oldest children for Grade 1. Which activity does the UNICEF module describe in the \"Step by Step\" transition programme?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 3, continuity between early childhood education and primary school, p. 12"
+  },
+  {
+   "stem": "A community is choosing a site for a new ECD centre and asks NCD what to check. Which question does the UNICEF module on school readiness say should be asked about the location?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 4, Location of learning space, p. 15"
+  },
+  {
+   "stem": "NCD writes a radio line to show parents that a young child's nutrition matters for later school life. Which statement agrees with the UNICEF module on school readiness?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 1, School readiness within holistic child development, p. 6"
+  },
+  {
+   "stem": "A grandmother tells NCD volunteers that children who play at being a teacher or a driver are wasting their time. Which reply agrees with the UNICEF module on school readiness?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 3, Play: a desired principle for learning, p. 10"
+  },
+  {
+   "stem": "At a village meeting, a leader says children may start Primary 1 whenever it suits the family. Which point of the UNICEF module on school readiness should NCD stress in reply?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 1, the \"ready families\" dimension, p. 4"
+  },
+  {
+   "stem": "NCD prepares a leaflet for caregivers about screening. According to the CDC milestones page, at which ages does the American Academy of Pediatrics recommend screening specifically for autism?",
+   "source": "CDC, 'Learn the Signs. Act Early.' milestones page (cdc.gov/act-early/milestones/, reviewed 17 February 2026; read 2026-12-08)"
+  },
+  {
+   "stem": "At an ECD centre a caregiver notes that a child tells what comes next in a well-known story and draws a person with three or more body parts. Which CDC checklist age lists these cognitive milestones?",
+   "source": "CDC, milestone checklists for 3 years and 4 years, cdc.gov/act-early/milestones (read 2026-12-08)"
+  },
+  {
+   "stem": "An ECD centre complains that parents rarely come to the centre. According to the UNICEF module on school readiness, which action best builds strong family-school partnerships?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 5, Building strong school and family partnerships, p. 18"
+  },
+  {
+   "stem": "A caregiver at an ECD centre is looking after a child who was maltreated at home. Which practice agrees with the UNICEF module on school readiness?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 6, Role of teachers and key caregivers in creating and supporting a protective environment, p. 19"
+  },
+  {
+   "stem": "The UNICEF module on school readiness says the quality of caregiver and child interaction can be measured in five terms. Which of the following is NOT one of them?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 7, Teachers and school managers for school readiness, p. 21"
+  },
+  {
+   "stem": "The UNICEF module on school readiness names three types of family interaction: harmony, disengagement and enmeshment. Which description fits enmeshed families?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 5, Family, school, community, p. 18"
+  },
+  {
+   "stem": "The UNICEF module applies the protective environment framework to early learning. Which two dimensions does it say are important to incorporate into programming?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 6, Protective environment framework applied to early learning, p. 19"
+  },
+  {
+   "stem": "According to the UNICEF module on school readiness, in which form can individualized modifications be made to let a child with a disability take part in classroom activities?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 4, Children with special needs, p. 16"
+  },
+  {
+   "stem": "NCD wants a message that encourages fathers to take part in early childhood. Which finding does the UNICEF module on school readiness report?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 5, Family engagement: vital for school readiness, p. 18"
+  },
+  {
+   "stem": "What role does the UNICEF module on school readiness give to ECD programmes in breaking patterns of violence?",
+   "source": "UNICEF, School Readiness and Transitions: a companion to the Child Friendly Schools Manual (2012), section 6, p. 19"
+  },
+  {
+   "stem": "According to Article 23 of the Convention on the Rights of the Child (UNICEF children's version), what should governments do for children with disabilities?",
+   "source": "UNICEF, \"Convention on the Rights of the Child: child-friendly version\", Article 23 (unicef.org/child-rights-convention/convention-text-childrens-version, read 2026-12-08)"
+  },
+  {
+   "stem": "According to Article 15 of the Convention on the Rights of the Child (UNICEF children's version), children can join or set up groups and meet with others on which condition?",
+   "source": "UNICEF, \"Convention on the Rights of the Child: child-friendly version\", Article 15 (read 2026-12-08)"
+  },
+  {
+   "stem": "Under the second paragraph of Article 36 of Law n° 71/2018 relating to the protection of the child, what is the penalty when a child is abandoned in a hidden place?",
+   "source": "Law n° 71/2018 of 31/08/2018 relating to the protection of the child, Art 36 (OG n° 37 bis of 10/09/2018)"
+  },
+  {
+   "stem": "Under the third paragraph of Article 36 of Law n° 71/2018, what is the term of imprisonment when the neglect or abandonment of a child results in incurable disease or permanent disability?",
+   "source": "Law n° 71/2018 of 31/08/2018 relating to the protection of the child, Art 36 (OG n° 37 bis of 10/09/2018)"
+  },
+  {
+   "stem": "Under Article 34 of Law n° 058/2021, the supervisory authority may modify a registration certificate before its expiry if it believes that the modification is needed to respond to which of the following?",
+   "source": "Law n° 058/2021 of 13/10/2021, Art 34 (English text; laws.africa/RwandaLII copy of the Official Gazette text, read 2026-12-08)"
+  },
+  {
+   "stem": "Which of the following is a ground on which the supervisory authority may cancel a registration certificate before its date of expiry, under Article 35 of Law n° 058/2021?",
+   "source": "Law n° 058/2021 of 13/10/2021, Art 35 (English text, read 2026-12-08)"
+  },
+  {
+   "stem": "The external video producer used by NCD closes its business and still holds footage that contains personal data. Under Article 51 of Law n° 058/2021, who puts in place the regulation determining the modalities for the migration and management of personal data in case of change or closure of business?",
+   "source": "Law n° 058/2021 of 13/10/2021, Art 51 (English text, read 2026-12-08)"
+  },
+  {
+   "stem": "A person collects health records of children in a way that is contrary to Law n° 058/2021. What penalty does Article 60 provide for collecting or processing sensitive personal data contrary to the Law?",
+   "source": "Law n° 058/2021 of 13/10/2021, Art 60 (English text, read 2026-12-08)"
+  },
+  {
+   "stem": "A data subject asks NCD to erase personal data that NCD has posted in the public domain. What does Article 23 of Law n° 058/2021 require the controller to do about third parties?",
+   "source": "Law n° 058/2021 of 13/10/2021 on the protection of personal data and privacy, Art 23 (Laws.Africa copy, read 2026-12-08)"
+  },
+  {
+   "stem": "How many meals per day does the WHO fact sheet recommend for infants aged 6 to 8 months and for infants aged 9 to 23 months?",
+   "source": "WHO, fact sheet \"Infant and young child feeding\", who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding (page updated 4 August 2026; read 2026-12-08)"
+  },
+  {
+   "stem": "What does the WHO fact sheet advise about feeding a young child during illness?",
+   "source": "WHO, fact sheet \"Infant and young child feeding\", who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding (page updated 4 August 2026; read 2026-12-08)"
+  },
+  {
+   "stem": "According to the WHO fact sheet, what share of a child's energy needs can breast milk provide between 6 and 12 months, and between 12 and 24 months?",
+   "source": "WHO, fact sheet \"Infant and young child feeding\", who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding (page updated 4 August 2026; read 2026-12-08)"
+  },
+  {
+   "stem": "Which advice on supporting breastfeeding mothers does the WHO fact sheet give?",
+   "source": "WHO, fact sheet \"Infant and young child feeding\", who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding (page updated 4 August 2026; read 2026-12-08)"
+  },
+  {
+   "stem": "What does the WHO fact sheet mean by practising responsive feeding when complementary foods are given?",
+   "source": "WHO, fact sheet \"Infant and young child feeding\", who.int/news-room/fact-sheets/detail/infant-and-young-child-feeding (page updated 4 August 2026; read 2026-12-08)"
+  }
+ ],
+ "communication-officer-ncd-mock-exam-5": [
+  {
+   "stem": "According to the Wikipedia article on ascenders in typography, what is an ascender?",
+   "source": "Wikipedia, 'Ascender (typography)' (read 2026-12-08)"
+  },
+  {
+   "stem": "In typography, according to the Wikipedia article on leading, what is leading?",
+   "source": "Wikipedia, \"Leading\" (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on leading, how does text that is set \"solid\", that is with no added leading, appear?",
+   "source": "Wikipedia, \"Leading\" (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on line length, quoting Robert Bringhurst, between how many characters per line do commonly accepted line lengths for print fall, with 66 characters as the ideal?",
+   "source": "Wikipedia, 'Line length' (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on ligatures, why do many typefaces include the ligatures for the letter pairs fi and fl?",
+   "source": "Wikipedia, 'Ligature (writing)' (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on typefaces, how has the term \"font\" historically been defined?",
+   "source": "Wikipedia, \"Typeface\" (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on typefaces, what distinguishes an italic from an oblique?",
+   "source": "Wikipedia, \"Typeface\", italic and oblique (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on typefaces, display type refers to the use of type at large sizes, perhaps how large?",
+   "source": "Wikipedia, \"Typeface\", classification: display (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on typefaces, which of the following sets of typefaces make up a type family?",
+   "source": "Wikipedia, \"Typeface\", type family (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on serifs, what is a serif?",
+   "source": "Wikipedia, \"Serif\" (read 2026-12-08)"
+  },
+  {
+   "stem": "In the diagram of the Wikipedia article on bleed in printing, how is the margin described?",
+   "source": "Wikipedia, 'Bleed (printing)', diagram caption (read 2026-12-08)"
+  },
+  {
+   "stem": "Why does a designer add bleed to the artwork of a leaflet, according to the Wikipedia article on bleed in printing?",
+   "source": "Wikipedia, \"Bleed (printing)\" (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on bleed in printing, how large are bleeds in the imperial system generally?",
+   "source": "Wikipedia, \"Bleed (printing)\" (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on bleed in printing, how large are bleeds in the metric system generally?",
+   "source": "Wikipedia, \"Bleed (printing)\" (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on bleed in printing, which kind of work sometimes requires a larger bleed than the generally used one?",
+   "source": "Wikipedia, \"Bleed (printing)\" (read 2026-12-08)"
+  },
+  {
+   "stem": "In the diagram of the Wikipedia article on bleed in printing, what does the trim line mark?",
+   "source": "Wikipedia, \"Bleed (printing)\", diagram (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on dots per inch, what does DPI describe?",
+   "source": "Wikipedia, \"Dots per inch\" (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on dots per inch, what is true of PPI (pixels per inch) for a digital photograph?",
+   "source": "Wikipedia, \"Dots per inch\" (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on dots per inch, which resolution range is given for inkjet printers?",
+   "source": "Wikipedia, \"Dots per inch\", typical printing values (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on dots per inch, why does a printer often need a DPI considerably higher than the pixels per inch of the image?",
+   "source": "Wikipedia, \"Dots per inch\", dots and pixels (read 2026-12-08)"
+  },
+  {
+   "stem": "In the notation described in the Wikipedia article on leading, what does '12/10' mean?",
+   "source": "Wikipedia, 'Leading' (read 2026-12-08)"
+  },
+  {
+   "stem": "An NCD leaflet sets its text in one very wide column, with far more characters on each line than the usual range. According to the Wikipedia article on line length, what happens to the printed text?",
+   "source": "Wikipedia, 'Line length' (read 2026-12-08)"
+  },
+  {
+   "stem": "For the invitation to an ECD Day, the Officer wants a typeface that imitates handwriting or calligraphy. In the classification of the Wikipedia article on typefaces, which type is this?",
+   "source": "Wikipedia, \"Typeface\", classification: script (read 2026-12-08)"
+  },
+  {
+   "stem": "A table of identification numbers must line up in columns, so every character has to occupy the same width. Which classification of typefaces in the Wikipedia article fits this need?",
+   "source": "Wikipedia, \"Typeface\", classification: monospaced (read 2026-12-08)"
+  },
+  {
+   "stem": "The NCD designer wants a typeface with particularly large serifs. According to the Wikipedia article on typefaces, which design is described as having particularly large serifs?",
+   "source": "Wikipedia, \"Typeface\", classification: slab (read 2026-12-08)"
+  },
+  {
+   "stem": "The Wikipedia article on leading says that \"single\" line spacing is automatically set to about 115% of the font size (1.15 em) in many word processors. An NCD notice is set in 12-point text with single spacing. About how far apart are its baselines?",
+   "source": "Wikipedia, \"Leading\", single and double spacing (read 2026-12-08); calculation by the writer"
+  },
+  {
+   "stem": "In a poster headline the letter \"o\" looks too far from the \"T\" in the pair \"To\". According to the Wikipedia article on kerning, what is the usual fix?",
+   "source": "Wikipedia, \"Kerning\" (read 2026-12-08)"
+  },
+  {
+   "stem": "An NCD poster will be trimmed to A3 (297 mm x 420 mm). The printer asks for a standard bleed of 3 mm on every side. What size should the artwork file be?",
+   "source": "Wikipedia, \"Bleed (printing)\" (a standard bleed of about 3 mm, read 2026-12-08); calculation by the writer"
+  },
+  {
+   "stem": "NCD prints a large-format banner. According to the Wikipedia article on bleed in printing, how much extra is usually allowed on all sides for large-format posters?",
+   "source": "Wikipedia, \"Bleed (printing)\" (read 2026-12-08)"
+  },
+  {
+   "stem": "According to the Wikipedia article on dots per inch, which default display resolution has Microsoft Windows used?",
+   "source": "Wikipedia, 'Dots per inch' (read 2026-12-08)"
+  },
+  {
+   "stem": "The ECD Day page of the NCD website has an address made of random identifiers. What does the Google SEO Starter Guide recommend for the address of a page?",
+   "source": "Google Search Central, \"SEO Starter Guide\" (developers.google.com/search/docs/fundamentals/seo-starter-guide, read 2026-12-08), Organize your site"
+  },
+  {
+   "stem": "The same article of NCD can be reached at two web addresses. According to the Google SEO Starter Guide, which step should the Officer try first?",
+   "source": "Google Search Central, \"SEO Starter Guide\" (developers.google.com/search/docs/fundamentals/seo-starter-guide, read 2026-12-08), Organize your site: duplicate content"
+  },
+  {
+   "stem": "Visitors can post comments with links on an NCD web page. What does the Google SEO Starter Guide suggest for a link that NCD does not trust?",
+   "source": "Google Search Central, \"SEO Starter Guide\" (developers.google.com/search/docs/fundamentals/seo-starter-guide, read 2026-12-08), Make your site interesting and useful: links"
+  },
+  {
+   "stem": "One hour after the Officer changed the title of a page, a colleague checks the search results and sees no change. What does the Google SEO Starter Guide say about the time changes take?",
+   "source": "Google Search Central, \"SEO Starter Guide\" (developers.google.com/search/docs/fundamentals/seo-starter-guide, read 2026-12-08), How long until I see impact in search results"
+  },
+  {
+   "stem": "Which link text follows the advice of the Google SEO Starter Guide on the text of links?",
+   "source": "Google Search Central, \"SEO Starter Guide\" (developers.google.com/search/docs/fundamentals/seo-starter-guide, read 2026-12-08), Link text"
+  },
+  {
+   "stem": "A colleague asks whether the headings of an NCD web page must always follow the order H1, H2, H3 for Google. What does the Google SEO Starter Guide say?",
+   "source": "Google Search Central, \"SEO Starter Guide\" (developers.google.com/search/docs/fundamentals/seo-starter-guide, read 2026-12-08), Influence how your site looks in Google Search: headings"
+  },
+  {
+   "stem": "Under the third paragraph of Article 27 of Law n° 71/2018 relating to the protection of the child, what is the penalty for a person who sells alcoholic beverages or tobacco to a child?",
+   "source": "Law n° 71/2018 of 31/08/2018 relating to the protection of the child, Art 27 (OG n° 37 bis of 10/09/2018)"
+  },
+  {
+   "stem": "Under the second paragraph of Article 29 of Law n° 71/2018, what is the penalty when the involvement of a child in sport activities harmful to his or her health is committed within the framework of a criminal organisation?",
+   "source": "Law n° 71/2018 of 31/08/2018 relating to the protection of the child, Art 29 (OG n° 37 bis of 10/09/2018)"
+  },
+  {
+   "stem": "According to Article 29 of the Convention on the Rights of the Child (UNICEF children's version), what should children's education help them to do?",
+   "source": "UNICEF, \"Convention on the Rights of the Child: child-friendly version\", Article 29 (read 2026-12-08)"
+  },
+  {
+   "stem": "According to Article 30 of the Convention on the Rights of the Child (UNICEF children's version), what right do children have even if their culture, language or religion is not shared by most people in the country where they live?",
+   "source": "UNICEF, \"Convention on the Rights of the Child: child-friendly version\", Article 30 (read 2026-12-08)"
+  },
+  {
+   "stem": "Under Article 12 of Law n° 04/2013, who bears the cost of correcting a person's inaccurate personal information that a public or private body holds?",
+   "source": "Law n° 04/2013 of 08/02/2013, Art 12, OG n° 10 of 11 March 2013 (English column, read 2026-12-08)"
+  },
+  {
+   "stem": "A request concerns a record that has two parts, one that may not be published and one that may. What does Article 4 of Law n° 04/2013 provide?",
+   "source": "Law n° 04/2013 of 08/02/2013 relating to access to information, Art 4, second paragraph (OG n° 10 of 11 March 2013, English column)"
+  },
+  {
+   "stem": "According to Article 5 of Law n° 04/2013, who determines which information could destabilize national security, and how?",
+   "source": "Law n° 04/2013 of 08/02/2013 relating to access to information, Art 5 (OG n° 10 of 11 March 2013, English column)"
+  },
+  {
+   "stem": "How does a person ask for the correction of inaccurate personal information held by a public or private body, according to Article 12 of Law n° 04/2013?",
+   "source": "Law n° 04/2013 of 08/02/2013 relating to access to information, Art 12 (OG n° 10 of 11 March 2013, English column)"
+  },
+  {
+   "stem": "What does Article 15 of Law n° 04/2013 require of a private organ to which the Law applies?",
+   "source": "Law n° 04/2013 of 08/02/2013 relating to access to information, Art 15 (OG n° 10 of 11 March 2013, English column)"
+  },
+  {
+   "stem": "According to the Google SEO Starter Guide, what is a good title for a web page?",
+   "source": "Google Search Central, \"SEO Starter Guide\" (developers.google.com/search/docs/fundamentals/seo-starter-guide, read 2026-12-08), Influence how your site looks in Google Search: title links"
+  },
+  {
+   "stem": "According to the Google SEO Starter Guide, what is a good meta description?",
+   "source": "Google Search Central, \"SEO Starter Guide\" (developers.google.com/search/docs/fundamentals/seo-starter-guide, read 2026-12-08), snippets and meta descriptions"
+  },
+  {
+   "stem": "How does the Google SEO Starter Guide describe alt text?",
+   "source": "Google Search Central, \"SEO Starter Guide\" (developers.google.com/search/docs/fundamentals/seo-starter-guide, read 2026-12-08), Images: alt text"
+  },
+  {
+   "stem": "What does the Google SEO Starter Guide say about the keywords meta tag?",
+   "source": "Google Search Central, \"SEO Starter Guide\" (developers.google.com/search/docs/fundamentals/seo-starter-guide, read 2026-12-08), Things we believe you shouldn't focus on"
+  },
+  {
+   "stem": "What does the Google SEO Starter Guide say about the length of the content of a page?",
+   "source": "Google Search Central, \"SEO Starter Guide\" (developers.google.com/search/docs/fundamentals/seo-starter-guide, read 2026-12-08), Things we believe you shouldn't focus on"
+  }
  ]
 }
