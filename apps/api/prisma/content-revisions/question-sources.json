@@ -69874,5 +69874,409 @@
    "stem": "What can happen if a sand mould holds too much moisture when the molten metal is poured in?",
    "source": "Wikipedia, Sand casting: en.wikipedia.org/wiki/Sand_casting"
   }
+ ],
+ "multimedia-production-teacher-a0-rtb-mock-exam-5": [
+  {
+   "stem": "In a Bayer colour filter array, what share of the filter elements is green, red and blue?",
+   "source": "Bayer filter (Wikipedia): Bryce Bayer, Kodak, US Patent 3,971,065 (1976); half green, one quarter red, one quarter blue"
+  },
+  {
+   "stem": "Why does a Foveon X3 sensor not need demosaicing, unlike a sensor with a Bayer filter?",
+   "source": "Bayer filter (Wikipedia), section on demosaicing and the Foveon X3 sensor"
+  },
+  {
+   "stem": "A landscape photographer focuses the lens at its hyperfocal distance H. Between which distances is the scene then acceptably sharp?",
+   "source": "Hyperfocal distance (Wikipedia): depth of field from H/2 to infinity"
+  },
+  {
+   "stem": "The hyperfocal distance is H = f^2/(N c) + f, where f is the focal length, N the f-number and c the circle of confusion limit. For f = 50 mm, N = 8 and c = 0.03 mm, what is H?",
+   "source": "Hyperfocal distance (Wikipedia): H = f^2/(N c) + f; calculation checked twice"
+  },
+  {
+   "stem": "Exposure value is defined as EV = log2(N^2 / t), where N is the f-number and t is the exposure time in seconds. Which EV belongs to f/8 at 1/125 s?",
+   "source": "Exposure value (Wikipedia): EV = log2(N^2/t); calculation checked twice"
+  },
+  {
+   "stem": "In the hyperfocal distance formula, what does the circle of confusion limit c represent?",
+   "source": "Hyperfocal distance (Wikipedia), circle of confusion"
+  },
+  {
+   "stem": "A 35 mm lens is fitted to a camera whose crop factor is 1.5. Which statement is correct?",
+   "source": "Crop factor (Wikipedia): ratio of the 43.3 mm diagonal of a 35 mm frame to the sensor diagonal; focal length does not change"
+  },
+  {
+   "stem": "What is the television lighting consistency index (TLCI) used to assess?",
+   "source": "Color rendering index (Wikipedia), section on the television lighting consistency index (TLCI)"
+  },
+  {
+   "stem": "Which colour spaces can serve as the profile connection space in an ICC profile?",
+   "source": "ICC profile (Wikipedia): profile connection space CIELAB or CIEXYZ"
+  },
+  {
+   "stem": "Under which ISO standard was the ICC profile specification published in 2005?",
+   "source": "ICC profile (Wikipedia): published as ISO 15076-1:2005"
+  },
+  {
+   "stem": "In typography, what is the x-height of a typeface?",
+   "source": "X-height (Wikipedia)"
+  },
+  {
+   "stem": "Which description matches the Didone group of typefaces in the Vox-ATypI classification?",
+   "source": "Typeface classification (Wikipedia): Vox-ATypI, Didone"
+  },
+  {
+   "stem": "Which pairing of a typeface with its class in the Vox-ATypI classification, as listed in the reference, is NOT correct?",
+   "source": "Typeface classification (Wikipedia): Vox-ATypI groups and example typefaces"
+  },
+  {
+   "stem": "A button is 50 mm wide (W) and the pointer starts 300 mm from its centre (D). Using the Shannon formulation, ID = log2(D/W + 1), what is the index of difficulty?",
+   "source": "Fitts's law (Wikipedia): Shannon formulation of MacKenzie; calculation checked twice"
+  },
+  {
+   "stem": "According to Fitts's law, why are items placed at the edge of the screen easy to hit with a mouse?",
+   "source": "Fitts's law (Wikipedia), implications for GUI design"
+  },
+  {
+   "stem": "The Hick-Hyman law predicts decision time as T = b log2(n + 1) for n equally probable choices. By what factor is the predicted time for a menu of 15 items longer than for a menu of 7 items?",
+   "source": "Hick's law (Wikipedia): T = b log2(n+1); calculation checked twice"
+  },
+  {
+   "stem": "An editing application greys out its Export button until the trainee has chosen a file name and a folder, so that an invalid export cannot be started. Which of Nielsen's ten usability heuristics does this design apply?",
+   "source": "Nielsen Norman Group, 10 Usability Heuristics for User Interface Design (Nielsen, 1994; reviewed 2024)"
+  },
+  {
+   "stem": "Which of the following is NOT one of Nielsen's ten usability heuristics for user interface design?",
+   "source": "Nielsen Norman Group, 10 Usability Heuristics for User Interface Design"
+  },
+  {
+   "stem": "In Nielsen's 2000 article on how many users to test, about what share of usability problems does a test with five users reveal, and what does he recommend?",
+   "source": "Nielsen Norman Group, Why You Only Need to Test with 5 Users (18 March 2000)"
+  },
+  {
+   "stem": "In Ethan Marcotte's 2010 definition of responsive web design, which three technical ingredients are named?",
+   "source": "Responsive web design (Wikipedia): Ethan Marcotte, A List Apart, May 2010"
+  },
+  {
+   "stem": "Which standard defines MPEG-DASH, and what is the manifest of a DASH presentation called?",
+   "source": "Dynamic Adaptive Streaming over HTTP (Wikipedia): ISO/IEC 23009-1, first published April 2012, MPD"
+  },
+  {
+   "stem": "Which statement about MPEG-DASH is NOT correct?",
+   "source": "Dynamic Adaptive Streaming over HTTP (Wikipedia)"
+  },
+  {
+   "stem": "Which HDR format was developed by NHK and the BBC, is standardised as ARIB STD-B67 and carries no metadata?",
+   "source": "High-dynamic-range television (Wikipedia): HLG, ARIB STD-B67"
+  },
+  {
+   "stem": "Which statement about the HDR10 format is NOT correct?",
+   "source": "High-dynamic-range television (Wikipedia): HDR10 announced by the Consumer Technology Association, 27 August 2015"
+  },
+  {
+   "stem": "SMPTE ST 2084 standardises the PQ (perceptual quantizer) transfer function. Up to which luminance can PQ represent?",
+   "source": "High-dynamic-range television (Wikipedia): PQ, SMPTE ST 2084"
+  },
+  {
+   "stem": "Which WCAG 2.2 success criterion requires audio description for prerecorded video in synchronised media, and at which conformance level?",
+   "source": "W3C, Web Content Accessibility Guidelines (WCAG) 2.2, Recommendation of 12 December 2024, SC 1.2.5"
+  },
+  {
+   "stem": "What does WCAG 2.2 Success Criterion 1.4.4 (Level AA) require of the text on a web page?",
+   "source": "W3C, WCAG 2.2, Understanding SC 1.4.4 Resize Text (Level AA)"
+  },
+  {
+   "stem": "Under WCAG 2.2 Success Criterion 1.4.7 (Level AAA), how much quieter than the speech must background sound be in prerecorded speech-focused audio when it cannot be turned off?",
+   "source": "W3C, WCAG 2.2 (12 December 2024), SC 1.4.7 Low or No Background Audio, Level AAA"
+  },
+  {
+   "stem": "Which of the following is NOT one of the three components of the MDA framework of game design by Hunicke, LeBlanc and Zubek?",
+   "source": "MDA framework (Wikipedia): Hunicke, LeBlanc and Zubek"
+  },
+  {
+   "stem": "Which of the following is NOT one of the four player types in Richard Bartle's 1996 taxonomy of players?",
+   "source": "Bartle taxonomy of player types (Wikipedia): \"Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs\" (1996)"
+  },
+  {
+   "stem": "In Liz Lerman's Critical Response Process for feedback on a trainee's film, which is the correct order of the four core steps?",
+   "source": "Liz Lerman's Critical Response Process (lizlerman.com; Purdue OWL summary)"
+  },
+  {
+   "stem": "In Lerman's process, when may a responder offer an opinion about the work, such as \"I would cut the second scene\"?",
+   "source": "Liz Lerman's Critical Response Process (lizlerman.com; Purdue OWL summary)"
+  },
+  {
+   "stem": "In Peyton's four-step approach to teaching a practical skill, such as setting up a camera on a tripod, how does the trainer carry out the first step?",
+   "source": "Peyton's 4-step approach to teaching procedural skills (systematic review, PMC7549471)"
+  },
+  {
+   "stem": "Guo, Kim and Rubin (2014) studied how video production affects student engagement in edX online courses. Into chunks of what length do they recommend that instructors segment their lesson videos?",
+   "source": "Guo, Kim and Rubin (2014), How video production affects student engagement: an empirical study of MOOC videos, ACM Learning at Scale (L@S 2014), Table 1 and the section Shorter videos are more engaging"
+  },
+  {
+   "stem": "In the same study of edX tutorial videos, which style of tutorial did students watch for 1.5 to 2 times as long as PowerPoint slide and code screencast tutorials?",
+   "source": "Guo, Kim and Rubin (2014), How video production affects student engagement: an empirical study of MOOC videos, ACM Learning at Scale (L@S 2014), section Khan-style tutorials are more engaging"
+  },
+  {
+   "stem": "What did Guo, Kim and Rubin (2014) find about the speaking rate of instructors in edX videos?",
+   "source": "Guo, Kim and Rubin (2014), How video production affects student engagement: an empirical study of MOOC videos, ACM Learning at Scale (L@S 2014), section Speaking rate affects engagement"
+  },
+  {
+   "stem": "In Brame's guide to effective educational videos, what is \"weeding\"?",
+   "source": "Brame, Effective Educational Videos (Vanderbilt University Center for Teaching, handout based on CBE Life Sciences Education 2016), section Recommendations"
+  },
+  {
+   "stem": "In Keller's ARCS model of motivational design, which component is addressed when a trainer gives clear performance criteria and early tasks in which trainees can succeed?",
+   "source": "Keller, J. M. (1987), ARCS model of motivational design (attention, relevance, confidence, satisfaction)"
+  },
+  {
+   "stem": "In one comparison, edX course 6.00x was filmed with the instructor seated at his office desk and course PH207x in a professional TV studio. What did Guo, Kim and Rubin find?",
+   "source": "Guo, Kim and Rubin (2014), How video production affects student engagement: an empirical study of MOOC videos, ACM Learning at Scale (L@S 2014), section High production value might not matter"
+  },
+  {
+   "stem": "According to the Teacher Development and Management Policy (MINEDUC, November 2024), what was the primary school teacher-pupil ratio in 2022/23, compared with 2019?",
+   "source": "Teacher Development and Management Policy (MINEDUC, November 2024), section 2.6 Teacher demand and supply"
+  },
+  {
+   "stem": "Which of the following is NOT among the specific objectives that section 5.3.3 of the policy lists for the Ministry in charge of education?",
+   "source": "Teacher Development and Management Policy (MINEDUC, November 2024), section 5.3.3 Specific objectives"
+  },
+  {
+   "stem": "Which of the following is NOT among the uses of the TMIS listed in the policy?",
+   "source": "Teacher Development and Management Policy (MINEDUC, November 2024), section 2.4.3"
+  },
+  {
+   "stem": "How does the policy say that supervisors ensure consistent and fair assessment of teachers across schools?",
+   "source": "Teacher Development and Management Policy (MINEDUC, November 2024), section 2.4.5 Teacher supervision and evaluation"
+  },
+  {
+   "stem": "What goal does the policy set in section 5.3.1?",
+   "source": "Teacher Development and Management Policy (MINEDUC, November 2024), section 5.3.1 Goal"
+  },
+  {
+   "stem": "Policy Priority 8 calls for which comprehensive system of support for teachers?",
+   "source": "Teacher Development and Management Policy (MINEDUC, November 2024), section 5.3.4 Policy Priorities, PP8"
+  },
+  {
+   "stem": "With which line must every Media Playlist and every Master Playlist begin, according to Section 4.3.1.1?",
+   "source": "RFC 8216, HTTP Live Streaming (R. Pantos and W. May, August 2017), section 4.3.1.1"
+  },
+  {
+   "stem": "According to Section 4.1, what do the URI lines of a Master Playlist identify?",
+   "source": "RFC 8216, HTTP Live Streaming (R. Pantos and W. May, August 2017), section 4.1 and 4.3.4"
+  },
+  {
+   "stem": "What rule does the specification give for EXT-X-TARGETDURATION and the EXTINF durations of the segments in a Media Playlist?",
+   "source": "RFC 8216, HTTP Live Streaming (R. Pantos and W. May, August 2017), sections 4.3.3.1 and 6.2.1"
+  },
+  {
+   "stem": "Which attribute must every EXT-X-STREAM-INF tag include?",
+   "source": "RFC 8216, HTTP Live Streaming (R. Pantos and W. May, August 2017), section 4.3.4.2"
+  },
+  {
+   "stem": "Which of the following is NOT a Media Segment format that the specification defines?",
+   "source": "RFC 8216, HTTP Live Streaming (R. Pantos and W. May, August 2017), section 3"
+  }
+ ],
+ "multimedia-production-teacher-a1-rtb-mock-exam-5": [
+  {
+   "stem": "Which lighting condition does the table of exposure values at ISO 100 give as EV 16?",
+   "source": "Exposure value (Wikipedia), Table 2: lighting conditions at ISO 100"
+  },
+  {
+   "stem": "A typical scene in heavy overcast has EV 12 at ISO 100. Which shutter speed gives a correct exposure at f/4 and ISO 100?",
+   "source": "Exposure value (Wikipedia): EV = log2(N^2/t) and Table 2; calculation checked twice"
+  },
+  {
+   "stem": "At f/8 and ISO 100 the correct exposure in bright sun is 1/500 s without a filter. A neutral-density filter of optical density 0.9 (ND8, a transmittance of 10^-0.9, about 1/8) is then fitted. Which shutter speed keeps the same exposure?",
+   "source": "Neutral-density filter (Wikipedia): table of optical density 0.9 = ND8 = 3 f-stops, transmittance 12.5%; computed 8 x 1/500 s"
+  },
+  {
+   "stem": "On a camera, what does an exposure compensation of +1 EV do?",
+   "source": "Exposure (photography) and Exposure value (Wikipedia): one stop doubles or halves the light"
+  },
+  {
+   "stem": "A scene has EV 10 at ISO 100. Using the relation EV_S = EV100 + log2(S/100), at which exposure value does the trainee work with the camera set to ISO 400?",
+   "source": "Exposure value (Wikipedia): ISO adjustment, EV_S = EV100 + log2(S/100)"
+  },
+  {
+   "stem": "A trainee photographs a room lit by ordinary incandescent lamps with the camera white balance set to daylight. What colour cast results?",
+   "source": "Color temperature (Wikipedia): incandescent lamps 2,400 K; a mismatch between light and setting produces a colour cast"
+  },
+  {
+   "stem": "How is manual white balance set on a camera, according to the reference on colour temperature?",
+   "source": "Color temperature (Wikipedia), section on photographic white balance"
+  },
+  {
+   "stem": "Which pairing of a light source with its colour temperature in the table of categorical colour temperatures on Wikipedia's colour temperature page is NOT correct?",
+   "source": "Color temperature (Wikipedia), table of colour temperatures of common sources"
+  },
+  {
+   "stem": "Which statement about colour temperature is NOT correct?",
+   "source": "Color temperature (Wikipedia): kelvin; warm and cool labels"
+  },
+  {
+   "stem": "Why do lighting specialists for video look at R9 in addition to the Ra value of a lamp?",
+   "source": "Color rendering index (Wikipedia): Ra = average of R1-R8; R9 excluded but important for skin tones"
+  },
+  {
+   "stem": "A trainee publishes a photograph taken with a GPS-enabled camera on a public website. What risk is described for the Exif data in the file?",
+   "source": "Exif (Wikipedia): privacy, GPS data recorded by default"
+  },
+  {
+   "stem": "Why can the thumbnail embedded in a photograph be a problem after the picture has been cropped and shared?",
+   "source": "Exif (Wikipedia): thumbnails"
+  },
+  {
+   "stem": "Which statement about the file formats supported by Exif is NOT correct?",
+   "source": "Exif (Wikipedia): supported formats and structure"
+  },
+  {
+   "stem": "Which feature did Exif version 3.0 of May 2023 add?",
+   "source": "Exif (Wikipedia): version history, 3.0 (May 2023)"
+  },
+  {
+   "stem": "Which statement about XMP is NOT true?",
+   "source": "Extensible Metadata Platform (Wikipedia)"
+  },
+  {
+   "stem": "Which date format in file names makes a folder list sort in chronological order?",
+   "source": "ISO 8601 date format (YYYY-MM-DD)"
+  },
+  {
+   "stem": "A lesson page offers a recording as MP3, Ogg Vorbis and Opus files in three nested source elements inside one audio element. What does the browser do?",
+   "source": "MDN Web Docs, the HTML audio element (developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/audio), source elements"
+  },
+  {
+   "stem": "On a lesson page the audio element carries the attribute preload=\"metadata\". What does this ask the browser to do?",
+   "source": "MDN Web Docs, the HTML audio element (developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/audio), preload attribute"
+  },
+  {
+   "stem": "A lesson web page starts playing background music automatically when it loads. What does WCAG 2.2 Success Criterion 1.4.2 (Level A) require?",
+   "source": "W3C, WCAG 2.2 (12 December 2024), SC 1.4.2 Audio Control, Level A"
+  },
+  {
+   "stem": "For how long may moving, blinking or scrolling content run automatically before WCAG 2.2 Success Criterion 2.2.2 (Level A) requires a way to pause, stop or hide it?",
+   "source": "W3C, WCAG 2.2 (12 December 2024), SC 2.2.2 Pause, Stop, Hide, Level A"
+  },
+  {
+   "stem": "According to Apple's podcast requirements, which three things must the enclosure tag of each episode contain?",
+   "source": "Apple Podcasts for Creators, Podcast requirements (podcasters.apple.com/support/823-podcast-requirements)"
+  },
+  {
+   "stem": "According to Apple's podcast requirements, what happens to duplicate enclosure URLs in a feed?",
+   "source": "Apple Podcasts for Creators, Content requirements (podcasters.apple.com/support/823-podcast-requirements)"
+  },
+  {
+   "stem": "Which publication date format does Apple require in the RSS feed of a podcast?",
+   "source": "Apple Podcasts for Creators, Podcast requirements (podcasters.apple.com/support/823-podcast-requirements)"
+  },
+  {
+   "stem": "What does the content requirements page of Apple Podcasts for Creators say about the file names and URLs of episodes?",
+   "source": "Apple Podcasts for Creators, Podcast requirements (podcasters.apple.com/support/823-podcast-requirements)"
+  },
+  {
+   "stem": "What must the hosting server of a podcast allow so that artwork can be displayed in Apple's directory?",
+   "source": "Apple Podcasts for Creators, Podcast requirements (podcasters.apple.com/support/823-podcast-requirements)"
+  },
+  {
+   "stem": "Under the HSE guidance on risk assessment, from how many employees must an employer record the significant findings?",
+   "source": "HSE (UK Health and Safety Executive), Steps needed to manage risk"
+  },
+  {
+   "stem": "Which sequence gives the five steps for managing risk in the right order, as set out by the UK Health and Safety Executive?",
+   "source": "HSE (UK Health and Safety Executive), Steps needed to manage risk"
+  },
+  {
+   "stem": "In the step on controlling the risks, what does HSE ask first about a hazard in a studio, such as a trailing cable?",
+   "source": "HSE (UK Health and Safety Executive), Steps needed to manage risk"
+  },
+  {
+   "stem": "According to HSE, when should the controls in a risk assessment especially be reviewed?",
+   "source": "HSE (UK Health and Safety Executive), Steps needed to manage risk"
+  },
+  {
+   "stem": "What does HSE say about paperwork in risk assessment?",
+   "source": "HSE (UK Health and Safety Executive), Steps needed to manage risk"
+  },
+  {
+   "stem": "According to Brame's guide to effective educational videos, why is a talking-head video a weak way to explain a complex process?",
+   "source": "Brame, Effective Educational Videos (Vanderbilt University Center for Teaching, handout based on CBE Life Sciences Education 2016), section Recommendations (Matching modality)"
+  },
+  {
+   "stem": "In Brame's guide to effective educational videos, which two techniques are named for segmenting a video?",
+   "source": "Brame, Effective Educational Videos (Vanderbilt University Center for Teaching, handout based on CBE Life Sciences Education 2016), section Recommendations (Segmenting)"
+  },
+  {
+   "stem": "Guo, Kim and Rubin (2014) compared two edX courses whose lectures were recorded in front of live classroom audiences. Why did students engage more with CS188.1x than with 3.091x?",
+   "source": "Guo, Kim and Rubin (2014), How video production affects student engagement: an empirical study of MOOC videos, ACM Learning at Scale (L@S 2014), section Pre-production improves engagement"
+  },
+  {
+   "stem": "Which is the first of Rosenshine's ten principles of instruction (American Educator, Spring 2012)?",
+   "source": "Rosenshine, B. (2012), Principles of Instruction, American Educator 36(1), pp. 12-39"
+  },
+  {
+   "stem": "Which practice does Rosenshine list as the last of his ten principles of instruction?",
+   "source": "Rosenshine, B. (2012), Principles of Instruction, American Educator 36(1)"
+  },
+  {
+   "stem": "In the study by Lawson and colleagues (2006) that Brame describes, students answered eight guiding questions while they watched a video. What was the result?",
+   "source": "Brame, Effective Educational Videos (Vanderbilt University Center for Teaching, handout based on CBE Life Sciences Education 2016), section Active learning (Lawson et al., 2006)"
+  },
+  {
+   "stem": "In Brame's guide to effective educational videos, what is signaling (also called cueing)?",
+   "source": "Brame, Effective Educational Videos (Vanderbilt University Center for Teaching, handout based on CBE Life Sciences Education 2016), section Recommendations (Signaling)"
+  },
+  {
+   "stem": "What does the Teacher Development and Management Policy (MINEDUC, November 2024) say about certificates for CPD training?",
+   "source": "Teacher Development and Management Policy (MINEDUC, November 2024), section 2.3.1"
+  },
+  {
+   "stem": "Which of the following is NOT listed among the Government's investments in teaching facilities in section 2.7.2 of the policy?",
+   "source": "Teacher Development and Management Policy (MINEDUC, November 2024), section 2.7.2"
+  },
+  {
+   "stem": "Guo, Kim and Rubin (2014) found that students engage differently with lecture videos and with tutorial videos. What do they recommend for each type?",
+   "source": "Guo, Kim and Rubin (2014), How video production affects student engagement: an empirical study of MOOC videos, ACM Learning at Scale (L@S 2014), Table 1 (last row)"
+  },
+  {
+   "stem": "According to section 2.4.1 of the policy, since which year has teacher recruitment and appointment been done jointly by Kigali City and the Districts, the Ministry in charge of education and the Ministry in charge of public service?",
+   "source": "Teacher Development and Management Policy (MINEDUC, November 2024), section 2.4.1"
+  },
+  {
+   "stem": "Which institution is responsible for shortlisting candidates and for preparing and conducting the examinations for the shortlisted teacher candidates?",
+   "source": "Teacher Development and Management Policy (MINEDUC, November 2024), section 2.4.1"
+  },
+  {
+   "stem": "For how long does the Ministry in charge of public service keep successful candidates available for appointment when vacant positions are reported in schools?",
+   "source": "Teacher Development and Management Policy (MINEDUC, November 2024), section 2.4.1"
+  },
+  {
+   "stem": "Which of the following is NOT a task that section 2.7.3 gives to school leaders?",
+   "source": "Teacher Development and Management Policy (MINEDUC, November 2024), section 2.7.3 School leadership"
+  },
+  {
+   "stem": "What does the policy say about the CPD course in effective school leadership?",
+   "source": "Teacher Development and Management Policy (MINEDUC, November 2024), section 2.7.3"
+  },
+  {
+   "stem": "With what must a WebVTT file begin, after an optional byte order mark?",
+   "source": "W3C, WebVTT: The Web Video Text Tracks Format, Candidate Recommendation Draft of 20 May 2026, section 4.1"
+  },
+  {
+   "stem": "Which encoding and MIME type does the specification give for a WebVTT file?",
+   "source": "W3C, WebVTT: The Web Video Text Tracks Format, Candidate Recommendation Draft of 20 May 2026, section 4.1"
+  },
+  {
+   "stem": "Which cue timing line is valid according to the specification?",
+   "source": "W3C, WebVTT: The Web Video Text Tracks Format, Candidate Recommendation Draft of 20 May 2026, section 4.1"
+  },
+  {
+   "stem": "Which of the following is NOT a cue setting defined in the specification?",
+   "source": "W3C, WebVTT: The Web Video Text Tracks Format, Candidate Recommendation Draft of 20 May 2026, sections 3.3 and 4.4"
+  },
+  {
+   "stem": "Which cue payload tag marks the speaker of a cue and requires an annotation, the name of the speaker?",
+   "source": "W3C, WebVTT: The Web Video Text Tracks Format, Candidate Recommendation Draft of 20 May 2026, section 4.2.2"
+  }
  ]
 }
