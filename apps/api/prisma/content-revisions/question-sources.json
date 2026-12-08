@@ -71894,5 +71894,409 @@
    "stem": "What does the Google SEO Starter Guide say about the length of the content of a page?",
    "source": "Google Search Central, \"SEO Starter Guide\" (developers.google.com/search/docs/fundamentals/seo-starter-guide, read 2026-12-08), Things we believe you shouldn't focus on"
   }
+ ],
+ "director-of-administration-and-finance-unit-sgf-mock-exam-6": [
+  {
+   "stem": "The Fund wants its notes to say that the financial statements comply with IPSASs. Under IPSAS 1 Presentation of Financial Statements, when may financial statements be described as complying with IPSASs?",
+   "source": "IPSAS 1 Presentation of Financial Statements (IFAC, version with amendments to 31 January 2024), paras 28 and 30"
+  },
+  {
+   "stem": "At the year-end the Fund's contributions receivable from insurers amount to FRW 90 million and the allowance for doubtful debts on them is FRW 12 million. Under IPSAS 1, which presentation is correct?",
+   "source": "IPSAS 1 Presentation of Financial Statements (IFAC, version with amendments to 31 January 2024), paras 48-49"
+  },
+  {
+   "stem": "On 1 January the Fund borrows FRW 80 million, repayable in four equal instalments of FRW 20 million on 31 December of the same year and of the next three years. Its fiscal year ends on 30 June. At the end of the first fiscal year, how does IPSAS 1 require the loan to be presented?",
+   "source": "IPSAS 1 Presentation of Financial Statements (IFAC, version with amendments to 31 January 2024), paras 80 and 82 (current portion of non-current financial liabilities); figures constructed"
+  },
+  {
+   "stem": "The Fund presents the expenses in its statement of financial performance by function (compensation of victims, administration and investment management). What additional information does IPSAS 1 then require it to disclose?",
+   "source": "IPSAS 1 Presentation of Financial Statements (IFAC, version with amendments to 31 January 2024), paras 109-115"
+  },
+  {
+   "stem": "Because of a change of the Fund's reporting date, its financial statements cover a period of eighteen months instead of twelve. Which disclosure does IPSAS 1 require, in addition to the period covered?",
+   "source": "IPSAS 1 Presentation of Financial Statements (IFAC, version with amendments to 31 January 2024), para 66"
+  },
+  {
+   "stem": "The Fund's principal activity is to compensate victims of uninsured accidents with the contributions it receives from insurers and the tourism organ. In its cash flow statement under IPSAS 2, how are these cash receipts and the cash payments of compensation classified?",
+   "source": "IPSAS 2 Cash Flow Statements (IFAC), paras 8 and 22"
+  },
+  {
+   "stem": "Which of the following cash payments by the Fund is eligible for classification as an investing activity under IPSAS 2?",
+   "source": "IPSAS 2 Cash Flow Statements (IFAC), para 25(a)-(c)"
+  },
+  {
+   "stem": "IPSAS 2 allows two methods for reporting cash flows from operating activities. Which statement about them is correct?",
+   "source": "IPSAS 2 Cash Flow Statements (IFAC), paras 27-28"
+  },
+  {
+   "stem": "The Fund prepares its budget on the cash basis but its financial statements on the accrual basis. Under IPSAS 24, how must the comparison of budget and actual amounts be presented?",
+   "source": "IPSAS 24 Presentation of Budget Information in Financial Statements (IFAC, version with amendments to 31 January 2024), paras 14, 21-23, 33 and 47"
+  },
+  {
+   "stem": "Suppose that the Fund's approved budget covered a calendar year, while its financial statements cover the fiscal year from 1 July to 30 June. In the reconciliation required by IPSAS 24, how is this difference classified?",
+   "source": "IPSAS 24 Presentation of Budget Information in Financial Statements (IFAC, version with amendments to 31 January 2024), para 48(a)-(c)"
+  },
+  {
+   "stem": "At the year-end the Fund holds a wrecked vehicle for sale at auction in the ordinary course of its operations. It took the wreck over for FRW 3,000,000. An auctioneer estimates the selling price at FRW 2,600,000, with auction costs of FRW 150,000. At what amount does IPSAS 12 Inventories require the wreck to be carried?",
+   "source": "IPSAS 12 Inventories (IFAC, version with amendments to 31 January 2024), paras 9, 15 and 44"
+  },
+  {
+   "stem": "For a road-safety campaign the Fund buys 2,000 reflective vests at FRW 1,500 each, to be given free to motorcycle riders. At the year-end 800 vests remain in store, and their current replacement cost has risen to FRW 1,800 each. At what amount does IPSAS 12 measure the vests that remain?",
+   "source": "IPSAS 12 Inventories (IFAC, version with amendments to 31 January 2024), paras 17 and 43"
+  },
+  {
+   "stem": "The Fund orders 500 laser printer cartridges at FRW 40,000 each. The supplier grants a trade discount of FRW 1,000,000 on the order, the Fund pays FRW 300,000 to transport the cartridges to its store, and it pays FRW 150,000 a month to rent the shelving where they are stored until they are used. Under IPSAS 12, what is the cost of the inventory?",
+   "source": "IPSAS 12 Inventories (IFAC, version with amendments to 31 January 2024), paras 19 and 25(b)"
+  },
+  {
+   "stem": "A stock of spare parts that cost FRW 10,000,000 was written down to its net realisable value of FRW 7,000,000 at the end of last year. This year the net realisable value has recovered to FRW 12,000,000 and the parts are still on hand. At what amount are they carried at the end of this year?",
+   "source": "IPSAS 12 Inventories (IFAC, version with amendments to 31 January 2024), para 42"
+  },
+  {
+   "stem": "Under IPSAS 45 Property, Plant, and Equipment (May 2023, which replaced IPSAS 17), which statement about the choice of measurement model after initial recognition is correct?",
+   "source": "IPSAS 45 Property, Plant, and Equipment (IFAC, May 2023, replacing IPSAS 17), paras 24, 26-27 and 32"
+  },
+  {
+   "stem": "Under the current value model of IPSAS 45, how does an entity decide whether an item of property, plant and equipment is measured at current operational value or at fair value?",
+   "source": "IPSAS 45 Property, Plant, and Equipment (IFAC, May 2023, replacing IPSAS 17), paras 27-28"
+  },
+  {
+   "stem": "The Fund applies the IPSAS 45 current value model to its class of land and buildings. The carrying amount is FRW 500 million before a revaluation and FRW 560 million after it. A revaluation decrease of FRW 20 million on the same class was recognised in surplus or deficit in an earlier year. How is the increase of FRW 60 million accounted for?",
+   "source": "IPSAS 45 Property, Plant, and Equipment (IFAC, May 2023, replacing IPSAS 17), paras 36-37"
+  },
+  {
+   "stem": "At the same date the Fund revalues two classes under IPSAS 45: buildings, which increase by FRW 40 million, and motor vehicles, which decrease by FRW 10 million. No revaluation surplus exists for the vehicles. How are the two movements presented?",
+   "source": "IPSAS 45 Property, Plant, and Equipment (IFAC, May 2023, replacing IPSAS 17), paras 36-38"
+  },
+  {
+   "stem": "Under Article 72(5) and (6) of Ministerial Order n° 010/26/10/TC of 29/10/2026 relating to modalities of public finance management, a confirmed supply has been invoiced correctly but the invoice remains unpaid after 100 days. How is the account payable classified?",
+   "source": "Ministerial Order n° 010/26/10/TC of 29/10/2026 (OG Special of 30/10/2026), Art 72(5)-(6)"
+  },
+  {
+   "stem": "Before the Unit releases a payment to a supplier of equipment, which documents does Article 48(2) of Ministerial Order n° 010/26/10/TC require it to obtain?",
+   "source": "Ministerial Order n° 010/26/10/TC of 29/10/2026 (OG Special of 30/10/2026), Art 48(1)-(2)"
+  },
+  {
+   "stem": "In the Global Internal Audit Standards of the Institute of Internal Auditors (effective 9 January 2025), in which domain are Principles 13 to 15, on planning engagements, conducting engagement work and communicating engagement results, found?",
+   "source": "IIA Global Internal Audit Standards (January 2024, effective 9 January 2025), Contents (Domain V, Principles 13-15)"
+  },
+  {
+   "stem": "Under Standard 15.1 of the Global Internal Audit Standards, what must be done before the final communication of an engagement is issued?",
+   "source": "IIA Global Internal Audit Standards (January 2024, effective 9 January 2025), Standard 15.1 Final Engagement Communication"
+  },
+  {
+   "stem": "Under Standard 15.2 of the Global Internal Audit Standards, management has not progressed with an action plan by the agreed completion date. What must the internal auditors do?",
+   "source": "IIA Global Internal Audit Standards (January 2024, effective 9 January 2025), Standard 15.2 Confirming the Implementation of Recommendations or Action Plans"
+  },
+  {
+   "stem": "After a final engagement communication has been issued, the chief audit executive finds that it contains a significant error. What does Standard 11.4 of the Global Internal Audit Standards require?",
+   "source": "IIA Global Internal Audit Standards (January 2024, effective 9 January 2025), Standard 11.4 Errors and Omissions"
+  },
+  {
+   "stem": "Which elements must the methodology for internal assessments of the internal audit function include, according to Standard 12.1 of the Global Internal Audit Standards?",
+   "source": "IIA Global Internal Audit Standards (January 2024, effective 9 January 2025), Standard 12.1 Internal Quality Assessment"
+  },
+  {
+   "stem": "Which of the following is NOT one of the items that the internal audit charter must specify at a minimum under Standard 6.2 of the Global Internal Audit Standards?",
+   "source": "IIA Global Internal Audit Standards (January 2024, effective 9 January 2025), Standard 6.2 Internal Audit Charter (Requirements)"
+  },
+  {
+   "stem": "Under ISA 530 Audit Sampling, which two characteristics make a sampling approach statistical sampling?",
+   "source": "ISA 530 Audit Sampling (text as adopted in ISA (Ireland) 530, updated October 2022), para 5(g)"
+  },
+  {
+   "stem": "An auditor tests a sample of the Fund's payment vouchers but misreads a missing approval stamp as present, so the deviation is not recognised. Which risk does this illustrate under ISA 530?",
+   "source": "ISA 530 Audit Sampling (text as adopted in ISA (Ireland) 530, updated October 2022), paras 5(c)-(d) and A1"
+  },
+  {
+   "stem": "In designing a test of details on contributions receivable, the auditor lowers the tolerable misstatement from FRW 20 million to FRW 10 million, all other factors being unchanged. What is the effect on the sample size under ISA 530?",
+   "source": "ISA 530 Audit Sampling (text as adopted in ISA (Ireland) 530, updated October 2022), Appendix 3 (factor 4) and para A3"
+  },
+  {
+   "stem": "Under the long association provisions of the IESBA International Code of Ethics (Section 540), an individual has acted as engagement partner on the audit of a public interest entity for the seven-year time-on period. For how long must the individual then stay out of the audit team?",
+   "source": "IESBA Handbook of the International Code of Ethics for Professional Accountants, 2025 edition, Volume 1 (IFAC, September 2025), Section 540, paras R540.5 and R540.11-R540.13"
+  },
+  {
+   "stem": "Under Article 67 of Organic Law n° 002/2022.OL on public finance management, what must the Minister regularly ensure before authorising any payment?",
+   "source": "Organic Law n° 002/2022.OL of 12/12/2022 on public finance management (OG n° 50 of 12/12/2022), Art 67"
+  },
+  {
+   "stem": "Under Article 46 of Ministerial Order n° 010/26/10/TC of 29/10/2026, by when do Chief Budget Managers submit the detailed final annual expenditure plan, which is based on the approved budget?",
+   "source": "Ministerial Order n° 010/26/10/TC of 29/10/2026 (OG Special of 30/10/2026), Art 46(1), (3) and (4)"
+  },
+  {
+   "stem": "How many authorised bank account signatories must a public entity have, and how many must sign a payment order or cheque, under Article 63 of Ministerial Order n° 010/26/10/TC?",
+   "source": "Ministerial Order n° 010/26/10/TC of 29/10/2026 (OG Special of 30/10/2026), Art 63(1) and (6)"
+  },
+  {
+   "stem": "On 1 March the Fund places USD 100,000 in a fixed deposit when the rate is FRW 1,400 per USD. At the reporting date of 30 June the closing rate is FRW 1,450 per USD. How does IPSAS 4 require the deposit to be reported at 30 June?",
+   "source": "IPSAS 4 The Effects of Changes in Foreign Exchange Rates (IFAC, version with amendments to 31 January 2024), paras 24, 27(a) and 32"
+  },
+  {
+   "stem": "The Fund pays USD 40,000 for equipment that is recorded at cost in a class measured under the historical cost model, when the rate is FRW 1,380 per USD. At the reporting date the closing rate is FRW 1,450 per USD. At what amount does IPSAS 4 report the cost of the equipment?",
+   "source": "IPSAS 4 The Effects of Changes in Foreign Exchange Rates (IFAC, version with amendments to 31 January 2024), para 27(b)"
+  },
+  {
+   "stem": "The Fund buys a ten-year Government bond to hold until maturity, collecting the coupons and the principal. The bond pays only principal and interest. Under IPSAS 41 Financial Instruments (which replaced IPSAS 29), how is it classified and measured after initial recognition?",
+   "source": "IPSAS 41 Financial Instruments (IFAC, issued August 2018, which replaced IPSAS 29; PDF of February 2020), paras 39-40 (amortized cost)"
+  },
+  {
+   "stem": "Many public budget classifications follow the economic classification of the IMF Government Finance Statistics Manual 2014 (GFSM 2014). Which of the following is NOT an economic type of expense in it?",
+   "source": "IMF, Government Finance Statistics Manual 2014, Chapter 6 (Expense), Table 6.1"
+  },
+  {
+   "stem": "The Fund is unable to recover input VAT. It buys office furniture for FRW 5,900,000, a price that includes VAT at 18% (FRW 900,000). At what amount is the furniture recognised on initial recognition under IPSAS 45?",
+   "source": "IPSAS 45 Property, Plant, and Equipment (IFAC, May 2023), para 14(a); VAT amounts constructed (5,000,000 x 1.18 = 5,900,000)"
+  },
+  {
+   "stem": "The Unit reconciles each supplier's monthly statement with the accounts payable ledger. What is the main control purpose of this reconciliation?",
+   "source": "Wikipedia: Accounts payable; Reconciliation (accounting); Ministerial Order n° 010/26/10/TC, Art 72(4)(a) (monthly review of accounts payable)"
+  },
+  {
+   "stem": "The Fund changes an accounting policy because a new IPSAS is adopted that has no transitional provisions. How does IPSAS 3 Accounting Policies, Changes in Accounting Estimates and Errors require the change to be applied?",
+   "source": "IPSAS 3 Accounting Policies, Changes in Accounting Estimates and Errors (IFAC), paras 24(b), 27-28 (version with amendments to 31 January 2024)"
+  },
+  {
+   "stem": "Under Article 49(1) of Law n° 033/2026, how does the National Bank of Rwanda keep the current account of the Public Treasury?",
+   "source": "Law n° 033/2026 of 24/07/2026 governing the National Bank of Rwanda (OG Special of 24/07/2026), Art 49(1)"
+  },
+  {
+   "stem": "According to Article 49(2) of Law n° 033/2026, what may the National Bank of Rwanda do at the request of the Minister in charge of finance?",
+   "source": "Law n° 033/2026 of 24/07/2026 governing the National Bank of Rwanda (OG Special of 24/07/2026), Art 49(2)"
+  },
+  {
+   "stem": "What does Article 50 of Law n° 033/2026 provide on domestic government debt securities?",
+   "source": "Law n° 033/2026 of 24/07/2026 governing the National Bank of Rwanda (OG Special of 24/07/2026), Art 50"
+  },
+  {
+   "stem": "Article 51(1) of Law n° 033/2026 allows direct advances to the State to meet a shortfall between public revenue and public expenditure. What limit applies to them?",
+   "source": "Law n° 033/2026 of 24/07/2026 governing the National Bank of Rwanda (OG Special of 24/07/2026), Art 51(1)"
+  },
+  {
+   "stem": "What does Article 52 of Law n° 033/2026 provide on the current accounts that the National Bank of Rwanda keeps for other public entities and State organs?",
+   "source": "Law n° 033/2026 of 24/07/2026 governing the National Bank of Rwanda (OG Special of 24/07/2026), Art 52(1)-(2)"
+  },
+  {
+   "stem": "Using the indirect method, what is the net cash from operating activities of the Fund for the year?",
+   "source": "IPSAS 2 Cash Flow Statements (IFAC), paras 27 and 30; figures constructed for this mock (calculation checked twice)"
+  },
+  {
+   "stem": "How is the gain on the disposal of vehicles of FRW 8 million treated in the reconciliation of the surplus to the net cash from operating activities?",
+   "source": "IPSAS 2 Cash Flow Statements (IFAC), paras 22 and 30(c); figures constructed for this mock"
+  },
+  {
+   "stem": "What is the net cash flow from investing activities of the Fund for the year?",
+   "source": "IPSAS 2 Cash Flow Statements (IFAC), para 25(a)-(c); figures constructed for this mock (calculation checked twice)"
+  },
+  {
+   "stem": "What are the cash and cash equivalents of the Fund at the end of the year?",
+   "source": "IPSAS 2 Cash Flow Statements (IFAC), paras 18, 26 and 56; figures constructed for this mock (calculation checked twice)"
+  },
+  {
+   "stem": "How is the gift of two vehicles worth FRW 25 million, received from the development partner without any payment, dealt with?",
+   "source": "IPSAS 2 Cash Flow Statements (IFAC), paras 54-55"
+  }
+ ],
+ "ceramic-and-sculpture-teacher-a0-rtb-mock-exam-6": [
+  {
+   "stem": "According to the Digitalfire Reference Library page on the water of plasticity (WOPL) test, about what water of plasticity do the typical pottery clays and plastic porcelains that potters use for throwing have?",
+   "source": "Digitalfire Reference Library: WOPL - Water of Plasticity Test (digitalfire.com/test/wopl)"
+  },
+  {
+   "stem": "In the ASTM D4318 test methods for the liquid limit, the plastic limit and the plasticity index of soils, on which portion of the soil are the limits determined?",
+   "source": "ASTM D4318 Standard Test Methods for Liquid Limit, Plastic Limit, and Plasticity Index of Soils (D4318-00 text), paras 1.7 and 4.1"
+  },
+  {
+   "stem": "A clay has a liquid limit of 52%, a plastic limit of 29% and a natural water content of 41%. What is its liquidity index, LI = (W - PL) / (LL - PL)?",
+   "source": "Wikipedia: Atterberg limits (liquid limit by Casagrande cup, plastic limit, shrinkage limit, plasticity index) (PI = LL - PL; LI = (W - PL) / (LL - PL)); figures constructed (calculation checked twice)"
+  },
+  {
+   "stem": "A clay body needs 26 g of water for every 100 g of dry clay to reach a working plastic state (its water of plasticity on a dry-weight basis). What is the water content of the plastic clay as a percentage of its wet weight?",
+   "source": "Digitalfire Reference Library: Plasticity (digitalfire.com/glossary/plasticity) (WOPL, water of plasticity); wet-basis and dry-basis water content (calculation checked twice)"
+  },
+  {
+   "stem": "What does a Pfefferkorn plasticity tester measure?",
+   "source": "Digitalfire Reference Library: Plasticity (digitalfire.com/glossary/plasticity) (Pfefferkorn Plasticity Testing device: 'measures the deformation of a plastic clay specimen')"
+  },
+  {
+   "stem": "How does Digitalfire describe the water of plasticity (WOPL) numbers found on clay data sheets, as a guide to how plastic a clay is?",
+   "source": "Digitalfire Reference Library: Plasticity (digitalfire.com/glossary/plasticity) ('WOPL numbers are not a great indicator of plasticity'; 'The ultimate testing instrument to measure plasticity: A potter's wheel')"
+  },
+  {
+   "stem": "In a dry modulus of rupture (MOR) test of a clay body, how is the test bar loaded?",
+   "source": "Digitalfire Reference Library: Modulus of Rupture (digitalfire.com/test/mord)"
+  },
+  {
+   "stem": "A dry rectangular test bar is 25 mm wide and 10 mm thick and rests on two supports 100 mm apart. It breaks under a load of 250 N applied at the midpoint. Using the three-point bending formula, what is its modulus of rupture?",
+   "source": "Wikipedia: Flexural strength (three-point bending, sigma = 3FL / 2bd2); figures constructed (calculation checked twice)"
+  },
+  {
+   "stem": "For ball clays, the dry modulus of rupture test is often done, according to Digitalfire, on extruded bars made from which mixture?",
+   "source": "Digitalfire Reference Library: Modulus of Rupture (digitalfire.com/test/mord)"
+  },
+  {
+   "stem": "In the Atterberg limits, what is the shrinkage limit of a clay?",
+   "source": "Wikipedia: Atterberg limits (liquid limit by Casagrande cup, plastic limit, shrinkage limit, plasticity index) (shrinkage limit)"
+  },
+  {
+   "stem": "ASTM C71 (standard terminology relating to refractories) describes refractories as non-metallic materials that can be used in structures exposed to environments above which temperature?",
+   "source": "Wikipedia: Refractory (ASTM C71 definition; refractoriness, PCE, classification, insulating refractories)"
+  },
+  {
+   "stem": "The refractoriness of a refractory material, which is its softening at high temperature without load, is measured with which test?",
+   "source": "Wikipedia: Refractory (ASTM C71 definition; refractoriness, PCE, classification, insulating refractories) ('refractoriness ... measured with pyrometric cone equivalents')"
+  },
+  {
+   "stem": "How do insulating refractories, such as insulating firebrick, reduce the rate of heat loss through a kiln wall?",
+   "source": "Wikipedia: Refractory (ASTM C71 definition; refractoriness, PCE, classification, insulating refractories) (insulating refractories); Wikipedia: Firebrick"
+  },
+  {
+   "stem": "Which statement about the choice of brick for a kiln is correct?",
+   "source": "Wikipedia: Firebrick (dense bricks and 'kiln bricks')"
+  },
+  {
+   "stem": "Which of the following is a common example of a basic refractory material?",
+   "source": "Wikipedia: Refractory (ASTM C71 definition; refractoriness, PCE, classification, insulating refractories) (classification by chemical nature)"
+  },
+  {
+   "stem": "Which protective layer forms on the surface of an iron-chromium-aluminium (Kanthal) heating element when it is heated in air in an electric kiln?",
+   "source": "Wikipedia: Kanthal (alloy) ('forms a protective layer of aluminium oxide'); Wikipedia: Nichrome ('outer layer of chromium oxide')"
+  },
+  {
+   "stem": "A bisque firing is programmed as follows: from 20 C to 500 C at 120 C per hour; from 500 C to 600 C at 50 C per hour, to pass slowly through the quartz inversion; from 600 C to 1000 C at 100 C per hour; then a soak of 30 minutes at 1000 C. How long does the firing take to the end of the soak?",
+   "source": "Firing schedule constructed for this mock (calculation checked twice); quartz inversion at about 573 C"
+  },
+  {
+   "stem": "HSE guidance on furnace relining warns that refractory ceramic fibre (RCF) in old kiln linings may have changed into what hazardous material after being exposed to high temperatures?",
+   "source": "HSE COSHH essentials for foundries, sheet FD14 Furnace relining (Hazards)"
+  },
+  {
+   "stem": "Where reasonably practicable, how does HSE guidance on furnace relining recommend that dust is suppressed when RCF insulation is removed?",
+   "source": "HSE COSHH essentials for foundries, sheet FD14 Furnace relining (Equipment and procedures)"
+  },
+  {
+   "stem": "Before relining work starts on a kiln or furnace, which condition of the work area does HSE guidance recommend, as far as reasonably practicable?",
+   "source": "HSE COSHH essentials for foundries, sheet FD14 Furnace relining (Equipment and procedures)"
+  },
+  {
+   "stem": "A glaze recipe is written in parts by dry weight: nepheline syenite 60, silica 24, whiting 18 and kaolin 18, a total of 120 parts. How much silica is needed to mix a 6 kg dry batch?",
+   "source": "Glaze recipe constructed for this mock (calculation checked twice); recipes in parts by dry weight, as in Wikipedia: Ceramic glaze"
+  },
+  {
+   "stem": "A bucket holds 10 litres of glaze slurry at a specific gravity of 1.50. The trainer wants a thinner slurry at 1.40. Assuming that the volumes add up, how much water must be added?",
+   "source": "Specific gravity of a slurry as mass per litre (Digitalfire Reference Library: Slip Casting, glaze specific gravity by weighing a measured volume); figures constructed (calculation checked twice)"
+  },
+  {
+   "stem": "How does the Tate describe installation art?",
+   "source": "Tate, Art Terms (tate.org.uk/art/art-terms): Sculpture ('installation art: large-scale, mixed-media constructions, often designed for a specific place')"
+  },
+  {
+   "stem": "A sculptor makes a three-dimensional work from scraps of wood and tablecloth fringing that she has scavenged. Which term does the Tate use for art made in this way?",
+   "source": "Tate, Art Terms (tate.org.uk/art/art-terms): Assemblage"
+  },
+  {
+   "stem": "According to the Tate, kinetic art is art that depends on what for its effects?",
+   "source": "Tate, Art Terms (tate.org.uk/art/art-terms): Kinetic art"
+  },
+  {
+   "stem": "In the argument quoted by the Tate for Marcel Duchamp's readymades, what makes a manufactured object a work of art?",
+   "source": "Tate, Art Terms (tate.org.uk/art/art-terms): Readymade (1917 editorial: 'He CHOSE it')"
+  },
+  {
+   "stem": "Under Article 206 of Law n° 055/2024 on the protection of intellectual property, for how long is a registered mark protected?",
+   "source": "Law n° 055/2024 of 20/06/2024 on the protection of intellectual property (OG Special of 31/07/2024), Art 206(1)-(2)"
+  },
+  {
+   "stem": "Which set of conditions must a mark meet to be registered under Article 183(1) of Law n° 055/2024?",
+   "source": "Law n° 055/2024 of 20/06/2024 on the protection of intellectual property (OG Special of 31/07/2024), Art 183(1)-(2)"
+  },
+  {
+   "stem": "A cooperative of potters wants a sign that all its members, and only they, may use on their pots. According to Article 213 of Law n° 055/2024, which kind of mark can be registered for this purpose?",
+   "source": "Law n° 055/2024 of 20/06/2024 on the protection of intellectual property (OG Special of 31/07/2024), Art 213"
+  },
+  {
+   "stem": "What must accompany an application for registration of a collective mark under Article 215(2) of Law n° 055/2024?",
+   "source": "Law n° 055/2024 of 20/06/2024 on the protection of intellectual property (OG Special of 31/07/2024), Art 215(1)-(3)"
+  },
+  {
+   "stem": "According to the ceramics industry guidance on musculoskeletal disorders, which jobs should in general be done seated?",
+   "source": "HSE Ceramics Industry Advisory Committee, 'Picking up the pieces: prevention of musculoskeletal disorders in the ceramics industry' (HSE Books, 1996; UK good-practice guidance, not Rwandan law), Posture and seating, paras 17-19"
+  },
+  {
+   "stem": "In the workstation checklist of the ceramics industry guidance, within about what distance should the work and the equipment in frequent use be placed, to be within easy reach?",
+   "source": "HSE Ceramics Industry Advisory Committee, 'Picking up the pieces: prevention of musculoskeletal disorders in the ceramics industry' (HSE Books, 1996; UK good-practice guidance, not Rwandan law), Checklist for workstation (Posture and seating)"
+  },
+  {
+   "stem": "Which of the following is NOT listed in the guidance among the factors linked with an increased risk of work-related upper limb disorders?",
+   "source": "HSE Ceramics Industry Advisory Committee, 'Picking up the pieces: prevention of musculoskeletal disorders in the ceramics industry' (HSE Books, 1996; UK good-practice guidance, not Rwandan law), Work-related upper limb disorders, para 26; checklist for workstation"
+  },
+  {
+   "stem": "Which of the following does the upper limb disorders checklist in the guidance give as a warning sign that a job may carry a risk of disorders?",
+   "source": "HSE Ceramics Industry Advisory Committee, 'Picking up the pieces: prevention of musculoskeletal disorders in the ceramics industry' (HSE Books, 1996; UK good-practice guidance, not Rwandan law), ULDs in the workplace checklist (warning signs)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the eight Studio Habits of Mind of Project Zero's Studio Thinking framework?",
+   "source": "Harvard Graduate School of Education, Project Zero: The Studio Thinking Project, 'Eight Habits of Mind' (pz.harvard.edu/resources/eight-habits-of-mind)"
+  },
+  {
+   "stem": "A trainee deliberately tests a new glaze on an unfamiliar clay body, expects some failures, and uses the faults to plan the next test. Which Studio Habit of Mind is mainly shown?",
+   "source": "Hetland, Winner, Veenema and Sheridan, Studio Thinking (Project Zero); Studio Habits of Mind handout, University of California Irvine (sites.uci.edu/hybrid104d)"
+  },
+  {
+   "stem": "A kiln takes 4 shelves in a load and each shelf holds 15 mugs. The class of 24 trainees each makes 5 mugs for the assessment, and the trainer adds 10% spare mugs to cover breakages. How many bisque firings are needed?",
+   "source": "Workshop plan constructed for this mock (calculation checked twice); advert duty: plan and verify tools, equipment and consumables before sessions"
+  },
+  {
+   "stem": "Each of 24 trainees glazes 3 mugs, and one mug takes about 60 g of dry glaze. The trainer adds 20% for the glaze that is left over in the bucket and lost on cleaning. How much dry glaze should be requisitioned?",
+   "source": "Requisition constructed for this mock (calculation checked twice); advert duty: plan and requisition consumables, report on their utilisation"
+  },
+  {
+   "stem": "According to the workstation checklist of the ceramics industry guidance, what should the height of the work surface allow for a seated worker?",
+   "source": "HSE Ceramics Industry Advisory Committee, 'Picking up the pieces: prevention of musculoskeletal disorders in the ceramics industry' (HSE Books, 1996; UK good-practice guidance, not Rwandan law), Checklist for workstation (Posture and seating)"
+  },
+  {
+   "stem": "Before changes in work design are extended to all the workstations, what does the ceramics industry guidance recommend?",
+   "source": "HSE Ceramics Industry Advisory Committee, 'Picking up the pieces: prevention of musculoskeletal disorders in the ceramics industry' (HSE Books, 1996; UK good-practice guidance, not Rwandan law), Preface, para 8"
+  },
+  {
+   "stem": "Under the characteristic of adequacy in the management of physical resources of a TVET school, which four points does the manual say need special attention?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual (November 2023), section 3.3 B 'Physical Resources Management', p 84 (characteristic: Adequacy)"
+  },
+  {
+   "stem": "Under the characteristic of safety, so that the school plant can protect and secure the life and the things of the people inside, which provisions does the manual say a school must have?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual (November 2023), section 3.3 B 'Physical Resources Management', p 84 (characteristic: Safety)"
+  },
+  {
+   "stem": "In the procedure for improving the management of physical resources, in terms of what does the manual say each improvement programme needs to be defined?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual (November 2023), section 3.3 B 'Physical Resources Management', p 86 (Improvement Program Projects)"
+  },
+  {
+   "stem": "The manual says that the physical resource management plan of the institution seeks improvement in all directions. What must the plan include?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual (November 2023), section 3.3 B 'Physical Resources Management', p 84-85 (physical resource management plan)"
+  },
+  {
+   "stem": "According to the manual, what should the School Manager do to identify the areas of improvement in physical resources needed for better management?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual (November 2023), section 3.3 B 'Physical Resources Management', p 86 (Analysis of the Present Status of Resources)"
+  },
+  {
+   "stem": "Which specific gravity does the page give as typical for a casting slip?",
+   "source": "Digitalfire Reference Library: Slip Casting (digitalfire.com/glossary/slip+casting), ('Typical casting slip has a specific gravity of 1.8')"
+  },
+  {
+   "stem": "The page uses a #4 Ford cup to measure the viscosity of a casting slip. Which description of the cup and of the drain target after high-energy mixing is correct?",
+   "source": "Digitalfire Reference Library: Slip Casting (digitalfire.com/glossary/slip+casting), ('This is a #4 (4.25mm opening), it holds 100ml and drains water in 10 seconds'; '40-seconds as a drain target (after high energy mixing)')"
+  },
+  {
+   "stem": "What does the page report about the slurry that was over-deflocculated?",
+   "source": "Digitalfire Reference Library: Slip Casting (digitalfire.com/glossary/slip+casting), ('The over-deflocculated slurry cast too thin, is not releasing from the mold (therefore cracking)')"
+  },
+  {
+   "stem": "What does the page say about the pressure that the slurry exerts on the mould when it is poured?",
+   "source": "Digitalfire Reference Library: Slip Casting (digitalfire.com/glossary/slip+casting), ('The deeper a mold the more outward pressure the slurry will exert')"
+  },
+  {
+   "stem": "How much can slip-cast ware dry-shrink, compared with plastic stoneware bodies, according to the page?",
+   "source": "Digitalfire Reference Library: Slip Casting (digitalfire.com/glossary/slip+casting), ('Slip-cast ware can dry-shrink as little as 1.5% (compared to 6%-8% for plastic stoneware bodies)')"
+  }
  ]
 }
