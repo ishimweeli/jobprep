@@ -68056,5 +68056,409 @@
    "stem": "Which of the following is given as an example of a mechanism that satisfies Success Criterion 3.3.8 Accessible Authentication (Minimum) in the notes of the W3C page?",
    "source": "W3C WAI, \"What's New in WCAG 2.2\", 3.3.8 Accessible Authentication (Minimum) (AA)"
   }
+ ],
+ "director-of-administration-and-finance-unit-sgf-mock-exam-3": [
+  {
+   "stem": "Under IPSAS 41 Financial Instruments (issued 2018, replacing IPSAS 29), how must the Unit measure the allowance for losses on contributions receivable from insurers that are held at amortised cost?",
+   "source": "IPSASB: IPSAS 41 Financial Instruments (replaced IPSAS 29); IFRS 9 Financial Instruments (expected credit loss model)"
+  },
+  {
+   "stem": "A debt of FRW 5,000,000 owed by an insurer has been fully provided for in the allowance for doubtful debts. After the proper authorisation the debt is written off. Which entry records the write-off?",
+   "source": "Wikipedia: Allowance for doubtful accounts (write-off against the allowance); Order 010/26/10/TC Art 56 (write-off as bad debt)"
+  },
+  {
+   "stem": "At the start of the year the allowance for doubtful debts was FRW 4,000,000. During the year debts of FRW 1,500,000 were written off against it. At the year-end the required allowance is FRW 6,000,000. What bad debts expense is charged for the year?",
+   "source": "Wikipedia: Allowance for doubtful accounts (movement in the allowance: opening balance, write-offs, charge)"
+  },
+  {
+   "stem": "The Fund pays FRW 12,000,000 for an accident caused by an uninsured vehicle. The owner is liable to reimburse this amount under the subrogation rule of Article 10 of Law 029/2025, but is disputing it. Under IPSAS 19 (Provisions, Contingent Liabilities and Contingent Assets, which follows IAS 37), when may the expected recovery be recognised as an asset?",
+   "source": "IPSAS 19 / IAS 37: contingent assets (recognised only when virtually certain; disclosed when probable); Law 029/2025 Art 10(2)"
+  },
+  {
+   "stem": "The Fund's fiscal year runs from 1 July to 30 June. An insurer's cheque for FRW 30,000,000, dated 29 June, for contributions invoiced in May, reaches the Fund on 2 July. How are the contributions treated at 30 June?",
+   "source": "Order 010/26/10/TC Art 88(2) (reporting period 1 July to 30 June); Wikipedia: Cutoff (accounting) / accrual accounting"
+  },
+  {
+   "stem": "An insurer has over-declared its premiums, and the Unit issues a credit note to reduce its contribution invoice. Which control over credit notes is good practice?",
+   "source": "Order 010/26/10/TC Art 7(2) (segregation of duties in the finance function); Wikipedia: Internal control (segregation of duties)"
+  },
+  {
+   "stem": "At the year-end the Fund considers its reserve for 'incurred but not reported' (IBNR) claims. What does this reserve cover?",
+   "source": "Wikipedia: Incurred but not reported (IBNR claims reserve); IPSAS 19 Provisions"
+  },
+  {
+   "stem": "At the year-end the Fund's contributions receivable from insurers are FRW 120,000,000, and the contributions invoiced during the year were FRW 730,000,000. Using a 365-day year, how many days of contributions are outstanding (receivables / contributions x 365)?",
+   "source": "Wikipedia: Accounts receivable (days sales outstanding = receivables / credit sales x days in the period)"
+  },
+  {
+   "stem": "To test whether an insurer has declared all its premiums, the Director asks for a periodic listing, of the kind used between insurers and reinsurers, that shows each policy written with its premium. What is this document called?",
+   "source": "IRMI: Reinsurance terminology explained, bordereau; Insurerbrain: Premium bordereau (monthly or quarterly listing of policies and premiums)"
+  },
+  {
+   "stem": "At the year-end an insurer has not yet sent its quarterly declaration of premiums, so the exact contribution for the quarter is not known. How should the Unit treat the contribution for that quarter?",
+   "source": "IPSAS 3 Accounting Policies, Changes in Accounting Estimates and Errors / IAS 8 (changes in estimates are recognised prospectively); Order 010/26/10/TC Art 88"
+  },
+  {
+   "stem": "A general insurer's incurred claims for the year were FRW 450,000,000 and its earned premiums were FRW 750,000,000. What is its loss ratio (incurred claims divided by earned premiums)?",
+   "source": "Standard general-insurance ratio (loss or claims ratio = incurred claims / earned premiums), recomputed: 450 / 750 = 0.60"
+  },
+  {
+   "stem": "A worker injured during work by a vehicle without a known insurer has already received part of her medical costs from the organ in charge of occupational hazard insurance. What does Article 14(3) of Law 029/2025 say the compensation authority pays?",
+   "source": "Law 029/2025 of 20/10/2025 on accident compensation, Art 14(3)"
+  },
+  {
+   "stem": "A motor policy carries a franchise of FRW 200,000 (not an excess). One loss is FRW 150,000 and another loss is FRW 500,000. How much does the insurer pay for each loss?",
+   "source": "Wikipedia: Deductible (franchise deductible: liability for the entire expense passes to the insurer once the threshold is exceeded); CII terminology: franchise versus excess"
+  },
+  {
+   "stem": "In a year an insurer paid claims of FRW 200,000,000. Its outstanding claims reserves (case reserves plus IBNR) were FRW 50,000,000 at the start of the year and FRW 80,000,000 at the end. What are the claims incurred for the year?",
+   "source": "Standard general-insurance accounting (incurred claims = paid claims + change in outstanding claims reserves), recomputed: 200 + 80 - 50 = 230"
+  },
+  {
+   "stem": "An insurer pays the full value of a lorry that has been wrecked in an accident and takes over the wreck. What is the value recovered by selling the wreck called?",
+   "source": "Wikipedia: Salvage (insurance) / Total loss; CIMA Official Terminology (insurance claims)"
+  },
+  {
+   "stem": "In claims management, what is a case reserve for a reported claim?",
+   "source": "Wikipedia: Reserving / Claims adjuster (case reserves); CIMA Official Terminology"
+  },
+  {
+   "stem": "Two insurers have each insured the same building for FRW 50,000,000 against fire, and a fire causes a loss of FRW 20,000,000. Under the principle of contribution, how much does each insurer pay?",
+   "source": "Wikipedia: Contribution (insurance) / Principle of indemnity; CIMA Official Terminology"
+  },
+  {
+   "stem": "In deciding whether an insurance claim is payable, what is meant by the 'proximate cause' of a loss?",
+   "source": "Wikipedia: Proximate cause (insurance law); CIMA Official Terminology"
+  },
+  {
+   "stem": "A victim's own insurer applies an excess of FRW 150,000 to a repair bill of FRW 1,200,000 for a covered loss. How much does the insurer pay?",
+   "source": "Wikipedia: Deductible (insurance excess); CIMA Official Terminology"
+  },
+  {
+   "stem": "An insurer pays a claim that it is not legally obliged to pay under the policy, to preserve its relationship with a customer, and says so in writing. What kind of payment is this?",
+   "source": "Wikipedia: Ex gratia payment; CIMA Official Terminology"
+  },
+  {
+   "stem": "In the Three Lines Model of governance and risk management, which function belongs to the second line?",
+   "source": "Wikipedia: Three lines of defence (first line operational management; second line risk and compliance oversight; third line internal audit); IIA Three Lines Model"
+  },
+  {
+   "stem": "The Director decides to buy property insurance for the Fund's data room, so that the cost of a fire would largely fall on an insurer. Which risk treatment option of ISO 31000:2018 is this?",
+   "source": "ISO 31000:2018 Risk management guidelines, clause 6.5 (risk treatment options); Wikipedia: ISO 31000"
+  },
+  {
+   "stem": "The Unit's risk register records that the inherent risk of payment fraud is high. After segregation of duties and dual approval of payments, a smaller risk remains. What is this remaining risk called?",
+   "source": "Wikipedia: Residual risk; COSO Enterprise Risk Management framework"
+  },
+  {
+   "stem": "A reviewer takes a sample of last quarter's payment vouchers and re-checks whether each one carries the two required approvals, to see whether the approval control operated. What kind of audit procedure is this?",
+   "source": "ISA 330 The Auditor's Responses to Assessed Risks (tests of controls and substantive procedures); Wikipedia: Audit"
+  },
+  {
+   "stem": "Under Article 101(4) of Ministerial Order 010/26/10/TC of 29/10/2026, who bears ultimate responsibility for risk management in a public entity?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026 (OG Special 30/10/2026), Art 101(4)"
+  },
+  {
+   "stem": "An insurer owed the Fund FRW 40,000,000 at 30 June. On 15 August, before the Fund's financial statements are authorised for issue, a court declares the insurer bankrupt. Under IPSAS 14, Events after the Reporting Date, how is this bankruptcy usually treated in the statements for the year ended 30 June?",
+   "source": "IPSAS 14 Events after the Reporting Date (adjusting events: bankruptcy of a debtor after the reporting date usually confirms a loss existing at the reporting date); PBE IPSAS 14 and UN corporate guidance on events after the reporting date"
+  },
+  {
+   "stem": "By when does Article 100(1) of Ministerial Order 010/26/10/TC require the consolidated financial statements to be prepared and submitted to the Auditor General of State Finances?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026, Art 100(1)-(2)"
+  },
+  {
+   "stem": "At the end of the audit of the Fund's accounts, the auditor sends management a letter on weaknesses found in internal control, with recommendations. Which auditing standard governs the communication of such deficiencies?",
+   "source": "IAASB: ISA 265; ISA 705; ISA 330; ISA 700 (titles as issued by the IAASB)"
+  },
+  {
+   "stem": "The Board of the Fund states that it will not accept any risk of loss of claimants' personal data but accepts some risk of delay in the Unit's monthly reports. What does this statement define?",
+   "source": "COSO Enterprise Risk Management (risk appetite); Wikipedia: Risk appetite"
+  },
+  {
+   "stem": "The Unit tracks the number of insurers whose contribution declarations are more than 15 days late. The count is used as an early warning of a growing debtor risk. What kind of measure is this?",
+   "source": "Wikipedia: Risk indicator / Operational risk (key risk indicators); COSO ERM"
+  },
+  {
+   "stem": "The Unit compares two offers for accounting software over three years. Offer X costs FRW 5,000,000 to buy and FRW 1,200,000 a year for support. Offer Y costs FRW 3,500,000 to buy and FRW 1,800,000 a year for support. Which offer has the lower total cost of ownership over the three years?",
+   "source": "Standard procurement practice (total cost of ownership = acquisition cost + operating costs over the life of the item), recomputed"
+  },
+  {
+   "stem": "The Director delegates the approval of routine payment vouchers to a senior accountant. Which of the following stays with the Director?",
+   "source": "General management principle: authority and tasks can be delegated, accountability for results remains with the delegator"
+  },
+  {
+   "stem": "The Unit wants to pay a supplier FRW 120,000 for printer toner from its petty cash imprest. Under Article 57 of Ministerial Order 010/26/10/TC, may it do so?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026, Art 57(1), (5)"
+  },
+  {
+   "stem": "During the annual physical verification of fixed assets, a laptop listed in the asset register cannot be found. What should the Director do first?",
+   "source": "Organic Law 002/2022.OL of 12/12/2022, Art 71 (CBM responsible for recording and disposal of public property, register and inventory); Order 010/26/10/TC Art 12(2)(g) (periodic reconciliation of asset records)"
+  },
+  {
+   "stem": "The Unit's stationery store opened with 200 reams of paper at FRW 5,000 each. It then bought 300 reams at FRW 5,500 each and issued 350 reams to staff. Using the first-in, first-out (FIFO) method, what is the cost of the 350 reams issued?",
+   "source": "IPSAS 12 Inventories / IAS 2 (cost formulas: first-in first-out or weighted average)"
+  },
+  {
+   "stem": "A balanced scorecard for the Unit includes the measure 'percentage of accountants trained in the new accounting standards'. Under which of the four perspectives of the balanced scorecard does this measure belong?",
+   "source": "Kaplan and Norton, The Balanced Scorecard (1992); Wikipedia: Balanced scorecard"
+  },
+  {
+   "stem": "In the evaluation of the employees under the Director's supervision, what characterises 360-degree feedback?",
+   "source": "Wikipedia: 360-degree feedback (multi-source feedback)"
+  },
+  {
+   "stem": "To avoid disagreements, a supervisor gives almost every member of staff a rating of 3 out of 5, whatever their real performance. Which rating error is this?",
+   "source": "Wikipedia: Performance appraisal (rater errors: central tendency, leniency, recency, similar-to-me)"
+  },
+  {
+   "stem": "A Director coaches an accountant whose month-end reconciliations are late, using the GROW model. In which stage does the coach explore what is currently happening, for example how many reconciliations were late last month?",
+   "source": "Wikipedia: GROW model (Goal, Reality, Options, Will)"
+  },
+  {
+   "stem": "The Unit pays FRW 3,000,000 to buy and install a standby generator that is expected to last ten years, and FRW 200,000 for a routine service of the generator a year later. How are the two payments treated?",
+   "source": "IPSAS 17 Property, Plant and Equipment (cost includes directly attributable installation costs; day-to-day servicing is recognised in surplus or deficit)"
+  },
+  {
+   "stem": "Which of the following is NOT among the items to which a person who has sustained personal injury is entitled under Article 4(1)?",
+   "source": "Law 029/2025 of 20/10/2025 on accident compensation, Art 4(1)(a)-(e)"
+  },
+  {
+   "stem": "A claimant submits a hospital receipt that was not issued through an electronic invoicing system recognised under the tax procedures laws. What does Article 4(2) provide for the reimbursable amount?",
+   "source": "Law 029/2025 of 20/10/2025 on accident compensation, Art 4(2)"
+  },
+  {
+   "stem": "Under Article 5, over what period is the monetary compensation for a person who has sustained a temporary disability calculated?",
+   "source": "Law 029/2025 of 20/10/2025 on accident compensation, Art 5(1)-(2)"
+  },
+  {
+   "stem": "Which of the following is a head of compensation for a person who has sustained a permanent disability under Article 6(1)?",
+   "source": "Law 029/2025 of 20/10/2025 on accident compensation, Art 6(1)(a)-(e)"
+  },
+  {
+   "stem": "A self-employed potter injured in an uninsured accident cannot prove her actual income before the accident. Her incapacity to work lasted 45 days, as certified by a recognised medical doctor. What compensation does Article 12(2) give for the period?",
+   "source": "Law 029/2025 of 20/10/2025 on accident compensation, Art 12(2)-(3)"
+  },
+  {
+   "stem": "What is the balance of Insurer A's account at 31 March in the Fund's ledger?",
+   "source": "Subsidiary ledger arithmetic (debits less credits); Order 010/26/10/TC Art 62(g)-(h) (reconciliation of balances)"
+  },
+  {
+   "stem": "Insurer A's confirmation shows FRW 4 million against the ledger balance. Which explanation accounts for the whole difference of FRW 20 million?",
+   "source": "Wikipedia: Reconciliation (accounting) (reconciling items); ISA 505 External Confirmations (differences in confirmation replies)"
+  },
+  {
+   "stem": "The bank transfer of FRW 10 million on 30 March carries no reference. How should the Unit treat it?",
+   "source": "Order 010/26/10/TC Art 94(2)(e) (clearing suspense accounts at the year-end); Wikipedia: Accounts receivable (unapplied cash)"
+  },
+  {
+   "stem": "At 31 March, how many days overdue is the contribution invoice of 15 January, which is payable within 30 days of the invoice date?",
+   "source": "Wikipedia: Accounts receivable (payment terms 'Net 30' and ageing from the due date)"
+  },
+  {
+   "stem": "Which entry records the credit note of FRW 2 million issued to Insurer A on 28 February for premiums that it over-declared?",
+   "source": "Double-entry bookkeeping (credit note reverses the revenue and the receivable); Wikipedia: Credit note"
+  }
+ ],
+ "ceramic-and-sculpture-teacher-a0-rtb-mock-exam-3": [
+  {
+   "stem": "A trainee coats an unfired bowl with a layer of dark slip and, once the surface has lost its shine, scratches a pattern through it with a pointed tool so that the lighter clay below shows through. What is this decoration technique called?",
+   "source": "Wikipedia: Sgraffito (pottery: two layers of contrasting slip or glaze on an unfired body, scratched through)"
+  },
+  {
+   "stem": "How is terra sigillata, the fine slip used to give raw clay a glossy surface, normally prepared in the studio?",
+   "source": "Wikipedia: Terra sigillata (studio ceramics: settling, deflocculant, siphoning the middle layer)"
+  },
+  {
+   "stem": "A potter polishes a leather-hard pot with a smooth river stone to give it a shine without any glaze. Why is a burnished pot fired only below about 1000 C?",
+   "source": "Wikipedia: Burnishing (pottery) (fire below 1832 F / 1000 C); Wikipedia: Terra sigillata (higher temperatures remove the burnished effect)"
+  },
+  {
+   "stem": "Before dipping a bisque-fired bowl in glaze, a trainee paints liquid wax on its foot and on a band around the rim. What does the wax do, and what happens to it in the glaze firing?",
+   "source": "Ceramic Arts Network: Resist techniques (wax resist, latex and tape); Glendale College ceramics study guide: Wax resist"
+  },
+  {
+   "stem": "A trainee presses clay into a small plaster mould to make leaf shapes and then fixes the pressed leaves onto the wall of a leather-hard jug with a little slip. Which decoration technique is this?",
+   "source": "Wikipedia: Slip (ceramics) (sprigging: fixing relief decoration, e.g. Jasperware)"
+  },
+  {
+   "stem": "Which statement correctly describes overglaze enamel decoration?",
+   "source": "Wikipedia: Ceramic glaze (underglaze, overglaze enamels, inglaze decoration)"
+  },
+  {
+   "stem": "A trainee decorating tin-glazed maiolica finds that a painted line cannot be corrected once it is applied. What is the reason?",
+   "source": "Wikipedia: Maiolica (painting on the unfired tin glaze with metallic oxides)"
+  },
+  {
+   "stem": "Which of the following is NOT a way of decorating ware with slip?",
+   "source": "Wikipedia: Slip (ceramics) (decoration methods); Wikipedia: Pottery (overglaze and lustre decoration fixed in a low-temperature firing)"
+  },
+  {
+   "stem": "On Korean Goryeo celadon, designs were engraved into the clay and the engraved lines filled with clay of a contrasting colour (the sanggam technique). This is a form of which decoration?",
+   "source": "Wikipedia: Celadon (Goryeo celadon: the sanggam technique of inlaying engraved designs with contrasting clay)"
+  },
+  {
+   "stem": "A white slip applied to a leather-hard stoneware pot flakes off the pot as it dries. Which is the most likely cause?",
+   "source": "Digitalfire Reference Library: Glaze fit (slips and engobes must match the body's drying shrinkage, firing shrinkage and expansion)"
+  },
+  {
+   "stem": "In ceramics, what is vitrification?",
+   "source": "Wikipedia: Vitrification (definition in ceramics: progressive partial fusion; apparent porosity becomes progressively lower)"
+  },
+  {
+   "stem": "In a water absorption test of a fired test tile, the dry mass is 200 g and, after the tile has been boiled and soaked until saturated, its mass is 210 g. What is the water absorption (the water gained as a percentage of the dry mass, as in ASTM C373)?",
+   "source": "ASTM C373 (water absorption, apparent porosity and bulk density of fired whiteware products): A = (M - D)/D x 100"
+  },
+  {
+   "stem": "For the same tile the dry mass D is 200 g, the saturated mass M is 210 g and the mass suspended in water S is 120 g. Taking the exterior volume as V = M - S (in cm3), what is the apparent porosity P = (M - D) / V x 100?",
+   "source": "ASTM C373 (apparent porosity P = (M - D)/V x 100, with V = M - S)"
+  },
+  {
+   "stem": "In ASTM C242 (Standard Terminology of Ceramic Whitewares and Related Products), the term 'vitreous' generally signifies a fired body whose water absorption is less than what?",
+   "source": "ASTM C242 Standard Terminology of Ceramic Whitewares and Related Products, as quoted in Wikipedia: Vitrification; Wikipedia: Earthenware (absorbs about 5-8%)"
+  },
+  {
+   "stem": "Why is the test piece boiled in water (or soaked under vacuum) before it is weighed in the saturated condition in a porosity test?",
+   "source": "ASTM C373 (boil and vacuum methods for water absorption and apparent porosity of fired ceramics)"
+  },
+  {
+   "stem": "Stoneware ware containing cristobalite can crack on cooling or refiring. Which temperature zone does the Digitalfire reference give for the sudden volume change (inversion) of cristobalite, where heating and cooling should be slow?",
+   "source": "Digitalfire Reference Library: Cristobalite (inversion zone 100-270 C; quartz inversion in the 500-600 C zone)"
+  },
+  {
+   "stem": "Which change to a ceramic body increases its resistance to thermal shock?",
+   "source": "Wikipedia: Thermal shock (R' = k sigma (1 - v) / (E alpha); lower alpha and E, higher strength, gradual temperature change)"
+  },
+  {
+   "stem": "On heating, kaolinite begins to lose its chemically combined hydroxyl water and turns into metakaolin. At about what temperature does this dehydroxylation begin?",
+   "source": "Wikipedia: Kaolinite (metakaolin from 550-600 C; spinel at 925-950 C; mullite above 1050 C)"
+  },
+  {
+   "stem": "Why does an over-fired stoneware vase slump and sag in the kiln, in the same way that a pyrometric cone bends over?",
+   "source": "Orton Ceramic Foundation, Temperature Equivalents for Orton Pyrometric Cones (cones deform by pyroplastic deformation: glass forms and gravity pulls the cone over)"
+  },
+  {
+   "stem": "A glaze on a stoneware mug develops a network of fine cracks (crazing) a few days after the mug comes out of the kiln. What is the cause in terms of thermal expansion?",
+   "source": "Digitalfire Reference Library: Glaze Crazing; Thermal Expansion in Ceramic Bodies and Glazes (crazing when glaze expansion is higher than the body's)"
+  },
+  {
+   "stem": "Which stone-carving tool has a toothed edge and is used to cut parallel lines and texture into the stone surface?",
+   "source": "Wikipedia: Stone carving (point chisel, pitching tool, claw chisel, rasp, riffler)"
+  },
+  {
+   "stem": "A carver shapes a block of limestone from a sketch or a rough clay draft only, without first making an accurate model to copy, and works out the form as the stone is removed. What is this method called?",
+   "source": "Wikipedia: Stone carving (direct carving and indirect carving)"
+  },
+  {
+   "stem": "In traditional sculpture, how does the method called 'pointing' copy an original model into stone?",
+   "source": "Wikipedia: Sculpture (pointing: a grid of string squares on a wooden frame surrounding the original)"
+  },
+  {
+   "stem": "In wood carving, which tool has a blade that is curved in cross-section and can remove large portions of wood smoothly?",
+   "source": "Wikipedia: Wood carving (gouge: a curved blade; chisel: flat cross-section; v-tool for fine lines)"
+  },
+  {
+   "stem": "When planning a carving in wood, how should the delicate parts of the design be placed in relation to the grain?",
+   "source": "Wikipedia: Wood carving (grain is the direction in which wood is strongest; never carve against the grain)"
+  },
+  {
+   "stem": "Which composition is typical of modern bronze used for casting sculpture?",
+   "source": "Wikipedia: Bronze (typically modern bronze is about 88% copper and 12% tin)"
+  },
+  {
+   "stem": "Why is bronze a favoured alloy for casting sculpture with fine surface detail?",
+   "source": "Wikipedia: Bronze (casting properties: expands slightly before setting; lower melting point than steel or iron)"
+  },
+  {
+   "stem": "In the ceramic-shell lost-wax process, the wax model is fitted with wax sprues and a pouring cup. What are the sprues for?",
+   "source": "Wikipedia: Lost-wax casting (wax tree providing paths for molten material to flow and for air to escape)"
+  },
+  {
+   "stem": "Why is the ceramic shell heated again, and kept hot, just before the molten metal is poured?",
+   "source": "Wikipedia: Lost-wax casting (shell reheated before pouring: the temperature difference would shatter it)"
+  },
+  {
+   "stem": "A sculptor builds a figure by fusing separate pieces of cut steel plate together. Which basic sculpture process is this?",
+   "source": "Wikipedia: Sculpture (materials may be assembled by welding or modelling; welding fuses pieces of metal together)"
+  },
+  {
+   "stem": "A studio sells hand-made mugs at FRW 4,000 each. The variable cost per mug (clay, glaze, firing) is FRW 1,600 and the fixed costs of the month (rent and kiln repayment) are FRW 480,000. How many mugs must be sold in the month to break even?",
+   "source": "Break-even analysis (fixed costs divided by contribution margin per unit); Wikipedia: Break-even (economics)"
+  },
+  {
+   "stem": "A gallery sells a clay sculpture on consignment for FRW 200,000 and keeps a commission of 40% of the selling price. How much does the artist receive?",
+   "source": "Studio business practice: consignment sale and commission (gallery sells on behalf of the artist)"
+  },
+  {
+   "stem": "According to RTB's Basic TVET School Leadership and Management Procedure Manual (November 2023), which five criteria does the evaluation of a school's strategic plan aim to determine?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual (Nov 2023), section 3.1, Monitoring and Evaluation of Progress"
+  },
+  {
+   "stem": "Among the human resource management strategies in RTB's Basic TVET School Leadership and Management Procedure Manual (November 2023), what does the manual list under 'Compensation and Benefits'?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual (Nov 2023), section 3.3 A (HR management strategies, Compensation and Benefits), p 81"
+  },
+  {
+   "stem": "In the traditional pottery of Rwanda, which pot was used to carry beer to a person from whom a favour had been received or was expected?",
+   "source": "Rwanda Cultural Heritage Academy / Google Arts & Culture: Rwambonyingabo pot by potters of Kingogo or Bwishaza (named Kinyarwanda vessels)"
+  },
+  {
+   "stem": "Which traditional Rwandan pot had two mouths and was commonly used by rainmakers (abavubyi) and in initiation rituals?",
+   "source": "Rwanda Cultural Heritage Academy / Google Arts & Culture: Rwambonyingabo pot by potters of Kingogo or Bwishaza"
+  },
+  {
+   "stem": "What is the traditional base material of Rwandan imigongo art, and what is the ash in it said to do?",
+   "source": "Wikipedia: Imigongo (cow dung and ash base; ash kills bacteria and removes odour)"
+  },
+  {
+   "stem": "In art and design education, what happens in a studio critique (a 'crit') of a trainee's sculpture?",
+   "source": "Wikipedia: Critique (art school crit: a group discussion of a student's work)"
+  },
+  {
+   "stem": "Which traditional Rwandan pot was a small amulet container, fitted with a collar and a rope, that was attached to a woman's belt?",
+   "source": "Google Arts and Culture, Rwanda Cultural Heritage Academy (traditional pots: agacuma ko ku mweko, urwabya, ikibindi, akagenzo)"
+  },
+  {
+   "stem": "An electric kiln draws 9 kW at full power and runs at full power for 8 hours in one firing. Electricity costs FRW 200 per kWh. What is the electricity cost of one firing?",
+   "source": "Basic energy cost arithmetic (kWh = kW x hours), recomputed"
+  },
+  {
+   "stem": "How does section 3.4 of the manual describe the term 'stakeholder' in the education sector?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual (Nov 2023), section 3.4 How to collaborate with key stakeholders"
+  },
+  {
+   "stem": "Under 'Collaboration with Education Authorities' as a collaboration strategy, what does the manual say a school can do with local, regional or national education authorities?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual (Nov 2023), section 3.4 B (Collaboration with Education Authorities), p 98"
+  },
+  {
+   "stem": "Which activities does the manual associate with collaboration among teachers, within the school and with other schools?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual (Nov 2023), section 3.4 B, Collaboration Strategies: Collaboration with Teachers"
+  },
+  {
+   "stem": "What does the manual say the collaboration strategy 'Continuous Assessment and Feedback' involves?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual (Nov 2023), section 3.4 B (Continuous Assessment and Feedback), p 99"
+  },
+  {
+   "stem": "According to the opening paragraph of section 3.4, what can effective collaboration with stakeholders lead to?",
+   "source": "RTB Basic TVET School Leadership and Management Procedure Manual (Nov 2023), section 3.4 (introduction), pp 94-95"
+  },
+  {
+   "stem": "Which material does the sheet say is banned as a placer material in kiln loading?",
+   "source": "HSE COSHH essentials in ceramics: Silica, sheet CR4 Kiln loading (placing) and unloading, Main points"
+  },
+  {
+   "stem": "How often does the sheet say the kiln batts should be inspected, and what should be done with a damaged batt?",
+   "source": "HSE COSHH essentials in ceramics: Silica, sheet CR4, Equipment and procedures; Maintenance, examination and testing"
+  },
+  {
+   "stem": "What standard does the sheet say the vacuum equipment must meet when it is used to remove debris from the kiln batt or dust from surfaces?",
+   "source": "HSE COSHH essentials in ceramics: Silica, sheet CR4, Equipment and procedures; Cleaning and housekeeping"
+  },
+  {
+   "stem": "Which of the following does the sheet say must never be allowed for removing dust from skin and clothing?",
+   "source": "HSE COSHH essentials in ceramics: Silica, sheet CR4, Cleaning and housekeeping; Personal decontamination"
+  },
+  {
+   "stem": "What does the sheet say about the ventilation fans at the start of work in the kiln area?",
+   "source": "HSE COSHH essentials in ceramics: Silica, sheet CR4, Equipment and procedures"
+  }
  ]
 }
