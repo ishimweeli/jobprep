@@ -69470,5 +69470,409 @@
    "stem": "On which kind of glaze does the Digitalfire article say that the Seger (unity) method does not work as well?",
    "source": "Digitalfire Reference Library: Unity Molecular Formula (limits of the Seger method)"
   }
+ ],
+ "laboratory-technician-a0-rtb-mock-exam-5": [
+  {
+   "stem": "A standard of 5.0 mg/L gives an absorbance of 0.40 in a 1 cm cell. A sample measured in the same cell at the same wavelength gives 0.64. Assuming the Beer-Lambert law holds, what is the concentration of the sample?",
+   "source": "Wikipedia, Beer-Lambert law (A = epsilon l c)"
+  },
+  {
+   "stem": "A solution transmits 10 per cent of the light at the measuring wavelength. What is its absorbance, using A = -log10 T?",
+   "source": "Wikipedia, Beer-Lambert law (absorbance and transmittance)"
+  },
+  {
+   "stem": "Why is a spectrophotometer zeroed with a blank solution before the samples are measured?",
+   "source": "Standard UV-visible spectrophotometry practice; Wikipedia, Spectrophotometry"
+  },
+  {
+   "stem": "The speed of a centrifuge is raised from 3,000 to 6,000 rpm with the same rotor and radius. By what factor does the relative centrifugal force (RCF) change?",
+   "source": "Wikipedia, Centrifuge (RCF = r omega squared / g)"
+  },
+  {
+   "stem": "A technician needs 250 mL of a 0.10 mol/L solution from a 2.0 mol/L stock solution. Using C1 V1 = C2 V2, what volume of stock is required?",
+   "source": "Standard dilution equation C1 V1 = C2 V2"
+  },
+  {
+   "stem": "In a two-fold serial dilution, 1 mL of the previous tube is added to 1 mL of diluent in each new tube, and tube 1 holds a 1 in 2 dilution of the sample. What is the dilution in tube 6?",
+   "source": "Standard serial-dilution practice (two-fold dilution series)"
+  },
+  {
+   "stem": "In a titration, 25.0 mL of 0.100 mol/L hydrochloric acid is neutralised by 20.0 mL of sodium hydroxide solution (HCl + NaOH gives NaCl + H2O). What is the concentration of the sodium hydroxide?",
+   "source": "Standard acid-base titration stoichiometry"
+  },
+  {
+   "stem": "At 25 degrees C, by about how much does the potential of an ideal glass pH electrode change for each pH unit?",
+   "source": "Wikipedia, PH meter and Nernst equation (about 0.06 V per pH unit at 25 C)"
+  },
+  {
+   "stem": "Which technique is recommended for pipetting viscous or foaming liquids with an air-displacement micropipette?",
+   "source": "Eppendorf and Gilson pipetting guidance (reverse pipetting for viscous and foaming liquids); ISO 8655 for piston pipettes"
+  },
+  {
+   "stem": "Which of the following is NOT good practice when a micropipette is used?",
+   "source": "Standard micropipette handling guidance (ISO 8655)"
+  },
+  {
+   "stem": "On a piece of volumetric glassware, what does the marking TD mean?",
+   "source": "Standard laboratory glassware markings (ISO 835, ISO 1042; ASTM E287)"
+  },
+  {
+   "stem": "Which grade of laboratory water in ISO 3696 has the highest purity, for critical work such as preparing HPLC mobile phases?",
+   "source": "ISO 3696:1987, Water for analytical laboratory use"
+  },
+  {
+   "stem": "What is the main purpose of a chain-of-custody record for a sample?",
+   "source": "Standard sample-handling practice; Wikipedia, Chain of custody"
+  },
+  {
+   "stem": "Why is sodium thiosulfate added to the sterile bottle when drinking water that contains residual chlorine is sampled for bacteriology?",
+   "source": "Standard Methods for the Examination of Water and Wastewater (sampling for bacteriological examination)"
+  },
+  {
+   "stem": "A microscope has a 10x eyepiece and a 100x oil-immersion objective. What is the total magnification?",
+   "source": "Standard light-microscopy practice; Wikipedia, Optical microscope"
+  },
+  {
+   "stem": "Why is immersion oil placed between the slide and the 100x objective?",
+   "source": "Wikipedia, Oil immersion"
+  },
+  {
+   "stem": "Which stain shows bacterial endospores as green bodies inside red or pink vegetative cells?",
+   "source": "Wikipedia, Endospore staining (Schaeffer-Fulton method)"
+  },
+  {
+   "stem": "Which check shows that a batch of poured agar plates is free from contamination?",
+   "source": "ISO 11133:2014, Microbiology of food, animal feed and water: preparation, production, storage and performance testing of culture media"
+  },
+  {
+   "stem": "In an anaerobic jar, which component removes the oxygen by combining it with hydrogen to form water?",
+   "source": "Standard anaerobic culture practice; Wikipedia, Anaerobic jar"
+  },
+  {
+   "stem": "A 0.5 McFarland turbidity standard corresponds approximately to what bacterial suspension?",
+   "source": "Wikipedia, McFarland standards"
+  },
+  {
+   "stem": "A volume of 0.1 mL of the 10^-3 dilution of a food homogenate is spread on an agar plate, and 56 colonies grow. What is the count in the original sample?",
+   "source": "Standard plate-count calculation (colony count divided by volume plated and dilution factor)"
+  },
+  {
+   "stem": "Under the US regulations on canned foods (21 CFR 113 and 114), low-acid foods have a finished equilibrium pH above which value?",
+   "source": "US FDA 21 CFR 113.3 and 114.3, definitions of low-acid and acidified foods"
+  },
+  {
+   "stem": "In the FDA BAM aerobic plate count method, to what temperature is plate count agar cooled before it is added to the sample dilutions in the plates?",
+   "source": "FDA BAM Chapter 3, Aerobic Plate Count (agar cooled to 45 +/- 1 C): fda.gov/food/laboratory-methods-food/bam-aerobic-plate-count"
+  },
+  {
+   "stem": "Which of the following is NOT good practice in managing a reagent store?",
+   "source": "Standard laboratory inventory practice (FIFO/FEFO stock rotation, labelling date received and opened)"
+  },
+  {
+   "stem": "An expanded uncertainty is calculated as U = k x u, where u is the combined standard uncertainty. A coverage factor of k = 2 corresponds approximately to which level of confidence?",
+   "source": "JCGM 100:2008 (GUM), expanded uncertainty and coverage factor"
+  },
+  {
+   "stem": "On a Levey-Jennings control chart, two consecutive control results fall beyond the same 2 SD limit (the Westgard 2-2s rule). What does this usually indicate?",
+   "source": "Westgard QC rules (Levey-Jennings charts), westgard.com"
+  },
+  {
+   "stem": "A sample contains 2.0 mg/L of an analyte. After 5.0 mg/L has been added (spiked), the result is 6.5 mg/L. What is the percentage recovery of the spike?",
+   "source": "Standard spike-recovery calculation in method validation (Eurachem Guide, The Fitness for Purpose of Analytical Methods)"
+  },
+  {
+   "stem": "The standard deviation of the blank response is 0.010 absorbance units and the slope of the calibration line is 0.050 absorbance units per mg/L. Using LOD = 3.3 x sigma / slope, what is the limit of detection?",
+   "source": "ICH Q2(R1), Validation of Analytical Procedures (detection limit 3.3 sigma / S)"
+  },
+  {
+   "stem": "How should an error in a laboratory notebook entry be corrected under good laboratory practice?",
+   "source": "OECD Principles of Good Laboratory Practice (data recording and correction); Wikipedia, Good laboratory practice"
+  },
+  {
+   "stem": "Which of the following is NOT normally required on the label of a reagent solution prepared in the laboratory?",
+   "source": "Standard laboratory labelling practice (GLP and ISO/IEC 17025 reagent control)"
+  },
+  {
+   "stem": "In a confirmatory (verification) practical in a teaching laboratory, what do the learners do?",
+   "source": "Herron (1971) and Banchi and Bell (2008), levels of inquiry in laboratory teaching"
+  },
+  {
+   "stem": "Which of the following is NOT a feature of a just culture in a laboratory?",
+   "source": "Reason, J. (1997), Managing the Risks of Organizational Accidents (just culture); Wikipedia, Just culture"
+  },
+  {
+   "stem": "Which of the following is NOT a requirement of repeatability conditions of measurement (ISO 5725)?",
+   "source": "ISO 5725-1:1994, Accuracy (trueness and precision) of measurement methods and results"
+  },
+  {
+   "stem": "In a three-class attribute sampling plan (n, c, m, M) used in food microbiology, what does c represent?",
+   "source": "ICMSF, Microorganisms in Foods 2: Sampling for microbiological analysis (three-class plans)"
+  },
+  {
+   "stem": "What is the protege effect in learning?",
+   "source": "Chase, Chin, Oppezzo and Schwartz (2009), Teachable agents and the protege effect; Wikipedia, Protege effect"
+  },
+  {
+   "stem": "In the teach-back method, what does the learner do?",
+   "source": "Wikipedia, Teach-back; AHRQ Health Literacy Universal Precautions Toolkit"
+  },
+  {
+   "stem": "In which year did RSB initiate the national laboratory designation scheme in Rwanda?",
+   "source": "RSB, Accreditation and designation page: rsb.gov.rw/standards/accreditation"
+  },
+  {
+   "stem": "How many laboratories were designated in the first round of the Rwandan designation scheme?",
+   "source": "RSB, Accreditation and designation page: rsb.gov.rw/standards/accreditation"
+  },
+  {
+   "stem": "On which provision does RSB base the designation of testing laboratories?",
+   "source": "RSB, Accreditation and designation page: rsb.gov.rw/standards/accreditation"
+  },
+  {
+   "stem": "How does RSB describe designation in relation to accreditation?",
+   "source": "RSB, Accreditation and designation page: rsb.gov.rw/standards/accreditation"
+  },
+  {
+   "stem": "How does the Rwanda Quality Policy (2018) propose to complement Government funding of the National Quality Infrastructure institutions?",
+   "source": "Rwanda Quality Policy (Ministry of Trade and Industry, November 2018), section 5.2.1 Funding: rsb.gov.rw/fileadmin/user_upload/Quick_links/RWANDA_QUALITY_POLICY_2018.pdf"
+  },
+  {
+   "stem": "Under which ministry does the policy say the National Technical Regulatory Committee (NTRC) will be created?",
+   "source": "Rwanda Quality Policy (Ministry of Trade and Industry, November 2018), section 5.2.2 Technical regulations: rsb.gov.rw/fileadmin/user_upload/Quick_links/RWANDA_QUALITY_POLICY_2018.pdf"
+  },
+  {
+   "stem": "Which metrology activity does the policy leave as the sole responsibility of the Government?",
+   "source": "Rwanda Quality Policy (Ministry of Trade and Industry, November 2018), section 5.2.5 Metrology services: rsb.gov.rw/fileadmin/user_upload/Quick_links/RWANDA_QUALITY_POLICY_2018.pdf"
+  },
+  {
+   "stem": "Which body does the policy say the Government will strengthen to facilitate the accreditation of conformity assessment bodies through foreign accreditation bodies, before it becomes an independent accreditation service?",
+   "source": "Rwanda Quality Policy (Ministry of Trade and Industry, November 2018), section 5.2.6 Accreditation services: rsb.gov.rw/fileadmin/user_upload/Quick_links/RWANDA_QUALITY_POLICY_2018.pdf"
+  },
+  {
+   "stem": "Which of the following is NOT a forum that the policy proposes to create?",
+   "source": "Rwanda Quality Policy (Ministry of Trade and Industry, November 2018), executive summary and sections 5.2.3 and 5.2.4: rsb.gov.rw/fileadmin/user_upload/Quick_links/RWANDA_QUALITY_POLICY_2018.pdf"
+  },
+  {
+   "stem": "Unless otherwise specified, what is the longest time after collection that refrigerated samples should be held before analysis?",
+   "source": "FDA Bacteriological Analytical Manual, Chapter 1: Food Sampling/Preparation of Sample Homogenate (April 2022 edition), Introduction and section C.5 (Storage)"
+  },
+  {
+   "stem": "Which of the following is NOT among the characteristics that the chapter gives for sample containers?",
+   "source": "FDA Bacteriological Analytical Manual, Chapter 1: Food Sampling/Preparation of Sample Homogenate (April 2022 edition), Introduction"
+  },
+  {
+   "stem": "What does the chapter say about frozen samples before analysis?",
+   "source": "FDA Bacteriological Analytical Manual, Chapter 1: Food Sampling/Preparation of Sample Homogenate (April 2022 edition), section D (Thawing)"
+  },
+  {
+   "stem": "To prepare a 10^-1 homogenate of most foods for enumeration, a 50 g analytical unit is blended for 2 minutes with how much Butterfield's phosphate-buffered dilution water?",
+   "source": "FDA Bacteriological Analytical Manual, Chapter 1: Food Sampling/Preparation of Sample Homogenate (April 2022 edition), section G (Blending and diluting)"
+  },
+  {
+   "stem": "At most how long should elapse from the time a sample is blended until all its dilutions are in the appropriate media?",
+   "source": "FDA Bacteriological Analytical Manual, Chapter 1: Food Sampling/Preparation of Sample Homogenate (April 2022 edition), section G.1"
+  }
+ ],
+ "manufacturing-technology-teacher-a0-rtb-mock-exam-5": [
+  {
+   "stem": "A 12 mm twist drill is to cut steel at a cutting speed of 30 m/min. Using N = 1000 V / (pi x D) with pi = 3.14, which spindle speed is needed?",
+   "source": "Wikipedia, Speeds and feeds (cutting speed formula N = 1000 V / pi D)"
+  },
+  {
+   "stem": "A turning pass is made at a cutting speed of 100 m/min, a feed of 0.2 mm per revolution and a depth of cut of 2 mm. Using MRR = V x f x d, what is the material removal rate?",
+   "source": "Standard machining-theory formula MRR = V f d; Wikipedia, Speeds and feeds"
+  },
+  {
+   "stem": "A shaper is used to machine a flat surface and a keyway. During which stroke of the ram does the single-point tool normally cut?",
+   "source": "Wikipedia, Shaper (quick return mechanism, cutting on the forward stroke)"
+  },
+  {
+   "stem": "Which statement about a built-up edge (BUE) in machining is NOT correct?",
+   "source": "Wikipedia, Machining / Cutting tool (built-up edge)"
+  },
+  {
+   "stem": "Compared with a zero rake angle, what is the main effect of increasing the positive rake angle of a single-point turning tool?",
+   "source": "Wikipedia, Cutting tool (machining), rake angle"
+  },
+  {
+   "stem": "In casting, what is a cold shut?",
+   "source": "Standard foundry-practice texts; Wikipedia, Casting (casting defects)"
+  },
+  {
+   "stem": "Which of the following is NOT true of hot working of a metal, such as hot forging or hot rolling?",
+   "source": "Wikipedia, Forging (hot, warm and cold forging classified by recrystallisation temperature)"
+  },
+  {
+   "stem": "In impression-die (closed-die) forging, what is the flash?",
+   "source": "Wikipedia, Forging (impression-die forging and flash)"
+  },
+  {
+   "stem": "In sheet-metal blanking with a punch and die, which piece is the product?",
+   "source": "Wikipedia, Sheet metal and Blanking (sheet-metal operations)"
+  },
+  {
+   "stem": "After a sheet has been bent on a press brake and the load is removed, the angle opens slightly. What is this effect called, and how is it usually compensated?",
+   "source": "Standard sheet-metal forming texts; Wikipedia, Springback"
+  },
+  {
+   "stem": "Which sheet-metal process pushes a flat blank into a die cavity with a punch to make seamless cup-shaped parts such as a cooking pot?",
+   "source": "Wikipedia, Sheet metal (deep drawing)"
+  },
+  {
+   "stem": "Which heat treatment quenches steel to a temperature just above its martensite start (Ms) temperature and holds it there until the structure changes to bainite?",
+   "source": "Wikipedia, Heat treating (austempering and martempering)"
+  },
+  {
+   "stem": "When austenite of eutectoid composition is cooled slowly through its transformation temperature, which microstructure forms?",
+   "source": "Standard iron-carbon phase diagram texts; Wikipedia, Pearlite"
+  },
+  {
+   "stem": "In the Rockwell C scale (HRC), which indenter and major load are used?",
+   "source": "Wikipedia, Rockwell scale (scales A to F, loads and indenters)"
+  },
+  {
+   "stem": "In the Brinell hardness symbol HBW, what does the letter W show?",
+   "source": "Wikipedia, Brinell scale (HBW symbol; tungsten carbide ball)"
+  },
+  {
+   "stem": "What does the Charpy test measure?",
+   "source": "Wikipedia, Charpy impact test"
+  },
+  {
+   "stem": "Under which loading does a metal part suffer fatigue failure?",
+   "source": "Wikipedia, Fatigue (material)"
+  },
+  {
+   "stem": "A shaft has limits of size 24.970 mm and 25.030 mm. The process is centred on the middle of the tolerance and has a standard deviation of 0.005 mm. Using Cp = (USL - LSL) / (6 x sigma), what is the process capability index?",
+   "source": "Standard statistical process control definition of Cp; Wikipedia, Process capability"
+  },
+  {
+   "stem": "In standard G-code, which code moves the tool in a straight line to the programmed point at the programmed feed rate?",
+   "source": "LinuxCNC documentation, G-code (G0, G1, G2/G3, G4); Wikipedia, G-code"
+  },
+  {
+   "stem": "In a CNC program, what does the code G91 select?",
+   "source": "LinuxCNC documentation, G-code (G90 and G91 distance modes)"
+  },
+  {
+   "stem": "Which M-code starts the spindle in the counter-clockwise direction at the programmed speed S?",
+   "source": "LinuxCNC documentation, M-codes (M3, M4, M5, M8)"
+  },
+  {
+   "stem": "In lean manufacturing, what is a poka-yoke?",
+   "source": "Wikipedia, Poka-yoke"
+  },
+  {
+   "stem": "A line works one 8-hour shift, which has 60 minutes of breaks and planned stops. Customer demand is 210 units per shift. What is the takt time?",
+   "source": "Wikipedia, Takt time (T = Ta / D)"
+  },
+  {
+   "stem": "Which of the following is NOT a condition-monitoring technique used in predictive maintenance of rotating machines?",
+   "source": "Wikipedia, Predictive maintenance (vibration, oil analysis, infrared, acoustic monitoring)"
+  },
+  {
+   "stem": "A trainer asks trainees to rehearse the sequence of steps for setting up a lathe between centres in their minds, without touching the machine. What is this technique called?",
+   "source": "Standard motor-learning literature (mental practice); Wikipedia, Mental practice"
+  },
+  {
+   "stem": "After a practical, a trainer tells a trainee only that the finished shaft measured 0.3 mm over size. In motor-learning terms, which kind of augmented feedback is this?",
+   "source": "Wikipedia, Motor learning (intrinsic and extrinsic feedback, knowledge of results and of performance)"
+  },
+  {
+   "stem": "In Herzberg's two-factor theory, which of the following is NOT a hygiene factor?",
+   "source": "Wikipedia, Two-factor theory (Herzberg, The Motivation to Work, 1959)"
+  },
+  {
+   "stem": "In the 70:20:10 model of learning and development, which kind of learning does the figure 20 stand for?",
+   "source": "Wikipedia, 70:20:10 model (McCall, Lombardo and Eichinger)"
+  },
+  {
+   "stem": "In James Reason's Swiss cheese model of accident causation, what do the holes in the slices of cheese represent?",
+   "source": "Wikipedia, Swiss cheese model (Reason, 1990)"
+  },
+  {
+   "stem": "A production plant reports a learning rate of 80 per cent. What does this mean?",
+   "source": "Wikipedia, Learning curve (Wright 1936, learning rate)"
+  },
+  {
+   "stem": "A trainee's welded test coupon is bent around a former in a guided bend test. What does this test mainly reveal?",
+   "source": "Standard weld-qualification practice (ISO 5173, AWS B4.0 guided bend test)"
+  },
+  {
+   "stem": "When a hacksaw blade is fitted for ordinary hand sawing, in which direction do the teeth point?",
+   "source": "Standard benchwork instruction; Wikipedia, Hacksaw"
+  },
+  {
+   "stem": "A trainer introduces trainees to lean manufacturing and explains the Japanese term kaizen. What does kaizen mean in a factory?",
+   "source": "Wikipedia, Kaizen (continuous improvement in manufacturing with employees at every level taking part)"
+  },
+  {
+   "stem": "Which of the following best describes a toolbox talk in a workshop?",
+   "source": "OSHA, Toolbox talks (short safety briefings on job hazards)"
+  },
+  {
+   "stem": "Which of the following is NOT correct about jigs and fixtures?",
+   "source": "Standard production-engineering texts on jigs and fixtures"
+  },
+  {
+   "stem": "Which average flank wear land width (VB) does ISO 3685:1993, on tool-life testing with single-point turning tools, give as the criterion for uniform flank wear?",
+   "source": "ISO 3685:1993, Tool-life testing with single-point turning tools (criterion VB = 0.3 mm average, VBmax = 0.6 mm localised); full text paywalled, values confirmed from secondary course material"
+  },
+  {
+   "stem": "According to the Rwanda Quality Policy of November 2018, which four key elements of the National Quality Infrastructure does the policy structure itself around?",
+   "source": "Rwanda Quality Policy (Ministry of Trade and Industry, November 2018), section 3.1 Scope: rsb.gov.rw/fileadmin/user_upload/Quick_links/RWANDA_QUALITY_POLICY_2018.pdf"
+  },
+  {
+   "stem": "Which of the following is NOT one of the guiding principles set out in section 3.4 of the Rwanda Quality Policy (2018), based on the WTO Agreement on Technical Barriers to Trade?",
+   "source": "Rwanda Quality Policy (Ministry of Trade and Industry, November 2018), section 3.4 Guiding Principles"
+  },
+  {
+   "stem": "Which measure does the Rwanda Quality Policy (2018) list among its specific objectives to raise awareness and a quality culture, especially among young professionals?",
+   "source": "Rwanda Quality Policy (Ministry of Trade and Industry, November 2018), section 3.3 Objectives"
+  },
+  {
+   "stem": "Under the Rwanda Quality Policy (2018), which body acts as the National Enquiry Point on technical barriers to trade (TBT) matters?",
+   "source": "Rwanda Quality Policy (Ministry of Trade and Industry, November 2018), section 5.2.3 Standards development and promotion of quality culture"
+  },
+  {
+   "stem": "Which qualification level does the June 2022 announcement list for the Manufacturing technology trainer?",
+   "source": "RTB, TVET Trainers Job Announcement, June 2022 (row 30, Manufacturing technology trainer): rtb.gov.rw/fileadmin/user_upload/RTB/Publications/TVET_TRAINERS_JOB_ANNOUNCEMENT_JUNE_2022.pdf"
+  },
+  {
+   "stem": "Which of the following competences does the June 2022 announcement list for the Manufacturing technology trainer?",
+   "source": "RTB, TVET Trainers Job Announcement, June 2022 (row 30, Manufacturing technology trainer): rtb.gov.rw/fileadmin/user_upload/RTB/Publications/TVET_TRAINERS_JOB_ANNOUNCEMENT_JUNE_2022.pdf"
+  },
+  {
+   "stem": "Which of the following is NOT a competence that the June 2022 announcement lists for the Manufacturing technology trainer?",
+   "source": "RTB, TVET Trainers Job Announcement, June 2022 (row 30, Manufacturing technology trainer): rtb.gov.rw/fileadmin/user_upload/RTB/Publications/TVET_TRAINERS_JOB_ANNOUNCEMENT_JUNE_2022.pdf"
+  },
+  {
+   "stem": "Which of the following is NOT among the job requirements (advanced diploma or diploma fields) that the June 2022 announcement lists for the Manufacturing technology trainer?",
+   "source": "RTB, TVET Trainers Job Announcement, June 2022 (row 30, Manufacturing technology trainer): rtb.gov.rw/fileadmin/user_upload/RTB/Publications/TVET_TRAINERS_JOB_ANNOUNCEMENT_JUNE_2022.pdf"
+  },
+  {
+   "stem": "Through which system were interested candidates told to apply in the June 2022 announcement?",
+   "source": "RTB, TVET Trainers Job Announcement, June 2022 (row 30, Manufacturing technology trainer): rtb.gov.rw/fileadmin/user_upload/RTB/Publications/TVET_TRAINERS_JOB_ANNOUNCEMENT_JUNE_2022.pdf"
+  },
+  {
+   "stem": "In the green sand mix described, which proportion is given for the bentonite clay?",
+   "source": "Wikipedia, Sand casting: en.wikipedia.org/wiki/Sand_casting"
+  },
+  {
+   "stem": "Metal contracts as it solidifies and cools. How does the pattern allow for this?",
+   "source": "Wikipedia, Sand casting: en.wikipedia.org/wiki/Sand_casting"
+  },
+  {
+   "stem": "On which surfaces of the pattern must a slight taper, known as draft, be used?",
+   "source": "Wikipedia, Sand casting: en.wikipedia.org/wiki/Sand_casting"
+  },
+  {
+   "stem": "Which defect occurs when the pressure of the metal pushes the sand above the mould cavity out of shape?",
+   "source": "Wikipedia, Sand casting: en.wikipedia.org/wiki/Sand_casting"
+  },
+  {
+   "stem": "What can happen if a sand mould holds too much moisture when the molten metal is poured in?",
+   "source": "Wikipedia, Sand casting: en.wikipedia.org/wiki/Sand_casting"
+  }
  ]
 }
