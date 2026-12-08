@@ -69066,5 +69066,409 @@
    "stem": "At which point of the distribution of page loads does the page say a good threshold should be measured to ensure that most users meet the targets, so that a page passes only if all three metrics meet them?",
    "source": "web.dev, \"Web Vitals\", section Core Web Vitals"
   }
+ ],
+ "director-of-administration-and-finance-unit-sgf-mock-exam-4": [
+  {
+   "stem": "Article 52(5) of Ministerial Order 010/26/10/TC of 29/10/2026 deals with a public entity that accumulates funds in excess of its forecast operational requirements. By when must those unused funds be transferred to the National Treasury, and how often is the accumulation of idle funds assessed?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026 (OG Special 30/10/2026), Art 52(5)"
+  },
+  {
+   "stem": "Under Article 59(2) of Ministerial Order 010/26/10/TC, how often must revenues received by a public entity that follows the National Treasury Single Account system be classified and banked?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026, Art 59(1)-(3)"
+  },
+  {
+   "stem": "The Unit's cashier receives small cash payments at the counter. Why is the rule that every receipt must be banked intact, and no payment may be made from the cash collected, an important control?",
+   "source": "Wikipedia: Internal control (control activities, segregation of duties); Ministerial Order 010/26/10/TC Art 59(2) (revenue banked daily)"
+  },
+  {
+   "stem": "The Unit has issued cheques of FRW 15,000,000 that have been recorded in its cash book but have not yet been presented to the bank. In cash management, what is this amount called?",
+   "source": "Wikipedia: Float (money supply) / Bank reconciliation (outstanding cheques); Ministerial Order 010/26/10/TC Art 52(2)(g) (cash in transit float)"
+  },
+  {
+   "stem": "For next month the Unit forecasts an opening bank balance of FRW 18 million, receipts of FRW 75 million, and payments of FRW 22 million for salaries, FRW 40 million for claims, FRW 15 million for suppliers and FRW 12 million for the purchase of equipment. The Director wants to keep at least FRW 10 million as a minimum balance. What does the forecast show?",
+   "source": "Ministerial Order 010/26/10/TC Art 12(2)(a) (cash flow forecasting); Art 52(2)(d)-(e) (cash buffer); own calculation (checked twice)"
+  },
+  {
+   "stem": "While writing a payment, the cashier makes a mistake in the amount on a cheque and spoils it. What is the correct way to deal with the spoilt cheque?",
+   "source": "Ministerial Order 010/26/10/TC Art 62(h) (reporting of returned, spoilt or unreconciled items); Wikipedia: Internal control"
+  },
+  {
+   "stem": "Public-sector treasury guidance, such as the CIPFA Treasury Management Code, tells a public body to consider three objectives when investing surplus funds. In which order of priority?",
+   "source": "CIPFA Treasury Management in the Public Services: Code of Practice (security, liquidity, yield); Ministerial Order 010/26/10/TC Art 53"
+  },
+  {
+   "stem": "On 1 November the Fund places FRW 30 million in a fixed deposit that matures on 31 January of the following year. How does IAS 7 Statement of Cash Flows treat this deposit?",
+   "source": "IAS 7 Statement of Cash Flows, paras 6-7 (cash equivalents: short maturity of, say, three months or less from the date of acquisition)"
+  },
+  {
+   "stem": "A supplier offers terms of 2/10, net 30 on an invoice: a 2% discount if paid within 10 days, otherwise the full amount within 30 days. Using simple interest and a 365-day year, what is the approximate annual cost to the Unit of NOT taking the discount and paying on day 30?",
+   "source": "Working-capital management textbooks (cost of trade credit = d/(1-d) x 365/(credit period - discount period)); own calculation (checked twice)"
+  },
+  {
+   "stem": "The Unit invoices contributions of FRW 80 million in January and FRW 100 million in February. Experience shows that insurers pay 70% of each invoice in the month of the invoice and the remaining 30% in the following month. How much does the Unit expect to receive from insurers in February?",
+   "source": "Ministerial Order 010/26/10/TC Art 12(2)(a)-(b) (cash-flow forecasting and prompt collection); own calculation (checked twice)"
+  },
+  {
+   "stem": "Contributions income rose from FRW 640 million last year to FRW 800 million this year. What growth does a horizontal (trend) analysis show?",
+   "source": "Wikipedia: Financial statement analysis (horizontal analysis); own calculation (checked twice)"
+  },
+  {
+   "stem": "In a vertical (common-size) analysis of the Fund's performance statement, total expenditure of FRW 750 million is taken as 100%. Staff costs are FRW 90 million. What percentage of expenditure do staff costs represent?",
+   "source": "Wikipedia: Financial statement analysis (vertical / common-size analysis); own calculation (checked twice)"
+  },
+  {
+   "stem": "The Unit has trade payables of FRW 45 million at the year-end and purchases of goods and services on credit of FRW 365 million during the year. Using a 365-day year, how many days of purchases are outstanding to suppliers (payables / purchases x 365)?",
+   "source": "Wikipedia: Days payable outstanding; own calculation (checked twice)"
+  },
+  {
+   "stem": "The Fund has borrowed FRW 80 million with the approval of the Minister in charge of finance, and its net assets are FRW 400 million. If gearing is measured as loans divided by net assets, what is it?",
+   "source": "Wikipedia: Debt-to-equity ratio / Gearing ratio; Law 52/2011 Art 16 (loans approved by the Minister in charge of finance); own calculation (checked twice)"
+  },
+  {
+   "stem": "The Fund's surplus before interest is FRW 120 million and the interest on its loans is FRW 30 million. How many times is the interest covered (surplus before interest divided by interest)?",
+   "source": "Wikipedia: Times interest earned; own calculation (checked twice)"
+  },
+  {
+   "stem": "The Fund's investments were FRW 560 million at the start of the year and FRW 640 million at the end. The investment income for the year was FRW 48 million. What is the yield on the average investments?",
+   "source": "Wikipedia: Rate of return / Yield (finance); own calculation (checked twice)"
+  },
+  {
+   "stem": "By re-organising the work flow, the Unit reduces the cost of processing each compensation file from FRW 52,000 to FRW 45,500, with the same quality of service. Which of the three Es of value for money does this show?",
+   "source": "Ministerial Order 010/26/10/TC Art 2(f)-(g) (efficiency, effectiveness); Wikipedia: Audit (performance audit and the three Es)"
+  },
+  {
+   "stem": "Which of the following statements about the limitations of ratio analysis is NOT correct?",
+   "source": "Wikipedia: Financial ratio (limitations); Wikipedia: Window dressing"
+  },
+  {
+   "stem": "The Fund's net assets are FRW 480 million and its claims expense for the year is FRW 720 million, spread evenly. For how many months of claims do the net assets provide cover (net assets divided by the average monthly claims)?",
+   "source": "Own calculation (checked twice); Law 029/2025 Art 11 (sources of funds for compensation)"
+  },
+  {
+   "stem": "Which of the following transactions leaves the Unit's working capital (current assets minus current liabilities) unchanged?",
+   "source": "Wikipedia: Working capital"
+  },
+  {
+   "stem": "A clerk keeps an insurer's payment of FRW 3 million. To hide the shortage on that insurer's account, she later posts a payment received from a second insurer to it, then covers the second account with a payment from a third insurer, and so on. What is this fraud scheme called?",
+   "source": "Wikipedia: Lapping; ACFE Occupational Fraud classification (asset misappropriation: theft of cash receipts)"
+  },
+  {
+   "stem": "Which control is the most effective in detecting 'ghost' employees (names on the payroll of people who do not work for the institution)?",
+   "source": "Wikipedia: Ghost worker; ACFE Fraud Examiners Manual (payroll schemes); Ministerial Order 010/26/10/TC Art 7(2) (segregation of duties)"
+  },
+  {
+   "stem": "Which control is the most effective in reducing the risk of payments to fictitious suppliers?",
+   "source": "ACFE Fraud Examiners Manual (billing schemes: shell companies); Ministerial Order 010/26/10/TC Art 7(1)-(2) (segregation of duties between payments and records)"
+  },
+  {
+   "stem": "Under ISA 240 (The Auditor's Responsibilities Relating to Fraud in an Audit of Financial Statements), with whom does the primary responsibility for the prevention and detection of fraud rest?",
+   "source": "IAASB: ISA 240 (Revised), paragraph 4 (responsibilities for the prevention and detection of fraud)"
+  },
+  {
+   "stem": "The Association of Certified Fraud Examiners classifies occupational fraud in its 'fraud tree'. What are the three main branches?",
+   "source": "ACFE: Report to the Nations, Occupational Fraud and Abuse Classification System (the fraud tree)"
+  },
+  {
+   "stem": "Which of the following is an IT general control, as distinct from an application control, over the accounting system?",
+   "source": "ISACA / COSO guidance on IT general controls and application controls; ISA 315 (Revised 2019), Appendix 6 (general IT controls)"
+  },
+  {
+   "stem": "Under Article 92(3) of Ministerial Order 010/26/10/TC, the operating procedures of the automated IFMIS describe which of the following?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026, Art 92(1)-(3)"
+  },
+  {
+   "stem": "An accountant moved from the claims section to the payments section still holds her old right to approve claims in the system. Which weakness does this show, and which control addresses it?",
+   "source": "ISACA: IT general controls (logical access, user access reviews); Ministerial Order 010/26/10/TC Art 7(2) (segregation of duties)"
+  },
+  {
+   "stem": "The Fund's disaster recovery plan says that, after a system failure, it can accept the loss of no more than the last four hours of recorded transactions. Which term describes this requirement?",
+   "source": "ISO 22300:2021 Security and resilience vocabulary (recovery point objective, recovery time objective); ISO/IEC 27031"
+  },
+  {
+   "stem": "An email that appears to come from a regular supplier asks the Unit to pay its next invoice into a new bank account. What should the Unit do before it changes any record?",
+   "source": "FBI IC3: Business Email Compromise; ACFE Fraud Examiners Manual (fraudulent disbursements)"
+  },
+  {
+   "stem": "According to Article 19 of Law 52/2011 establishing the Special Guarantee Fund, how often does the Office of the Auditor General of State Finances audit the Fund?",
+   "source": "Law 52/2011 of 14/12/2011 establishing the Special Guarantee Fund, Art 19 (rwandalii.org)"
+  },
+  {
+   "stem": "At the end of the audit, the auditor asks the Director General and the Director of the Unit to sign a letter confirming that they have recorded all transactions and given the auditor all relevant information. Which document is this under ISA 580?",
+   "source": "IAASB: ISA 580 Written Representations; ISA 210; ISA 265; ISA 450"
+  },
+  {
+   "stem": "The auditor wants to draw users' attention to a matter that is properly presented and disclosed in the financial statements and is fundamental to their understanding, such as a major court case still in progress, without modifying the opinion. Which part of the audit report is used under ISA 706?",
+   "source": "IAASB: ISA 706 (Revised) Emphasis of Matter Paragraphs and Other Matter Paragraphs in the Independent Auditor's Report; ISA 720 (Revised)"
+  },
+  {
+   "stem": "According to Article 7 of Law 52/2011, what is concluded between the supervising authority and the decision-making organ of the Special Guarantee Fund, and for how long does it run?",
+   "source": "Law 52/2011 of 14/12/2011 establishing the Special Guarantee Fund, Art 7 (rwandalii.org)"
+  },
+  {
+   "stem": "Under Article 49(2) of Ministerial Order 010/26/10/TC of 29/10/2026, who approves the payroll of a public entity before the statutory deductions and the net salary payments are made?",
+   "source": "Ministerial Order n° 010/26/10/TC of 29/10/2026 relating to modalities of public finance management (OG Special of 30/10/2026), Art 49(1)-(2)"
+  },
+  {
+   "stem": "Under the IPSAS standard on property, plant and equipment (IPSAS 17, replaced by IPSAS 45 for periods beginning on or after 1 January 2025), which cost may be included in the cost of a new server bought by the Unit?",
+   "source": "IPSAS 17 paras on elements of cost (site preparation, delivery, installation and assembly, testing; excludes staff training, administration and general overheads, initial operating losses), read at IFAC; IPSASB: IPSAS 45 replaces IPSAS 17 from 1 Jan 2025; IAS 16 paras 16-20 (same cost principles)"
+  },
+  {
+   "stem": "Equipment that cost FRW 12,000,000 has been depreciated on the straight-line method with no residual value over 10 years. After 4 years the Unit decides that its total useful life will be 8 years. What annual depreciation does it charge from now on?",
+   "source": "IPSAS 3 Accounting Policies, Changes in Accounting Estimates and Errors; IAS 8; own calculation (checked twice)"
+  },
+  {
+   "stem": "The Unit has 12 staff whose average monthly cost is FRW 650,000. The fiscal year runs from 1 July to 30 June, and an increase of 8% takes effect on 1 January. What staff cost should the Director budget for the fiscal year?",
+   "source": "Ministerial Order 010/26/10/TC Art 88(2) (fiscal year 1 July to 30 June); Organic Law 002/2022.OL Art 75; own calculation (checked twice)"
+  },
+  {
+   "stem": "At the year-end the staff of the Unit have 300 days of annual leave that may be carried forward, and the average cost of one day is FRW 18,000. Under IPSAS 39 Employee Benefits (which replaced IPSAS 25), how is this recognised?",
+   "source": "IPSASB: IPSAS 39 Employee Benefits (short-term accumulating compensated absences); IAS 19"
+  },
+  {
+   "stem": "The Unit's store of vehicle fuel had 400 litres at FRW 1,500 a litre at the start of the month. It bought 600 litres at FRW 1,600 a litre, and issued 700 litres. Using the weighted average cost method (calculated at the end of the month), what is the cost of the fuel issued?",
+   "source": "IPSAS 12 Inventories / IAS 2 (cost formulas: FIFO and weighted average); own calculation (checked twice)"
+  },
+  {
+   "stem": "To whom does the Internal Auditor of a public entity report under Article 106(2)?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026, Art 106(2)"
+  },
+  {
+   "stem": "Under Article 107(7), which body reviews and approves the annual risk-based audit plan of a public entity and monitors its implementation?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026, Art 107(7)(d)"
+  },
+  {
+   "stem": "Which person is excluded from appointment as a member of an Audit Committee under Article 107(4)?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026, Art 107(4)"
+  },
+  {
+   "stem": "How often does an Audit Committee meet, and what is the quorum, according to Article 107(8)?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026, Art 107(8)"
+  },
+  {
+   "stem": "Which approvals does Article 106(5) require before the employment of an internal auditor in a Central Government entity is terminated or the auditor is transferred (apart from auditors appointed by the Cabinet)?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026, Art 106(5)"
+  },
+  {
+   "stem": "What is the Fund's current ratio (current assets divided by current liabilities) at 30 June?",
+   "source": "Wikipedia: Current ratio; extract constructed for this mock (calculation checked twice)"
+  },
+  {
+   "stem": "If the quick (acid-test) ratio is measured as current assets less inventories, divided by current liabilities, what is it?",
+   "source": "Wikipedia: Quick ratio; extract constructed for this mock (calculation checked twice)"
+  },
+  {
+   "stem": "Using the contributions from insurers as the base and a 365-day year, how many days of those contributions are outstanding in the receivables from insurers at 30 June?",
+   "source": "Wikipedia: Days sales outstanding; extract constructed for this mock (calculation checked twice)"
+  },
+  {
+   "stem": "What percentage of the contributions received (from insurers and from the tourism organ) does the claims expense represent?",
+   "source": "Wikipedia: Loss ratio; Law 029/2025 Art 11(1) (the two sources of contributions); extract constructed for this mock (calculation checked twice)"
+  },
+  {
+   "stem": "What is the Fund's surplus for the year as a percentage of its total revenue?",
+   "source": "Wikipedia: Profit margin; extract constructed for this mock (calculation checked twice)"
+  }
+ ],
+ "ceramic-and-sculpture-teacher-a0-rtb-mock-exam-4": [
+  {
+   "stem": "In an industrial clay-body preparation line, what is the function of a filter press?",
+   "source": "Digitalfire Reference Library: Filter Press (digitalfire.com/glossary/filter+press)"
+  },
+  {
+   "stem": "Which sequence correctly describes an industrial plastic-body preparation line, from the raw materials to the formed piece?",
+   "source": "Digitalfire Reference Library: Filter Press (slurry arrives after blunging, screening, magnetic separation and tank storage; cakes go to a pugmill, then deairing, then extrusion)"
+  },
+  {
+   "stem": "What is the main purpose of passing a clay body through a vacuum pugmill?",
+   "source": "Digitalfire Reference Library: Pugmill (digitalfire.com/glossary/pugmill)"
+  },
+  {
+   "stem": "Which kind of product is naturally made by forcing plastic clay through a die, a process called extrusion?",
+   "source": "Wikipedia: Ceramic forming techniques (extrusion; tape casting; slip casting)"
+  },
+  {
+   "stem": "Which description fits the dry pressing of ceramic tiles?",
+   "source": "Wikipedia: Ceramic forming techniques (dry pressing)"
+  },
+  {
+   "stem": "What is the main advantage of isostatic pressing compared with pressing powder from one direction in a rigid die?",
+   "source": "Wikipedia: Ceramic forming techniques (isostatic pressing)"
+  },
+  {
+   "stem": "What is the traditional composition of bone china, whose first form was developed by Thomas Frye in 1748?",
+   "source": "Wikipedia: Bone china (composition; Thomas Frye 1748; Spode)"
+  },
+  {
+   "stem": "A casting slip is passed through an 80-mesh sieve (US standard) to remove coarse particles. About how large is the opening of such a sieve?",
+   "source": "Wikipedia: Mesh (scale), table of US mesh sizes; ASTM E11"
+  },
+  {
+   "stem": "A trainee finds a new clay deposit near the workshop. Which series of tests gives the most useful information before the clay is adopted for production?",
+   "source": "Digitalfire Reference Library (drying shrinkage; clay testing); Wikipedia: Pottery"
+  },
+  {
+   "stem": "A bag of plastic clay weighs 60 kg and contains 20% water by its wet weight. How many kilograms of dry clay does the bag hold?",
+   "source": "Wikipedia: Pottery (plastic clay holds about 20% moisture); own calculation (checked twice)"
+  },
+  {
+   "stem": "Why is a continuous kiln, such as a tunnel kiln, more energy-efficient than an intermittent kiln such as a bottle kiln?",
+   "source": "Wikipedia: Kiln (intermittent and continuous kilns; tunnel kilns)"
+  },
+  {
+   "stem": "What effect did the addition of a chimney stack have on early fuel-burning kilns?",
+   "source": "Wikipedia: Kiln (chimney stack improved the draw of the kiln)"
+  },
+  {
+   "stem": "In a wood-fired anagama kiln, how does the natural ash glaze form on the ware?",
+   "source": "Wikipedia: Anagama kiln (natural ash glaze; fuelled with firewood)"
+  },
+  {
+   "stem": "Why do many large industrial pottery kilns use natural gas as fuel?",
+   "source": "Wikipedia: Kiln (fuels: natural gas is clean, efficient and easy to control)"
+  },
+  {
+   "stem": "A gas kiln burns 4.5 kg of LPG each hour during a firing that lasts 9 hours. LPG costs FRW 1,800 per kg. What is the cost of the gas for one firing?",
+   "source": "Own calculation (checked twice); Wikipedia: Kiln (propane and natural gas as kiln fuels)"
+  },
+  {
+   "stem": "Whiting is calcium carbonate (CaCO3, molar mass 100.09 g/mol). On firing it releases carbon dioxide (CO2, molar mass 44.01 g/mol). About what percentage of the dry weight of whiting is lost on firing (its loss on ignition)?",
+   "source": "Molar masses: Ca 40.08, C 12.01, O 16.00 (IUPAC atomic weights); own calculation (checked twice)"
+  },
+  {
+   "stem": "A glaze batch contains 20 kg of whiting (CaCO3, molar mass 100.09 g/mol). How many kilograms of calcium oxide (CaO, molar mass 56.08 g/mol) does it leave in the fired glaze, to one decimal place?",
+   "source": "Own calculation (checked twice); molar masses from IUPAC atomic weights"
+  },
+  {
+   "stem": "A trainee tests combinations of glaze A and glaze B in steps of 10%, from 100% A to 100% B, including both pure glazes. How many test tiles are needed?",
+   "source": "Ceramic Arts Network: Line Blends, a surefire way to build your understanding of ceramic glaze materials (method of grading two materials or glazes)"
+  },
+  {
+   "stem": "A trainee tares a 100 mL graduated cylinder and fills it with glaze slurry to the 80 mL mark. The slurry weighs 116 g. What is the specific gravity of the slurry (weight divided by the volume of the same amount of water)?",
+   "source": "Digitalfire Reference Library: Specific Gravity (graduated cylinder and scale method); own calculation (checked twice)"
+  },
+  {
+   "stem": "A dipping glaze is mixed at a specific gravity of 1.55 instead of the usual 1.45. What is the effect on a short dip of bisque ware?",
+   "source": "Digitalfire Reference Library: Specific Gravity (effect of specific gravity on application thickness)"
+  },
+  {
+   "stem": "In design thinking as taught by the Stanford d.school (empathise, define, ideate, prototype, test), what is the purpose of the prototype stage?",
+   "source": "Stanford d.school: Design Thinking Bootcamp Bootleg (five modes: empathize, define, ideate, prototype, test)"
+  },
+  {
+   "stem": "Before a plaster mould is made for a new mug, a trainee makes a mug in clay and lets users hold it. What is the main purpose of this prototype?",
+   "source": "Stanford d.school: Design Thinking Bootcamp Bootleg (prototype and test modes); Wikipedia: Prototype"
+  },
+  {
+   "stem": "In ISO 13006 (ceramic tiles), dry-pressed tiles with a water absorption of 0.5% or less belong to which group?",
+   "source": "ISO 13006:2018 Ceramic tiles - Definitions, classification, characteristics and marking (annexes G-L); ISO 10545-3 (water absorption)"
+  },
+  {
+   "stem": "A workshop inspects a sample of 50 mugs taken from a batch of 500 and accepts the batch only if no more than 3 mugs in the sample have a defect. Which quality-control approach is this?",
+   "source": "ISO 2859-1:1999 Sampling procedures for inspection by attributes; Wikipedia: Acceptance sampling"
+  },
+  {
+   "stem": "What does ISO 780:2015 specify for the distribution packages in which goods such as handicrafts are sent by road, air or sea?",
+   "source": "ISO 780:2015 Packaging - Distribution packaging - Graphical symbols for handling and storage of packages (iso.org/standard/59933.html)"
+  },
+  {
+   "stem": "A cooperative sells ceramic tableware to a foreign buyer on EXW (Ex Works) terms under Incoterms 2020. What is the seller's obligation?",
+   "source": "ICC Incoterms 2020 (EXW Ex Works); U.S. International Trade Administration: Know your Incoterms"
+  },
+  {
+   "stem": "In the institutional arrangement for implementing the Made in Rwanda Policy described by the Ministry of Trade and Industry (MINICOM), which institutions lead on market access and on quality respectively?",
+   "source": "MINICOM: Made in Rwanda Secretariat (minicom.gov.rw/1-1/made-in-rwanda-secretariat)"
+  },
+  {
+   "stem": "According to the overview of the Rwanda Standards Board (RSB), which international standard does RSB follow for product certification?",
+   "source": "RSB: Who we are, overview (rsb.gov.rw/about/overview)"
+  },
+  {
+   "stem": "A studio launches a new range of glazed mugs. Sales are now rising quickly, and other makers have started to sell similar mugs. In which stage of the product life cycle is the range?",
+   "source": "Wikipedia: Product lifecycle (marketing: introduction, growth, maturity, decline); Kotler, Principles of Marketing"
+  },
+  {
+   "stem": "A trainee prices a commissioned sculpture. Materials cost FRW 45,000, labour is 12 hours at FRW 3,000 an hour, and overheads are 15% of the direct cost (materials plus labour). A profit of 20% is added to the total cost. What is the price?",
+   "source": "Cost-plus pricing (Wikipedia: Cost-plus pricing); own calculation (checked twice)"
+  },
+  {
+   "stem": "As explained by the UK Health and Safety Executive under the Control of Noise at Work Regulations 2005 (a common reference for workshop practice), what are the lower and upper exposure action values for the daily or weekly personal noise exposure?",
+   "source": "UK Control of Noise at Work Regulations 2005, reg 4 (legislation.gov.uk/uksi/2005/1643); HSE: Noise, employers' responsibilities"
+  },
+  {
+   "stem": "In a workshop the daily noise exposure of a trainee rises from 83 dB(A) to 86 dB(A). What does an increase of 3 dB mean?",
+   "source": "HSE: Noise at work, guide for employers (an increase of 3 dB doubles the sound energy)"
+  },
+  {
+   "stem": "Trainees must carry 25 kg bags of clay from the store to the mixing area several times a day. What should the trainer consider first under the usual hierarchy of manual handling controls (avoid, assess, reduce)?",
+   "source": "UK Manual Handling Operations Regulations 1992 and HSE guidance: avoid, assess, reduce"
+  },
+  {
+   "stem": "A trainer must replace a failed heating element inside an electric kiln. According to HSE electrical safety guidance, what must be done before the work starts?",
+   "source": "HSE: Electricity at work FAQ (hse.gov.uk/electricity/faq.htm): isolation, lock-off, proving dead"
+  },
+  {
+   "stem": "An electric kiln has elements rated at 7.5 kW and is connected to a 230 V single-phase supply. What current does it draw at full power (I = P / V), to the nearest ampere?",
+   "source": "Basic electricity: P = V x I (HSE electrical safety guidance); own calculation (checked twice)"
+  },
+  {
+   "stem": "Which of the following is NOT recommended as first aid for a burn caused by a hot kiln shelf?",
+   "source": "NHS: Burns and scalds (nhs.uk/conditions/burns-and-scalds/): do cool running water, remove items unless stuck, cover loosely with cling film; do not apply creams, oils or butter"
+  },
+  {
+   "stem": "In the ASQA competency-based assessment framework used in Australian vocational education, a trainee offers a bowl thrown six years ago as evidence of current wheel-throwing skill. Which rule of evidence is the trainer applying when asking for a new demonstration?",
+   "source": "ASQA: Standards for RTOs 2015, clause 1.8, Table 1.8-2 (rules of evidence), as summarised in the Government of Western Australia fact sheet on assessment and assessment judgement; Australian framework, quoted here as a reference model"
+  },
+  {
+   "stem": "A trainee is not satisfied with the mark given for a sculpture. At the start of the course the training centre told the trainees how to appeal against a judgement and how to be reassessed. Which principle of assessment in the ASQA competency-based framework does this support?",
+   "source": "ASQA: Standards for RTOs 2015, clause 1.8, Table 1.8-1 (principles of assessment), as summarised in the Government of Western Australia fact sheet on assessment and assessment judgement; Australian framework, quoted here as a reference model"
+  },
+  {
+   "stem": "A practical assessment gives 40% of the marks to the process, 50% to the finished product and 10% to safe working. A trainee scores 70 out of 100 for the process, 80 for the product and 90 for safe working. What is the total mark?",
+   "source": "Own calculation (checked twice); weighted scoring of a practical assessment"
+  },
+  {
+   "stem": "Why should the studio sink be fitted with a settling (clay) trap instead of letting trainees wash clay and plaster down the drain?",
+   "source": "Wikipedia: Plaster (sets by rehydration to gypsum); studio waste-water practice (clay and plaster traps)"
+  },
+  {
+   "stem": "Besides the organ in charge of metrology, who may provide metrology services under Article 4 of Law n° 70/2019?",
+   "source": "Law n° 70/2019 of 10/01/2020 governing metrology in Rwanda (OG n° 9 of 09/03/2020), Art 4"
+  },
+  {
+   "stem": "Under Article 5 of Law n° 70/2019, which is the base unit of measurement of thermodynamic temperature used in Rwanda?",
+   "source": "Law n° 70/2019 of 10/01/2020 governing metrology in Rwanda, Art 5(5)"
+  },
+  {
+   "stem": "Under Article 13 of Law n° 70/2019, what does the organ in charge of metrology issue on measuring equipment, in order to prevent unauthorised adjustment or intervention?",
+   "source": "Law n° 70/2019 of 10/01/2020 governing metrology in Rwanda (OG n° 9 of 09/03/2020), Art 13"
+  },
+  {
+   "stem": "What does Article 11 of Law n° 70/2019 require of the statement of quantity printed on a pre-packaged product?",
+   "source": "Law n° 70/2019 of 10/01/2020 governing metrology in Rwanda, Art 11"
+  },
+  {
+   "stem": "Under Article 20 of Law n° 70/2019, what happens to the administrative fine when a person repeats a fault such as the misuse of measuring equipment (Article 14)?",
+   "source": "Law n° 70/2019 of 10/01/2020 governing metrology in Rwanda (OG n° 9 of 09/03/2020), Art 20"
+  },
+  {
+   "stem": "What is the total of the flux (RO) oxides, K2O, CaO, MgO and ZnO, in the trainee's raw formula?",
+   "source": "Digitalfire Reference Library: Unity Molecular Formula (digitalfire.com/glossary/unity+molecular+formula)"
+  },
+  {
+   "stem": "After the raw formula is converted to the unity formula, what is the value of CaO, to two decimal places?",
+   "source": "Digitalfire Reference Library: Unity Molecular Formula (worked example: K2O 0.27, CaO 0.59, MgO 0.09, ZnO 0.05)"
+  },
+  {
+   "stem": "What is the unity value of Al2O3, to two decimal places?",
+   "source": "Digitalfire Reference Library: Unity Molecular Formula (Al2O3 0.9 / 2.2 = 0.41)"
+  },
+  {
+   "stem": "What is the unity value of SiO2, to two decimal places?",
+   "source": "Digitalfire Reference Library: Unity Molecular Formula (SiO2 9.0 / 2.2 = 4.09)"
+  },
+  {
+   "stem": "On which kind of glaze does the Digitalfire article say that the Seger (unity) method does not work as well?",
+   "source": "Digitalfire Reference Library: Unity Molecular Formula (limits of the Seger method)"
+  }
  ]
 }
