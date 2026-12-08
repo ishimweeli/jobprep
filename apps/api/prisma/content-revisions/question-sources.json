@@ -70884,5 +70884,409 @@
    "stem": "Which element is included in all six licences, requiring that credit be given to the creator?",
    "source": "Creative Commons, \"About CC licenses\" (read 2026-12-08)"
   }
+ ],
+ "director-of-administration-and-finance-unit-sgf-mock-exam-5": [
+  {
+   "stem": "In information security terminology (ISO/IEC 27000), what does the integrity of the financial data held in the Fund's accounting system mean?",
+   "source": "ISO/IEC 27000 (information security management systems: overview and vocabulary), definitions of confidentiality, integrity and availability; Wikipedia: Information security (CIA triad)"
+  },
+  {
+   "stem": "A clerk keys 80 supplier payment vouchers into the accounting system. Before posting, the system compares the number of vouchers and the total amount keyed with the totals written on the batch header sheet prepared by the section. Which kind of control is this, and what is it mainly designed to detect?",
+   "source": "Wikipedia: Internal control; ISACA/ITGC guidance on application input controls (batch totals, control totals)"
+  },
+  {
+   "stem": "The Director wants to find out which user posted a doubtful journal entry and at what date and time. Which feature of the accounting system provides this information?",
+   "source": "Wikipedia: Audit trail; Wikipedia: Internal control (control activities); ISACA IT general controls"
+  },
+  {
+   "stem": "The June accounts have been closed in the accounting system and the June trial balance has been approved. On 10 July an accountant finds that an invoice dated 28 June was never recorded. Which system control normally stops an ordinary user from simply posting it in June?",
+   "source": "Wikipedia: Internal control; Order 010/26/10/TC Art 94 (year-end closing of the books); general ERP/accounting period-close practice"
+  },
+  {
+   "stem": "Under Article 89(1) of Ministerial Order 010/26/10/TC of 29/10/2026, who issues and updates the Standard Chart of Accounts that public entities apply in their accounting systems?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026 (OG Special 30/10/2026), Art 89(1)-(3) (English text read in the gazette)"
+  },
+  {
+   "stem": "The Fund moves its accounting records to new software at the start of a fiscal year. Which procedure gives the best assurance that all balances were transferred completely and accurately?",
+   "source": "ISACA: data migration controls (reconciliation of control totals); Wikipedia: Data migration; Wikipedia: Trial balance"
+  },
+  {
+   "stem": "Salaries of the Fund are paid on the 25th of each month for the period from the 26th of the previous month to the 25th of the current month. The monthly payroll is FRW 18,000,000 and each period is treated as 30 days. The fiscal year ends on 30 June. What salary expense must be accrued at 30 June for the days from 26 to 30 June?",
+   "source": "IPSAS 39 Employee Benefits, para 11 (short-term employee benefits: liability (accrued expense) after deducting any amount already paid, and an expense); Order 010/26/10/TC Art 87 (central Government entities follow IPSAS)"
+  },
+  {
+   "stem": "The Fund pays 5% of the gross salaries of its staff into a defined contribution pension plan run by a separate fund. Gross salaries for the year were FRW 240,000,000 and the Fund has so far paid contributions of FRW 10,000,000 for the year. Under IPSAS 39, what is recognised for the year?",
+   "source": "IPSAS 39 Employee Benefits, definition of defined contribution plans and the paragraph on recognition (liability after deducting contributions already paid)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the four categories of employee benefits defined in IPSAS 39 Employee Benefits (which replaced IPSAS 25)?",
+   "source": "IPSAS 39 Employee Benefits (IPSASB, 2016), definitions; IPSASB At a Glance: IPSAS 39"
+  },
+  {
+   "stem": "What did IPSAS 39 change, compared with IPSAS 25, about the corridor approach for actuarial gains and losses on defined benefit plans?",
+   "source": "IPSASB At a Glance: IPSAS 39 Summary - Employee Benefits (July 2016), main differences between IPSAS 39 and IPSAS 25"
+  },
+  {
+   "stem": "A public entity leases a building for five years and the lease does not qualify for any exemption. Under IPSAS 43 Leases (issued in 2022 to replace IPSAS 13), what does the lessee recognise at the commencement date?",
+   "source": "IPSAS 43 Leases, paras 23-24; IPSASB At a Glance: IPSAS 43 Summary - Leases (January 2022)"
+  },
+  {
+   "stem": "Which two recognition exemptions may a lessee elect to use under IPSAS 43 Leases?",
+   "source": "IPSAS 43 Leases, paras 6-7 and the definition of a short-term lease"
+  },
+  {
+   "stem": "How does IPSAS 43 Leases treat the classification of leases for lessees and for lessors?",
+   "source": "IPSASB At a Glance: IPSAS 43 Summary - Leases (January 2022), 'What are the changes for lessor accounting?'"
+  },
+  {
+   "stem": "A lease of office space has annual payments that increase each year in line with the consumer price index. How does IPSAS 43 treat these index-linked payments in the initial measurement of the lease liability?",
+   "source": "IPSAS 43 Leases, paras 28(b) and 29"
+  },
+  {
+   "stem": "Under IPSAS 19 Provisions, Contingent Liabilities and Contingent Assets, which three conditions must be met before the Fund recognises a provision?",
+   "source": "IPSAS 19 Provisions, Contingent Liabilities and Contingent Assets, paras 22 and 31 (IFAC 2024-12 handbook edition)"
+  },
+  {
+   "stem": "The Fund has a present obligation to pay compensation to a contractor after losing a court case. The estimate is a continuous range of outcomes from FRW 10,000,000 to FRW 20,000,000, and each point in the range is as likely as any other. What provision does IPSAS 19 require?",
+   "source": "IPSAS 19 Provisions, Contingent Liabilities and Contingent Assets, para 47 (midpoint of the range)"
+  },
+  {
+   "stem": "According to IPSAS 35 Consolidated Financial Statements, an entity controls another entity only when it has all of which three elements?",
+   "source": "IPSAS 35 Consolidated Financial Statements, paras 19-20 (IFAC 2024-12 handbook edition)"
+  },
+  {
+   "stem": "In preparing consolidated financial statements under IPSAS 35, how are balances and transactions between the Fund and an entity that it controls treated?",
+   "source": "IPSAS 35 Consolidated Financial Statements, para 40(c) (elimination in full)"
+  },
+  {
+   "stem": "Under Article 39(2) of Ministerial Order 010/26/10/TC of 29/10/2026 relating to modalities of public finance management, what is required for an agreement on a grant or loan from development partners to a public entity to be legally operational?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026 (OG Special 30/10/2026), Art 39(1)-(3)"
+  },
+  {
+   "stem": "Under Article 40(1) of Ministerial Order 010/26/10/TC, who may authorise the acceptance of a gift, donation or sponsorship in favour of a public entity where it does not require the signing of an agreement?",
+   "source": "Ministerial Order 010/26/10/TC of 29/10/2026 (OG Special 30/10/2026), Art 40(1) and (4)"
+  },
+  {
+   "stem": "The Fund must choose only one of two mutually exclusive investments, and both have a positive net present value (NPV). Project X has the higher internal rate of return (IRR), but project Y has the higher NPV at the Fund's required rate of return. Which project should the Fund choose, and why?",
+   "source": "Wikipedia: Internal rate of return (mutually exclusive projects, conflict with NPV); Brealey and Myers, Principles of Corporate Finance (NPV rule)"
+  },
+  {
+   "stem": "The Fund considers a project that costs FRW 100 million now and is expected to bring cash inflows of FRW 40 million, FRW 50 million and FRW 60 million at the end of years 1, 2 and 3. The required rate of return is 10% a year. What is the net present value, to the nearest FRW 0.1 million?",
+   "source": "Wikipedia: Net present value (formula); calculation constructed for this mock and checked twice"
+  },
+  {
+   "stem": "A project costs FRW 100 million and brings net cash inflows of FRW 30 million, FRW 40 million, FRW 50 million and FRW 60 million in years 1 to 4, received evenly through each year. What is its payback period?",
+   "source": "Wikipedia: Payback period; calculation constructed for this mock and checked twice"
+  },
+  {
+   "stem": "In a cost-benefit analysis of a new claims-processing system, the present value of the benefits is FRW 250 million and the present value of the costs is FRW 200 million. What are the net present value and the benefit-cost ratio?",
+   "source": "Wikipedia: Cost-benefit analysis; Benefit-cost ratio; calculation checked twice"
+  },
+  {
+   "stem": "A project has an initial outlay followed by positive cash inflows in later years. What happens to its net present value if the Fund raises the discount rate used in the appraisal?",
+   "source": "Wikipedia: Net present value (discount rate sensitivity)"
+  },
+  {
+   "stem": "The Director re-calculates the NPV of an investment proposal after changing the expected annual inflows and then the discount rate by 10% each, to see which change affects the result most. What is this technique called?",
+   "source": "Wikipedia: Sensitivity analysis; Cost-benefit analysis (risk and uncertainty)"
+  },
+  {
+   "stem": "Under the IESBA Code of Ethics, a professional accountant who evaluates threats to compliance with the fundamental principles applies the \"reasonable and informed third party\" test. What does this test ask?",
+   "source": "IESBA International Code of Ethics for Professional Accountants (including International Independence Standards), section 120 (para 120.5 A4, reasonable and informed third party); IFAC: Exploring the IESBA Code, installment 3 (conceptual framework, evaluating threats); IESBA Code page on ethicsboard.org (2026 handbook)"
+  },
+  {
+   "stem": "A senior accountant of the Fund is asked to approve a payment to a supplier company that belongs to her brother. She has no financial interest in the company. Under the IESBA Code, which category of threat to the fundamental principles does this relationship mainly create?",
+   "source": "IESBA International Code of Ethics for Professional Accountants, section 120 (the five categories of threats: self-interest, self-review, advocacy, familiarity, intimidation); ethicsboard.org Code summary"
+  },
+  {
+   "stem": "The Fund estimates the future cash flows of a project in today's prices, without any allowance for inflation. Which discount rate should it use to calculate the NPV?",
+   "source": "Wikipedia: Fisher equation; Wikipedia: Net present value (real versus nominal rates); standard capital budgeting texts (consistency of cash flows and discount rate)"
+  },
+  {
+   "stem": "A project costs FRW 120 million and has no residual value. It lasts four years, with accounting profits after depreciation of FRW 18 million, FRW 24 million, FRW 30 million and FRW 36 million. What is the accounting rate of return, using the average annual profit divided by the initial investment?",
+   "source": "Wikipedia: Accounting rate of return (average accounting profit divided by initial investment); calculation checked twice"
+  },
+  {
+   "stem": "How does facultative reinsurance differ from treaty reinsurance?",
+   "source": "Wikipedia: Reinsurance (facultative and treaty reinsurance)"
+  },
+  {
+   "stem": "An insurer has a per-claim excess of loss reinsurance with a retention of FRW 5 million and a limit of FRW 20 million in excess of the retention. During the year there are three claims on the covered business: FRW 3 million, FRW 12 million and FRW 30 million. What total amount does the reinsurer pay?",
+   "source": "Wikipedia: Reinsurance (non-proportional, excess of loss, retention); calculation constructed for this mock and checked twice"
+  },
+  {
+   "stem": "In a proportional reinsurance treaty the reinsurer pays the ceding insurer a ceding commission. What is its purpose?",
+   "source": "Wikipedia: Reinsurance (ceding commission)"
+  },
+  {
+   "stem": "What is retrocession in the reinsurance market?",
+   "source": "Wikipedia: Reinsurance (retrocession); Law 030/2021 Art 3(25) (definition of reinsurance)"
+  },
+  {
+   "stem": "Under a surplus treaty the retention line of an insurer on a risk is FRW 10 million. The insurer accepts a risk with a sum insured of FRW 40 million and a premium of FRW 800,000, and a loss of FRW 8 million occurs. What share of the premium is ceded, and how much does the reinsurer pay for this loss?",
+   "source": "Wikipedia: Reinsurance (proportional reinsurance, surplus treaty and retention limit); calculation checked twice"
+  },
+  {
+   "stem": "Under Article 9(2) of Law n° 029/2025 of 20/10/2025 on accident compensation, and leaving aside force majeure, the compensation authority does not pay for an uninsured accident that is not reported to the organ in charge of investigating traffic offences or to the sector administration within which period?",
+   "source": "Law n° 029/2025 of 20/10/2025 on accident compensation (OG Special 21/10/2025), Art 9(2)(a) and (3)"
+  },
+  {
+   "stem": "A fire risk of FRW 100 million is co-insured by two insurers: insurer A, the lead insurer, takes 60% and insurer B takes 40%. A fire causes an insured loss of FRW 20 million. How much does insurer B pay?",
+   "source": "Wikipedia: Coinsurance (insurance) - several insurers sharing one risk; calculation checked twice"
+  },
+  {
+   "stem": "After a motor owner has bought full theft cover, he becomes careless about the security of his vehicle because the insurer will pay for any theft. Which problem of insurance is this?",
+   "source": "Wikipedia: Moral hazard (insurance); Adverse selection"
+  },
+  {
+   "stem": "A claim file for compensation of an accident caused by a motor vehicle was received by the compensation authority before Law n° 029/2025 entered into force. What does Article 15 of that Law provide for the file?",
+   "source": "Law n° 029/2025 of 20/10/2025 on accident compensation (OG Special 21/10/2025), Arts 15 and 17"
+  },
+  {
+   "stem": "In a portfolio of insured vehicles the claim frequency is 4% (four claims per 100 vehicles a year) and the average cost of a claim (severity) is FRW 2,500,000. What is the pure premium, the expected cost of claims, per vehicle per year?",
+   "source": "Wikipedia: Premium (insurance), pure premium; Actuarial science (frequency and severity); calculation checked twice"
+  },
+  {
+   "stem": "Article 57 of Organic Law n° 002/2022.OL provides that a State-owned company may borrow money for which two purposes?",
+   "source": "Organic Law n° 002/2022.OL of 12/12/2022 (OG n° 50 of 12/12/2022), Art 57"
+  },
+  {
+   "stem": "Under Article 58 of Organic Law n° 002/2022.OL, who sets the overall general limit of new borrowing, and when is it set?",
+   "source": "Organic Law n° 002/2022.OL of 12/12/2022 (OG n° 50 of 12/12/2022), Art 58"
+  },
+  {
+   "stem": "Under Article 61 of Organic Law n° 002/2022.OL, the Minister may write off public debt and the debt of State-owned companies after the approval of which organ?",
+   "source": "Organic Law n° 002/2022.OL of 12/12/2022 (OG n° 50 of 12/12/2022), Art 61(1), items 3 and 4"
+  },
+  {
+   "stem": "According to Article 62 of Organic Law n° 002/2022.OL, upon the approval of which organ may a decentralised entity acquire shares?",
+   "source": "Organic Law n° 002/2022.OL of 12/12/2022 (OG n° 50 of 12/12/2022), Art 62"
+  },
+  {
+   "stem": "Under Article 64 of Organic Law n° 002/2022.OL, on what basis does the National Bank of Rwanda provide the services required for the management of public debt?",
+   "source": "Organic Law n° 002/2022.OL of 12/12/2022 (OG n° 50 of 12/12/2022), Art 64"
+  },
+  {
+   "stem": "What is the lease liability at the commencement date of 1 July 2026?",
+   "source": "IPSAS 43 Leases, para 27; extract constructed for this mock (calculation checked twice)"
+  },
+  {
+   "stem": "At what amount is the right-of-use asset measured at the commencement date?",
+   "source": "IPSAS 43 Leases, paras 24-25; extract constructed for this mock (calculation checked twice)"
+  },
+  {
+   "stem": "What interest expense on the lease liability is recognised for the year ended 30 June 2027?",
+   "source": "IPSAS 43 Leases, paras 37-39; extract constructed for this mock (calculation checked twice)"
+  },
+  {
+   "stem": "What is the carrying amount of the lease liability at 30 June 2027, after the first payment has been made?",
+   "source": "IPSAS 43 Leases, para 37; extract constructed for this mock (calculation checked twice)"
+  },
+  {
+   "stem": "What annual depreciation charge is recognised on the right-of-use asset?",
+   "source": "IPSAS 43 Leases, paras 31-33; extract constructed for this mock (calculation checked twice)"
+  }
+ ],
+ "ceramic-and-sculpture-teacher-a0-rtb-mock-exam-5": [
+  {
+   "stem": "A trainee tests combinations of three glaze materials, A, B and C, using every mixture in 10% steps in which the three amounts add up to 100%, including the three pure materials at the corners. How many test tiles does this triaxial blend need?",
+   "source": "Ceramic Arts Network and Derek Au: triaxial testing (11-row triaxial = 66 tests); Digitalfire glossary: triaxial glaze blending; sum 1 to 11 = 66 checked twice"
+  },
+  {
+   "stem": "A studio electric kiln controller uses a Type K thermocouple to measure the temperature. Which pair of metals forms this thermocouple?",
+   "source": "Wikipedia: Thermocouple (types K, S, J, T and their ranges); ASTM E230 / IEC 60584 thermocouple types"
+  },
+  {
+   "stem": "Why must a kiln controller apply cold-junction (reference junction) compensation when it reads a thermocouple?",
+   "source": "Wikipedia: Thermocouple (Seebeck effect; cold-junction compensation)"
+  },
+  {
+   "stem": "Digitalfire describes a 'drop-and-hold' (drop-and-soak) schedule for a cone 6 glaze firing. What does the kiln do in this schedule?",
+   "source": "Digitalfire glossary: Drop and soak firing (digitalfire.com/glossary/drop-and-soak+firing); Digitalfire schedule C6DHSC (Plainsman cone 6 drop-and-hold, slow cool)"
+  },
+  {
+   "stem": "Why does a glaze firing often end with a hold (soak) of 10 to 30 minutes at the top temperature?",
+   "source": "Digitalfire glossary: Drop and soak firing (bubble healing in the melt); Digitalfire firing schedules (top-temperature holds)"
+  },
+  {
+   "stem": "In the '300F:ice water' crazing test described by Digitalfire (IWCT), a fired piece is heated to 300 F (about 149 C) and then plunged into ice water. What is the test used to check?",
+   "source": "Digitalfire test: 300F:Ice Water Crazing Test, IWCT (digitalfire.com/test/iwct)"
+  },
+  {
+   "stem": "Which defect does Digitalfire associate with a glaze that is applied too thinly on a coarse-bodied terracotta?",
+   "source": "Digitalfire glossary: Glaze thickness (digitalfire.com/glossary/glaze+thickness): glazes can pinhole or exhibit a rough texture if applied too thinly on bodies with coarser particles"
+  },
+  {
+   "stem": "A base glaze batch weighs 2,500 g dry. A trainee adds copper carbonate as 3% of the dry weight of the base, added over the 100 parts of the base recipe. How much copper carbonate is weighed?",
+   "source": "Wikipedia: Ceramic glaze (colorants such as copper carbonate); standard glaze-recipe practice (additions over 100); calculation checked twice"
+  },
+  {
+   "stem": "ASTM C738 is the standard test method for lead and cadmium extracted from glazed ceramic surfaces. Which solution and contact time does it use at room temperature?",
+   "source": "ASTM C738 (Standard Test Method for Lead and Cadmium Extracted from Glazed Ceramic Surfaces; editions C738-94(2020) and C738-26, store.astm.org); FDA Elemental Analysis Manual (cadmium and lead leached from ceramic ware, 4% acetic acid, 24 h, 20-24 C); Glazed Ceramics and Glassware Regulations SOR/2016-175 (Canada), Schedule item 1, ISO 6486-1:1999"
+  },
+  {
+   "stem": "Which practice reduces the electricity used per fired piece in an electric kiln?",
+   "source": "Ceramic Arts Network: Three Helpful Tips for Operating a Sustainable Pottery Studio; Favecrafts: Pottery Efficiency and the Environment; Wikipedia: Kiln"
+  },
+  {
+   "stem": "Which procedure is correct when a trainee mixes plaster of Paris for a mould?",
+   "source": "USG No. 1 Pottery Plaster submittal sheet (sift or strew the plaster into the water slowly and evenly; the water-to-plaster ratio is critical); Ceramic Arts Network: How to Mix Plaster for Ceramic Molds (add plaster to water, soak 1-2 minutes, mix slowly)"
+  },
+  {
+   "stem": "A trainee mixes pottery plaster with much more water than the recommended ratio and pours a mould for slip casting. What is the likely result?",
+   "source": "USG No. 1 Pottery Plaster submittal sheet (the water-to-plaster ratio governs the strength and absorptivity of the mould); Ceramic Arts Network: How to Mix Plaster for Ceramic Molds (ratio and consistency)"
+  },
+  {
+   "stem": "The submittal sheet of USG No. 1 Pottery Plaster gives a normal consistency of 70, which means 70 parts of water to 100 parts of plaster by weight. How much water is needed for 40 kg of plaster?",
+   "source": "USG No. 1 Pottery Plaster submittal sheet (Normal consistency: 70 lbs water / 100 lbs product); Digitalfire: plaster (70 consistency); calculation checked twice"
+  },
+  {
+   "stem": "A trainee cuts two or three small half-spherical hollows (keys) into the face of the first section of a mould before pouring the next section. What is their purpose?",
+   "source": "Ceramics Monthly (K. J. Roth, Jan 2015): Monthly Methods Mold Making 101 (registration keys at two or three locations)"
+  },
+  {
+   "stem": "Before pouring the second half of a plaster mould, a trainer has the face of the first half and the model coated with a mould soap solution. Why?",
+   "source": "Ceramic Arts Network: How to Mix Plaster for Ceramic Molds (apply a parting agent such as mold soap); Ceramics Monthly: Mold Making 101"
+  },
+  {
+   "stem": "Why must the model for a two-part mould be made without undercuts in the direction in which the mould opens?",
+   "source": "Ceramics Monthly (K. J. Roth, 2015): Mold Making 101 (checking for undercuts when a form will not release)"
+  },
+  {
+   "stem": "In sculpture, what is contrapposto?",
+   "source": "Wikipedia: Contrapposto"
+  },
+  {
+   "stem": "A sculptor makes a solid clay maquette that weighs 2 kg and wants to enlarge it to three times the height, width and depth, in the same proportions and in the same solid clay. About how much clay does the enlarged figure need?",
+   "source": "Square-cube law (Wikipedia: Square-cube law); calculation checked twice"
+  },
+  {
+   "stem": "A sculptor carves a stone panel in which the figures stand out only slightly from a flat background. What is this type of sculpture called?",
+   "source": "Wikipedia: Relief (low relief, high relief and sunk relief); Sculpture (in the round)"
+  },
+  {
+   "stem": "In the composition of a sculpture, what is meant by negative space?",
+   "source": "Wikipedia: Negative space; Sculpture (composition)"
+  },
+  {
+   "stem": "The workshop uses on average 12 kg of casting body a day. The supplier takes 7 days to deliver and the trainer keeps a safety stock of 40 kg. At what stock level should the next order be placed?",
+   "source": "Wikipedia: Reorder point (reorder point = normal consumption during lead time + safety stock); calculation checked twice"
+  },
+  {
+   "stem": "A training workshop buys an electric kiln for FRW 3,600,000. It expects to fire the kiln 500 times and then sell it for FRW 600,000. What is the depreciation charge per firing on the units-of-production method?",
+   "source": "Wikipedia: Depreciation (units-of-production method: (cost - residual) / total units x actual units); calculation checked twice"
+  },
+  {
+   "stem": "In an ABC analysis of the consumables of the workshop, which items does the trainer control most closely?",
+   "source": "Wikipedia: ABC analysis (inventory categorization); Reorder point and inventory control"
+  },
+  {
+   "stem": "In the UK HSE guidance on respirable crystalline silica (workplace exposure limits in EH40/2005), which limit applies as an 8-hour time-weighted average?",
+   "source": "HSE: Silicosis, causes and risk controls (hse.gov.uk/lung-disease/silicosis.htm): WEL for RCS 0.1 mg/m3, 8-hour TWA; EH40/2005 Workplace exposure limits"
+  },
+  {
+   "stem": "A gas-fired kiln in the workshop uses LPG. Where should a gas detector be fitted in the kiln room, and why?",
+   "source": "HSE: About liquefied petroleum gas (hse.gov.uk/gas/lpg/about.htm): LPG is flammable and heavier than air so it will settle and may accumulate in low spots; HSE: Leak and gas detection (sensor position)"
+  },
+  {
+   "stem": "A kiln shelf slips from the rack and falls, unbroken, on the floor next to a trainee, without hurting anyone. How should the trainer treat this event under the safety management system of the workshop?",
+   "source": "OSHA: Template for Near Miss Report Form (osha.gov: definition of a near-miss; employees report and correct such hazards); ISO 45001:2018 clause 10.2 (incident, nonconformity and corrective action)"
+  },
+  {
+   "stem": "During an inspection of the stone-carving tools, the trainer finds a cold chisel whose striking head has spread out into a mushroom shape. What should be done?",
+   "source": "OSHA 29 CFR 1926.301(c) (impact tools kept free of mushroomed heads; osha.gov); OSHA 3080 Hand and Power Tools"
+  },
+  {
+   "stem": "A glaze recipe in parts by dry weight is: nepheline syenite 50, whiting 20, kaolin 20 and silica 10. The materials cost FRW 500, FRW 300, FRW 800 and FRW 400 per kg respectively. What is the material cost of 1 kg of the dry glaze?",
+   "source": "Wikipedia: Ceramic glaze (recipes by dry weight in parts) and weighted average cost; calculation checked twice"
+  },
+  {
+   "stem": "A gas-fired kiln is operated in a room with poor ventilation. Which gas, formed when the fuel does not burn completely and having no colour, smell or taste, is the main poisoning risk for the people in the room?",
+   "source": "HSE: Carbon monoxide (hse.gov.uk/gas/domestic/co.htm)"
+  },
+  {
+   "stem": "According to HSE COSHH essentials sheet CR5 on spraying glazes and colours, which kind of booth should be used where possible to capture overspray?",
+   "source": "HSE COSHH essentials in ceramics: Silica, CR5 Spraying glazes and colours (Engineering control; published 03/2019), equipment and procedures"
+  },
+  {
+   "stem": "A trainee puts on thin cotton gloves before picking up a glazed bowl for the exhibition. What does the Canadian Conservation Institute advise about gloves when handling ceramics?",
+   "source": "Canadian Conservation Institute, Care of Ceramics and Glass, CCI Notes 5/1 (canada.ca, Handling)"
+  },
+  {
+   "stem": "A dusty, low-fired earthenware pot is to go on display. How does the Canadian Conservation Institute advise that it is cleaned?",
+   "source": "Canadian Conservation Institute, Care of Ceramics and Glass, CCI Notes 5/1 (canada.ca, Cleaning and Drying)"
+  },
+  {
+   "stem": "A museum borrows a trainee's sculpture for a show, and the loan agreement requires \"wall-to-wall\" insurance cover. What period does this cover run for?",
+   "source": "UCLA Insurance and Risk Management: details of fine arts property insurance (wall-to-wall coverage); Chubb: Loaning to museums; Howden: art loans to museums"
+  },
+  {
+   "stem": "A trainee wants to carry a finished glazed jug to the exhibition plinth. Which way of lifting it is correct?",
+   "source": "Canadian Conservation Institute, Care of Ceramics and Glass, CCI Notes 5/1 (do not pick up objects by their handles or spouts; use two hands); CCI: Handling heritage objects (the weight of objects should be supported from the base)"
+  },
+  {
+   "stem": "Before a trainee's ceramic piece is lent to an exhibition, the organiser prepares a condition report with photographs. What is its main purpose?",
+   "source": "Te Papa: Condition reporting (resource guide on managing loans); University of Melbourne: Condition Reporting (reports before and after going out on loan and on arrival and departure)"
+  },
+  {
+   "stem": "Under Article 282 of Law n° 055/2024 of 20/06/2024 on the protection of intellectual property, the protection of works does not extend to which of the following?",
+   "source": "Law n° 055/2024 of 20/06/2024 on the protection of intellectual property (OG Special 31/07/2024), Arts 279(c), (h), (i) and 282 (English text read in the gazette)"
+  },
+  {
+   "stem": "A potter sells an original sculpture to a collector, who later resells it at a higher price. According to Article 289(3) of Law n° 055/2024, what right does the author have?",
+   "source": "Law n° 055/2024 of 20/06/2024 on the protection of intellectual property (OG Special 31/07/2024), Art 289(3)-(4)"
+  },
+  {
+   "stem": "Two trainees create one sculpture together, and the work cannot be used separately in parts. Under Article 313 of Law n° 055/2024, who owns the rights in it?",
+   "source": "Law n° 055/2024 of 20/06/2024 on the protection of intellectual property (OG Special 31/07/2024), Art 313(1)-(2)"
+  },
+  {
+   "stem": "During the neutral questions step of a peer critique, which question may a responder ask the maker of a sculpture?",
+   "source": "Liz Lerman Dance Exchange: Critical Response Process (neutral questions: no opinion built into the question)"
+  },
+  {
+   "stem": "A trainer plans 12 working moulds that need 6 kg of plaster each, and adds 10% for spills and waste. The plaster is sold in bags of 25 kg. How many bags must be requisitioned?",
+   "source": "Consumables planning for a training workshop (RTB trainer duty: requisition consumables); calculation constructed for this mock and checked twice"
+  },
+  {
+   "stem": "Under Article 283 of Law n° 055/2024, which statement about the protection of an original work is correct?",
+   "source": "Law n° 055/2024 of 20/06/2024 on the protection of intellectual property (OG Special 31/07/2024), Art 283(1)-(3)"
+  },
+  {
+   "stem": "Under Article 287 of Law n° 055/2024, what does the competent authority set as the filing date of an application for registration of a work?",
+   "source": "Law n° 055/2024 of 20/06/2024 on the protection of intellectual property (OG Special 31/07/2024), Art 287 (English text read in the gazette)"
+  },
+  {
+   "stem": "Under Article 290 of Law n° 055/2024, royalties are paid for the use or transfer of a work derived from national folklore for profit-making purposes. What share of any royalties paid is reserved to fund activities that promote creative works?",
+   "source": "Law n° 055/2024 of 20/06/2024 on the protection of intellectual property (OG Special 31/07/2024), Art 290(1)-(3) (English text read in the gazette)"
+  },
+  {
+   "stem": "A work is published under a pseudonym that leaves doubt about the identity of the author. Under Article 309(2), what happens if the identity of the author is revealed before the protection periods of Article 309(1) expire?",
+   "source": "Law n° 055/2024 of 20/06/2024 on the protection of intellectual property (OG Special 31/07/2024), Art 309(1)-(2) (English text read in the gazette)"
+  },
+  {
+   "stem": "For how long are the economic rights in a work of applied art protected under Article 311?",
+   "source": "Law n° 055/2024 of 20/06/2024 on the protection of intellectual property (OG Special 31/07/2024), Art 311; Art 279(j)"
+  },
+  {
+   "stem": "According to the 'Main points' of the sheet, what raises the dust levels in casting work?",
+   "source": "HSE COSHH essentials in ceramics: Silica, CR2 Casting (control approach 1, general ventilation; published 03/2019), Main points"
+  },
+  {
+   "stem": "What does the sheet say should be used to hold moulds together, instead of elastic bands?",
+   "source": "HSE COSHH essentials in ceramics: Silica, CR2 Casting (control approach 1, general ventilation; published 03/2019), Equipment and procedures"
+  },
+  {
+   "stem": "How does the sheet say slip should be poured into the moulds?",
+   "source": "HSE COSHH essentials in ceramics: Silica, CR2 Casting (control approach 1, general ventilation; published 03/2019), Equipment and procedures (illustration of pouring slip)"
+  },
+  {
+   "stem": "What does the sheet say about the handling of used moulds?",
+   "source": "HSE COSHH essentials in ceramics: Silica, CR2 Casting (control approach 1, general ventilation; published 03/2019), Equipment and procedures"
+  },
+  {
+   "stem": "In its maintenance advice, what does the sheet say that noisy or vibrating ventilation fans can indicate?",
+   "source": "HSE COSHH essentials in ceramics: Silica, CR2 Casting (control approach 1, general ventilation; published 03/2019), Maintenance, examination and testing"
+  }
  ]
 }
