@@ -33,9 +33,10 @@ const range = (a: number[]) => (a.length === 0 ? '0 to 0' : `${formatCount(Math.
  * The text read out for the chart (`role="img"`), built from the real numbers:
  * "Daily sign-ups ranged from 48 to 131 and payments from 11 to 39 over the last 14 days, rising towards the end."
  */
-export function chartSummary(signups: number[], payments: number[]): string {
+export function chartSummary(signups: number[], payments: number[], unit: 'day' | 'week' | 'month' = 'day', span?: string): string {
   const days = Math.max(signups.length, payments.length);
   const t = trendOf(signups, payments);
   const tail = t === 'rising' ? ', rising towards the end' : t === 'falling' ? ', falling towards the end' : ', staying level';
-  return `Daily sign-ups ranged from ${range(signups)} and payments from ${range(payments)} over the last ${days} days${tail}.`;
+  const every = unit === 'day' ? 'Daily' : unit === 'week' ? 'Weekly' : 'Monthly';
+  return `${every} sign-ups ranged from ${range(signups)} and payments from ${range(payments)} over ${span ?? `the last ${days} days`}${tail}.`;
 }

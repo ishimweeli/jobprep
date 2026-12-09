@@ -1,6 +1,6 @@
 import { useQuery } from '@tanstack/react-query';
-import { useState, type FormEvent, type ReactNode } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { useMemo, useState, type FormEvent, type ReactNode } from 'react';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { getCountries, getOverview, keys } from '../../api/admin';
 import type { Overview } from '../../api/types';
 import { AdminShell } from '../../components/AdminShell';
@@ -10,11 +10,12 @@ import { denyHint } from '../../lib/permissions';
 import { ACCESS_TAG, paymentTone } from '../../lib/badges';
 import { barHeights, chartSummary } from '../../lib/chart';
 import { cx } from '../../lib/cx';
-import { countryName, formatCount, formatDay, formatLongDate, formatTime } from '../../lib/format';
+import { countryName, formatCount, formatDateTime, formatLongDate } from '../../lib/format';
 import { useAdminCountry } from '../../lib/adminCountry';
 import { useIsDesktop } from '../../lib/useMediaQuery';
 import { useAdmin } from '../auth/session';
-import { buildAlerts, buildKpis, optionLabel } from './overviewModel';
+import { barLabel, buildAlerts, buildKpis, chartAxis, optionLabel, parseWindow, periodNoun, periodSpan, windowSearch } from './overviewModel';
+import { PeriodPicker } from './PeriodPicker';
 
 const card = 'flex min-w-0 flex-col rounded-[16px] border border-border bg-white';
 const phoneCard = 'flex flex-col gap-1 rounded-[14px] border border-border bg-white p-4';
@@ -43,7 +44,10 @@ export function OverviewPage() {
   const [search, setSearch] = useState('');
   const canCountries = admin.permissions.includes('countries:read');
 
-  const q = useQuery({ queryKey: keys.overview(country), queryFn: () => getOverview(country), placeholderData: (prev) => prev });
+  // The time window lives in the address (?period=1y), so a refresh or a shared link shows the same numbers.
+  const [params, setParams] = useSearchParams();
+  const win = useMemo(() => parseWindow(params), [params]);
+  const q = useQuery({ queryKey: keys.overview(country, win), queryFn: () => getOverview(country, win), placeholderData: (prev) => prev });
   const countries = useQuery({ queryKey: keys.countries, queryFn: getCountries, enabled: canCountries && isDesktop, staleTime: 5 * 60_000 });
 
   const statusOf = (code: string) => countries.data?.countries.find((c) => c.code === code)?.status;
@@ -58,6 +62,20 @@ export function OverviewPage() {
   };
 
   const o = q.data;
+  const picker = (
+    <PeriodPicker
+      value={win}
+      today={(o?.asOf ?? new Date().toISOString()).slice(0, 10)}
+      phone={!isDesktop}
+      onChange={(w) => {
+        // keep the other parameters (the country filter lives in the address too)
+        const next = new URLSearchParams(params);
+        for (const k of ['period', 'from', 'to']) next.delete(k);
+        new URLSearchParams(windowSearch(w)).forEach((v, k) => next.set(k, v));
+        setParams(next, { replace: true });
+      }}
+    />
+  );
   return (
     <AdminShell title="Overview" gap={22}>
       {isDesktop && (
@@ -103,6 +121,7 @@ export function OverviewPage() {
         </div>
       )}
       {!isDesktop && <span className="text-[13px] text-muted">{formatLongDate(o?.asOf ?? new Date())}</span>}
+      {picker}
 
       {q.isPending ? (
         <Loader label="Loading the overview…" />
@@ -119,23 +138,41 @@ function OverviewBody({ o, phone }: { o: Overview; phone: boolean }) {
   const kpis = buildKpis(o, phone);
   const alerts = buildAlerts(o, phone);
   const bars = barHeights(o.chart.signups, o.chart.payments);
-  const summary = chartSummary(o.chart.signups, o.chart.payments);
-  const d = o.chart.days;
+  const noun = periodNoun(o.range);
+  const summary = chartSummary(o.chart.signups, o.chart.payments, o.chart.unit, periodSpan(o.range));
+  const d = o.chart.starts;
+  const many = d.length > 31; // a year of weeks, or all time: thinner gaps so the bars stay readable
   const admin = useAdmin();
   const canPayments = admin.permissions.includes('payments:read');
   const canExams = admin.permissions.includes('exams:read');
+  const canUsers = admin.permissions.includes('users:read');
+  const canSee = (to: string) => (to.startsWith('/admin/payments') ? canPayments : to.startsWith('/admin/users') ? canUsers : canExams);
 
+  // A card that has a page behind it (all users, everyone with Full Access, every paid payment) is a link to it.
   const kpiGrid = (
     <dl className={cx('m-0 grid', phone ? 'grid-cols-2 gap-2.5' : 'grid-cols-[repeat(auto-fill,minmax(min(100%,220px),1fr))] gap-3.5')}>
-      {kpis.map((k) => (
-        <div key={k.label} className={cx('flex flex-col gap-1 border border-border bg-white', phone ? 'min-w-0 gap-0.5 rounded-[14px] p-3.5' : 'rounded-[16px] p-[18px]')}>
-          <dt className={cx('font-semibold text-muted', phone ? 'text-xs' : 'text-sm')}>{k.label}</dt>
-          <dd className={cx('m-0 font-semibold tabular', phone ? 'text-[22px]' : 'text-[28px] tracking-[-0.02em]')}>{k.value}</dd>
-          <dd className={cx('m-0 font-semibold', phone ? 'text-xs' : 'text-[13px]')} style={{ color: k.good ? '#1E6B3C' : '#5E6573' }}>
-            {k.delta}
-          </dd>
-        </div>
-      ))}
+      {kpis.map((k) => {
+        const linked = !!k.to && canSee(k.to);
+        return (
+          <div
+            key={k.label}
+            className={cx(
+              'relative flex flex-col gap-1 border border-border bg-white',
+              phone ? 'min-w-0 gap-0.5 rounded-[14px] p-3.5' : 'rounded-[16px] p-[18px]',
+              linked && 'hover:border-border-strong',
+            )}
+          >
+            <dt className={cx('font-semibold text-muted', phone ? 'text-xs' : 'text-sm')}>
+              {/* the whole card is the link (the stretched ::after), so the number is not read as a separate link */}
+              {linked ? <Link to={k.to!} className="text-muted no-underline after:absolute after:inset-0 after:rounded-[inherit] after:content-[''] hover:text-muted">{k.label}</Link> : k.label}
+            </dt>
+            <dd className={cx('m-0 font-semibold tabular', phone ? 'text-[22px]' : 'text-[28px] tracking-[-0.02em]')}>{k.value}</dd>
+            <dd className={cx('m-0 font-semibold', phone ? 'text-xs' : 'text-[13px]')} style={{ color: k.good ? '#1E6B3C' : '#5E6573' }}>
+              {k.delta}
+            </dd>
+          </div>
+        );
+      })}
     </dl>
   );
 
@@ -180,10 +217,10 @@ function OverviewBody({ o, phone }: { o: Overview; phone: boolean }) {
       <div
         role="img"
         aria-label={summary}
-        className={cx('flex items-end border-b border-border-strong', phone ? 'h-[130px] gap-1' : 'h-[200px] gap-2 px-1')}
+        className={cx('flex items-end border-b border-border-strong', phone ? 'h-[130px]' : 'h-[200px] px-1', many ? 'gap-px' : phone ? 'gap-1' : 'gap-2')}
       >
         {bars.map((b, i) => (
-          <div key={d[i] ?? i} className={cx('flex h-full flex-1 items-end', phone ? 'gap-px' : 'gap-0.5')}>
+          <div key={d[i] ?? i} className={cx('flex h-full min-w-0 flex-1 items-end', phone || many ? 'gap-px' : 'gap-0.5')}>
             <span className={cx('flex-1 bg-brand-light', phone ? 'rounded-t-[3px]' : 'rounded-t')} style={{ height: b.s }} />
             <span className={cx('flex-1 bg-brand', phone ? 'rounded-t-[3px]' : 'rounded-t')} style={{ height: b.p }} />
           </div>
@@ -191,11 +228,11 @@ function OverviewBody({ o, phone }: { o: Overview; phone: boolean }) {
       </div>
       {/* The same numbers as a table for screen readers (the picture above is one labelled image). */}
       <div className="sr-only"><table>
-        <caption>New sign-ups and Full Access payments per day</caption>
-        <thead><tr><th>Day</th><th>Sign-ups</th><th>Payments</th></tr></thead>
+        <caption>New sign-ups and Full Access payments per {o.chart.unit}</caption>
+        <thead><tr><th>{o.chart.unit === 'day' ? 'Day' : o.chart.unit === 'week' ? 'Week starting' : 'Month'}</th><th>Sign-ups</th><th>Payments</th></tr></thead>
         <tbody>
           {d.map((day, i) => (
-            <tr key={day}><td>{formatDay(day + 'T12:00:00Z')}</td><td>{o.chart.signups[i]}</td><td>{o.chart.payments[i]}</td></tr>
+            <tr key={day}><td>{barLabel(o.chart.unit, day)}</td><td>{o.chart.signups[i]}</td><td>{o.chart.payments[i]}</td></tr>
           ))}
         </tbody>
       </table></div>
@@ -203,28 +240,26 @@ function OverviewBody({ o, phone }: { o: Overview; phone: boolean }) {
   );
 
   const chart = phone ? (
-    <Section id="op-c" title="Sign-ups and payments · 14 days" phone>
+    <Section id="op-c" title={`Sign-ups and payments · ${noun}`} phone>
       {chartBars}
       {legend(true)}
     </Section>
   ) : (
     <section aria-labelledby="ao-ch" className={cx(card, 'flex-[999_1_520px] gap-3 p-5')}>
       <div className="flex flex-wrap items-center justify-between gap-2.5">
-        <h2 id="ao-ch" className="m-0 text-[17px]">New sign-ups and Full Access payments · last 14 days</h2>
+        <h2 id="ao-ch" className="m-0 text-[17px]">New sign-ups and Full Access payments · {noun}</h2>
         {legend(false)}
       </div>
       {chartBars}
       <div aria-hidden="true" className="flex justify-between text-xs text-muted">
-        <span>{formatDay(d[0] ? `${d[0]}T12:00:00Z` : null)}</span>
-        <span>{formatDay(d[6] ? `${d[6]}T12:00:00Z` : null)}</span>
-        <span>{formatDay(d[d.length - 1] ? `${d[d.length - 1]}T12:00:00Z` : null)}</span>
+        {chartAxis(o.chart).map((l, i) => <span key={i}>{l}</span>)}
       </div>
     </section>
   );
 
   const tag = (free: boolean) => (free ? ACCESS_TAG.free : ACCESS_TAG.paid);
   const top = phone ? (
-    <Section id="op-t" title="Most-taken this week" phone>
+    <Section id="op-t" title={`Most-taken · ${noun}`} phone>
       {o.topMockTests.map((t) => (
         <div key={t.mockTestId} className="flex justify-between gap-2.5 border-t border-soft py-2.5">
           <span className="flex min-w-0 flex-col">
@@ -238,7 +273,7 @@ function OverviewBody({ o, phone }: { o: Overview; phone: boolean }) {
   ) : (
     <Section
       id="ao-top"
-      title="Most-taken mock tests this week"
+      title={`Most-taken mock tests · ${noun}`}
       phone={false}
       className="flex-[999_1_520px] gap-2.5"
       aside={canExams ? <Link to="/admin/exams" className="text-sm font-semibold">All exams</Link> : undefined}
@@ -267,7 +302,7 @@ function OverviewBody({ o, phone }: { o: Overview; phone: boolean }) {
           </tbody>
         </table>
       </div>
-      {o.topMockTests.length === 0 && <p className="m-0 text-sm text-muted">No mock test has been taken this week.</p>}
+      {o.topMockTests.length === 0 && <p className="m-0 text-sm text-muted">No mock test was taken in this period.</p>}
     </Section>
   );
 
@@ -285,13 +320,13 @@ function OverviewBody({ o, phone }: { o: Overview; phone: boolean }) {
           <div key={p.id} className="flex items-center justify-between gap-2.5 border-t border-soft py-2.5">
             <span className="flex flex-col">
               <span className="text-sm font-semibold">{p.user.name}</span>
-              <span className="text-xs text-muted">{p.providerLabel} · {formatTime(p.createdAt)}</span>
+              <span className="text-xs text-muted">{p.providerLabel} · {formatDateTime(p.createdAt)}</span>
             </span>
             <Pill tone={tone} className="px-[9px] py-[3px]">{tone.label}</Pill>
           </div>
         );
       })}
-      {o.latestPayments.length === 0 && <p className="m-0 border-t border-soft py-2.5 text-sm text-muted">No payments yet.</p>}
+      {o.latestPayments.length === 0 && <p className="m-0 border-t border-soft py-2.5 text-sm text-muted">No payments in this period.</p>}
     </Section>
   );
 

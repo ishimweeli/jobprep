@@ -2,7 +2,7 @@ import { api } from './client';
 import type {
   AdminMe, AdminSettings, AuditPage, AuditQuery, CaseBody, CaseStudy, CatalogOptionsFull, CategoryBody, CategoryRow, CountriesResponse, CountryDetail,
   CountryPatch, ExamsPage, GrantAccessBody, GrantAccessResult, ImportResult, InviteBody, ManualGrantResult, MockTestBody, MockTestDetail, MockTestDetailFull,
-  Overview, PasswordResetResult, PaymentCheck, PaymentDetail, PaymentsPage, PlanPatch, QuestionCreateBody, QuestionDetail, QuestionPatch, ReportsPage,
+  Overview, OverviewWindow, PasswordResetResult, PaymentCheck, PaymentDetail, PaymentsPage, PlanPatch, QuestionCreateBody, QuestionDetail, QuestionPatch, ReportsPage,
   ReportStatus, SectionBody, SettingsPatch, TeamMember, TeamPatch, TopicRow, UserDetail, UsersPage,
 } from './types';
 
@@ -10,7 +10,7 @@ import type {
 
 export const keys = {
   me: ['admin', 'me'] as const,
-  overview: (country?: string) => ['admin', 'overview', country ?? 'all'] as const,
+  overview: (country?: string, window?: OverviewWindow) => ['admin', 'overview', country ?? 'all', window ?? 'default'] as const,
   users: (q: Record<string, unknown>) => ['admin', 'users', q] as const,
   user: (id: string) => ['admin', 'user', id] as const,
   payments: (q: Record<string, unknown>) => ['admin', 'payments', q] as const,
@@ -38,7 +38,9 @@ const enc = encodeURIComponent;
 export const adminMe = () => api<{ admin: AdminMe } | AdminMe>('/me').then((r) => ('admin' in r ? r.admin : r));
 
 // ── Reads
-export const getOverview = (country?: string) => api<Overview>('/overview', { query: { country } });
+/** No window = the server's default (the last 30 days). */
+export const getOverview = (country?: string, window?: OverviewWindow) =>
+  api<Overview>('/overview', { query: { country, period: window?.period, from: window?.from, to: window?.to } });
 export const getUsers = (q: { q?: string; filter?: string; country?: string; page?: number; pageSize?: number }) => api<UsersPage>('/users', { query: q });
 export const getUser = (id: string) => api<UserDetail>(`/users/${enc(id)}`);
 export const getPayments = (q: { status?: string; provider?: string; stuck?: boolean; country?: string; q?: string; page?: number; pageSize?: number }) =>

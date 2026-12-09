@@ -21,6 +21,8 @@ describe('the 14-day chart', () => {
     expect(trendOf([9, 9, 9, 5, 3, 1], [1, 1, 1, 0, 0, 0])).toBe('falling');
     expect(trendOf([5, 5, 5, 5, 5, 5], [1, 1, 1, 1, 1, 1])).toBe('level');
     expect(chartSummary([5, 5, 5], [1, 1, 1])).toContain('staying level');
+    expect(chartSummary([5, 5, 5], [1, 1, 1], 'week', 'the last year')).toBe('Weekly sign-ups ranged from 5 to 5 and payments from 1 to 1 over the last year, staying level.');
+    expect(chartSummary([1], [0], 'month', 'all time')).toMatch(/^Monthly sign-ups .* over all time, staying level\.$/);
   });
   it('the day the data starts: all in one day still reads sensibly', () => {
     const s = Array.from({ length: 14 }, (_, i) => (i === 13 ? 626 : 0));

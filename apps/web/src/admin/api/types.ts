@@ -23,24 +23,33 @@ export interface AdminMe {
 // ── Overview
 export type PaymentStatus = 'PENDING' | 'SUCCESSFUL' | 'FAILED' | 'DECLINED' | 'EXPIRED';
 
+export type OverviewPeriod = 'today' | '7d' | '30d' | '1y' | 'all' | 'custom';
+/** The time window the Overview covers (`from` and `to` are the first and last day, YYYY-MM-DD). */
+export interface OverviewWindow { period: OverviewPeriod; from?: string; to?: string }
+
 export interface Overview {
   asOf: string;
   scope: string[] | null;
+  range: { period: OverviewPeriod; from: string; to: string };
   kpis: {
+    /** Every user ever registered (not limited to the window). */
     registeredUsers: number;
-    newUsersToday: number;
+    /** Sign-ups inside the window. */
+    newUsers: number;
     fullAccessActive: number;
-    paymentsToday: number;
-    revenueThisMonth: { currencyCode: string; amountMinor: number; payments: number; label: string }[];
-    testsStartedToday: number;
-    testsCompletedPercentToday: number | null;
+    /** Successful Full Access payments inside the window. */
+    payments: number;
+    revenue: { currencyCode: string; amountMinor: number; payments: number; label: string }[];
+    testsStarted: number;
+    testsCompletedPercent: number | null;
   };
   needsAttention: {
     stuckPayments: { count: number; thresholdMinutes: number; oldestMinutes: number | null; oldestProvider: string | null };
     reportedQuestions: { count: number; top: { mockTestTitle: string; questionNumber: number; reports: number } | null };
     examRequests: { label: string; n: number }[];
   };
-  chart: { days: string[]; signups: number[]; payments: number[] };
+  /** One bar a day, a week or a month; `starts` is the first day of each bar. */
+  chart: { unit: 'day' | 'week' | 'month'; starts: string[]; signups: number[]; payments: number[] };
   topMockTests: { mockTestId: string; title: string; isFree: boolean; attempts: number; avgPercent: number | null; completionPercent: number }[];
   latestPayments: { id: string; user: { id: string; name: string }; providerLabel: string; createdAt: string; status: PaymentStatus }[];
 }

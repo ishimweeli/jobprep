@@ -1,26 +1,104 @@
-import type { Overview } from '../../api/types';
-import { formatCount, formatDay, formatTotals, plural, providerName } from '../../lib/format';
+import type { Overview, OverviewPeriod, OverviewWindow } from '../../api/types';
+import { formatCount, formatDay, formatDayYear, formatTotals, plural, providerName } from '../../lib/format';
 
 /** The Overview's cards as plain data (AdminOverview.dc, AdminOverviewPhone.dc): copy from the artboards, numbers from the API. */
 
-export interface Kpi { label: string; value: string; delta: string; good: boolean }
+// ── The time window (the "Show" control): kept in the address, so a link or a refresh keeps it.
+export const PERIOD_OPTIONS: { value: OverviewPeriod; label: string }[] = [
+  { value: 'today', label: 'Today' },
+  { value: '7d', label: '7 days' },
+  { value: '30d', label: '1 month' },
+  { value: '1y', label: '1 year' },
+  { value: 'all', label: 'All time' },
+  { value: 'custom', label: 'Custom' },
+];
+
+const PERIODS = PERIOD_OPTIONS.map((p) => p.value);
+const DAY = /^\d{4}-\d{2}-\d{2}$/;
+export const DEFAULT_PERIOD: OverviewPeriod = '30d';
+
+/** `?period=1y`, or `?period=custom&from=2026-10-01&to=2026-10-31`. A custom period without two good dates falls back to the default. */
+export function parseWindow(sp: URLSearchParams): OverviewWindow {
+  const p = sp.get('period') as OverviewPeriod | null;
+  if (!p || !PERIODS.includes(p)) return { period: DEFAULT_PERIOD };
+  if (p !== 'custom') return { period: p };
+  const from = sp.get('from') ?? '';
+  const to = sp.get('to') ?? '';
+  return DAY.test(from) && DAY.test(to) && from <= to ? { period: 'custom', from, to } : { period: DEFAULT_PERIOD };
+}
+
+/** The query string for a window; the default is left out so the plain /admin address stays clean. */
+export function windowSearch(w: OverviewWindow): string {
+  if (w.period === DEFAULT_PERIOD) return '';
+  const sp = new URLSearchParams({ period: w.period });
+  if (w.period === 'custom' && w.from && w.to) {
+    sp.set('from', w.from);
+    sp.set('to', w.to);
+  }
+  return `?${sp.toString()}`;
+}
+
+const at = (day: string) => `${day}T12:00:00Z`;
+
+/** What the window is called in headings: "last 30 days", "all time", "12 Oct 2026 – 8 Dec 2026". */
+export function periodNoun(range: Overview['range']): string {
+  switch (range.period) {
+    case 'today': return 'today';
+    case '7d': return 'last 7 days';
+    case '30d': return 'last 30 days';
+    case '1y': return 'last year';
+    case 'all': return 'all time';
+    case 'custom': return range.from === range.to ? formatDayYear(at(range.from)) : `${formatDayYear(at(range.from))} – ${formatDayYear(at(range.to))}`;
+  }
+}
+
+/** The window as read out loud in a sentence: "today", "all time", "the last 30 days", "12 Oct 2026 – 8 Dec 2026". */
+export function periodSpan(range: Overview['range']): string {
+  return range.period === 'today' || range.period === 'all' || range.period === 'custom' ? periodNoun(range) : `the ${periodNoun(range)}`;
+}
+
+/** The three dates under the chart (first bar, middle bar, last bar): days as "8 Dec", months as "Dec 2026". */
+export function chartAxis(chart: Overview['chart']): string[] {
+  const n = chart.starts.length;
+  if (n === 0) return [];
+  const picks = n === 1 ? [0] : n === 2 ? [0, 1] : [0, Math.floor((n - 1) / 2), n - 1];
+  return picks.map((i) => barLabel(chart.unit, chart.starts[i]!));
+}
+
+/** The name of one bar from its first day (YYYY-MM-DD): "8 Dec", "8 Dec 2026" (a week), "Dec 2026" (a month). */
+export function barLabel(unit: Overview['chart']['unit'], day: string): string {
+  if (unit === 'month') return new Date(at(day)).toLocaleDateString('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+  return unit === 'week' ? formatDayYear(at(day)) : formatDay(at(day));
+}
+
+/** "+9 today", "+57 in the last 30 days", "since the start": the line under a number that is counted inside the window. */
+function within(range: Overview['range']): string {
+  switch (range.period) {
+    case 'today': return 'today';
+    case 'all': return 'since the start';
+    case 'custom': return range.from === range.to ? `on ${formatDayYear(at(range.from))}` : 'in these dates';
+    default: return `in the ${periodNoun(range)}`;
+  }
+}
+
+export interface Kpi { label: string; value: string; delta: string; good: boolean; /** Where the card goes, when it can */ to?: string }
 
 export function buildKpis(o: Overview, phone: boolean): Kpi[] {
   const k = o.kpis;
-  const payments = k.revenueThisMonth.reduce((n, r) => n + r.payments, 0);
+  const r = o.range;
+  const payments = k.revenue.reduce((n, x) => n + x.payments, 0);
+  const noun = periodNoun(r);
   return [
-    { label: 'Registered users', value: formatCount(k.registeredUsers), delta: `+${formatCount(k.newUsersToday)} today`, good: true },
-    { label: phone ? 'Full Access active' : 'Full Access active now', value: formatCount(k.fullAccessActive), delta: `${formatCount(k.paymentsToday)} new today`, good: true },
     {
-      label: 'Revenue this month',
-      value: formatTotals(k.revenueThisMonth),
-      delta: phone ? plural(payments, 'payment') : `${plural(payments, 'payment')} · ${formatDay(o.asOf)}`,
-      good: false,
+      label: 'Registered users', value: formatCount(k.registeredUsers),
+      delta: r.period === 'all' ? 'all of them' : `+${formatCount(k.newUsers)} ${within(r)}`, good: true, to: '/admin/users',
     },
+    { label: phone ? 'Full Access active' : 'Full Access active now', value: formatCount(k.fullAccessActive), delta: `${formatCount(k.payments)} new ${within(r)}`, good: true, to: '/admin/users?filter=active' },
+    { label: `Revenue · ${noun}`, value: formatTotals(k.revenue), delta: plural(payments, 'payment'), good: false, to: '/admin/payments?status=paid' },
     {
-      label: phone ? 'Tests taken today' : 'Mock tests taken today',
-      value: formatCount(k.testsStartedToday),
-      delta: k.testsCompletedPercentToday === null ? '' : `${k.testsCompletedPercentToday}% completed`,
+      label: `${phone ? 'Tests taken' : 'Mock tests taken'} · ${noun}`,
+      value: formatCount(k.testsStarted),
+      delta: k.testsCompletedPercent === null ? '' : `${k.testsCompletedPercent}% completed`,
       good: false,
     },
   ];

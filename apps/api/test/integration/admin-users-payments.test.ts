@@ -382,16 +382,17 @@ describe('overview', () => {
       await request(app).post('/api/countries/RW/exam-requests').send({ query });
     }
 
-    const o = (await system.get('/api/admin/overview')).body;
+    const o = (await system.get('/api/admin/overview?period=today')).body;
+    expect(o.range.period).toBe('today');
     expect(o.kpis.registeredUsers).toBe(await prisma.user.count());
-    expect(o.kpis.newUsersToday).toBeGreaterThan(0);
+    expect(o.kpis.newUsers).toBeGreaterThan(0);
     const activeUsers = new Set((await prisma.accessGrant.findMany({ where: { status: 'ACTIVE', startsAt: { lte: clock }, endsAt: { gt: clock } }, select: { userId: true } })).map((g) => g.userId));
     expect(o.kpis.fullAccessActive).toBe(activeUsers.size);
-    expect(o.kpis.paymentsToday).toBeGreaterThan(0);
-    expect(o.kpis.revenueThisMonth[0]).toMatchObject({ currencyCode: 'RWF' });
-    expect(o.kpis.revenueThisMonth[0].label).toMatch(/^RWF [\d,]+$/);
-    expect(o.kpis.testsStartedToday).toBeGreaterThanOrEqual(3);
-    expect(o.kpis.testsCompletedPercentToday).toBeGreaterThan(0);
+    expect(o.kpis.payments).toBeGreaterThan(0);
+    expect(o.kpis.revenue[0]).toMatchObject({ currencyCode: 'RWF' });
+    expect(o.kpis.revenue[0].label).toMatch(/^RWF [\d,]+$/);
+    expect(o.kpis.testsStarted).toBeGreaterThanOrEqual(3);
+    expect(o.kpis.testsCompletedPercent).toBeGreaterThan(0);
 
     expect(o.needsAttention.stuckPayments.count).toBe(await prisma.payment.count({ where: { status: 'PENDING', createdAt: { lte: new Date(clock.getTime() - 10 * 60_000) } } }));
     expect(o.needsAttention.stuckPayments.thresholdMinutes).toBe(10);
@@ -399,26 +400,69 @@ describe('overview', () => {
     expect(o.needsAttention.examRequests[0]).toEqual({ label: 'Veterinary officer', n: 3 });
     expect(o.needsAttention.examRequests[1]).toEqual({ label: 'Nurse', n: 1 });
 
-    expect(o.chart.days).toHaveLength(14);
-    expect(o.chart.signups).toHaveLength(14);
-    expect(o.chart.signups.reduce((a: number, b: number) => a + b, 0)).toBe(await prisma.user.count({ where: { createdAt: { gte: new Date(o.chart.days[0] + 'T00:00:00Z') } } }));
-    expect(o.chart.payments.reduce((a: number, b: number) => a + b, 0)).toBeGreaterThan(0);
+    expect(o.chart).toMatchObject({ unit: 'day' });
+    expect(o.chart.starts).toHaveLength(1); // "today" is one bar
+    expect(o.chart.signups).toHaveLength(1);
+    expect(o.chart.signups[0]).toBe(o.kpis.newUsers);
+    expect(o.chart.payments[0]).toBe(o.kpis.payments);
 
     expect(o.topMockTests[0]).toMatchObject({ title: 'Secondary Mathematics Teacher (S1–S3) — Mock 1', isFree: true });
     expect(o.topMockTests[0].attempts).toBeGreaterThanOrEqual(3);
     expect(o.topMockTests[0].completionPercent).toBeLessThanOrEqual(100);
 
-    expect(o.latestPayments).toHaveLength(5);
+    expect(o.latestPayments.length).toBeGreaterThan(0);
+    expect(o.latestPayments.length).toBeLessThanOrEqual(10);
     const times = o.latestPayments.map((p: { createdAt: string }) => new Date(p.createdAt).getTime());
     expect(times).toEqual([...times].sort((a, b) => b - a));
     expect(o.latestPayments[0]).toHaveProperty('providerLabel');
+  });
+
+  it('shows the last 30 days by default, and a longer window never shows less than a shorter one', async () => {
+    const dflt = (await system.get('/api/admin/overview')).body;
+    expect(dflt.range.period).toBe('30d');
+    const get = async (qs: string) => (await system.get(`/api/admin/overview?${qs}`)).body;
+    const [today, week, month, year, all] = await Promise.all(['today', '7d', '30d', '1y', 'all'].map((p) => get(`period=${p}`)));
+    const n = (o: { kpis: { newUsers: number } }) => o.kpis.newUsers;
+    expect(n(today)).toBeLessThanOrEqual(n(week));
+    expect(n(week)).toBeLessThanOrEqual(n(month));
+    expect(n(month)).toBeLessThanOrEqual(n(year));
+    expect(n(year)).toBeLessThanOrEqual(n(all));
+    // "All time" really is every user, and the chart adds up to the same number
+    expect(all.kpis.newUsers).toBe(all.kpis.registeredUsers);
+    expect(all.chart.signups.reduce((a: number, b: number) => a + b, 0)).toBe(all.kpis.registeredUsers);
+    expect(all.chart.payments.reduce((a: number, b: number) => a + b, 0)).toBe(all.kpis.payments);
+    expect(month.chart.starts).toHaveLength(30);
+    expect(week.chart.starts).toHaveLength(7);
+    expect(year.chart.unit).toBe('week');
+  });
+
+  it('a custom window covers exactly the days asked for, and wrong dates are a 400', async () => {
+    const today = clock.toISOString().slice(0, 10);
+    const one = (await system.get(`/api/admin/overview?period=custom&from=${today}&to=${today}`)).body;
+    const t = (await system.get('/api/admin/overview?period=today')).body;
+    expect(one.range).toEqual({ period: 'custom', from: today, to: today });
+    expect(one.kpis.newUsers).toBe(t.kpis.newUsers);
+    expect(one.kpis.testsStarted).toBe(t.kpis.testsStarted);
+    // a window entirely in the past has nothing from today in it
+    const past = (await system.get('/api/admin/overview?period=custom&from=2020-01-01&to=2020-01-31')).body;
+    expect(past.kpis.newUsers).toBe(0);
+    expect(past.kpis.payments).toBe(0);
+    expect(past.topMockTests).toEqual([]);
+    expect(past.latestPayments).toEqual([]);
+    expect(past.chart.starts).toHaveLength(31);
+    // a "to" in the future is cut at today
+    const future = (await system.get(`/api/admin/overview?period=custom&from=${today}&to=2099-12-31`)).body;
+    expect(future.range.to).toBe(today);
+    for (const qs of ['period=custom', 'period=custom&from=2026-01-01', 'period=custom&from=2026-02-31&to=2026-03-01', 'period=custom&from=2026-03-02&to=2026-03-01', 'period=century']) {
+      expect((await system.get(`/api/admin/overview?${qs}`)).status, qs).toBe(400);
+    }
   });
 
   it('can be narrowed to one country; an unknown or out-of-scope country is a 404', async () => {
     const ke = (await system.get('/api/admin/overview?country=KE')).body;
     expect(ke.scope).toEqual(['KE']);
     expect(ke.kpis.registeredUsers).toBe(await prisma.user.count({ where: { countryCode: 'KE' } }));
-    expect(ke.kpis.revenueThisMonth).toEqual([]);
+    expect(ke.kpis.revenue).toEqual([]);
     expect((await system.get('/api/admin/overview?country=RW')).body.scope).toEqual(['RW']);
     expect((await system.get('/api/admin/overview?country=R')).status).toBe(400);
   });
