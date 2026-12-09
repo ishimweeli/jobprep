@@ -359,8 +359,10 @@ export function catalogRouter(ctx: Ctx) {
       orderBy: [{ isFree: 'desc' }, { title: 'asc' }],
     });
     // Free first, then by title with numbers read as numbers, so "Mock Exam 2" comes before "Mock Exam 10".
+    // The number is read by hand: the server's Node build ignores localeCompare's numeric option.
+    const mockNo = (title: string) => Number(/(\d+)\s*$/.exec(title)?.[1] ?? Infinity);
     const mockTests = [...found].sort((a, b) =>
-      Number(b.isFree) - Number(a.isFree) || a.title.localeCompare(b.title, 'en', { numeric: true }));
+      Number(b.isFree) - Number(a.isFree) || mockNo(a.title) - mockNo(b.title) || a.title.localeCompare(b.title));
     // A job with no published mocks in this country is indistinguishable from one that doesn't exist here.
     if (mockTests.length === 0) throw notFound('job_not_found');
 
