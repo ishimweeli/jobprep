@@ -72,6 +72,15 @@ describe('jobs: grouped catalog', () => {
     }
   });
 
+  it('a job page lists the free mock first, then mocks in number order (Mock Exam 2 before Mock Exam 10)', async () => {
+    const res = await job('rw-english-and-kiswahili-teacher');
+    expect(res.status).toBe(200);
+    const mocks: { title: string; isFree: boolean }[] = res.body.mockTests;
+    const nums = mocks.map((m) => Number(/(\d+)$/.exec(m.title)![1]));
+    expect(nums).toEqual(Array.from({ length: 14 }, (_, i) => i + 1));
+    expect(mocks.map((m) => m.isFree)).toEqual([true, ...Array(13).fill(false)]);
+  });
+
   it('a signed-in user’s grant unlocks every mock test under the job, not just one', async () => {
     const { agent, userId } = await signedInAgent(app, mail, 'jobs.one@example.com');
     const plan = await prisma.planConfig.findFirstOrThrow({ where: { countryCode: 'RW', code: 'FULL_ACCESS' } });

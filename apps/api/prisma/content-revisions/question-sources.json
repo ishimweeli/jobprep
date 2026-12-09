@@ -72904,5 +72904,813 @@
    "stem": "What does the Acrobat Accessibility Checker do about colour contrast, according to the WebAIM page?",
    "source": "WebAIM, \"PDF Accessibility\" technique page on Adobe Acrobat (webaim.org/techniques/acrobat/acrobat), last updated 31 May 2023"
   }
+ ],
+ "english-and-kiswahili-teacher-reb-mock-exam-11": [
+  {
+   "stem": "Choose the correct verb: \"The news from the northern villages ____ encouraging this morning.\"",
+   "source": "Swan, Practical English Usage (Oxford UP) (news; nouns ending in -s)"
+  },
+  {
+   "stem": "Choose the correct verb: \"The teacher, together with her learners, ____ going to visit the museum tomorrow.\"",
+   "source": "Swan, Practical English Usage (Oxford UP) (agreement with \"together with\", \"as well as\")"
+  },
+  {
+   "stem": "Which one of the following sentences is NOT correct in standard British English?",
+   "source": "Swan, Practical English Usage (Oxford UP) (singular nouns ending in -s; indefinite pronouns)"
+  },
+  {
+   "stem": "Choose the correct verb: \"There ____ two written examinations and one practical test next week.\"",
+   "source": "Quirk et al., A Comprehensive Grammar of the English Language (existential there; concord)"
+  },
+  {
+   "stem": "Choose the correct form: \"I wish I ____ more time to revise; the examination starts in an hour.\"",
+   "source": "Swan, Practical English Usage (Oxford UP) (wish)"
+  },
+  {
+   "stem": "Choose the correct form: \"She ____ her bicycle since January.\"",
+   "source": "Swan, Practical English Usage (Oxford UP) (present perfect; stative verbs)"
+  },
+  {
+   "stem": "Which sentence is in the past perfect continuous?",
+   "source": "Quirk et al., A Comprehensive Grammar of the English Language (perfect and progressive aspect)"
+  },
+  {
+   "stem": "Choose the correct articles: \"Mr Uwase is ____ honourable man and ____ university lecturer.\"",
+   "source": "Swan, Practical English Usage (Oxford UP) (a and an); Oxford Advanced Learner's Dictionary"
+  },
+  {
+   "stem": "Which sentence has an INCORRECT use of articles?",
+   "source": "Swan, Practical English Usage (Oxford UP) (the: geographical names; games and sports)"
+  },
+  {
+   "stem": "Choose the correct word: \"There is very ____ water in the tank, so we cannot wash all the uniforms.\"",
+   "source": "Swan, Practical English Usage (Oxford UP) (little, a little, few, a few)"
+  },
+  {
+   "stem": "Choose the correct preposition: \"The teacher accused the learner ____ copying from his neighbour.\"",
+   "source": "Oxford Advanced Learner's Dictionary (accuse); Swan, Practical English Usage (Oxford UP)"
+  },
+  {
+   "stem": "Choose the correct prepositions: \"The inspector will arrive ____ Monday and stay ____ the end of the week.\"",
+   "source": "Swan, Practical English Usage (Oxford UP) (until and by; days and dates)"
+  },
+  {
+   "stem": "What is the plural of the noun \"analysis\"?",
+   "source": "Oxford Advanced Learner's Dictionary (analysis); Swan, Practical English Usage (Oxford UP) (plurals of foreign nouns)"
+  },
+  {
+   "stem": "The word \"unbelievable\" is made up of:",
+   "source": "Quirk et al., A Comprehensive Grammar of the English Language (word-formation: affixation); Yule, The Study of Language (morphology)"
+  },
+  {
+   "stem": "Which of the following is a compound sentence?",
+   "source": "Quirk et al., A Comprehensive Grammar of the English Language (compound and complex sentences)"
+  },
+  {
+   "stem": "Ni nomino ipi kati ya zifuatazo HAIPO katika ngeli ya A-WA?",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (Dar es Salaam) (ngeli za nomino)"
+  },
+  {
+   "stem": "Ni sentensi ipi kati ya zifuatazo ina kosa la upatanisho wa kisarufi?",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (Dar es Salaam) (upatanisho wa kisarufi)"
+  },
+  {
+   "stem": "Chagua neno sahihi: \"Wanafunzi ____ waliandaa tamasha la shule bila msaada wa walimu.\"",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (Dar es Salaam) (vivumishi vya pekee)"
+  },
+  {
+   "stem": "Chagua neno sahihi: \"Majani ____ yameanguka baada ya upepo mkali.\"",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (Dar es Salaam) (upatanisho wa kisarufi)"
+  },
+  {
+   "stem": "Katika sentensi \"Mtoto mdogo analia\", neno \"mdogo\" ni kivumishi cha aina gani?",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (Dar es Salaam) (vivumishi)"
+  },
+  {
+   "stem": "Ni nomino ipi kati ya zifuatazo haina umoja?",
+   "source": "BAKITA/TUKI, Kamusi ya Kiswahili Sanifu (Oxford UP East Africa) (maji); TUKI, Sarufi Miundo ya Kiswahili Sanifu (Dar es Salaam)"
+  },
+  {
+   "stem": "Ni sentensi ipi ina kivumishi \"-ingine\" kilichopatanishwa sahihi?",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (Dar es Salaam) (upatanisho wa kisarufi)"
+  },
+  {
+   "stem": "Ni sentensi ipi ina kielezi cha mahali?",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (Dar es Salaam) (vielezi)"
+  },
+  {
+   "stem": "Ni nomino ipi kati ya zifuatazo ni nomino ya pekee?",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (Dar es Salaam) (aina za nomino)"
+  },
+  {
+   "stem": "Chagua kiambishi sahihi cha nafsi: \"Wewe na mimi ____taenda sokoni kesho.\"",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (Dar es Salaam) (viambishi vya nafsi)"
+  },
+  {
+   "stem": "Wingi wa nomino 'ulimi' (kiungo kinywani) ni upi?",
+   "source": "TUKI, Kamusi ya Kiswahili Sanifu (ulimi, pl. ndimi); Wiktionary and Swahili grammar (U-ZI nouns: ulimi, ndimi)"
+  },
+  {
+   "stem": "Chagua kivumishi cha idadi kilichopatanishwa sahihi: \"Nimenunua kalamu ____ dukani jana.\"",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (Dar es Salaam) (vivumishi vya idadi na upatanisho)"
+  },
+  {
+   "stem": "Ni neno lipi ni kisawe cha \"haraka\"?",
+   "source": "BAKITA/TUKI, Kamusi ya Kiswahili Sanifu (Oxford UP East Africa)"
+  },
+  {
+   "stem": "Chagua kivumishi kionyeshi sahihi: \"Miti ____ iliyoko mbali na shule imekauka.\"",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (Dar es Salaam) (vivumishi vya kuonyesha)"
+  },
+  {
+   "stem": "Chagua neno sahihi: \"Sisi ni wanafunzi wa shule hii; walimu ____ wanatufundisha vizuri.\"",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (Dar es Salaam) (vivumishi vya kumiliki)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the eight cross-cutting issues identified in the Rwandan national curriculum framework?",
+   "source": "REB, English Teacher's Guide Senior 5 (2023), Part I General introduction, section 1.2 (1.2.2 Addressing cross cutting issues)"
+  },
+  {
+   "stem": "According to the REB teacher's guide, the competence-based curriculum focuses on what a learner:",
+   "source": "REB, English Teacher's Guide Senior 5 (2023), Part I General introduction, section 1.2 (1.2.1 Developing competences)"
+  },
+  {
+   "stem": "At the end of a sub-unit a teacher gives a short test, marks it and uses the results to decide what adjustments to make and which learners need remedial activities. According to the REB teacher's guide, the test is being used as:",
+   "source": "REB, English Teacher's Guide Senior 6 (Accounting option, 2023), Part I General introduction, section 1.2 (1.2.4 Guidance on assessment: continuous/formative and summative assessment)"
+  },
+  {
+   "stem": "During the discovery activity of an active-learning lesson, some groups are struggling to find the rule. Which action by the teacher is consistent with the REB guide?",
+   "source": "REB, English Teacher's Guide Senior 5 (2023), Part I General introduction, section 1.2 (1.2.5 Main steps for a lesson in active learning approach: discovery activity)"
+  },
+  {
+   "stem": "The REB guide says that in active learning students are \"not empty vessels to fill\" but people with ideas, capacity and skills to build on. Which classroom practice best reflects this view?",
+   "source": "REB, English Teacher's Guide Senior 6 (Accounting option, 2023), Part I General introduction, section 1.2 (1.2.5 What is active learning?)"
+  },
+  {
+   "stem": "Which teaching method does the REB guide describe as based on the maxim \"learning by doing\", stimulating learners' activity and encouraging discoveries through practical activities?",
+   "source": "REB, English Teacher's Guide Senior 5 (2023), Part I General introduction, section 1.2 (1.2.5 Teaching methods and techniques that promote active learning)"
+  },
+  {
+   "stem": "According to the REB guidance on learners with special educational needs, which of the following is NOT a recommended strategy?",
+   "source": "REB, English Teacher's Guide Senior 5 (2023), Part I General introduction, section 1.2 (1.2.3 Guidance on how to help students with special education needs)"
+  },
+  {
+   "stem": "After a unit on report writing, a Senior 4 learner starts reading newspapers and online articles on her own to improve her writing, with little help from the teacher. Which generic competence is she mainly showing?",
+   "source": "REB, English Teacher's Guide Senior 5 (2023), Part I General introduction, section 1.2 (1.2.1 table of generic competences)"
+  },
+  {
+   "stem": "In a Senior 5 English lesson, each learner gives a short prepared talk on a school issue and then takes part in a whole-class debate on it. According to the REB guide, which generic competence do such activities mainly develop?",
+   "source": "REB, English Teacher's Guide Senior 6 (Accounting option, 2023), Part I General introduction, section 1.2 (1.2.1 table of generic competences)"
+  },
+  {
+   "stem": "According to the REB English teacher's guide, assessment should be clearly visible in which of the teacher's plans?",
+   "source": "REB, English Teacher's Guide Senior 5 (2023), Part I General introduction, section 1.2 (1.2.4 When carrying out assessment?)"
+  },
+  {
+   "stem": "Which title best suits the passage?",
+   "source": "Original passage (written for this mock); reading comprehension: main idea"
+  },
+  {
+   "stem": "From the passage, we can infer that Old Mr Karekezi:",
+   "source": "Original passage; reading comprehension: inference"
+  },
+  {
+   "stem": "In the sentence \"Neither the heat nor the dust had discouraged the volunteers\", the word \"discouraged\" is closest in meaning to:",
+   "source": "Oxford Advanced Learner's Dictionary (discourage)"
+  },
+  {
+   "stem": "In the sentence \"The wall of the old classroom block, which had been leaning dangerously since the rains of March, had to be rebuilt before the new term began\", the clause \"which had been leaning dangerously since the rains of March\" is:",
+   "source": "Quirk et al., A Comprehensive Grammar of the English Language (relative clauses: restrictive and non-restrictive); Swan, Practical English Usage (relative clauses)"
+  },
+  {
+   "stem": "Mr Karekezi says, \"A school is a lamp, and a lamp is useless unless somebody keeps the oil flowing.\" In this comparison, \"the oil\" stands for:",
+   "source": "Original passage; Abrams & Harpham, A Glossary of Literary Terms (metaphor, extended metaphor)"
+  },
+  {
+   "stem": "Ni kichwa kipi kinafaa zaidi kwa kifungu hiki?",
+   "source": "Original passage (written for this mock); ufahamu: kichwa cha habari"
+  },
+  {
+   "stem": "Neno \"matandazo\" katika kifungu lina maana gani?",
+   "source": "Original passage; ufahamu: maana ya msamiati katika muktadha"
+  },
+  {
+   "stem": "Mkuu wa shule anaamini nini kuhusu uhifadhi wa mazingira?",
+   "source": "Original passage; ufahamu: dhamira na hoja"
+  },
+  {
+   "stem": "Kulingana na kifungu, ni jambo lipi HALIKUFANYWA ili kuokoa miche isikauke?",
+   "source": "Original passage; ufahamu: maelezo ya kifungu"
+  },
+  {
+   "stem": "Katika sentensi \"...kuiwekea matandazo ili udongo uhifadhi unyevu\", neno \"ili\" ni kiunganishi cha aina gani?",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (Dar es Salaam) (viunganishi); BAKITA, Kamusi ya Kiswahili Sanifu (ili)"
+  }
+ ],
+ "english-and-kiswahili-teacher-reb-mock-exam-12": [
+  {
+   "stem": "In the sentence 'Please water the plants before you leave', the verb 'water' has the same form as the noun 'water'. Which word-formation process produced this verb?",
+   "source": "Yule, The Study of Language (chapter on word-formation processes); Quirk et al. (1985), App. I"
+  },
+  {
+   "stem": "Which of the following nouns ends in -s but is singular and takes a singular verb?",
+   "source": "Swan, Practical English Usage (4th ed.), entry 'news'; Oxford Advanced Learner's Dictionary"
+  },
+  {
+   "stem": "Which of the following plural forms is NOT correct?",
+   "source": "Oxford Advanced Learner's Dictionary, entries photo, piano, tomato, hero"
+  },
+  {
+   "stem": "Which word is closest in meaning to 'meticulous'?",
+   "source": "Oxford Dictionary of English, entries meticulous and painstaking"
+  },
+  {
+   "stem": "Which word is the antonym of 'verbose'?",
+   "source": "Oxford Dictionary of English, entries verbose and concise"
+  },
+  {
+   "stem": "In the sentence 'I ran into my old teacher at the market yesterday', the phrasal verb 'ran into' means:",
+   "source": "Oxford Advanced Learner's Dictionary, entry run into; Cambridge Phrasal Verbs Dictionary"
+  },
+  {
+   "stem": "Which of the following sentences contains an incorrect use of a phrasal verb?",
+   "source": "Swan, Practical English Usage (4th ed.), phrasal verbs: word order; Cambridge Phrasal Verbs Dictionary"
+  },
+  {
+   "stem": "What does the idiom 'a blessing in disguise' mean?",
+   "source": "Oxford Dictionary of Idioms; Cambridge Idioms Dictionary"
+  },
+  {
+   "stem": "Which of the following idioms does NOT mean 'to be extremely happy'?",
+   "source": "Oxford Dictionary of Idioms; Cambridge Idioms Dictionary"
+  },
+  {
+   "stem": "Which of the following words has the stress on the first syllable as a noun but on the second syllable as a verb?",
+   "source": "Roach, English Phonetics and Phonology (4th ed.), chapters on word stress; Longman Pronunciation Dictionary"
+  },
+  {
+   "stem": "Which of the following words has NO silent letter in its standard British English pronunciation?",
+   "source": "Longman Pronunciation Dictionary; Roach, English Phonetics and Phonology"
+  },
+  {
+   "stem": "In which of the following words is the ending '-ed' pronounced /ɪd/?",
+   "source": "Roach, English Phonetics and Phonology (4th ed.); Swan, Practical English Usage, entry -ed"
+  },
+  {
+   "stem": "Which of the following words is spelt correctly?",
+   "source": "Oxford Advanced Learner's Dictionary, entry occurrence"
+  },
+  {
+   "stem": "Choose the word that best completes the sentence: 'The red scarf is a perfect ____ to her green coat.'",
+   "source": "Oxford Dictionary of English, entries complement and compliment; Swan, Practical English Usage"
+  },
+  {
+   "stem": "The word 'exam' is a shortened form of 'examination'. Which word-formation process is this?",
+   "source": "Yule, The Study of Language (chapter on word-formation processes); Quirk et al. (1985), App. I"
+  },
+  {
+   "stem": "Katika kitenzi 'mtasoma', kiambishi 'm' ni kiambishi cha kiima cha:",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (2006); TUKI, Kamusi ya Kiswahili Sanifu"
+  },
+  {
+   "stem": "Kitenzi 'alikuwa anasoma' kiko katika wakati na hali gani?",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (2006); TUKI, Kamusi ya Kiswahili Sanifu (vitenzi: nyakati na hali)"
+  },
+  {
+   "stem": "Katika sentensi 'Baba alikuwa akilima shambani', neno 'alikuwa' ni:",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (2006); TUKI, Kamusi ya Kiswahili Sanifu (aina za vitenzi)"
+  },
+  {
+   "stem": "Katika kitenzi 'anajiosha', kiambishi 'ji' kinaonyesha nini?",
+   "source": "Leiden thesis on Swahili object marking (kiambishi-jirejee, read in a search summary); TUKI, Sarufi Miundo ya Kiswahili Sanifu (2006), standard reference (not opened)"
+  },
+  {
+   "stem": "Katazo la wingi (kwa watu wengi) la kitenzi 'andika' ni lipi?",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (2006), standard reference (not opened); KU Swahili lesson on plural imperatives (Msome kitabu! as the plural of Usome kitabu!)"
+  },
+  {
+   "stem": "Kisawe cha neno 'shujaa' ni kipi?",
+   "source": "TUKI, Kamusi ya Kiswahili Sanifu, maneno shujaa na jasiri"
+  },
+  {
+   "stem": "Kisawe cha neno 'daktari' ni kipi?",
+   "source": "TUKI, Kamusi ya Kiswahili Sanifu, maneno daktari na tabibu"
+  },
+  {
+   "stem": "Kinyume cha neno 'kweli' ni kipi?",
+   "source": "TUKI, Kamusi ya Kiswahili Sanifu, maneno kweli na uongo"
+  },
+  {
+   "stem": "Ni jozi ipi kati ya zifuatazo si ya vinyume?",
+   "source": "TUKI, Kamusi ya Kiswahili Sanifu"
+  },
+  {
+   "stem": "Katika sentensi 'Paa alikimbia kwenye vichaka', neno 'paa' lina maana ipi?",
+   "source": "Wiktionary, Swahili entry paa (read): class 9 noun \"duiker (gazelle)\", class 5 noun \"roof\", verbs kupaa \"to ascend\" and \"to scrape\"; TUKI Kamusi ya Kiswahili Sanifu not opened"
+  },
+  {
+   "stem": "Kinyume cha neno 'mchoyo' ni kipi?",
+   "source": "TUKI, Kamusi ya Kiswahili Sanifu, maneno mchoyo na mkarimu (standard reference, not opened)"
+  },
+  {
+   "stem": "Kamilisha methali: 'Fimbo ya mbali haiui ____.'",
+   "source": "Illinois Swahili Proverbs collection (swahiliproverbs.afrst.illinois.edu), listed as no. 181 in a search result; the contrasting proverb \"Fimbo iliyo mkononi ndiyo iuayo nyoka\" is cross-referenced there"
+  },
+  {
+   "stem": "Methali 'Maji yakimwagika hayazoleki' ina maana gani?",
+   "source": "Methali za Kiswahili blog entry \"Maji yakimwagika hayazoleki\" (search result); proverb also cited as a mistake that cannot be undone in a Kidagaa Kimemwozea study answer"
+  },
+  {
+   "stem": "Katika sentensi 'Matokeo mabaya yalimvunja moyo', nahau 'kuvunja moyo' ina maana gani?",
+   "source": "TUKI, Kamusi ya Kiswahili Sanifu, kuvunja moyo"
+  },
+  {
+   "stem": "Ni kitenzi kipi kati ya vifuatavyo hakiko katika wakati uliopita?",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (2006); TUKI, Kamusi ya Kiswahili Sanifu"
+  },
+  {
+   "stem": "An end-of-term Senior 2 English test includes several questions on literature texts that were never taught that term, and omits the grammar topics that were taught. Which quality of the test is MAINLY weak?",
+   "source": "Brown, Language Assessment: Principles and Classroom Practice (2004), ch. 2 (validity)"
+  },
+  {
+   "stem": "A teacher wants to assess the speaking of 90 learners by giving each learner a ten-minute individual interview, but only one 40-minute period is available and there is no assistant. Which quality of the assessment is MAINLY weak in this plan?",
+   "source": "Brown, Language Assessment: Principles and Classroom Practice (2004), ch. 2 (practicality)"
+  },
+  {
+   "stem": "A teacher must mark 120 compositions and gives each one a single overall score based on a general impression guided by a band descriptor. What is the main advantage of this holistic scoring?",
+   "source": "Weigle, Assessing Writing (2002), holistic versus analytic scoring (comparison table p. 121); Brown (2004), assessing writing"
+  },
+  {
+   "stem": "A teacher writes 'produce' on the board and asks groups to add related words such as 'product', 'production', 'producer' and 'productive' to a chart. This activity mainly develops learners' knowledge of word:",
+   "source": "Nation, Learning Vocabulary in Another Language (word-family concept, not opened); Harmer (2015), chapter on teaching vocabulary"
+  },
+  {
+   "stem": "Before teaching any new words on the topic 'at the market', a teacher shows a large picture and asks, 'What can you see?', so that learners supply the words they already know. This technique is called:",
+   "source": "Harmer, The Practice of English Language Teaching (5th ed., 2015), chapter on teaching vocabulary (ch. 15 in the contents listing, not ch. 10)"
+  },
+  {
+   "stem": "Instead of completing gap-fill sentences about letters, Senior 4 learners write a real request letter to the school librarian asking for more novels, and the librarian replies to it. Which of Brown's principles of language assessment does this task best satisfy?",
+   "source": "Brown, Language Assessment: Principles and Classroom Practice (2004), ch. 2 (authenticity)"
+  },
+  {
+   "stem": "A learner usually writes 'He goes to school' correctly, but once writes 'He go to school' and corrects it as soon as the teacher points at the line. In the standard error-analysis distinction between errors and mistakes (Corder, 1967), this is best described as:",
+   "source": "Corder, 'The significance of learners' errors', IRAL 5(4), 1967 (read through secondary summaries); Ellis (1997) for the self-correction test"
+  },
+  {
+   "stem": "According to Brown (Language Assessment: Principles and Classroom Practice), which of the following is NOT one of the five principles of language assessment?",
+   "source": "Brown, Language Assessment: Principles and Classroom Practice (2004), ch. 2 (five principles confirmed in several course summaries)"
+  },
+  {
+   "stem": "At the end of a Kiswahili lesson on kauli za vitenzi, each learner writes on a slip of paper one thing learned and one thing still unclear, and hands it in at the door. The teacher reads the slips to plan the next lesson. This technique is best described as:",
+   "source": "Black and Wiliam (1998), formative assessment; Wiliam, Embedded Formative Assessment (2011), exit passes"
+  },
+  {
+   "stem": "A teacher plans an end-of-term test by listing the topics taught, the level of learning objective for each and the number of items for each, so that the paper reflects what was taught. This planning document is called a:",
+   "source": "Hughes, Testing for Language Teachers (2003), test specifications; Brown (2004), ch. 3"
+  },
+  {
+   "stem": "What is the main idea of the passage?",
+   "source": "Original passage written for this mock"
+  },
+  {
+   "stem": "In the first paragraph, the word 'trudged' suggests that the learners walked:",
+   "source": "Oxford Advanced Learner's Dictionary, entry trudge; original passage"
+  },
+  {
+   "stem": "Which of the following statements is NOT supported by the passage?",
+   "source": "Original passage written for this mock"
+  },
+  {
+   "stem": "In the sentence 'They trudged down a steep path to a stream, because the school's only tap ran dry for most of the year', the clause beginning with 'because' is an adverbial clause of:",
+   "source": "Quirk et al. (1985), ch. 15 (adverbial clauses); original passage"
+  },
+  {
+   "stem": "The head teacher says, 'A tank is like a bank.' Which figure of speech is this?",
+   "source": "Abrams and Harpham, A Glossary of Literary Terms (11th ed.), entry simile; original passage"
+  },
+  {
+   "stem": "Ni kichwa kipi cha habari kinachofaa zaidi kwa kifungu hiki?",
+   "source": "Kifungu asilia kilichoandikwa kwa mock hii"
+  },
+  {
+   "stem": "Neno 'dhana' katika aya ya pili lina maana ipi?",
+   "source": "TUKI, Kamusi ya Kiswahili Sanifu, neno dhana; kifungu asilia"
+  },
+  {
+   "stem": "Mwandishi anatoa hoja ipi kuwapinga wazazi wanaowakataza watoto wao kushiriki michezo?",
+   "source": "Kifungu asilia kilichoandikwa kwa mock hii"
+  },
+  {
+   "stem": "Kulingana na kifungu, ni kauli ipi si sahihi?",
+   "source": "Kifungu asilia kilichoandikwa kwa mock hii"
+  },
+  {
+   "stem": "Katika sentensi 'Mwanafunzi mwenye afya njema huwa makini darasani', kiima ni kipi?",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (2006); TUKI, Kamusi ya Kiswahili Sanifu (sentensi: kiima na kiarifa)"
+  }
+ ],
+ "english-and-kiswahili-teacher-reb-mock-exam-13": [
+  {
+   "stem": "In the sentence \"Whoever finishes first may leave\", the clause \"Whoever finishes first\" functions as",
+   "source": "Quirk et al., A Comprehensive Grammar of the English Language / Swan, Practical English Usage (nominal relative clauses)"
+  },
+  {
+   "stem": "In \"The test was so difficult that many learners left questions unanswered\", the clause \"that many learners left questions unanswered\" is an adverbial clause of",
+   "source": "Quirk et al., A Comprehensive Grammar of the English Language / Swan, Practical English Usage (adverbial clauses of result)"
+  },
+  {
+   "stem": "Which of the following is a simple sentence?",
+   "source": "Quirk et al., A Comprehensive Grammar of the English Language / Swan, Practical English Usage (simple, compound and complex sentences)"
+  },
+  {
+   "stem": "Which is the correct report of: \"I am hungry,\" says Paul?",
+   "source": "Swan, Practical English Usage (Oxford) (reported speech: tense changes)"
+  },
+  {
+   "stem": "Which is the correct report of: \"Did you enjoy the trip?\" she asked me.",
+   "source": "Swan, Practical English Usage (Oxford) (reported questions)"
+  },
+  {
+   "stem": "Which is the correct passive form of the sentence \"The workers should have repaired the road before the rains\"?",
+   "source": "Swan, Practical English Usage (Oxford) (passive with modal verbs)"
+  },
+  {
+   "stem": "Which of the following sentences is NOT in the passive voice?",
+   "source": "Quirk et al., A Comprehensive Grammar of the English Language / Swan, Practical English Usage (voice)"
+  },
+  {
+   "stem": "Which of the following sentences uses a colon INCORRECTLY?",
+   "source": "Swan, Practical English Usage (Oxford) (punctuation: colon); Oxford Guide to Plain English"
+  },
+  {
+   "stem": "In the full-block style of a formal letter,",
+   "source": "Business letter formats (full block vs modified/semi-block): Government of Canada Writing Tips Plus, Gallaudet English Center, Purdue OWL (read via search)"
+  },
+  {
+   "stem": "Which of the following is NOT a feature of an expository essay?",
+   "source": "Standard composition texts (expository vs persuasive writing); Oxford / Cambridge writing guides"
+  },
+  {
+   "stem": "In a point-by-point organisation of a compare-and-contrast essay, the writer",
+   "source": "Standard composition texts (compare and contrast organisation); Purdue OWL"
+  },
+  {
+   "stem": "Which of the following is a sentence fragment?",
+   "source": "Swan, Practical English Usage (Oxford) / Quirk et al. (complete and incomplete sentences)"
+  },
+  {
+   "stem": "Which sentence is correct?",
+   "source": "Swan, Practical English Usage (Oxford) (inversion after negative adverbials)"
+  },
+  {
+   "stem": "Which of the following sentences contains a non-finite (participle) clause?",
+   "source": "Quirk et al., A Comprehensive Grammar of the English Language / Swan, Practical English Usage (non-finite clauses)"
+  },
+  {
+   "stem": "Which of the following sentences contains a dangling modifier?",
+   "source": "Swan, Practical English Usage (Oxford) / Quirk et al. (unattached participles)"
+  },
+  {
+   "stem": "Ni sentensi ipi kati ya zifuatazo ni sentensi ambatano?",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (sentensi, vishazi, virai)"
+  },
+  {
+   "stem": "Katika sentensi \"Juma ni mwalimu mzuri; aidha, ni mchezaji hodari\", neno \"aidha\" linaonyesha",
+   "source": "Kamusi ya Kiswahili Sanifu (TUKI), \"aidha\" (tena, pia, zaidi ya hayo); usage in UDSM Kiswahili studies"
+  },
+  {
+   "stem": "Katika sentensi \"Juma alisoma kwa bidii jana\", kirai \"kwa bidii\" ni",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (sentensi, vishazi, virai) (chagizo)"
+  },
+  {
+   "stem": "Ni kipashio kipi kati ya vifuatavyo ni kirai nomino?",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (sentensi, vishazi, virai) (virai na vishazi)"
+  },
+  {
+   "stem": "Ni sentensi ipi inatumia kiunganishi \"wala\" kwa usahihi?",
+   "source": "Kamusi ya Kiswahili Sanifu (TUKI), \"wala\"; TUKI, Sarufi Miundo ya Kiswahili Sanifu (sentensi, vishazi, virai)"
+  },
+  {
+   "stem": "Chagua kiunganishi kinachofaa: \"Alichelewa si kwa sababu ya mvua, ___ kwa sababu ya uvivu.\"",
+   "source": "Kamusi ya Kiswahili Sanifu (TUKI), \"bali\" (lakini, ila)"
+  },
+  {
+   "stem": "Chagua neno linalofaa: \"Mto huu ni mrefu zaidi ___ ule.\"",
+   "source": "Kamusi ya Kiswahili Sanifu (TUKI), \"kuliko\" (usage = than); Nation Africa usage note"
+  },
+  {
+   "stem": "Chagua neno linalofaa: \"Tumekuwa hapa ___ saa mbili asubuhi.\"",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (sentensi, vishazi, virai) (vihusishi vya wakati)"
+  },
+  {
+   "stem": "Katika sentensi \"Mwalimu alipoingia darasani, wanafunzi walisimama\", kishazi \"alipoingia darasani\" ni kishazi tegemezi cha",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (sentensi, vishazi, virai) (vishazi tegemezi)"
+  },
+  {
+   "stem": "Chagua -a unganifu sahihi: \"Kuimba ___ wanafunzi kulinogesha sherehe.\"",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (sentensi, vishazi, virai) (-a unganifu na ngeli)"
+  },
+  {
+   "stem": "Katika mpangilio wa kawaida wa barua rasmi ya Kiswahili, anwani ya mwandikiwa huandikwa wapi?",
+   "source": "RTB e-learning CCMKK502 \"Utungaji wa hati za kiofisi katika Kiswahili\" (layout of barua rasmi, seen via search summary); standard secondary-school Kiswahili texts"
+  },
+  {
+   "stem": "Hotuba rasmi ya Kiswahili huanza kwa",
+   "source": "Kiswahili KCSE-style marking scheme for insha ya hotuba (educationnewshub.co.ke; introduction follows itifaki, naming those present by rank); Kiswahili Sanifu secondary texts"
+  },
+  {
+   "stem": "Ni kiunganishi kipi kati ya vifuatavyo SI cha kuonyesha masharti?",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (sentensi, vishazi, virai) (viunganishi)"
+  },
+  {
+   "stem": "Katika kuandika muhtasari wa kifungu, ni jambo lipi linalopaswa KUEPUKWA?",
+   "source": "Vitabu vya Kiswahili vya sekondari (uandishi wa muhtasari); REB Kiswahili syllabus"
+  },
+  {
+   "stem": "Chagua -a unganifu sahihi: \"Vitabu ___ maktaba vimechakaa.\"",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu (-a unganifu na ngeli); standard KI-VI agreement (vitabu vya ...)"
+  },
+  {
+   "stem": "A learner cannot remember the word \"stapler\" during a speaking task, so she says \"the machine that joins papers with small metal pieces\". In Canale and Swain's model of communicative competence, which component is she using?",
+   "source": "Canale and Swain (1980); Canale (1983); Richards and Rodgers, Approaches and Methods in Language Teaching, ch. on CLT"
+  },
+  {
+   "stem": "A learner studies English mainly because she needs it to get a better job and to pass an examination for a scholarship. In Gardner and Lambert's classification of motivation, this orientation is called",
+   "source": "Gardner and Lambert (1959), Canadian Journal of Psychology 13(4) (definitions checked in secondary summaries)"
+  },
+  {
+   "stem": "Learners hold a debate on school uniforms, using the language they studied earlier in the lesson, while the teacher only listens and notes errors. In Harmer's Engage-Study-Activate (ESA) framework, this stage is",
+   "source": "Harmer, The Practice of English Language Teaching (ESA)"
+  },
+  {
+   "stem": "Each member of a group studies a different part of a text, then meets learners from other groups who studied the same part, and finally returns to the original group to teach it to the others. This cooperative learning technique is called",
+   "source": "Aronson, The Jigsaw Classroom (1978); jigsaw.org (seen via search)"
+  },
+  {
+   "stem": "Which of the following is NOT a characteristic of a task in task-based language teaching (Willis; Nunan)?",
+   "source": "Willis, A Framework for Task-Based Learning; Nunan, Designing Tasks for the Communicative Classroom; Richards and Rodgers"
+  },
+  {
+   "stem": "A teacher says very little, points to coloured rods and wall charts and expects learners to discover and produce the language themselves. Which method does this describe?",
+   "source": "Richards and Rodgers, Approaches and Methods in Language Teaching (the Silent Way)"
+  },
+  {
+   "stem": "In H. Douglas Brown's categories of classroom speaking performance, a learner giving a prepared two-minute talk to the class is an example of",
+   "source": "Brown, Teaching by Principles, classroom speaking performance: extensive = monologue (oral reports, summaries, speeches); checked in secondary summaries"
+  },
+  {
+   "stem": "In the genre approach to teaching writing, in which stage do the teacher and the learners write a text together?",
+   "source": "Feez and Joyce (1998); Paltridge, Genre and the Language Learning Classroom; Hyland, Second Language Writing (2003)"
+  },
+  {
+   "stem": "Which of the following is NOT one of the four strategies of reciprocal teaching (Palincsar and Brown)?",
+   "source": "Palincsar and Brown (1984), Cognition and Instruction; Reading Rockets"
+  },
+  {
+   "stem": "Howatt (1984) distinguished a \"weak\" and a \"strong\" version of Communicative Language Teaching. The strong version holds that",
+   "source": "Howatt (1984), A History of English Language Teaching, as quoted in Richards and Rodgers, Approaches and Methods in Language Teaching (quotation checked in secondary sources, not the book)"
+  },
+  {
+   "stem": "What is the writer's main view about phones in schools?",
+   "source": "Original passage (case 0)"
+  },
+  {
+   "stem": "In the sentence \"A ban is a blunt tool\", the word \"blunt\" most nearly means",
+   "source": "Original passage (case 0); Oxford Advanced Learner's Dictionary, \"blunt\""
+  },
+  {
+   "stem": "Which of the following does the writer NOT mention as something a learner can do with a phone?",
+   "source": "Original passage (case 0)"
+  },
+  {
+   "stem": "In the sentence \"A phone that buzzes during a lesson is a thief that steals attention\", the clause \"that buzzes during a lesson\" is",
+   "source": "Quirk et al., A Comprehensive Grammar of the English Language / Swan, Practical English Usage (relative clauses)"
+  },
+  {
+   "stem": "In the sentence \"A phone that buzzes during a lesson is a thief that steals attention\", the description of the phone as a thief is an example of",
+   "source": "Original passage (case 0); Abrams, A Glossary of Literary Terms (metaphor)"
+  },
+  {
+   "stem": "Ni kichwa kipi kinafaa zaidi kwa kifungu hiki?",
+   "source": "Kifungu asili (case 1)"
+  },
+  {
+   "stem": "Katika kifungu, maneno \"upendo wa dhati\" yana maana ya upendo",
+   "source": "Kifungu asili (case 1); Kamusi ya Kiswahili Sanifu (TUKI), \"dhati\""
+  },
+  {
+   "stem": "Ujumbe mkuu wa kifungu ni upi?",
+   "source": "Kifungu asili (case 1)"
+  },
+  {
+   "stem": "Kwa mujibu wa kifungu, ni jambo lipi SI tendo la mzalendo?",
+   "source": "Kifungu asili (case 1)"
+  },
+  {
+   "stem": "Katika kifungu, neno \"mtihanini\" limeundwa kwa nomino \"mtihani\" na kiambishi tamati \"-ni\". Kiambishi hicho kinaonyesha",
+   "source": "Kiswahili S1 Student Book (elearning.reb.rw): locative -ni (shambani, darasani) seen via search; TUKI Sarufi Miundo ya Kiswahili Sanifu"
+  }
+ ],
+ "english-and-kiswahili-teacher-reb-mock-exam-14": [
+  {
+   "stem": "The technique of using nature or weather to mirror the characters' feelings, as when a storm rages while a character is in turmoil, is called:",
+   "source": "Abrams & Harpham, A Glossary of Literary Terms; Cuddon, Penguin Dictionary of Literary Terms and Literary Theory"
+  },
+  {
+   "stem": "A narrative technique that records the continuous flow of a character's thoughts, feelings and impressions as they occur, often without conventional order, is called:",
+   "source": "Abrams & Harpham, A Glossary of Literary Terms; Cuddon, Penguin Dictionary of Literary Terms and Literary Theory"
+  },
+  {
+   "stem": "A short poem form of Japanese origin, usually of three lines of five, seven and five syllables, is a:",
+   "source": "Abrams & Harpham, A Glossary of Literary Terms; Cuddon, Penguin Dictionary of Literary Terms and Literary Theory"
+  },
+  {
+   "stem": "A line of verse made up of five iambs, that is, ten syllables alternating between unstressed and stressed, is written in:",
+   "source": "Abrams & Harpham, A Glossary of Literary Terms; Cuddon, Penguin Dictionary of Literary Terms and Literary Theory"
+  },
+  {
+   "stem": "What is the rhyme scheme of this stanza? \"The river sings beside the lane / And carries clouds along; / It hums again its old refrain, / A soft and patient song.\"",
+   "source": "Original stanza written for this mock; Abrams & Harpham, A Glossary of Literary Terms"
+  },
+  {
+   "stem": "In ancient Greek drama, a group of performers who comment on the action, usually in song and speech, is called the:",
+   "source": "Abrams & Harpham, A Glossary of Literary Terms; Cuddon, Penguin Dictionary of Literary Terms and Literary Theory"
+  },
+  {
+   "stem": "A narrator whose account the reader cannot fully trust, because of bias, limited understanding or deliberate deception, is called:",
+   "source": "Abrams & Harpham, A Glossary of Literary Terms; Cuddon, Penguin Dictionary of Literary Terms and Literary Theory"
+  },
+  {
+   "stem": "A narrative that begins in the middle of the action and only later fills in the earlier events uses the technique of:",
+   "source": "Abrams & Harpham, A Glossary of Literary Terms; Cuddon, Penguin Dictionary of Literary Terms and Literary Theory"
+  },
+  {
+   "stem": "Which of the following is NOT a sound device in poetry?",
+   "source": "Abrams & Harpham, A Glossary of Literary Terms; Cuddon, Penguin Dictionary of Literary Terms and Literary Theory"
+  },
+  {
+   "stem": "A play that blends serious, tragic elements with comic ones is called a:",
+   "source": "Abrams & Harpham, A Glossary of Literary Terms; Cuddon, Penguin Dictionary of Literary Terms and Literary Theory"
+  },
+  {
+   "stem": "A poem with no regular rhyme scheme and no fixed metre is written in:",
+   "source": "Abrams & Harpham, A Glossary of Literary Terms; Cuddon, Penguin Dictionary of Literary Terms and Literary Theory"
+  },
+  {
+   "stem": "A story in which characters, events and settings carry a second, symbolic meaning, usually moral or political, beneath the literal story is known as:",
+   "source": "Abrams & Harpham, A Glossary of Literary Terms; Cuddon, Penguin Dictionary of Literary Terms and Literary Theory"
+  },
+  {
+   "stem": "In a novel or play, a character whose qualities contrast sharply with those of another character, so that the second character's traits stand out, is called a:",
+   "source": "Abrams & Harpham, A Glossary of Literary Terms; Cuddon, Penguin Dictionary of Literary Terms and Literary Theory"
+  },
+  {
+   "stem": "Which of the following is an example of verbal irony?",
+   "source": "Abrams & Harpham, A Glossary of Literary Terms; Cuddon, Penguin Dictionary of Literary Terms and Literary Theory"
+  },
+  {
+   "stem": "In literary study, a motif is:",
+   "source": "Abrams & Harpham, A Glossary of Literary Terms; Cuddon, Penguin Dictionary of Literary Terms and Literary Theory"
+  },
+  {
+   "stem": "Utungo wa fasihi simulizi ambamo mtungaji au mtendaji hujisifu mwenyewe kwa ushujaa au uwezo wake huitwa:",
+   "source": "Makala za majigambo na sifo katika fasihi simulizi (journals.udsm.ac.tz, journals.eanso.org); Mulokozi, Fasihi ya Kiswahili"
+  },
+  {
+   "stem": "Katika ushairi wa Kiswahili, vina vinavyopatikana katikati ya mshororo huitwa:",
+   "source": "Makala ya ushairi wa Kiswahili (journals.mu.ac.ke/index.php/mwl/article/download/98/88); Mulokozi, Fasihi ya Kiswahili"
+  },
+  {
+   "stem": "Mpangilio wa matukio katika kazi ya fasihi, kuanzia mwanzo hadi mwisho, huitwa:",
+   "source": "Makala za uchambuzi wa riwaya na tamthilia (journals.udsm.ac.tz, journals.eanso.org); Wamitila, Kamusi ya Fasihi"
+  },
+  {
+   "stem": "Mshororo wa shairi la kimapokeo hugawanyika katika vipande viwili. Kipande cha pili huitwa:",
+   "source": "Makala ya ushairi wa Kiswahili (journals.mu.ac.ke/index.php/mwl/article/download/98/88): mshororo una vipande viwili, ukwapi na utao; Mulokozi, Fasihi ya Kiswahili"
+  },
+  {
+   "stem": "Tamthilia inayosimulia kisa cha huzuni na kwa kawaida huishia kwa maafa au kifo cha mhusika mkuu huitwa:",
+   "source": "Wamitila, Kamusi ya Fasihi; makala za tamthilia (journals.eanso.org): aina za tamthilia ni futuhi (vichekesho), tanzia, ramsa; Aristotle, Poetics"
+  },
+  {
+   "stem": "Hali ya msomaji kuwa na hamu na wasiwasi wa kujua kitakachotokea baadaye katika kisa huitwa:",
+   "source": "TUKI, Kamusi ya Kiswahili Sanifu; Wamitila, Kamusi ya Fasihi: Istilahi na Nadharia; Mulokozi, Fasihi ya Kiswahili"
+  },
+  {
+   "stem": "Nahau \"kuvunja ungo\" ina maana gani?",
+   "source": "TUKI, Kamusi ya Kiswahili Sanifu; Wamitila, Kamusi ya Fasihi: Istilahi na Nadharia; Mulokozi, Fasihi ya Kiswahili"
+  },
+  {
+   "stem": "Konsonanti \"ng'\" katika neno \"ng'ombe\" huainishwa kama konsonanti ya:",
+   "source": "TUKI, Kamusi ya Kiswahili Sanifu; Wamitila, Kamusi ya Fasihi: Istilahi na Nadharia; Mulokozi, Fasihi ya Kiswahili"
+  },
+  {
+   "stem": "Mtu anaposemwa kuwa \"ana mkono mrefu\" (kwa maana ya kawaida ya nahau), anamaanisha kuwa:",
+   "source": "Kamusi ya Kiswahili Sanifu (TUKI); ICLC16 paper 33 (iclc16.github.io): \"Ana mkono mrefu\" = he is a thief"
+  },
+  {
+   "stem": "Utenzi ni aina ya ushairi wenye sifa ipi kuu?",
+   "source": "TUKI, Kamusi ya Kiswahili Sanifu; Wamitila, Kamusi ya Fasihi: Istilahi na Nadharia; Mulokozi, Fasihi ya Kiswahili"
+  },
+  {
+   "stem": "Ngonjera ni aina ya ushairi inayoandikwa kwa mtindo wa:",
+   "source": "TUKI, Kamusi ya Kiswahili Sanifu; Wamitila, Kamusi ya Fasihi: Istilahi na Nadharia; Mulokozi, Fasihi ya Kiswahili"
+  },
+  {
+   "stem": "Katika riwaya, msimulizi anayetumia \"mimi\" kusimulia matukio ya maisha yake mwenyewe anatumia mtindo wa usimulizi wa:",
+   "source": "TUKI, Kamusi ya Kiswahili Sanifu; Wamitila, Kamusi ya Fasihi: Istilahi na Nadharia; Mulokozi, Fasihi ya Kiswahili"
+  },
+  {
+   "stem": "Ni lugha ipi kati ya zifuatazo SI ya Kibantu?",
+   "source": "TUKI, Kamusi ya Kiswahili Sanifu; Wamitila, Kamusi ya Fasihi: Istilahi na Nadharia; Mulokozi, Fasihi ya Kiswahili"
+  },
+  {
+   "stem": "Ni tamathali ipi ya semi iliyotumika katika sentensi \"Nimekuita mara milioni, hujaitika\"?",
+   "source": "Wamitila, Kamusi ya Fasihi; Mulokozi, Fasihi ya Kiswahili"
+  },
+  {
+   "stem": "Ni herufi ipi kati ya zifuatazo HAIMO katika alfabeti ya Kiswahili sanifu?",
+   "source": "TUKI, Kamusi ya Kiswahili Sanifu; Wamitila, Kamusi ya Fasihi: Istilahi na Nadharia; Mulokozi, Fasihi ya Kiswahili"
+  },
+  {
+   "stem": "A Senior 3 learner with dyslexia finds it very hard to read a play script quickly. Which of the following would NOT be an appropriate adaptation?",
+   "source": "REB Special Needs and Inclusive Education guidance; Rose, Identifying and Teaching Children and Young People with Dyslexia (2009)"
+  },
+  {
+   "stem": "A Senior 3 geography lesson is taught in English with two aims at once: learners master the geography content and also develop their English. This approach is known as",
+   "source": "Coyle, Hood & Marsh, CLIL: Content and Language Integrated Learning (Cambridge University Press, 2010)"
+  },
+  {
+   "stem": "In a readers' theatre activity, learners:",
+   "source": "Harmer, The Practice of English Language Teaching; Carter & Long, Teaching Literature"
+  },
+  {
+   "stem": "A teacher plans to show a recorded performance of a Kiswahili play in a school where the internet connection is often unstable. What should she do FIRST?",
+   "source": "Mishra & Koehler, TPACK framework (2006); general ICT-in-teaching practice (not a specific REB document)"
+  },
+  {
+   "stem": "Learners are collecting proverbs and folktales from elders for an oral literature project. Which of the following would be UNETHICAL?",
+   "source": "Rwanda teachers' code of professional ethics; research ethics (informed consent)"
+  },
+  {
+   "stem": "Which of the following would be most useful in a continuous assessment record of a learner's speaking competence?",
+   "source": "REB Competence-Based Assessment guidelines; Brown, Language Assessment"
+  },
+  {
+   "stem": "A Senior 1 learner does not understand the English word \"metaphor\" even after two explanations in English. Which action is most justified in a multilingual classroom?",
+   "source": "Cummins, interdependence hypothesis; Rwanda language-in-education guidance"
+  },
+  {
+   "stem": "A Senior 2 learner who stammers avoids oral presentations. Which approach best supports the learner in a speaking lesson?",
+   "source": "REB Special Needs and Inclusive Education guidance; Harmer, The Practice of English Language Teaching"
+  },
+  {
+   "stem": "Before learners read a difficult paragraph, the teacher reads it aloud and says what she is thinking at each step, for example \"I do not know this word, so I will read on and look for clues.\" Learners then try the same on their own. This modelling technique is called",
+   "source": "Davey, B. (1983), Think aloud: modeling the cognitive processes of reading comprehension, Journal of Reading 27(1)"
+  },
+  {
+   "stem": "A school has only ten copies of a set novel for a class of fifty learners. Which of the following is NOT consistent with learner-centred teaching?",
+   "source": "REB Competence-Based Curriculum Framework (2015), learner-centred approach"
+  },
+  {
+   "stem": "The old woman's words \"do the same for someone else\" suggest that she:",
+   "source": "Original passage written for this mock"
+  },
+  {
+   "stem": "In the first paragraph, the word \"clutched\" is closest in meaning to:",
+   "source": "Original passage; Oxford Advanced Learner's Dictionary"
+  },
+  {
+   "stem": "In the first sentence, the writer uses the past perfect, \"had already slipped\", because the setting of the sun:",
+   "source": "Swan, Practical English Usage; original passage"
+  },
+  {
+   "stem": "\"Her heart was a drum beating inside an empty room.\" This sentence is an example of:",
+   "source": "Abrams & Harpham, A Glossary of Literary Terms; original passage"
+  },
+  {
+   "stem": "The tone of the passage is best described as:",
+   "source": "Original passage; Cuddon, Penguin Dictionary of Literary Terms"
+  },
+  {
+   "stem": "Ni kichwa kipi kinafaa zaidi kwa kifungu hiki?",
+   "source": "Kifungu asilia kilichoandikwa kwa mock hii"
+  },
+  {
+   "stem": "Neno \"madhubuti\" katika \"hatua madhubuti\" lina maana ipi?",
+   "source": "TUKI, Kamusi ya Kiswahili Sanifu"
+  },
+  {
+   "stem": "Mwandishi anaposema \"mti usio na mizizi hauwezi kusimama\", anamaanisha nini?",
+   "source": "Kifungu asilia kilichoandikwa kwa mock hii"
+  },
+  {
+   "stem": "Ni pendekezo lipi HALIKUTAJWA katika kifungu?",
+   "source": "Kifungu asilia kilichoandikwa kwa mock hii"
+  },
+  {
+   "stem": "Katika sentensi \"Utamaduni usipohifadhiwa, taifa litapoteza mizizi yake\", kishazi \"Utamaduni usipohifadhiwa\" ni:",
+   "source": "TUKI, Sarufi Miundo ya Kiswahili Sanifu"
+  }
  ]
 }

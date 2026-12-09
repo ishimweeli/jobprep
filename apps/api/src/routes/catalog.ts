@@ -353,11 +353,14 @@ export function catalogRouter(ctx: Ctx) {
     });
     if (!exam) throw notFound('job_not_found');
 
-    const mockTests = await prisma.mockTest.findMany({
+    const found = await prisma.mockTest.findMany({
       where: { examId: exam.id, countryCode: country.code, ...PUBLISHED },
       include: mockTestInclude,
       orderBy: [{ isFree: 'desc' }, { title: 'asc' }],
     });
+    // Free first, then by title with numbers read as numbers, so "Mock Exam 2" comes before "Mock Exam 10".
+    const mockTests = [...found].sort((a, b) =>
+      Number(b.isFree) - Number(a.isFree) || a.title.localeCompare(b.title, 'en', { numeric: true }));
     // A job with no published mocks in this country is indistinguishable from one that doesn't exist here.
     if (mockTests.length === 0) throw notFound('job_not_found');
 
