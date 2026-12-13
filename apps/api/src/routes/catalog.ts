@@ -4,6 +4,7 @@ import { z } from 'zod';
 import { canStartMockTest, coveredUntil, daysLeft, type GrantLike } from '../domain/access';
 import { emailInput } from '../domain/email';
 import { activeJobSearches, deriveJobDeadline, deriveJobPostedAt } from '../domain/jobDeadline';
+import { jobDoc, matchJob, queryTokens } from '../domain/jobSearch';
 import { formatMoney, isSellable } from '../domain/pricing';
 import { PLAN_CODES } from '../domain/plans';
 import { normalizeQuery } from '../services/demand';
@@ -37,6 +38,9 @@ const listQuery = z.object({
   page: z.coerce.number().int().min(1).max(500).default(1),
   pageSize: z.coerce.number().int().min(1).max(50).default(20),
 });
+
+const suggestQuery = z.object({ q: z.string().trim().max(100).default('') });
+const searchMissSchema = z.object({ query: z.string().trim().min(2).max(100), suggested: z.number().int().min(0).max(50).default(0) });
 
 const examRequestSchema = z.object({
   query: z.string().trim().min(2).max(120),
@@ -282,8 +286,10 @@ export function catalogRouter(ctx: Ctx) {
   router.get('/jobs', async (req, res) => {
     const country = await liveCountry(req);
     const f = listQuery.parse(req.query);
-    const where = buildMockTestWhere(country.code, f);
-    const words = (f.q ?? '').split(/\s+/).filter(Boolean).slice(0, 6);
+    // The search itself is done below on job names (see domain/jobSearch.ts); SQL only applies the filters.
+    const where = buildMockTestWhere(country.code, { ...f, q: undefined });
+    const searching = (f.q ?? '').trim().length > 0;
+    const tokens = queryTokens(f.q ?? '');
 
     const [rows, facetCats, facetTopics, facetRows, psychometric] = await Promise.all([
       // Unpaginated: one country's whole catalog, grouped in JS below (same pattern as the facet queries).
@@ -308,16 +314,44 @@ export function catalogRouter(ctx: Ctx) {
       if (group) group.push(row);
       else byExam.set(row.examId, [row]);
     }
-    const jobs = [...byExam.values()].map((group) => jobCard(group, ctx.now()));
+    const allJobs = [...byExam.values()].map((group) => jobCard(group, ctx.now()));
+
+    // Every search word has to fit the job's name (typos, word order and other names forgiven). When none does, the
+    // page offers the closest names and the jobs whose exams ask about those words, then "Request this exam".
+    const relevance = new Map<string, number>();
+    let jobs = allJobs;
+    let suggestions: typeof allJobs = [];
+    let subjectMatches: typeof allJobs = [];
+    if (tokens.length > 0) {
+      const scored = allJobs.map((j) => ({ j, m: matchJob(tokens, jobDoc(j.jobName)) }));
+      for (const x of scored) relevance.set(x.j.examId, x.m.score);
+      jobs = scored.filter((x) => x.m.full).map((x) => x.j);
+      if (jobs.length === 0) {
+        suggestions = scored.filter((x) => x.m.close).sort((a, b) => b.m.score - a.m.score).slice(0, 5).map((x) => x.j);
+        const offered = new Set(suggestions.map((j) => j.examId));
+        const topicRows = await prisma.mockTest.findMany({
+          where: {
+            ...where,
+            // Search words are letters and digits only (queryTokens), so nothing in them needs escaping for LIKE.
+            AND: tokens.map((w) => ({ questions: { some: { ...PUBLISHED, topic: { name: { contains: w, mode: 'insensitive' as const } } } } })),
+          },
+          select: { examId: true },
+        });
+        const topicExams = new Set(topicRows.map((r) => r.examId));
+        subjectMatches = allJobs.filter((j) => topicExams.has(j.examId) && !offered.has(j.examId)).slice(0, 5);
+      }
+    }
 
     const categoryRank = new Map(facetCats.map((c, i) => [c.slug, i]));
+    const byRelevance = (a: (typeof allJobs)[number], b: (typeof allJobs)[number]) => (relevance.get(b.examId) ?? 0) - (relevance.get(a.examId) ?? 0);
     jobs.sort(
       // Most recent: the newest job posting first, then the most recently published.
       f.sort === 'recent' ? (a, b) => (b.jobPostedAt?.getTime() ?? 0) - (a.jobPostedAt?.getTime() ?? 0) || (b.publishedAt?.getTime() ?? 0) - (a.publishedAt?.getTime() ?? 0) || a.jobName.localeCompare(b.jobName)
       : f.sort === 'title' ? (a, b) => a.jobName.localeCompare(b.jobName)
       : f.sort === 'free_first' ? (a, b) => (Number(b.freeCount > 0) - Number(a.freeCount > 0)) || a.jobName.localeCompare(b.jobName)
       : f.sort === 'deadline' ? (a, b) => (a.jobDeadlineAt?.getTime() ?? Infinity) - (b.jobDeadlineAt?.getTime() ?? Infinity) || a.jobName.localeCompare(b.jobName)
-      : (a, b) => (categoryRank.get(a.category.slug) ?? 0) - (categoryRank.get(b.category.slug) ?? 0) || (Number(b.freeCount > 0) - Number(a.freeCount > 0)) || a.jobName.localeCompare(b.jobName),
+      // Most relevant: with a search, the best-fitting name first; without one, by category.
+      : (a, b) => byRelevance(a, b) || (categoryRank.get(a.category.slug) ?? 0) - (categoryRank.get(b.category.slug) ?? 0) || (Number(b.freeCount > 0) - Number(a.freeCount > 0)) || a.jobName.localeCompare(b.jobName),
     );
 
     const total = jobs.length;
@@ -332,9 +366,11 @@ export function catalogRouter(ctx: Ctx) {
       nextPage: f.page * f.pageSize < total ? f.page + 1 : null,
       results: page,
       psychometricPrep: psychometric,
-      // Shown in the empty state: "No jobs for “Veterinary officer” yet — Request this exam".
+      // Shown in the empty state: "No job called “Veterinary officer” yet", the closest jobs, then "Request this exam".
       empty: total === 0,
-      canRequestExam: total === 0 && words.length > 0,
+      canRequestExam: total === 0 && searching,
+      suggestions,
+      subjectMatches,
       facets: {
         categories: facetCats.map((c) => ({ slug: c.slug, name: c.name, count: c._count.mockTests })),
         subjects: [...new Map(facetTopics.map((t) => [t.slug, t])).values()],
@@ -411,6 +447,41 @@ export function catalogRouter(ctx: Ctx) {
         };
       }),
     });
+  });
+
+  /** Suggestions under a search box as someone types: up to 6 jobs, full matches first, then the closest names. */
+  router.get('/job-suggest', async (req, res) => {
+    const country = await liveCountry(req);
+    const { q } = suggestQuery.parse(req.query);
+    const tokens = queryTokens(q);
+    if (tokens.length === 0) return void res.json({ results: [] });
+    const rows = await prisma.mockTest.findMany({
+      where: { countryCode: country.code, ...PUBLISHED },
+      select: { examId: true, isFree: true, exam: { select: { slug: true, name: true } }, category: { select: { slug: true, name: true } } },
+    });
+    const jobs = new Map<string, { slug: string; name: string; category: { slug: string; name: string }; mockTestCount: number; freeCount: number }>();
+    for (const r of rows) {
+      const j = jobs.get(r.examId) ?? { slug: r.exam.slug, name: r.exam.name, category: r.category, mockTestCount: 0, freeCount: 0 };
+      j.mockTestCount++;
+      if (r.isFree) j.freeCount++;
+      jobs.set(r.examId, j);
+    }
+    const scored = [...jobs.values()].map((j) => ({ j, m: matchJob(tokens, jobDoc(j.name)) })).filter((x) => x.m.full || x.m.close);
+    scored.sort((a, b) => Number(b.m.full) - Number(a.m.full) || b.m.score - a.m.score || a.j.name.localeCompare(b.j.name));
+    res.json({ results: scored.slice(0, 6).map((x) => ({ ...x.j, match: x.m.full ? 'match' : 'closest' })) });
+  });
+
+  /**
+   * A search that found no job. The catalog page sends it once the person has stopped typing, so the admin sees what
+   * people looked for and did not find, not only the few who pressed "Request this exam".
+   */
+  router.post('/search-misses', async (req, res) => {
+    const country = await liveCountry(req);
+    const body = searchMissSchema.parse(req.body);
+    if (queryTokens(body.query).length > 0) {
+      await prisma.searchMiss.create({ data: { countryCode: country.code, query: body.query, normalizedQuery: normalizeQuery(body.query), suggested: body.suggested } });
+    }
+    res.status(201).json({ ok: true });
   });
 
   /** "Request this exam": the demand signal behind the admin's "requested 7 times" alert. */

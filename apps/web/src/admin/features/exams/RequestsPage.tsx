@@ -2,7 +2,7 @@ import { keepPreviousData, useQuery, useQueryClient } from '@tanstack/react-quer
 import { useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { getExams } from '../../api/admin';
-import { examRequestsKey, getCountryOptions, getExamRequests, markExamRequestDone, type ExamRequestGroup } from '../../api/questions-demand';
+import { examRequestsKey, getCountryOptions, getExamRequests, getSearchMisses, markExamRequestDone, searchMissesKey, type ExamRequestGroup } from '../../api/questions-demand';
 import { ActionDialog } from '../../components/ActionDialog';
 import { AdminShell } from '../../components/AdminShell';
 import { CheckField, SelectField, TextAreaField } from '../../components/forms';
@@ -16,7 +16,7 @@ import { pageCount } from '../../lib/queryState';
 import { useDebouncedSearch } from '../../lib/useDebouncedSearch';
 import { useIsDesktop } from '../../lib/useMediaQuery';
 import { useAdmin } from '../auth/session';
-import { doneNote, emailWords, markDoneBody, markDoneResult, parseRequestsQuery, planExamUrl, requestCounts, requestsSearch } from './demandModel';
+import { doneNote, emailWords, markDoneBody, markDoneResult, missCounts, missOffered, parseRequestsQuery, planExamUrl, requestCounts, requestsSearch } from './demandModel';
 
 const PAGE_SIZE = 25;
 
@@ -83,10 +83,19 @@ export function RequestsPage() {
   const why = denyHint(admin.permissions, 'exams:write', 'plan exams or mark requests done');
 
   const options = useQuery({ queryKey: ['admin', 'country-options'], queryFn: getCountryOptions, staleTime: 5 * 60_000 });
+  const showMisses = query.status === 'misses';
   const list = useQuery({
     queryKey: examRequestsKey({ ...query, country }),
-    queryFn: () => getExamRequests({ status: query.status, country, q: query.q || undefined, page: query.page, pageSize: PAGE_SIZE }),
+    queryFn: () => getExamRequests({ status: query.status === 'done' ? 'done' : 'open', country, q: query.q || undefined, page: query.page, pageSize: PAGE_SIZE }),
     placeholderData: keepPreviousData,
+    enabled: !showMisses,
+  });
+  // Searches that found no job: what people looked for and gave up on, without pressing "Request this exam".
+  const misses = useQuery({
+    queryKey: searchMissesKey({ q: query.q, page: query.page, country }),
+    queryFn: () => getSearchMisses({ country, q: query.q || undefined, page: query.page, pageSize: PAGE_SIZE }),
+    placeholderData: keepPreviousData,
+    enabled: showMisses,
   });
   const setQuery = (next: Partial<typeof query>) => {
     const out = new URLSearchParams(requestsSearch(next, query));
@@ -101,7 +110,7 @@ export function RequestsPage() {
   const open = query.status === 'open';
 
   const filters = (
-    <FilterChips label="Request status" items={[{ value: 'open', label: 'Open' }, { value: 'done', label: 'Done' }]} value={query.status} onPick={(v) => setQuery({ status: v as 'open' | 'done' })} scroll={!isDesktop} />
+    <FilterChips label="Request status" items={[{ value: 'open', label: 'Open' }, { value: 'done', label: 'Done' }, { value: 'misses', label: 'Searches with no match' }]} value={query.status} onPick={(v) => setQuery({ status: v as 'open' | 'done' | 'misses' })} scroll={!isDesktop} />
   );
   const search = (
     <>
@@ -138,6 +147,82 @@ export function RequestsPage() {
     ) : null;
 
   const dialog = marking && <MarkDoneDialog group={marking} onClose={() => setMarking(null)} />;
+
+  if (showMisses) {
+    const mRows = misses.data?.results ?? [];
+    const mPages = pageCount(misses.data?.total ?? 0, PAGE_SIZE);
+    const plan = (g: { query: string; countryCode: string }, size: 'sm' | 'lg') =>
+      admin.permissions.includes('exams:write')
+        ? <LinkButton to={planExamUrl(g)} kind="secondary" size={size}>Plan exam</LinkButton>
+        : <Btn size={size} whyDisabled={why}>Plan exam</Btn>;
+    const body = misses.isPending ? <Loader label="Loading searches…" />
+      : misses.isError ? <div className="p-4"><ErrorBox error={misses.error} onRetry={() => void misses.refetch()} /></div>
+      : mRows.length === 0 ? <EmptyState title={query.q ? 'No search matches this.' : 'No searches without a match yet.'} hint="When someone searches and no job fits, it appears here, even if they never press “Request this exam”." />
+      : isDesktop ? (
+        <table className="w-full min-w-[680px] border-collapse text-sm">
+          <thead>
+            <tr className="bg-page text-left text-xs text-muted">
+              <th className="px-4 py-3 font-semibold">Searched for</th>
+              <th className="px-2 py-3 font-semibold">Country</th>
+              <th className="px-2 py-3 text-right font-semibold">Times</th>
+              <th className="px-2 py-3 font-semibold">What they saw</th>
+              <th className="px-2 py-3 font-semibold">Last search</th>
+              <th className="px-4 py-3 text-right font-semibold">Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            {mRows.map((g) => (
+              <tr key={g.key} className="border-t border-soft align-top">
+                <td className="px-4 py-3 font-semibold">{g.query}</td>
+                <td className="px-2 py-3"><Pill tone={{ bg: '#EEF1F5', ink: '#3A3F4A' }}>{g.countryCode}</Pill></td>
+                <td className="px-2 py-3 text-right tabular">{formatCount(g.count)}</td>
+                <td className="px-2 py-3 text-ink-2">{missOffered(g)}</td>
+                <td className="px-2 py-3 text-ink-2">{formatDay(g.lastAt)}</td>
+                <td className="px-4 py-3"><div className="flex justify-end">{plan(g, 'sm')}</div></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      ) : (
+        <div className="flex flex-col gap-2.5">
+          {mRows.map((g) => (
+            <article key={g.key} className="flex flex-col gap-2 rounded-[14px] border border-border bg-white p-3.5">
+              <span className="text-base font-semibold">{g.query}</span>
+              <span className="text-[13px] text-ink-2">{countryName(g.countryCode)} · {missCounts(g)} · {missOffered(g)}</span>
+              {plan(g, 'lg')}
+            </article>
+          ))}
+        </div>
+      );
+    const pager = mPages > 1 && (
+      <div className="flex items-center justify-between gap-3 px-4 py-3 text-[13px] text-muted">
+        <span>Page {query.page} of {formatCount(mPages)}</span>
+        <Pager page={query.page} pages={mPages} onPage={(p) => setQuery({ page: p })} />
+      </div>
+    );
+    return isDesktop ? (
+      <AdminShell title="Exam requests">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex flex-col gap-0.5">
+            <h1 className="m-0 text-[28px] tracking-[-0.02em]">Exam requests</h1>
+            <span className="text-sm text-muted" aria-live="polite">{misses.data ? `${formatCount(misses.data.total)} ${misses.data.total === 1 ? 'search' : 'searches'} found no job` : ' '}</span>
+          </div>
+          <LinkButton to="/admin/exams" kind="secondary">Back to exams</LinkButton>
+        </div>
+        <div className="flex flex-wrap items-center gap-2.5">{filters}{countrySel}{search}</div>
+        <section aria-label="Searches with no match" className="overflow-hidden rounded-[16px] border border-border bg-white">
+          <div className="overflow-x-auto">{body}</div>
+          {pager}
+        </section>
+        <p className="m-0 text-[13px] text-muted">Counted once the person stops typing, so half-typed words are left out. Grouped ignoring capitals and spacing.</p>
+      </AdminShell>
+    ) : (
+      <AdminShell title="Exam requests" back="/admin/exams" headerExtra={<>{filters}<div className="flex flex-wrap gap-2">{countrySel}{search}</div></>}>
+        {body}
+        {pager}
+      </AdminShell>
+    );
+  }
 
   if (!isDesktop) {
     return (

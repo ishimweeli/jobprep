@@ -159,6 +159,21 @@ export interface JobCatalogResponse {
   nextPage?: number | null;
   totalPages?: number;
   psychometricPrep?: PsychometricPrepInfo | null;
+  /** No job fits the search: the closest job names we have. */
+  suggestions?: JobCard[];
+  /** No job fits the search: jobs whose exams have questions on those words. */
+  subjectMatches?: JobCard[];
+}
+
+/** One line under a search box as someone types. */
+export interface JobSuggestion {
+  slug: string;
+  name: string;
+  category: { slug: string; name: string };
+  mockTestCount: number;
+  freeCount: number;
+  /** "match": every word fits the name; "closest": the nearest we have. */
+  match: 'match' | 'closest';
 }
 
 export interface JobMockTestCard {

@@ -2,7 +2,7 @@ import request from 'supertest';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { createApp } from '../../src/app';
 import { ConsoleEmailProvider } from '../../src/services/email';
-import { resetAndSeed, signedInAgent, testConfig, testPrisma } from '../helpers';
+import { ADMINS, adminAgent, resetAndSeed, signedInAgent, testConfig, testPrisma } from '../helpers';
 
 const prisma = testPrisma();
 const mail = new ConsoleEmailProvider(() => {});
@@ -32,6 +32,8 @@ describe('jobs: grouped catalog', () => {
   it('total counts distinct jobs, not mock tests, and every mock test is accounted for exactly once', async () => {
     const flat = await request(app).get('/api/countries/RW/mock-tests?pageSize=50');
     const grouped = await jobs('?pageSize=50');
+    // More than 50 jobs now: read every page.
+    for (let page = 2; page <= grouped.totalPages; page++) grouped.results.push(...(await jobs(`?pageSize=50&page=${page}`)).results);
     const distinctExams = await prisma.mockTest.groupBy({ by: ['examId'], where: { countryCode: 'RW', status: 'PUBLISHED' } });
     expect(grouped.total).toBe(distinctExams.length);
     expect(grouped.total).toBeLessThan(flat.body.total);
@@ -95,5 +97,67 @@ describe('jobs: grouped catalog', () => {
     expect((await job('does-not-exist')).body.error).toBe('job_not_found');
     // ke-accountant exists, but has no RW mock tests.
     expect((await job('ke-accountant')).body.error).toBe('job_not_found');
+  });
+});
+
+describe('jobs: search by job name, forgiving the way people type', () => {
+  const jobs = async (q: string) => (await request(app).get(`/api/countries/RW/jobs?pageSize=50&q=${encodeURIComponent(q)}`)).body;
+  const names = (body: { results: { jobName: string }[] }) => body.results.map((j) => j.jobName);
+
+  it('finds a job through typos, word order, run-together words and other names', async () => {
+    for (const q of ['exectif secretary', 'secretary executif of cell', 'executivesecretary', 'ES of cell', 'umunyamabanga nshingwabikorwa w akagari']) {
+      expect(names(await jobs(q)), q).toContain('Executive Secretary of Cell');
+    }
+    expect(names(await jobs('econmic deveropment officer'))).toContain('Economic Development Officer');
+    expect(names(await jobs('humam capital'))).toContain('Human Capital & Social Development Officer');
+  });
+
+  it('puts the best-fitting name first: "accoutant" lists Accountant before the longer Accountant names', async () => {
+    expect(names(await jobs('accoutant'))[0]).toBe('Accountant');
+  });
+
+  it('a word that only appears inside some other job no longer brings it up: "human resources" is no job', async () => {
+    const body = await jobs('human resources');
+    expect(body).toMatchObject({ total: 0, empty: true, canRequestExam: true });
+    expect(names({ results: body.suggestions })).not.toContain('Human Capital & Social Development Officer');
+  });
+
+  it('when nothing fits fully, offers the closest names and still lets people request the exam', async () => {
+    const body = await jobs('accountant in bank');
+    expect(body).toMatchObject({ total: 0, canRequestExam: true });
+    expect(body.suggestions[0].jobName).toBe('Accountant');
+  });
+
+  it('filters still apply on top of a search', async () => {
+    const body = await jobs('teacher');
+    const free = (await request(app).get('/api/countries/RW/jobs?pageSize=50&q=teacher&price=free')).body;
+    expect(body.total).toBeGreaterThan(0);
+    expect(free.total).toBeLessThanOrEqual(body.total);
+    // "Teaching Profession & CBC Pedagogy" counts: teaching and teacher share a stem.
+    expect(names(body).every((n: string) => /teach/i.test(n))).toBe(true);
+  });
+
+  it('suggests jobs as people type, full matches first', async () => {
+    const body = (await request(app).get('/api/countries/RW/job-suggest?q=exec%20sec')).body;
+    expect(body.results[0]).toMatchObject({ name: 'Executive Secretary of Cell', match: 'match', slug: expect.any(String) });
+    expect(body.results[0].mockTestCount).toBeGreaterThan(0);
+    expect((await request(app).get('/api/countries/RW/job-suggest?q=exams')).body.results).toEqual([]);
+  });
+
+  it('records a search that found nothing, and the admin sees it grouped, most searched first', async () => {
+    const miss = (query: string, suggested = 0) => request(app).post('/api/countries/RW/search-misses').send({ query, suggested });
+    expect((await miss('Warden guide')).status).toBe(201);
+    await miss('warden  GUIDE');
+    await miss('Land surveyor', 2);
+    // Only filler words: nothing to learn from it, not stored.
+    await miss('exams');
+    expect(await prisma.searchMiss.count({ where: { normalizedQuery: 'exams' } })).toBe(0);
+    expect((await miss('x')).status).toBe(400);
+
+    const admin = await adminAgent(app, mail, ADMINS.SYSTEM);
+    const list = (await admin.get('/api/admin/demand/search-misses')).body;
+    expect(list.results[0]).toMatchObject({ query: expect.stringMatching(/warden/i), countryCode: 'RW', count: 2, suggested: 0 });
+    expect(list.results.find((r: { query: string }) => r.query === 'Land surveyor')).toMatchObject({ count: 1, suggested: 2 });
+    expect((await admin.get('/api/admin/demand/search-misses?q=SURVEY')).body.results.map((r: { query: string }) => r.query)).toEqual(['Land surveyor']);
   });
 });

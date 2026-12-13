@@ -97,6 +97,8 @@ export function createApp(deps: AppDeps) {
   app.post('/api/payments/:id/check', limit({ name: 'payment-check', windowSeconds: 60, max: 30 }));
   app.post('/api/payments/webhooks/:slug', limit({ name: 'webhooks', windowSeconds: 60, max: 600 }));
   app.post(['/api/countries/:code/exam-requests', '/api/countries/:code/waiting-list'], limit({ name: 'requests', windowSeconds: 3600, max: 10 }));
+  // One per finished search that found nothing; generous, but a script cannot fill the table.
+  app.post('/api/countries/:code/search-misses', limit({ name: 'search-misses', windowSeconds: 3600, max: 60 }));
   app.post(['/api/countries/:code/mock-tests/:slug/attempts', '/api/countries/:code/practice', '/api/attempts/:id/practice'], limit({ name: 'attempt-start', windowSeconds: 60, max: 30 }));
   // Interview prep calls paid AI services: limit per account (falls back to the IP when signed out).
   const perUser = (req: express.Request) => req.user?.id ?? req.ip ?? 'unknown';

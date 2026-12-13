@@ -70,6 +70,13 @@ export const getExamRequests = (q: ExamRequestsQuery) => api<ExamRequestsPage>('
 export const markExamRequestDone = (body: { countryCode: string; query: string; reason?: string; notify?: boolean; mockTestId?: string }) =>
   api<{ ok: true; marked: number; notified: number }>('/demand/exam-requests/done', { method: 'POST', body });
 
+/** A search that found no job, grouped ("accoutant", 4 times). `suggested`: the most closest jobs it was offered. */
+export interface SearchMissGroup { key: string; query: string; countryCode: string; count: number; lastAt: string; suggested: number }
+export interface SearchMissesPage { total: number; page: number; results: SearchMissGroup[] }
+export const searchMissesKey = (q: Record<string, unknown>) => ['admin', 'search-misses', q] as const;
+export const getSearchMisses = (q: { country?: string; q?: string; page?: number; pageSize?: number }) =>
+  api<SearchMissesPage>('/demand/search-misses', { query: { ...q } });
+
 export interface WaitingCountry { code: string; name: string; status: 'LIVE' | 'PREPARING' | 'PLANNED'; count: number; notified: number }
 export interface WaitingEntry { id: string; email: string; interest: string | null; createdAt: string; notifiedAt: string | null }
 export interface WaitingListPage { countries: WaitingCountry[]; total: number; entries?: WaitingEntry[] }

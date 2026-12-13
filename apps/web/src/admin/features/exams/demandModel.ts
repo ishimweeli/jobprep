@@ -1,13 +1,15 @@
-import type { ExamRequestGroup, WaitingCountry } from '../../api/questions-demand';
+import type { ExamRequestGroup, SearchMissGroup, WaitingCountry } from '../../api/questions-demand';
 import { formatDay, plural } from '../../lib/format';
 
 /** Exam requests and the waiting list as plain data (A15): query string, sentences, links and request bodies. */
 
-export interface RequestsQuery { status: 'open' | 'done'; q: string; page: number }
+/** open / done: exam requests; misses: searches that found no job (nobody had to press anything). */
+export interface RequestsQuery { status: 'open' | 'done' | 'misses'; q: string; page: number }
 
 export function parseRequestsQuery(sp: URLSearchParams): RequestsQuery {
   const n = Number(sp.get('page'));
-  return { status: sp.get('status') === 'done' ? 'done' : 'open', q: (sp.get('q') ?? '').trim(), page: Number.isInteger(n) && n >= 1 ? n : 1 };
+  const s = sp.get('status');
+  return { status: s === 'done' || s === 'misses' ? s : 'open', q: (sp.get('q') ?? '').trim(), page: Number.isInteger(n) && n >= 1 ? n : 1 };
 }
 
 /** Only what differs from the defaults goes in the URL; the global `?country=` is kept by the caller. */
@@ -71,3 +73,10 @@ export function waitingSearch(code: string | null, page: number): string {
   const s = sp.toString();
   return s ? `?${s}` : '';
 }
+
+/** "4 searches, last 2 Dec" */
+export const missCounts = (g: Pick<SearchMissGroup, 'count' | 'lastAt'>): string => `${plural(g.count, 'search', 'searches')}, last ${formatDay(g.lastAt)}`;
+
+/** What the person saw instead of a job. */
+export const missOffered = (g: Pick<SearchMissGroup, 'suggested'>): string =>
+  g.suggested > 0 ? `Shown ${plural(g.suggested, 'close job')}` : 'Shown nothing';

@@ -693,6 +693,22 @@ model ExamRequest {
   @@index([countryCode, normalizedQuery])
 }
 
+/// A search that found no job (only the closest ones, or nothing). Sent by the catalog page once the person stops
+/// typing, so half-typed words are not counted. Read in admin > Exam requests > "Searches with no match".
+model SearchMiss {
+  id              String   @id @default(cuid())
+  countryCode     String
+  query           String
+  /// Lower-cased, whitespace-collapsed query: the same search groups on this.
+  normalizedQuery String
+  /// How many "closest" jobs were offered instead (0 = nothing at all).
+  suggested       Int      @default(0)
+  createdAt       DateTime @default(now())
+
+  @@index([countryCode, normalizedQuery])
+  @@index([createdAt])
+}
+
 model QuestionReport {
   id         String       @id @default(cuid())
   questionId String

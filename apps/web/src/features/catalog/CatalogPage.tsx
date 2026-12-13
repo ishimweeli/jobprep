@@ -1,11 +1,12 @@
 import { ArrowLeft, Search, SlidersHorizontal } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, Navigate, useNavigationType, useSearchParams } from 'react-router-dom';
+import { recordSearchMiss } from '../../api/catalog';
 import type { CatalogFacets, JobCatalogResponse } from '../../api/types';
 import { Button } from '../../components/Button';
 import { Chip } from '../../components/Chip';
 import { Dialog } from '../../components/Dialog';
-import { EmptyState, QueryError, Loader } from '../../components/states';
+import { QueryError, Loader } from '../../components/states';
 import { useSession } from '../auth/session';
 import {
   activeSheetFilterCount,
@@ -18,14 +19,15 @@ import {
 import { cx } from '../../lib/cx';
 import { plural } from '../../lib/format';
 import { hasPushedThisSession } from '../../lib/navigationHistory';
+import { getRecentJobs } from '../../lib/recentJobs';
 import { useDocumentTitle } from '../../lib/useDocumentTitle';
 import { countryPath, useActiveCountrySlug } from '../country/hooks';
 import { FilterPanel, SORT_OPTIONS } from './FilterPanel';
 import { JobResultCard } from './JobResultCard';
 import { useJobCatalog } from './jobQueries';
+import { NoMatch } from './NoMatch';
 import { Pagination } from './Pagination';
 import { PsychometricCard } from '../job-detail/PsychometricCard';
-import { RequestExamDialog } from './RequestExamDialog';
 import { usePreferredJobSlug } from './usePreferredJob';
 
 /** Exam discovery, job-first: one card per job, each linking to its own page with every mock test under it. */
@@ -76,6 +78,21 @@ export function CatalogPage() {
       update({ page: Math.ceil(data.total / data.pageSize) }, { replace: true });
     }
   }, [data, catalog.isFetching, update]);
+
+  // A search that found no job, sent once the person has stopped typing for 2 s (so half-typed words are not
+  // counted): the admin's "Searches with no match". Each search once per visit.
+  const logged = useRef(new Set<string>());
+  useEffect(() => {
+    const q = filters.q.trim();
+    if (!data || catalog.isFetching || catalog.isPlaceholderData || !data.canRequestExam || q.length < 2 || qInput.trim() !== q) return;
+    const key = q.toLowerCase();
+    if (logged.current.has(key)) return;
+    const id = setTimeout(() => {
+      logged.current.add(key);
+      recordSearchMiss(slug, { query: q, suggested: data.suggestions?.length ?? 0 }).catch(() => {});
+    }, 2000);
+    return () => clearTimeout(id);
+  }, [data, catalog.isFetching, catalog.isPlaceholderData, filters.q, qInput, slug]);
 
   const commitSearch = () => update({ q: qInput }, { replace: true });
   const clearAll = () => {
@@ -159,7 +176,7 @@ export function CatalogPage() {
           <div className="hidden min-w-0 flex-1 md:block">
             <CategoryChips filters={filters} facets={data?.facets} onPick={(c) => update({ category: c })} dense />
           </div>
-          <p aria-live="polite" className="m-0 text-sm font-semibold text-ink-2 md:max-w-[40%] md:flex-none md:truncate md:text-[13px]" data-testid="result-count">
+          <p aria-live="polite" className="m-0 text-sm font-semibold text-ink-2 md:max-w-[30%] md:flex-none md:text-right md:text-[13px]" data-testid="result-count">
             {data ? (
               <>
                 <strong className="text-ink md:font-semibold">{plural(data.total, 'job')}</strong>
@@ -170,6 +187,8 @@ export function CatalogPage() {
             )}
           </p>
         </div>
+
+        {!filters.q.trim() && !filters.category && <RecentJobs slug={slug} />}
 
         {data?.psychometricPrep && <PsychometricCard slug={slug} prep={data.psychometricPrep} compact />}
 
@@ -191,6 +210,10 @@ export function CatalogPage() {
               isFetching={catalog.isFetching}
               onRetry={() => void catalog.refetch()}
               onClear={clearAll}
+              onBrowse={(category) => {
+                setQInput('');
+                update({ q: '', category });
+              }}
               onPage={(page) => update({ page })}
             />
 
@@ -297,7 +320,7 @@ function CategoryChips({
     <div
       role="group"
       aria-label="Job category"
-      className={cx(compact ? 'scrollbar-none -mx-4 flex gap-2 overflow-x-auto px-4 pb-0.5' : dense ? 'scrollbar-none flex gap-1.5 overflow-x-auto' : 'flex flex-wrap gap-2')}
+      className={cx(compact ? 'scrollbar-none -mx-4 flex gap-2 overflow-x-auto px-4 pb-0.5' : dense ? 'flex flex-wrap gap-1.5' : 'flex flex-wrap gap-2')}
     >
       <Chip compact={compact} dense={dense} pressed={!filters.category} onClick={() => onPick('')}>
         All
@@ -326,6 +349,7 @@ function Results({
   isFetching,
   onRetry,
   onClear,
+  onBrowse,
   onPage,
 }: {
   slug: string;
@@ -336,9 +360,9 @@ function Results({
   isFetching: boolean;
   onRetry: () => void;
   onClear: () => void;
+  onBrowse: (category: string) => void;
   onPage: (page: number) => void;
 }) {
-  const [requesting, setRequesting] = useState(false);
   if (!data) {
     return isError ? (
       <QueryError error={error} what="the jobs" onRetry={onRetry} retrying={isFetching} />
@@ -346,36 +370,7 @@ function Results({
       <Loader label="Loading jobs…" />
     );
   }
-  if (data.empty) {
-    const q = filters.q.trim();
-    return (
-      <EmptyState
-        title={q ? `No jobs match “${q}” yet` : 'No jobs match these filters yet'}
-        message={
-          q
-            ? 'Try a broader job title, or tell us which exam you are preparing for and we will notify you when it is added.'
-            : 'Try removing a filter to see more jobs.'
-        }
-      >
-        <div className="flex flex-col items-center gap-3">
-          {data.canRequestExam && (
-            <button
-              type="button"
-              aria-haspopup="dialog"
-              onClick={() => setRequesting(true)}
-              className="min-h-touch cursor-pointer rounded-control border border-brand bg-surface px-[18px] text-[15px] font-semibold text-brand"
-            >
-              Request this exam
-            </button>
-          )}
-          <Button variant={data.canRequestExam ? 'ghost' : 'secondary'} size="sm" onClick={onClear}>
-            {q ? 'Clear search' : 'Clear filters'}
-          </Button>
-        </div>
-        <RequestExamDialog open={requesting} onClose={() => setRequesting(false)} slug={slug} initialQuery={q} />
-      </EmptyState>
-    );
-  }
+  if (data.empty) return <NoMatch slug={slug} q={filters.q.trim()} data={data} onClear={onClear} onBrowse={onBrowse} />;
   return (
     <>
       {isError && <QueryError error={error} what="the jobs" onRetry={onRetry} retrying={isFetching} />}
@@ -386,5 +381,25 @@ function Results({
       </div>
       <Pagination page={data.page} pageSize={data.pageSize} total={data.total} itemLabel="job" onPage={onPage} />
     </>
+  );
+}
+
+/** "Your recent jobs": back to a job opened lately in one tap, above the full list. Nothing when there are none. */
+function RecentJobs({ slug }: { slug: string }) {
+  const recents = getRecentJobs(slug);
+  if (recents.length === 0) return null;
+  return (
+    <nav aria-label="Your recent jobs" className="flex flex-wrap items-center gap-2 text-sm">
+      <span className="font-semibold text-ink-2">Your recent jobs:</span>
+      {recents.map((j) => (
+        <Link
+          key={j.slug}
+          to={countryPath(slug, 'tests', 'jobs', j.slug)}
+          className="inline-flex min-h-[40px] items-center rounded-pill border border-border-strong bg-surface px-3.5 text-sm font-semibold text-ink no-underline hover:bg-soft hover:text-ink"
+        >
+          {j.name}
+        </Link>
+      ))}
+    </nav>
   );
 }

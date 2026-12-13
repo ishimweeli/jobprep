@@ -73,6 +73,43 @@ export function adminDemandRouter(ctx: Ctx) {
     });
   });
 
+  /**
+   * Searches that found no job, grouped like the requests ("accoutant — 4 times, last 2 Dec"), most searched first.
+   * Unlike requests these need no email or button press: they show what people looked for and gave up on.
+   */
+  router.get('/demand/search-misses', readRequests, async (req, res) => {
+    const f = pageSchema.extend({ country: z.string().length(2).optional(), q: z.string().trim().max(80).optional() }).parse(req.query);
+    const codes = countryCodes(req.admin!, f.country);
+    const where: Prisma.SearchMissWhereInput = {
+      countryCode: inCodes(codes),
+      ...(f.q && { normalizedQuery: { contains: normalizeQuery(f.q) } }),
+    };
+    const [all, page] = await Promise.all([
+      prisma.searchMiss.groupBy({ by: ['countryCode', 'normalizedQuery'], where }),
+      prisma.searchMiss.groupBy({
+        by: ['countryCode', 'normalizedQuery'], where, _count: { _all: true }, _max: { createdAt: true, suggested: true },
+        orderBy: [{ _count: { normalizedQuery: 'desc' } }, { _max: { createdAt: 'desc' } }], skip: (f.page - 1) * f.pageSize, take: f.pageSize,
+      }),
+    ]);
+    const rows = page.length === 0 ? [] : await prisma.searchMiss.findMany({
+      where: { OR: page.map((g) => ({ countryCode: g.countryCode, normalizedQuery: g.normalizedQuery })) },
+      select: { countryCode: true, normalizedQuery: true, query: true },
+    });
+    res.json({
+      total: all.length, page: f.page, pageSize: f.pageSize,
+      results: page.map((g) => {
+        const spellings = new Map<string, number>();
+        for (const r of rows) {
+          if (r.countryCode === g.countryCode && r.normalizedQuery === g.normalizedQuery) spellings.set(r.query.trim(), (spellings.get(r.query.trim()) ?? 0) + 1);
+        }
+        return {
+          key: `${g.countryCode}:${g.normalizedQuery}`, query: [...spellings.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] ?? g.normalizedQuery,
+          countryCode: g.countryCode, count: g._count._all, lastAt: g._max.createdAt, suggested: g._max.suggested ?? 0,
+        };
+      }),
+    });
+  });
+
   /** "Mark done / notify": every open request for that search is closed; optionally the requesters are emailed. */
   router.post('/demand/exam-requests/done', writeRequests, async (req, res) => {
     const b = z.object({

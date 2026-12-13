@@ -3,16 +3,18 @@ import { useEffect } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { catalogKeys, getJob } from '../../api/catalog';
 import { Badge } from '../../components/Badge';
-import { Button } from '../../components/Button';
 import { QueryError, Loader } from '../../components/states';
 import { jobDatesLine, jobDeadlineLabel, plural } from '../../lib/format';
+import { rememberRecentJob } from '../../lib/recentJobs';
 import { useDocumentTitle } from '../../lib/useDocumentTitle';
 import { useClearPreferredJob, useSetPreferredJob } from '../catalog/usePreferredJob';
 import { countryPath, useActiveCountrySlug } from '../country/hooks';
 import { AlsoIncluded } from './AlsoIncluded';
 import { ExamSourceNote } from './ExamSourceNote';
 import { JobMockTestRow } from './JobMockTestRow';
+import { JobSwitcher } from './JobSwitcher';
 import { PsychometricCard } from './PsychometricCard';
+import { StartCard } from './StartCard';
 import { InterviewCta } from '../interview/InterviewCta';
 import { LICENSING_CATEGORY } from '../../components/layout/navItems';
 
@@ -35,7 +37,10 @@ export function JobDetailPage() {
   const setPreferred = useSetPreferredJob();
   useEffect(() => {
     // The psychometric section is extra practice, not the job someone is applying for: visiting it keeps their job.
-    if (job && !job.isPsychometricPrep) setPreferred({ examId: job.exam.id, slug: job.exam.slug });
+    if (job && !job.isPsychometricPrep) {
+      setPreferred({ examId: job.exam.id, slug: job.exam.slug });
+      rememberRecentJob({ slug: job.exam.slug, name: job.exam.name });
+    }
     // Only re-run when the loaded job itself changes, not on every render of a stable setter.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [job?.exam.id]);
@@ -71,9 +76,7 @@ export function JobDetailPage() {
     <div className="flex flex-1 flex-col">
       <header className="flex items-center justify-between gap-2 border-b border-border bg-surface p-2 md:hidden">
         <span className="pl-2 text-[17px] font-semibold">{job.category.name}</span>
-        <Button variant="neutral" size="sm" onClick={() => void changeJob()}>
-          Change job
-        </Button>
+        <JobSwitcher slug={slug} currentSlug={job.exam.slug} onFindAnother={() => void changeJob()} />
       </header>
 
       <main id="main-content" tabIndex={-1} className="mx-auto flex w-full max-w-[1200px] flex-1 flex-col gap-4 px-4 pb-6 pt-[18px] md:gap-[22px] md:px-6 md:pb-16 md:pt-7">
@@ -84,9 +87,7 @@ export function JobDetailPage() {
             </Link>{' '}
             › {job.category.name} › {job.exam.name}
           </span>
-          <Button variant="neutral" size="sm" onClick={() => void changeJob()}>
-            Change job
-          </Button>
+          <JobSwitcher slug={slug} currentSlug={job.exam.slug} onFindAnother={() => void changeJob()} />
         </nav>
 
         <div className="flex flex-col gap-2.5">
@@ -102,6 +103,8 @@ export function JobDetailPage() {
               : <>Prepare for your recruitment exam with {plural(job.totalMockTests, 'practice test')} for this position.</>}
           </p>
         </div>
+
+        <StartCard slug={slug} tests={job.mockTests} />
 
         <div className="flex flex-col gap-3 md:gap-3.5">
           {job.mockTests.map((t) => (

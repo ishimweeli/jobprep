@@ -15,6 +15,7 @@ import { useDocumentTitle } from '../../lib/useDocumentTitle';
 import { useSession } from '../auth/session';
 import { countryPath, useActiveCountrySlug, useCountries } from '../country/hooks';
 import { HeroPreview } from './HeroPreview';
+import { JobSuggestBox } from './JobSuggestBox';
 import { useLanding } from './queries';
 
 const STEPS = [
@@ -158,15 +159,7 @@ function HeroSearch({ slug, popular, loading }: { slug: string; popular: string[
           {t('landing.searchPlaceholder')}
         </label>
         <div className="flex flex-col gap-2.5 md:flex-row md:flex-wrap">
-          <input
-            id="hero-q"
-            type="search"
-            value={q}
-            onChange={(e) => setQ(e.target.value)}
-            placeholder={searchExample(popular)}
-            autoComplete="off"
-            className="h-12 min-w-0 rounded-control border border-input-border bg-surface px-3.5 text-base text-ink placeholder:text-muted md:h-11 md:flex-[1_1_260px] md:px-4"
-          />
+          <JobSuggestBox id="hero-q" slug={slug} value={q} onChange={setQ} placeholder={searchExample(popular)} className="min-w-0 md:flex-[1_1_260px]" />
           <button type="submit" className={buttonClasses({ variant: 'primary', size: 'lg', className: 'md:px-[22px]' })}>
             <Search size={18} strokeWidth={2.4} aria-hidden="true" />
             {t('landing.searchCta')}
@@ -179,6 +172,9 @@ function HeroSearch({ slug, popular, loading }: { slug: string; popular: string[
             {loading ? <span aria-hidden="true" className="h-8 w-48 rounded-pill bg-soft" /> : chips}
           </div>
         )}
+        <a href="#cats" className="link self-start text-sm font-semibold no-underline">
+          Not sure of the job title? Browse by field
+        </a>
       </form>
       {/* Phone: chips scroll sideways under the card. */}
       <div role="group" aria-label="Active jobs" className="scrollbar-none -mx-4 flex gap-2 overflow-x-auto px-4 pb-0.5 md:hidden">
