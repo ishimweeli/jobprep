@@ -11,6 +11,7 @@ import { useSession } from '../../features/auth/session';
 import { AccountMenu } from '../../features/account/AccountMenu';
 import { countryPath, useActiveCountrySlug } from '../../features/country/hooks';
 import type { RouteHandle } from './SiteLayout';
+import { YourJobLink } from './YourJobLink';
 
 const iconButton =
   'flex h-10 w-10 flex-none cursor-pointer items-center justify-center rounded-[10px] border border-border bg-surface text-ink hover:bg-soft dark:border-night-border dark:bg-night-surface dark:text-night-ink dark:hover:bg-night-soft';
@@ -135,6 +136,7 @@ export function TopBar() {
         <span className="text-[15px] font-semibold text-heading dark:text-night-heading">{handle?.title}</span>
       )}
       <div className="flex-1" />
+      <YourJobLink />
       <DarkModeToggle />
       <LanguageButton />
       <AccountChip />

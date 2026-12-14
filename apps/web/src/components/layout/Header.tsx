@@ -11,6 +11,7 @@ import { cx } from '../../lib/cx';
 import { useT } from '../../lib/i18n';
 import { initials } from '../../lib/format';
 import { CountryChip } from './CountryChip';
+import { YourJobLink } from './YourJobLink';
 
 const navLink = ({ isActive }: { isActive: boolean }) =>
   cx(
@@ -50,6 +51,7 @@ export function DesktopHeader() {
           )}
         </nav>
         <div className="flex items-center gap-2.5">
+          <YourJobLink />
           <CountryChip />
           {isLoading ? (
             <span aria-hidden="true" className="inline-block h-11 w-20" />

@@ -111,8 +111,9 @@ export function CatalogPage() {
   // job page is also a POP landing here, so it's excluded too — otherwise Back would just bounce right back.
   const isBackNavigation = navigationType === 'POP' && hasPushedThisSession();
   if (user && (sessionLoading || preferredLoading)) return <Loader label="Loading…" />;
-  // A category opened on purpose (e.g. "Licensing exams" in the nav) shows that category, not the saved job.
-  if (preferredSlug && !isBackNavigation && !filters.category) return <Navigate to={countryPath(slug, 'tests', 'jobs', preferredSlug)} replace />;
+  // A category opened on purpose (e.g. "Licensing exams" in the nav) or a search typed on purpose (the home page search)
+  // shows that, not the saved job: otherwise a search would bounce straight back to the old job.
+  if (preferredSlug && !isBackNavigation && !filters.category && !filters.q.trim()) return <Navigate to={countryPath(slug, 'tests', 'jobs', preferredSlug)} replace />;
 
   return (
     <div>

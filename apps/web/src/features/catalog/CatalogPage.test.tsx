@@ -85,6 +85,14 @@ describe('catalog page (job-first)', () => {
     expect(screen.getByText('JOB PAGE')).toBeInTheDocument();
   });
 
+  it('a search from the home page shows its results, even with a saved job', async () => {
+    setStoredPreferredJob('rw-cpd-coordination-officer');
+    render('/rw/tests?q=coordination');
+    expect(await screen.findByText('CPD Coordination Officer')).toBeInTheDocument();
+    expect(screen.queryByText('JOB PAGE')).not.toBeInTheDocument();
+    expect(screen.getByTestId('where')).toHaveTextContent('/rw/tests');
+  });
+
   it('browser Back out of the job page is not treated as a fresh visit, so it does not re-redirect', async () => {
     setStoredPreferredJob('rw-cpd-coordination-officer');
     // A POP straight to /tests with nothing pushed first (this test's own render) is a fresh load/direct Back out

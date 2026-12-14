@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-import { render, screen, waitFor } from '@testing-library/react';
+import { render, screen, waitFor, fireEvent } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { createMemoryRouter, RouterProvider } from 'react-router-dom';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
@@ -82,10 +82,12 @@ describe('TopBar (the signed-in desktop top bar)', () => {
     expect(JSON.parse(String(patch!.init!.body))).toEqual({ language: 'rw' });
   });
 
-  it('the account chip links to /account with the first name', async () => {
+  it('the account chip opens the account menu, named after the person', async () => {
     server();
     renderAt('/rw/progress', { title: 'Dashboard' });
-    const chip = await screen.findByRole('link', { name: /Aline/ });
-    expect(chip).toHaveAttribute('href', '/account');
+    // A menu button now (AccountMenu), not a plain link to /account.
+    const chip = await screen.findByRole('button', { name: /account menu for .*Aline/ });
+    fireEvent.click(chip);
+    expect(await screen.findByRole('menu', { name: 'Account' })).toBeInTheDocument();
   });
 });

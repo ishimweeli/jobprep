@@ -87,6 +87,7 @@ describe('catalog filters on the phone sheet (C32)', () => {
   it('the desktop sidebar has no sort group (it is the select above the results)', () => {
     renderWithProviders(<FilterPanel filters={EMPTY_FILTERS} facets={facets} onChange={vi.fn()} variant="aside" idPrefix="f" />);
     expect(screen.queryByRole('group', { name: 'Sort by' })).not.toBeInTheDocument();
-    expect(screen.getByRole('group', { name: 'Language' })).toBeInTheDocument();
+    // Language is a dropdown on desktop (04cdee5), still there.
+    expect(screen.getByRole('combobox', { name: 'Language' })).toBeInTheDocument();
   });
 });
