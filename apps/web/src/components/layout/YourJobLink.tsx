@@ -6,17 +6,18 @@ import { getRecentJobs } from '../../lib/recentJobs';
 
 /**
  * "Your job: Executive Secretary of Cell" in the desktop top bar: back to the job someone prepares for from any page,
- * in one click. A signed-in person's saved job, or the last job a guest opened on this device. Hidden on that job's
- * own page (it would link to itself) and on narrow screens, where the job page and the job list carry it instead.
+ * in one click. A signed-in person's saved job, or the last job a guest opened on this device. Hidden on every job page:
+ * "Change job" is right there, and the page being opened is about to become "your job", so the link would be stale.
+ * Hidden on narrow screens too, where the job page and the job list carry it instead.
  */
 export function YourJobLink() {
   const slug = useActiveCountrySlug();
   const { user, preferredJob } = useSession();
   const { pathname } = useLocation();
+  if (pathname.startsWith(`${countryPath(slug, 'tests', 'jobs')}/`)) return null;
   const job = user ? preferredJob : (getRecentJobs(slug)[0] ?? null);
   if (!job) return null;
   const to = countryPath(slug, 'tests', 'jobs', job.slug);
-  if (pathname === to) return null;
   return (
     <Link
       to={to}
