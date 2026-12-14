@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import { isApiError } from '../api/client';
 import { SystemPageBody } from '../features/system/SystemPage';
 import { isServerError } from '../features/system/systemModel';
+import { countryPath, useActiveCountrySlug } from '../features/country/hooks';
 import { cx } from '../lib/cx';
 import { Button } from './Button';
 
@@ -72,5 +73,11 @@ export function QueryError({ error, what, onRetry, retrying }: { error: unknown;
   if (isApiError(error) && isServerError(error.status)) {
     return <SystemPageBody inline kind="error" reference={error.requestId} cta={{ onClick: onRetry }} alt={{ to: '/' }} />;
   }
+  if (isApiError(error) && error.status === 404) return <NotFoundBody />;
   return <ErrorState title={`We could not load ${what}`} onRetry={onRetry} retrying={retrying} />;
+}
+
+function NotFoundBody() {
+  const slug = useActiveCountrySlug();
+  return <SystemPageBody inline kind="not_found" cta={{ to: countryPath(slug, 'tests') }} alt={{ to: countryPath(slug) }} />;
 }

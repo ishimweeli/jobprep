@@ -189,8 +189,8 @@ describe('server errors on a page', () => {
     expect(screen.getByRole('heading', { name: 'Something went wrong on our side' })).toBeInTheDocument();
     expect(screen.getByText(/Reference: JP-ABCD-1234/)).toBeInTheDocument();
   });
-  it('a 404 keeps the small retry state', () => {
+  it('a 404 shows "We can’t find that page", not a retry that cannot help', () => {
     renderWithProviders(<QueryError error={new ApiError(404, 'not_found')} what="your progress" onRetry={vi.fn()} />);
-    expect(screen.getByText('We could not load your progress')).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /can’t find that page/i })).toBeInTheDocument();
   });
 });
